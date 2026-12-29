@@ -23,10 +23,10 @@
 			<Text>Bevestig</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FRONTEND_POPUP_UNKNOWN_DEVICE">
-			<Text>Kan de functies van grafische apparaten niet bepalen.[NEWLINE][NEWLINE]Stel uw grafische opties handmatig in.</Text>
+			<Text>Kan de functies van grafische apparaten niet bepalen.[NEWLINE][NEWLINE]Stel je grafische opties handmatig in.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FRONTEND_POPUP_OUTDATED_DRIVER">
-			<Text>Uw grafische stuurprogramma is ouder dan de minimaal aanbevolen versie.[NEWLINE][NEWLINE]Werk uw stuurprogramma bij naar de nieuwste versie.</Text>
+			<Text>Je grafische stuurprogramma is ouder dan de minimaal aanbevolen versie.[NEWLINE][NEWLINE]Werk je stuurprogramma bij naar de nieuwste versie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FRONTEND_POPUP_OUTDATED_DRIVER_QUIET">
 			<Text>Val me niet meer lastig.</Text>
@@ -86,7 +86,7 @@
 			<Text>Cloud</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NO_SAVED_GAMES">
-			<Text>Geen bewaarhet spellen</Text>
+			<Text>Geen opgeslagen spellen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SORTBY_NAME">
 			<Text>Sorteer op naam</Text>
@@ -107,7 +107,7 @@
 			<Text>Bewaar kaart</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SAVE_AT_MAXIMUM_CLOUD_SAVES_TOOLTIP">
-			<Text>U heeft het maximale aantal cloud-saves bereikt. Een save overschrijven of verwijderen.</Text>
+			<Text>Je hebt het maximale aantal cloud-saves bereikt. Een save overschrijven of verwijderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SAVE_INVALID_FILE_NAME_TOOLTIP">
 			<Text>Ongeldige bestandsnaam.</Text>
@@ -194,7 +194,7 @@
 			<Text>(Snel opslaan)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NETWORK_NAME_TT">
-			<Text>Netwerknaam[NEWLINE]Dit is hoe uw naam zal verschijnen voor andere spelers.</Text>
+			<Text>Netwerknaam[NEWLINE]Dit is hoe je naam zal verschijnen voor andere spelers.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NUMBER_OF_CIVILIZATIONS">
 			<Text>Aantal beschavingen</Text>
@@ -372,7 +372,7 @@
 			<Text>Spelsnelheid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AD_SETUP_MAP_SIZE">
-			<Text>Kaart grootte</Text>
+			<Text>Kaartgrootte</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_PLAYERS">
 			<Text>Spelers</Text>
@@ -903,7 +903,7 @@
 			<Text>Kies type kaart</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SETUP_MAP_SIZE">
-			<Text>Kies groote kaart</Text>
+			<Text>Kies kaartgrootte</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DELETE_AI">
 			<Text>Verwijder</Text>
@@ -1014,7 +1014,7 @@
 			<Text>Beurtmodus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GAME_TURNPHASE_DESC">
-			<Text>Beurtfunctie gebruikt door door mensen bestuurhet spelers in multiplayer.</Text>
+			<Text>Beurtmodus voor door mensen bestuurde spelers in multiplayer.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GAME_SYNC_RANDOM_SEED">
 			<Text>Spel willekeurig getal</Text>
@@ -1125,7 +1125,7 @@
 			<Text>Zeer langdurig spel (200% langzamer).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GAMESPEED_EPIC_HELP">
-			<Text>Langdurif spel (50% langzamer).</Text>
+			<Text>Langdurig spel (50% langzamer).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GAMESPEED_STANDARD_HELP">
 			<Text>Normale snelheid.</Text>
@@ -1281,7 +1281,7 @@
 			<Text>Een kaart met een willekeurige hoeveelheid bronnen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MAP_START_POSITION_DESCRIPTION">
-			<Text>Verschuift de waarde van uw startpositie.</Text>
+			<Text>Verschuift de waarde van je startpositie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MAP_START_POSITION_BALANCED_DESCRIPTION">
 			<Text>Alle spelers hebben eveneens goede startposities.</Text>
@@ -1350,10 +1350,10 @@
 			<Text>Het is aan jou om je mensen naar de glorie te leiden door een beschaving op te bouwen die de tand des tijds zal doorstaan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_BARBAROSSA">
-			<Text>Heldhaftige Frederik, koning van de Duitsers, het is uw taak om de onafhankelijke staten die u omringen tot een imperium te smeden. Je bent gezegend om een groot militair leider te zijn - gebruik die vaardigheden om deze steden onder controle te krijgen zodat ze zich kunnen ontwikkelen tot commerciële en industriële grootmachten. Dan zullen de barden zeker zingen van machtige Frederik met de rode baard, de grote heilige Romeinse keizer.</Text>
+			<Text>Heldhaftige Frederik, koning van de Duitsers, het is je taak om de onafhankelijke staten die je omringen tot een imperium te smeden. Je bent gezegend om een groot militair leider te zijn - gebruik die vaardigheden om deze steden onder controle te krijgen zodat ze zich kunnen ontwikkelen tot commerciële en industriële grootmachten. Dan zullen de barden zeker zingen van machtige Frederik met de rode baard, de grote heilige Romeinse keizer.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_CATHERINE_DE_MEDICI">
-			<Text>Het is aan u, Catherine de Medici, om uw gaven van kennis en van de kunsten te gebruiken om uw mensen te verenigen. Blijf voorzichtig door deze moeilijke tijden, koningin-moeder van Frankrijk. Je zult geweldige wonderen bouwen en bezoekers trekken uit alle hoeken van de wereld. Met je scherpe bewustzijn van alle dingen, zowel degenen die worden gezien als diegenen die in de schaduw zijn verborgen, zal je imperium zeker de tand des tijds doorstaan.</Text>
+			<Text>Het is aan jou, Catherine de Medici, om je gaven van kennis en van de kunsten te gebruiken om je mensen te verenigen. Blijf voorzichtig door deze moeilijke tijden, koningin-moeder van Frankrijk. Je zult geweldige wonderen bouwen en bezoekers trekken uit alle hoeken van de wereld. Met je scherpe bewustzijn van alle dingen, zowel degenen die worden gezien als diegenen die in de schaduw zijn verborgen, zal je imperium zeker de tand des tijds doorstaan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_CLEOPATRA">
 			<Text>Er zullen mensen zijn die je onderschatten, maar je bent sluw en vol trucs, koningin Cleopatra. Je charme zal onverwoestbare allianties aangaan met de sterkste leiders van de wereld. Houd je vrienden dicht bij je en je zult merken dat je onaantastbaar bent, met de glorie van Egypte klaar om de wereld te veroveren.</Text>
@@ -1362,10 +1362,10 @@
 			<Text>Wees aardig, Gandhi Bapu, en je zult merken dat je omringd bent door echte vrienden. Houd de Indische bevolking veilig en bewaak ze met geweldige olifantenstrijders. Je geloof zal je leiden naar vrede en harmonie. Houd je geest open en wees de verandering die je in de wereld wilt zien.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_GILGAMESH">
-			<Text>Veel rust op je schouders, koning Gilspelsj. Je eigen mensen, en veel mensen van de wereld, zien jou als leider. Maar u bent meer dan alleen een man, en het gewicht van de wereld zal u nooit doen twijfelen. Moedig de inwoners van Sumer aan om de vruchtbare gronden langs rivieren te vestigen, en zorg ervoor dat je je bondgenoten zorgvuldig uitkiest - want er zullen velen wedijveren om een stukje van je kracht. Ga verder, want het is tijd om je epische verhaal te beginnen.</Text>
+			<Text>Veel rust op je schouders, koning Gilspelsj. Je eigen mensen, en veel mensen van de wereld, zien jou als leider. Maar je bent meer dan alleen een man, en het gewicht van de wereld zal je nooit doen twijfelen. Moedig de inwoners van Sumer aan om de vruchtbare gronden langs rivieren te vestigen, en zorg ervoor dat je je bondgenoten zorgvuldig uitkiest - want er zullen velen wedijveren om een stukje van je kracht. Ga verder, want het is tijd om je epische verhaal te beginnen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_GORGO">
-			<Text>Gorgo, koningin van Sparta; glorie voor jou en je loyale hoplietlegers! Griekenland smaken de zegeningen van Ares die elke overwinning brengt. En uw mensen juichen uw doordachte bestuur en culturele wonderen toe. Wees trots, want de erfenis van Griekenland en je prestaties zullen generaties lang steeds opnieuw worden verteld.</Text>
+			<Text>Gorgo, koningin van Sparta; glorie voor jou en je loyale hoplietlegers! Griekenland smaken de zegeningen van Ares die elke overwinning brengt. En je mensen juichen je doordachte bestuur en culturele wonderen toe. Wees trots, want de erfenis van Griekenland en je prestaties zullen generaties lang steeds opnieuw worden verteld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_HARDRADA">
 			<Text>Alle mannen zijn bang voor de nadering van je schepen, koning Harald van Noorwegen, Thunderbolt of the North. Je sloepen domineren de golven, altijd in de aanslag om hun berserker legers op een niets vermoedende kust te laten ontploffen. Moge Odin je koninkrijk zegenen en mogen de skalden verhalen zingen over de overwinningen van je machtige strijders.</Text>
@@ -1374,13 +1374,13 @@
 			<Text>De grote golf van het boeddhisme volgt je, Shikken van Japan, Hojo Tokimune. Je mensen begrijpen echt wat het is om balans te oefenen, en zelfs je beste samurai zal goed geleerd en spiritueel geschikt zijn. Wees sterk, omhels de goddelijke wind en je zult verlichting bereiken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_MVEMBA">
-			<Text>Moeder Aarde heeft veel geschenken voor je, koning Mvemba een Nzinga. Uw mensen kennen de dichte bossen en regenwouden als hun huizen en glijden er gemakkelijk doorheen. Groot zijn ook de geschenken die afkomstig zijn van reizigers van verre landen. Houd een open geest, want de inspiratie van de open wereld zal onze mensen kunst laten maken met kracht en majesteit.</Text>
+			<Text>Moeder Aarde heeft veel geschenken voor je, koning Mvemba een Nzinga. Je mensen kennen de dichte bossen en regenwouden als hun huizen en glijden er gemakkelijk doorheen. Groot zijn ook de geschenken die afkomstig zijn van reizigers van verre landen. Houd een open geest, want de inspiratie van de open wereld zal onze mensen kunst laten maken met kracht en majesteit.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_PEDRO">
-			<Text>Je mensen kijken naar jou, keizer Pedro II, om Brazilië naar het wereldtoneel te leiden. Gebruik je reputatie als beschermheer van kunstenaars, wetenschappers en ingenieurs om de grootste geesten naar ons vruchtbare huis te trekken. Want het is in de weelderige regenwouden, vol met leven, dat uw volk gedijt. Bekijk ze in het carnaval terwijl ze de samba dansen ter ere van je grote prestaties, Pedro de Grootmoedige.</Text>
+			<Text>Je mensen kijken naar jou, keizer Pedro II, om Brazilië naar het wereldtoneel te leiden. Gebruik je reputatie als beschermheer van kunstenaars, wetenschappers en ingenieurs om de grootste geesten naar ons vruchtbare huis te trekken. Want het is in de weelderige regenwouden, vol met leven, dat je volk gedijt. Bekijk ze in het carnaval terwijl ze de samba dansen ter ere van je grote prestaties, Pedro de Grootmoedige.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_PERICLES">
-			<Text>Je beheersing van het gesproken woord is een geschenk van grote waarde, Pericles, de leider van de Grieken, met zilveren tong. Hierdoor kun je de toewijding van een reeks staten aantrekken, jezelf omringend met hun glorie. Bouw culturele sites langs de rotsachtige kusten van Griekenland om uw mensen te verenigen achter uw sterke bestuur. Als alles goed gaat, zullen de Sirenen zingen van de Age of Pericles!</Text>
+			<Text>Je beheersing van het gesproken woord is een geschenk van grote waarde, Pericles, de leider van de Grieken, met zilveren tong. Hierdoor kun je de toewijding van een reeks staten aantrekken, jezelf omringend met hun glorie. Bouw culturele sites langs de rotsachtige kusten van Griekenland om je mensen te verenigen achter je sterke bestuur. Als alles goed gaat, zullen de Sirenen zingen van de Age of Pericles!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_PETER_GREAT">
 			<Text>Omarm de kille wind van het moederland, tsaar Peter. Je fascinatie voor wetenschap en cultuur is een geschenk, en je zult veel leren van je Grand Embassies naar vreemde landen. Onder jouw heerschappij zal Rusland zeker bloeien en verspreiden, alles absorberen wat er omheen ligt, misschien het grootste landrijk creëren dat op deze aarde wordt gezien.</Text>
@@ -1398,37 +1398,37 @@
 			<Text>Alle mensen zullen beven van angst en respect voor jou, grote krijger koningin Tomyris. Want het is van de achterkant van je hengst dat je het Scythische volk zult zien en leiden. Grote heldendichten zullen verteld worden van de paardenstrijders die van de steppe rijden, en aan het front van elk gevecht - ze zullen je vinden. Trek door, woeste koningin, en moge je vrienden waar zijn, net zoals je vijanden haperen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_TRAJAN">
-			<Text>Werp uw net wijd, oh Trajanus, keizer van machtig Rome. Je legioenen staan klaar om uit te marcheren en het grootste rijk te vestigen dat de wereld ooit heeft gezien. Als je echt alle wegen naar Rome kunt laten leiden, wordt de jouwe een rijk van grote rijkdom en luxe. Dan zullen onze burgers u zeker bekendmaken als hun beste heerser, de Optimus Princeps.</Text>
+			<Text>Werp je net wijd, oh Trajanus, keizer van machtig Rome. Je legioenen staan klaar om uit te marcheren en het grootste rijk te vestigen dat de wereld ooit heeft gezien. Als je echt alle wegen naar Rome kunt laten leiden, wordt de jouwe een rijk van grote rijkdom en luxe. Dan zullen onze burgers je zeker bekendmaken als hun beste heerser, de Optimus Princeps.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_T_ROOSEVELT">
 			<Text>En zo staat het op je brede schouders, Theodore Roosevelt, om je volk op te laden en te leiden op hun grote avontuur. Gebruik je militaire macht om de volkeren van je vaderland de vierkante deal te geven die ze zo wanhopig verdienen. Je zult Amerika zeker in de schijnwerpers zetten en bezoekers van over de oceanen aantrekken om je land te zien. Bully voor jou, Mr. President.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_VICTORIA">
-			<Text>Majesteit de Koningin Victoria van Engeland, vergroot uw bereik buiten uw grenzen en over de aardbol. Maak je geen zorgen over de mogelijkheid van een nederlaag voor je trouwe redcoats en de overweldigende marine zal zeker de dag dragen. Met je kalme en gestage aanraking kun je alle landen onder de heerschappij van Engeland brengen en een echte Pax Britannica vestigen.</Text>
+			<Text>Majesteit de Koningin Victoria van Engeland, vergroot je bereik buiten je grenzen en over de aardbol. Maak je geen zorgen over de mogelijkheid van een nederlaag voor je trouwe redcoats en de overweldigende marine zal zeker de dag dragen. Met je kalme en gestage aanraking kun je alle landen onder de heerschappij van Engeland brengen en een echte Pax Britannica vestigen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_ANCIENT_DESCRIPTION">
-			<Text>Van de eerste opwinding van het leven onder water ... tot de grote beesten uit het stenen tijdperk ... tot de mens die zijn eerste rechtopstaande stappen zette, bent u ver gekomen. Nu begint je grootste zoektocht: van deze vroege bakermat van de beschaving naar de sterren.</Text>
+			<Text>Van de eerste opwinding van het leven onder water ... tot de grote beesten uit het stenen tijdperk ... tot de mens die zijn eerste rechtopstaande stappen zette, ben je ver gekomen. Nu begint je grootste zoektocht: van deze vroege bakermat van de beschaving naar de sterren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_CLASSICAL_DESCRIPTION">
 			<Text>Van een bescheiden begin heb je opmerkelijke groei laten zien. Laat je bronzen voor ijzer en regel met paard en zwaard. De hemel boven begint zijn geheimen te onthullen, een verzameling van de hemel die ons hart verheft en ons naar buitenlandse kusten leidt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_MEDIEVAL_DESCRIPTION">
-			<Text>Je hebt grote steensteden gebouwd en vroege rijken zien opkomen en vallen. Binnenkort sta je naast je dappere ridders onder de torenhoge torenspitsen van kastelen. Dat is waar het verhaal van uw mensen zal worden geschreven. Net zoals de jonge leerling leert een zwaard te dragen, zul je ook groeien om je plaats in deze wereld te begrijpen.</Text>
+			<Text>Je hebt grote steensteden gebouwd en vroege rijken zien opkomen en vallen. Binnenkort sta je naast je dappere ridders onder de torenhoge torenspitsen van kastelen. Dat is waar het verhaal van je mensen zal worden geschreven. Net zoals de jonge leerling leert een zwaard te dragen, zul je ook groeien om je plaats in deze wereld te begrijpen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_RENAISSANCE_DESCRIPTION">
 			<Text>Nieuwe krachten roepen op, van het vat met musketten tot bloemen van vuur in de lucht. Zelfs de rustige woorden op nieuw afgedrukte pagina's bevatten grote veranderingen binnenin. De wereld, eens zo uitgestrekt en mysterieus, is kleiner en vertrouwder geworden. Toch zijn er altijd vragen die moeten worden beantwoord, te testen geloofsovertuigingen en nationale identiteiten die moeten worden gevormd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_INDUSTRIAL_DESCRIPTION">
-			<Text>Het gestage geroezemoes van machines, de scherpe geur van rook, het zicht vertroebeld door as en roet - dit zijn de tekenen van veranderende tijden. De aantrekkingskracht van wetenschappelijke en culturele vooruitgang is de motor die je rijk vooruit stuurt. Nu is het uw uitdaging om de delicate balans tussen aarde en mens, tussen vrede en oorlog te handhaven.</Text>
+			<Text>Het gestage geroezemoes van machines, de scherpe geur van rook, het zicht vertroebeld door as en roet - dit zijn de tekenen van veranderende tijden. De aantrekkingskracht van wetenschappelijke en culturele vooruitgang is de motor die je rijk vooruit stuurt. Nu is het je uitdaging om de delicate balans tussen aarde en mens, tussen vrede en oorlog te handhaven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_MODERN_DESCRIPTION">
-			<Text>In het begin stegen de legendes van vliegende mannen. En vandaag staat u aan de vooravond van het transformeren van die legendes in een realiteit. Met vlucht en nieuwe vormen van communicatie kun je een kleine en intieme wereld creëren. Maar tegen welke prijs? Onze concurrerende ideeën over hoe te regeren en hoe te leven dreigen conflicten op wereldschaal te brengen. Je moet je eigen weg kiezen door dit stijgende kabaal van ideologische retorica.</Text>
+			<Text>In het begin stegen de legendes van vliegende mannen. En vandaag sta je aan de vooravond van het transformeren van die legendes in een realiteit. Met vlucht en nieuwe vormen van communicatie kun je een kleine en intieme wereld creëren. Maar tegen welke prijs? Onze concurrerende ideeën over hoe te regeren en hoe te leven dreigen conflicten op wereldschaal te brengen. Je moet je eigen weg kiezen door dit stijgende kabaal van ideologische retorica.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_ATOMIC_DESCRIPTION">
 			<Text>Nieuwe grenzen van ontdekking vergroten ons begrip, van het kleine atoom tot de majesteit van de ruimte. Mysterieën die lang worden getolereerd, zijn dichter dan ooit om hun diepste geheimen te onthullen, buiten dat wat we gemakkelijk kunnen zien. Je zult kiezen hoe je deze kennis gebruikt en de grootste duisternis terugdringen die we tot nu toe hebben gehad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_INFORMATION_DESCRIPTION">
-			<Text>Een wereld van informatie ligt in de palm van uw hand, en netwerken voor onmiddellijke communicatie overspannen de hele wereld. Toch is er nooit een uniforme visie op onze toekomst gebouwd. We concurreren in technologie, cultuur en politiek. We hebben dodelijke wapens die onze planeet kunnen vernietigen. Leid ons zorgvuldig, maar stoutmoedig en bouw een wereldwijde gemeenschap op die nog jaren kan standhouden.</Text>
+			<Text>Een wereld van informatie ligt in de palm van je hand, en netwerken voor onmiddellijke communicatie overspannen de hele wereld. Toch is er nooit een uniforme visie op onze toekomst gebouwd. We concurreren in technologie, cultuur en politiek. We hebben dodelijke wapens die onze planeet kunnen vernietigen. Leid ons zorgvuldig, maar stoutmoedig en bouw een wereldwijde gemeenschap op die nog jaren kan standhouden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_DISABLE">
 			<Text>Adviseur uitschakelen.</Text>
@@ -1452,7 +1452,7 @@
 			<Text>Door deze optie in te schakelen, kunnen twee of meer spelers niet dezelfde leider kiezen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NO_TEAMS_DESCRIPTION">
-			<Text>Als u deze optie inschakelt, wordt teamplay uitgeschakeld.</Text>
+			<Text>Als je deze optie inschakelt, wordt teamplay uitgeschakeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LIMIT_TURNS_NAME">
 			<Text>Beurten beperkt</Text>
@@ -1629,7 +1629,7 @@
 			<Text>Open Steam Store om Sid Meier's Civilization VI te kopen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DEMO_COMPLETE_CONTENT">
-			<Text>Hartelijk gefeliciteerd! Je hebt de eerste stappen gezet om een beschaving op te bouwen om de tand des tijds te doorstaan. Blijf je jezelf testen tegen de grootste leiders van de geschiedenis? Kan de cultuur van uw mensen floreren? Je wetenschap verlichten? Je geloof inspireert? Je leger domineert?[NEWLINE][NEWLINE]Hoe ga je leiding geven in Sid Meier's Civilization VI? Vervolg de reis nu.[NEWLINE][NEWLINE]Build. Veroveren. Inspireren.</Text>
+			<Text>Hartelijk gefeliciteerd! Je hebt de eerste stappen gezet om een beschaving op te bouwen om de tand des tijds te doorstaan. Blijf je jezelf testen tegen de grootste leiders van de geschiedenis? Kan de cultuur van je mensen floreren? Je wetenschap verlichten? Je geloof inspireert? Je leger domineert?[NEWLINE][NEWLINE]Hoe ga je leiding geven in Sid Meier's Civilization VI? Vervolg de reis nu.[NEWLINE][NEWLINE]Build. Veroveren. Inspireren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DEMO_COMPLETE_MAIN_MENU">
 			<Text>Fade into History</Text>
@@ -1704,7 +1704,7 @@
 			<Text>Bericht van de dag:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FRONTEND_POPUP_GRAPHICS_SETTINGS_CHANGED">
-			<Text>Grafische instellingen zijn aangepast. U kunt deze instellingen bekijken of wijzigen in het menu Opties.</Text>
+			<Text>Grafische instellingen zijn aangepast. Je kunt deze instellingen bekijken of wijzigen in het menu Opties.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GAME_ABANDONED_CONNECTION_LOST_TITLE">
 			<Text>Losgekoppeld</Text>

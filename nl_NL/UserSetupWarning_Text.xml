@@ -2,7 +2,7 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_KNOWN_GRAPHICS_CARD_ISSUES">
-			<Text>Er zijn bekende problemen die kunnen optreden bij het uitvoeren van de DirectX 12-versie van Civilization VI met uw huidige hardwareconfiguratie. De DirectX 12-versie vereist momenteel een compatibele grafische kaart, AMD of NVidia (Maxwell-serie of later).</Text>
+			<Text>Er zijn bekende problemen die kunnen optreden bij het uitvoeren van de DirectX 12-versie van Civilization VI met je huidige hardwareconfiguratie. De DirectX 12-versie vereist momenteel een compatibele grafische kaart, AMD of NVidia (Maxwell-serie of later).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_USER_WARNING_PROCEED_ANYWAY">
 			<Text>Ga toch door</Text>

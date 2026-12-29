@@ -56,7 +56,7 @@
 			<Text>Maakt een onderzoek overeenkomst mogelijk als een diplomatieke actie. +1 [ICON_Food] voedsel van plantages.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_SANITATION_DESCRIPTION">
-			<Text>Trappenbronnen ontvangen +1 [ICON_Housing] huisvesting.</Text>
+			<Text>Trapputten ontvangen +1 [ICON_Housing] huisvesting.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_STEAM_POWER_DESCRIPTION">
 			<Text>+2 [ICON_Movement] verplaatsing voor ingescheepte eenheden</Text>
@@ -68,7 +68,7 @@
 			<Text>Upgradet boerderijen tot gemechaniseerde landbouw. +1 [ICON_Food] voedsel voor iedere aanliggende boerderij.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_STEEL_DESCRIPTION">
-			<Text>+1 [ICON_Production] productie van houtmolen. Ontsluit stadsverdediging, wat al je steden automatisch 200 versterkingskracht geeft en de mogelijkheid van bombarderen.</Text>
+			<Text>+1 [ICON_Production] productie van houtzagerij. Ontsluit stadsverdediging, wat al je steden automatisch 200 versterkingskracht geeft en de mogelijkheid van bombarderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_COMBUSTION_DESCRIPTION">
 			<Text>+1 [ICON_Movement]verplaatsing voor ingescheepte eenheden.</Text>
@@ -143,7 +143,7 @@
 			<Text>bouw stadsmuren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_MILITARY_TACTICS">
-			<Text>dood een eenheid met een speerwerper.</Text>
+			<Text>dood een eenheid met een speerdrager.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_APPRENTICESHIP">
 			<Text>bouw drie mijnen.</Text>
@@ -167,7 +167,7 @@
 			<Text>bouw twee havens.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_MASS_PRODUCTION">
-			<Text>bouw een houtmolen.</Text>
+			<Text>bouw een houtzagerij.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_BANKING">
 			<Text>ontplooi de Gilden.</Text>
@@ -188,7 +188,7 @@
 			<Text>bezit twee kruisboogschutters.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SIEGE_TACTICS">
-			<Text>bezit twee mortierwapens.</Text>
+			<Text>bezit twee bombardes.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_INDUSTRIALIZATION">
 			<Text>bouw drie werkplaatsen.</Text>
@@ -206,7 +206,7 @@
 			<Text>bouw twee scheepswerven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SANITATION">
-			<Text>bouw twee buurtschappen.</Text>
+			<Text>bouw twee woonwijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_ECONOMICS">
 			<Text>bouw twee banken.</Text>
@@ -239,7 +239,7 @@
 			<Text>bouw drie dubbeldekkers.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_ADVANCED_BALLISTICS">
-			<Text>bouw twee krachtcentrales.</Text>
+			<Text>bouw twee elektriciteitscentrales.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_COMBINED_ARMS">
 			<Text>Heb 3 legers of armadas.</Text>
@@ -269,7 +269,7 @@
 			<Text>bouw een aluminiummijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_MUST_STEAL">
-			<Text>bespoediging via Grote Wetenschapper of spion.</Text>
+			<Text>boost via Grote Wetenschapper of spion.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SAILING">
 			<Text>Een stad aan de kust verkrijgen geeft je beschaving inzicht in navigatie.</Text>
@@ -323,7 +323,7 @@
 			<Text>+1 [ICON_Movement] Verplaatsing voor ingescheepte eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_MILITARY_TACTICS">
-			<Text>Je speerwerpers hebben hun effectiviteit bewezen, maar nu je tegenstanders sterker en sneller worden is misschien een langer wapen nodig?</Text>
+			<Text>Je speerdragers hebben hun effectiviteit bewezen, maar nu je tegenstanders sterker en sneller worden is misschien een langer wapen nodig?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_APPRENTICESHIP">
 			<Text>Nu er ruw materiaal binnenkomt van een diversiteit aan mijnen is het essentieel nieuwe ambachtslieden op te leiden.</Text>
@@ -368,7 +368,7 @@
 			<Text>Met zoveel kruisboogschutters in het veld kunnen we een hoop praktijkstudie verrichten over afstandswapens.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SIEGE_TACTICS">
-			<Text>Na het creëeren van mortierwapens realiseer je je dat kastelen niet onkwetsbaar zijn – je hebt een steviger defensie nodig!.</Text>
+			<Text>Na het creëren van bombardes realiseer je je dat kastelen niet onkwetsbaar zijn – je hebt een steviger defensie nodig!.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_INDUSTRIALIZATION">
 			<Text>De drukke werkplaatsen in je rijk duiden op toekomstige grootsheid. Is een industriële revolutie aanstaande?</Text>
@@ -386,7 +386,7 @@
 			<Text>Laat ons onze industriële scherpzinnigheid toepassen op onze nieuwe scheepswerven. Door stoomkracht aangedreven vaartuigen kunnen heersen over de zee.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SANITATION">
-			<Text>Met de introductie van buurtschappen groeit onze stad als nooit tevoren. Het onwikkelen van sanitaire voorzieningen is nu cruciaal.</Text>
+			<Text>Met de introductie van woonwijken groeit onze stad als nooit tevoren. Het ontwikkelen van sanitaire voorzieningen is nu cruciaal.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_ECONOMICS">
 			<Text>De macht van je banken neemt toe. Het is tijd om de krachten te bestuderen die onze nationale economie vormgeven.</Text>
@@ -419,7 +419,7 @@
 			<Text>Je uitgebreide ervaring met dubbeldekkers heeft geleid tot een belangrijke aeronautische doorbraak.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_ADVANCED_BALLISTICS">
-			<Text>De ontwikkeling van nieuwe krachtcentrales heeft de industriële vooruitgang die onze wapenproductie kan ondersteunen bespoedigd.</Text>
+			<Text>De ontwikkeling van nieuwe elektriciteitscentrales heeft de industriële vooruitgang die onze wapenproductie kan ondersteunen bespoedigd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_COMBINED_ARMS">
 			<Text>Nu je hebt geleerd verplaatsbare landingsbanen te bouwen, waarom niet eens op zee proberen?</Text>
@@ -431,7 +431,7 @@
 			<Text>Een moderne regering komt met een hoop bureaucratie. Efficiënte beheersing van data kan daarbij van grote waarde zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SYNTHETIC_MATERIALS">
-			<Text>Met facliteiten voor vliegtijgen in verschillende steden doet je aeronautische industrie het prima.</Text>
+			<Text>Met facliteiten voor vliegtuigen in verschillende steden doet je aeronautische industrie het prima.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_TELECOMMUNICATIONS">
 			<Text>Met je pioniers in radio en televisie voorop ben je snel verslaafd aan het verzenden van data.</Text>

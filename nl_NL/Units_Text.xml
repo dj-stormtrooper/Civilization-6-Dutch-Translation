@@ -5,7 +5,7 @@
 			<Text>Verkennen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_MELEE_NAME">
-			<Text>Nauwe strijd</Text>
+			<Text>Melee</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_RANGED_NAME">
 			<Text>Van afstand</Text>
@@ -29,7 +29,7 @@
 			<Text>Bommenwerper</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_NAVAL_MELEE_NAME">
-			<Text>Zeevarend nauwe strijd</Text>
+			<Text>Zeevarend melee</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_NAVAL_RANGED_NAME">
 			<Text>Zeevarend op afstand</Text>
@@ -152,7 +152,7 @@
 			<Text>Iedere [ICON_GreatWriter] Grote Schrijver genereert een [ICON_GreatWork_Writing] Groot Boekwerk wanneer geactiveerd. Bezoek het Belangrijke Personen-panel om wijzer te worden en de voortgang te volgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GREAT_ARTIST_DESCRIPTION">
-			<Text>Iedere [ICON_GreatArtist] Grote Artiest genereert een [ICON_GreatWork_Landscape] Groot Kunstwerk wanneer geactiveerd. Bezoek het Belangrijke Personen-panel om wijzer te worden en de voortgang te volgen.</Text>
+			<Text>Iedere [ICON_GreatArtist] Grote Kunstenaar genereert een [ICON_GreatWork_Landscape] Groot Kunstwerk wanneer geactiveerd. Bezoek het Belangrijke Personen-panel om wijzer te worden en de voortgang te volgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GREAT_MUSICIAN_DESCRIPTION">
 			<Text>Iedere [ICON_GreatMusician] Grote Muzikant produceert een [ICON_GreatWork_Music] Groot Muziekwerk wanneer geactiveerd. Bezoek het Belangrijke Personen-panel om wijzer te worden en de voortgang te volgen.</Text>
@@ -164,25 +164,25 @@
 			<Text>Snelle verkenningseenheid uit het industriële tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_WARRIOR_DESCRIPTION">
-			<Text>Zwakke nauwe strijd-eenheid uit oude tijdperk.</Text>
+			<Text>Zwakke melee-eenheid uit oude tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SPEARMAN_DESCRIPTION">
-			<Text>Nauwe strijd-eenheid uit oude tijdperk, effectief tegen bereden eenheden.</Text>
+			<Text>Melee-eenheid uit oude tijdperk, effectief tegen bereden eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SWORDSMAN_DESCRIPTION">
-			<Text>Sterke nauwe strijd-eenheid uit klassieke tijdperk.</Text>
+			<Text>Sterke melee-eenheid uit klassieke tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_PIKEMAN_DESCRIPTION">
-			<Text>Nauwe strijd-eenheid uit middeleeuwen, sterk tegen bereden eenheden.</Text>
+			<Text>Melee-eenheid uit middeleeuwen, sterk tegen bereden eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MUSKETMAN_DESCRIPTION">
-			<Text>Nauwe strijd-eenheid uit Renaissance.</Text>
+			<Text>Melee-eenheid uit Renaissance.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_INFANTRY_DESCRIPTION">
-			<Text>Moderne nauwe strijd-eenheid.</Text>
+			<Text>Moderne melee-eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MECHANIZED_INFANTRY_DESCRIPTION">
-			<Text>Nauwe strijd-eenheid uit informatietijdperk.</Text>
+			<Text>Melee-eenheid uit informatietijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_AT_CREW_DESCRIPTION">
 			<Text>Moderne eenheden tegen cavalerieklasse.</Text>
@@ -227,10 +227,10 @@
 			<Text>Bombardeereenheid uit het informatietijdperk, ideaal om steden aan te vallen. Kan zich niet verplaatsen en aanvallen in dezelfde beurt, tenzij ze de promotie 'expert crew' hebben verdiend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BATTERING_RAM_DESCRIPTION">
-			<Text>Ondersteuningseenheid uit oude tijdperk. Wanneer naast een stad doen aanvallende nauwe strijd-eenheden volledige schade aan de stadsmuren.</Text>
+			<Text>Ondersteuningseenheid uit oude tijdperk. Wanneer naast een stad doen aanvallende melee-eenheden volledige schade aan de stadsmuren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SIEGE_TOWER_DESCRIPTION">
-			<Text>Ondersteuningseenheid uit klassieke tijdperk. Wanneer naast een stad negeren aanvallende nauwe strijd-eenheden stadsmuren en vallen meteen de stad aan.</Text>
+			<Text>Ondersteuningseenheid uit klassieke tijdperk. Wanneer naast een stad negeren aanvallende melee-eenheden stadsmuren en vallen meteen de stad aan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MEDIC_DESCRIPTION">
 			<Text>Ondersteuningseenheid uit industriële tijdperk. Kan nabije eenheden genezen.</Text>
@@ -260,16 +260,16 @@
 			<Text>Snelle zware cavalerie-eenheid uit het moderne tijdperk, die controlezones negeert.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GALLEY_DESCRIPTION">
-			<Text>Zeevarende nauwe strijd-gevechtseenheid uit het oude tijdperk. Kan alleen aan de kust opereren, totdat cartografie is onderzocht.</Text>
+			<Text>Zeevarende melee-gevechtseenheid uit het oude tijdperk. Kan alleen aan de kust opereren, totdat cartografie is onderzocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_QUADRIREME_DESCRIPTION">
 			<Text>Zeevarende afstandseenheid uit het klassieke tijdperk. Kan alleen aan de kust opereren, totdat cartografie is onderzocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_CARAVEL_DESCRIPTION">
-			<Text>Snelle zeevarende nauwe strijd-verkenningseenheid uit Renaissance.</Text>
+			<Text>Snelle zeevarende melee-verkenningseenheid uit Renaissance.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_IRONCLAD_DESCRIPTION">
-			<Text>Machtige gepantserde zeevarende nauwe strijd-eenheid.</Text>
+			<Text>Machtige gepantserde zeevarende melee-eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_NUCLEAR_SUBMARINE_DESCRIPTION">
 			<Text>Hoogst geavanceerde zeevarende afstandseenheid uit het informatietijdperk die met nucleaire wapens kan worden uitgerust. Is onzichtbaar totdat je je ernaast bevindt.</Text>
@@ -284,7 +284,7 @@
 			<Text>Zeevarende afstandseenheid uit Renaissance.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_AIRCRAFT_CARRIER_DESCRIPTION">
-			<Text>Zeevarende nauwe strijd-eenheid uit atoomtijdperk die luchteenheden kan vervoeren.</Text>
+			<Text>Zeevarende melee-eenheid uit atoomtijdperk die luchteenheden kan vervoeren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BATTLESHIP_DESCRIPTION">
 			<Text>Moderne zeevarende afstandseenheid. Geeft dekking tegen lucht- en nucleaire aanvallen tot en met een gebiedsdeel vanaf de eenheid.</Text>
@@ -293,7 +293,7 @@
 			<Text>Sterkste zeevarende afstandseenheid, beschikbaar in het informatietijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_DESTROYER_DESCRIPTION">
-			<Text>Sterkste zeevarende nauwe strijd-eenheid. Onthult onderzeeboten binnen zichtafstand.</Text>
+			<Text>Sterkste zeevarende melee-eenheid. Onthult onderzeeboten binnen zichtafstand.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BIPLANE_DESCRIPTION">
 			<Text>Eerste luchtgevechtseenheid, beschikbaar in het moderne tijdperk.</Text>
@@ -317,13 +317,13 @@
 			<Text>Primitieve bereden boogschutter uit oude tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BARBARIAN_GALLEY_DESCRIPTION">
-			<Text>Primitieve zeevarende nauwe strijd-eenheid uit oude tijdperk.</Text>
+			<Text>Primitieve zeevarende melee-eenheid uit oude tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_EGYPTIAN_CHARIOT_ARCHER_DESCRIPTION">
 			<Text>Unieke Egyptische afstandseenheid uit het oude tijdperk die de zware strijdwagen vervangt. 4 [ICON_Movement] verplaatsing als gestart in open terrein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GREEK_HOPLITE_DESCRIPTION">
-			<Text>Unieke Griekse eenheid uit het oude tijdperk die de speerwerper vervangt. +10 [ICON_Strength] gevechtskracht als minstens 1 nabije hopliet-eenheid.</Text>
+			<Text>Unieke Griekse eenheid uit het oude tijdperk die de speerdrager vervangt. +10 [ICON_Strength] gevechtskracht als minstens 1 nabije hopliet-eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SCYTHIAN_HORSE_ARCHER_DESCRIPTION">
 			<Text>Unieke Scythische eenheid uit het klassieke tijdperk. Afstandseenheid met 4 [ICON_Movement] verplaatsing met een [ICON_Range] reikwijdte van 1.</Text>
@@ -338,10 +338,10 @@
 			<Text>Unieke moderne Amerikaanse eenheid toen Teddy Roosevelt hun leider was. [ICON_Culture] cultuur wordt verdiend van overwinningen op het continent van de eigen [ICON_Capital] hoofdstad. +10 [ICON_Strength] gevechtskracht bij gevecht op heuvel. Lagere onderhoudskosten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_ROMAN_LEGION_DESCRIPTION">
-			<Text>Unieke Romeinse nauwe strijd-eenheid uit het klassieke tijdperk, die de zwaardvechter vervangt. Kan een Romeins fort bouwen.</Text>
+			<Text>Unieke Romeinse melee-eenheid uit het klassieke tijdperk, die de zwaardvechter vervangt. Kan een Romeins fort bouwen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_JAPANESE_SAMURAI_DESCRIPTION">
-			<Text>Unieke Japanse middeleeuwse nauwe strijd-eenheid. Heeft geen last van straffen wanneer beschadigd.</Text>
+			<Text>Unieke Japanse middeleeuwse melee-eenheid. Heeft geen last van straffen wanneer beschadigd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_NORWEGIAN_BERSERKER_DESCRIPTION">
 			<Text>Unieke Noorse middeleeuwse eenheid. 4 [ICON_Movement] verplaatsing indien gestart op vijandelijk gebied. +7 [ICON_Strength] gevechtskracht bij aanval en -7 [ICON_Strength] gevechtskracht bij verdediging.</Text>
@@ -371,7 +371,7 @@
 			<Text>Unieke Engelse zeevarende eenheid uit de Renaissance die de vrijbuiter vervangt. Kan vijandelijke schepen overnemen. Is onzichtbaar tot je ernaast bent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_FRENCH_GARDE_IMPERIALE_DESCRIPTION">
-			<Text>Unieke Franse nauwe strijd-eenheid uit het industriële tijdperk. +10 [ICON_Strength] gevechtskracht wanneer vechtend op het continent van je hoofdstad. [ICON_GreatGeneral] Grote Generaal-punten voor het doden van eenheden.</Text>
+			<Text>Unieke Franse melee-eenheid uit het industriële tijdperk. +10 [ICON_Strength] gevechtskracht wanneer vechtend op het continent van je hoofdstad. [ICON_GreatGeneral] Grote Generaal-punten voor het doden van eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GERMAN_UBOAT_DESCRIPTION">
 			<Text>Unieke moderne Duitse marine eenheid die de onderzeeboot vervangt. Goedkoper te produceren, +1 zicht, en +10 [ICON_Strength] gevechtskracht op oceaangebiedsdelen. In staat andere stealth-eenheden te onthullen.</Text>
@@ -380,7 +380,7 @@
 			<Text>Unieke moderne Amerikaanse luchteenheid die het jachtvliegtuig vervangt. Verdient +5 aanval tegen jachtvliegtuigen, heeft +2 vluchtreikwijdte en verdient +50% ervaring.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BRAZILIAN_MINAS_GERAES_DESCRIPTION">
-			<Text>Unieke moderne Braziliaanse eenheid die het oorlogsschip vervangt. Sterker dan het oorlogsschip. Ontsloten door Nationalisme.</Text>
+			<Text>Unieke moderne Braziliaanse eenheid die het slagschip vervangt. Sterker dan het slagschip. Ontsloten door Nationalisme.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_MONK_NAME">
 			<Text>Oorlogsmonnik</Text>

@@ -128,7 +128,7 @@
 			<Text>sticht een religie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_NAVAL_TRADITION">
-			<Text>dood een eenheid met een galei.</Text>
+			<Text>dood een eenheid met een quadrireem.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_FEUDALISM">
 			<Text>bouw 6 boerderijen.</Text>
@@ -152,7 +152,7 @@
 			<Text>bouw twee zeilschepen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_HUMANISM">
-			<Text>verdien een Grote Artiest.</Text>
+			<Text>verdien een Grote Kunstenaar.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_DIPLOMATIC_SERVICE">
 			<Text>bondgenootschap met andere beschaving.</Text>
@@ -188,7 +188,7 @@
 			<Text>bouw twee veldkanonnen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_CONSERVATION">
-			<Text>buurtschap met lokkracht 'adembenemend'.</Text>
+			<Text>woonwijk met aantrekkingskracht 'adembenemend'.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_MOBILIZATION">
 			<Text>drie korpsen in je militaire macht.</Text>
@@ -287,7 +287,7 @@
 			<Text>De toename van handel in je land zal spoedig een handelsmarkt aantrekken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_GUILDS">
-			<Text>Het succes van je commerciële wijken heeft de groei van handelsgilden bespoedigd.</Text>
+			<Text>Het succes van je commerciële centra heeft de groei van handelsgilden bespoedigd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_DIVINE_RIGHT">
 			<Text>Je devote bevolking gelooft sterk dat jouw regeren een zegen van het goddelijke is.</Text>
@@ -296,10 +296,10 @@
 			<Text>De lessen die je hebt geleerd door de verkenningen met zeilschepen hebben tot een nieuwe manier van regeren geleid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_HUMANISM">
-			<Text>De inspiratie opgedaan door je pas verworven Grote Artiest heeft bij je mensen de kracht van het individu wakker gemaakt.</Text>
+			<Text>De inspiratie opgedaan door je pas verworven Grote Kunstenaar heeft bij je mensen de kracht van het individu wakker gemaakt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_DIPLOMATIC_SERVICE">
-			<Text>De inspanning om een alliantie op te bouwen was een goede traing voor je eerste korps diplomaten.</Text>
+			<Text>De inspanning om een alliantie op te bouwen was een goede training voor je eerste korps diplomaten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_REFORMED_CHURCH">
 			<Text>De groei van je religie komt met het gevaar van een schisma. Grijp beter meteen in bij corrupte kerkpraktijken!</Text>
@@ -404,7 +404,7 @@
 			<Text>Diplomatiek</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WILDCARD">
-			<Text>Wildcard</Text>
+			<Text>Vrije keuze</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_EMPTY_POLICY_SLOT">
 			<Text>Lege plaats voor {1_policyType}-beleid</Text>
@@ -458,7 +458,7 @@
 			<Text>Bonus Belangrijk Persoon-punten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_MONARCHY">
-			<Text>Bonus invloed punten.</Text>
+			<Text>Bonus voor invloedspunten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_THEOCRACY">
 			<Text>Korting op kopen met geloof.</Text>
@@ -488,7 +488,7 @@
 			<Text>Bonus [ICON_GreatPerson] Belangrijk Persoon-punten (15%, plus 1% voor iedere 15 beurten op standaardsnelheid).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_MONARCHY">
-			<Text>Bonus invloed punten richting [ICON_Envoy] gezanten (20%, plus 1% voor iedere 10 beurten op standaardsnelheid).</Text>
+			<Text>Extra invloedspunten richting [ICON_Envoy] gezanten (20%, plus 1% voor iedere 10 beurten op standaardsnelheid).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_THEOCRACY">
 			<Text>Korting op [ICON_Faith] kopen met geloof (15%, plus 1% voor iedere 15 beurten op standaardsnelheid).</Text>
@@ -524,7 +524,7 @@
 			<Text>Platshouder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_AESTHETICS_DESCRIPTION">
-			<Text>+100% theaterwijk-nabijheidsbonussen.</Text>
+			<Text>+100% theaterplein-nabijheidsbonussen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_AGOGE_DESCRIPTION">
 			<Text>+50% [ICON_Production] productie richting gevechtseenheden uit het oude en klassieke tijdperk.</Text>
@@ -539,7 +539,7 @@
 			<Text>+2 [ICON_Gold] goud van alle [ICON_TradeRoute] handelsroutes.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_CHARISMATIC_LEADER_DESCRIPTION">
-			<Text>+2 invloed punten per beurt richting het verdienen van [ICON_Envoy] gezanten stadstaat.</Text>
+			<Text>+2 invloedspunten per beurt voor het verdienen van [ICON_Envoy] gezanten bij stadstaten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_CHIVALRY_DESCRIPTION">
 			<Text>+50% [ICON_Production] productie richting lichte en zware cavalerie-eenheden uit middeleeuwen, Renaissance en industriële tijdperk.</Text>
@@ -605,7 +605,7 @@
 			<Text>+100% [ICON_Gold] goudopbrengst van gebouwen in commercieel centrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_FRESCOES_DESCRIPTION">
-			<Text>+2 [ICON_GreatArtist] Grote Artiest-punten per beurt.</Text>
+			<Text>+2 [ICON_GreatArtist] Grote Kunstenaar-punten per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_GOD_KING_DESCRIPTION">
 			<Text>+1 [ICON_Faith] geloof en +1 [ICON_Gold] goud in de [ICON_Capital] hoofdstad.</Text>
@@ -617,10 +617,10 @@
 			<Text>+50% [ICON_Production] productie richting gevechtseenheden uit industriële en moderne tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_GRAND_OPERA_DESCRIPTION">
-			<Text>+100% [ICON_Culture] cultuuropbrengst van gebouwen in theaterwijk.</Text>
+			<Text>+100% [ICON_Culture] cultuuropbrengst van gebouwen in theaterplein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_GUNBOAT_DIPLOMACY_DESCRIPTION">
-			<Text>Open grenzen met alle stadstaten en +4 invloed punten per beurt richting het verdienen van [ICON_Envoy] gezanten.</Text>
+			<Text>Open grenzen met alle stadstaten en +4 invloedspunten per beurt richting het verdienen van [ICON_Envoy] gezanten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_HERITAGE_TOURISM_DESCRIPTION">
 			<Text>+100% [ICON_Tourism] toerisme van [ICON_GreatWork_Landscape] Grote Kunstwerken en [ICON_GreatWork_Artifact] artefacten.</Text>
@@ -725,7 +725,7 @@
 			<Text>+4 [ICON_GreatScientist] Grote Wetenschapper-punten per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_NUCLEAR_ESPIONAGE_DESCRIPTION">
-			<Text>Spionnen die een technologische bespoediging stelen zonder ontdekt te worden verdienen een extra vooruitgang.</Text>
+			<Text>Spionnen die een Eureka stelen zonder ontdekt te worden, verdienen een extra Eureka.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_ONLINE_COMMUNITIES_DESCRIPTION">
 			<Text>+50% [ICON_Tourism] toerisme-output voor beschavingen naar wie je een [ICON_TradeRoute] handelsroute hebt.</Text>
@@ -746,7 +746,7 @@
 			<Text>Bouwt 25% minder oorlogsmoeheid op dan gewoonlijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_PUBLIC_TRANSPORT_DESCRIPTION">
-			<Text>Ontvang 50 [ICON_Gold] goud per punt aan lokkracht van gebiedsdeel wanneer je een boerderij door een buurtschap vervangt.</Text>
+			<Text>Ontvang 50 [ICON_Gold] goud per punt aan aantrekkingskracht van gebiedsdeel wanneer je een boerderij door een woonwijk vervangt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_PUBLIC_WORKS_DESCRIPTION">
 			<Text>+30% [ICON_Production] productie richting bouwers en nieuw opgeleide bouwers verdienen twee extra bouwacties.</Text>
@@ -791,7 +791,7 @@
 			<Text>+15% [ICON_Production] productie richting wonderen uit industriële en latere tijdperken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_SPORTS_MEDIA_DESCRIPTION">
-			<Text>+100% bonus voor nabijheid theaterwijk en stadions genereren +1 [ICON_Amenities] voorzieningen.</Text>
+			<Text>+100% bonus voor nabijheid theaterplein en stadions genereren +1 [ICON_Amenities] voorzieningen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_STRATEGIC_AIR_FORCE_DESCRIPTION">
 			<Text>+50 [ICON_Production] richting luchteenheden uit het informatietijdperk en richting alle vliegdekschepen.</Text>
@@ -806,13 +806,13 @@
 			<Text>+4 [ICON_GreatMusician] Grote Muzikant-punten per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_THIRD_ALTERNATIVE_DESCRIPTION">
-			<Text>+4 [ICON_Gold] goud van ieder onderzoekslaboratorium, militaire academie en krachtcentrale.</Text>
+			<Text>+4 [ICON_Gold] goud van ieder onderzoekslaboratorium, militaire academie en elektriciteitscentrale.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_TOTAL_WAR_DESCRIPTION">
 			<Text>Oogst van plundering wordt verdubbeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_TOWN_CHARTERS_DESCRIPTION">
-			<Text>+100% bonus voor nabijheid commerciële wijk.</Text>
+			<Text>+100% bonus voor nabijheid commercieel centrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_TRADE_CONFEDERATION_DESCRIPTION">
 			<Text>+1 [ICON_Culture] cultuur en +1 [ICON_Science] wetenschap van internationale [ICON_TradeRoute] handelsroutes.</Text>
@@ -827,7 +827,7 @@
 			<Text>+1 [ICON_Production] productie in alle steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_VETERANCY_DESCRIPTION">
-			<Text>+30% [ICON_Production] productie richting legerplaatsen en de gebouwen voor die wijk.</Text>
+			<Text>+30% [ICON_Production] productie richting kampementen en de gebouwen voor die wijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_WARS_OF_RELIGION_DESCRIPTION">
 			<Text>+4 [ICON_Strength] gevechtskracht bij strijd tegen beschavingen die een andere religie aanhangen.</Text>

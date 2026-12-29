@@ -8,10 +8,10 @@
 			<Text>AI Benchmark</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BENCHMARK_GRAPHICS_TT">
-			<Text>Meet grafische prestaties op uw computer</Text>
+			<Text>Meet grafische prestaties op je computer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BENCHMARK_AI_TT">
-			<Text>Meet AI en verwerkingsprestaties op uw computer</Text>
+			<Text>Meet AI en verwerkingsprestaties op je computer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BENCHMARK_AI_TT_ERROR">
 			<Text>[COLOR_RED] Het Aztec Civilization Pack moet worden ingeschakeld om deze benchmark uit te voeren. [ENDCOLOR]</Text>

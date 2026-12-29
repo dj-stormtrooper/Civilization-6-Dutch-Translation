@@ -23,7 +23,7 @@
 			<Text>Een drie onpasseerbare gebiedsdelen beslaand natuurlijk wonder. Het verschijnt als een berg en voorziet in +1 [ICON_Faith] geloof aan aangrenzende gebiedsdelen. Missionarissen, inquisiteurs en apostelen die zich naast de Mount Everest begeven negeren heuvels voor de rest van het spel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_GALAPAGOS_DESCRIPTION">
-			<Text>Een twee onpasseeerbare gebiedsdelen beslaand natuurlijk wonder. Het verschijnt in kustgebied en voorziet in +2 [ICON_Science] wetenschap voor aangrenzende gebiedsdelen.</Text>
+			<Text>Een twee onpasseerbare gebiedsdelen beslaand natuurlijk wonder. Het verschijnt in kustgebied en voorziet in +2 [ICON_Science] wetenschap voor aangrenzende gebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_KILIMANJARO_DESCRIPTION">
 			<Text>Een onpasseerbaar gebiedsdeel beslaand natuurlijk wonder. Het verschijnt als een berg en voorziet in +2 [ICON_Food] voedsel voor aangrenzende gebiedsdelen.</Text>
@@ -35,7 +35,7 @@
 			<Text>Een drie onpasseerbare gebiedsdelen beslaand natuurlijk wonder. Voorziet in +1 [ICON_Culture] cultuur en +1 [ICON_Gold] goud voor aangrenzende gebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_TORRES_DEL_PAINE_DESCRIPTION">
-			<Text>Een twee onpasseerbare gebiedsdelen beslaand natuurlijk wonder. Verdubbelt tereinopbrengsten van alle aangrenzende gebiedsdelen.</Text>
+			<Text>Een twee onpasseerbare gebiedsdelen beslaand natuurlijk wonder. Verdubbelt terreinopbrengsten van alle aangrenzende gebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_TSINGY_DESCRIPTION">
 			<Text>Een onpasseerbaar gebiedsdeel beslaand natuurlijk wonder. Voorziet in +1 [ICON_Culture] cultuur en +1 [ICON_Science] wetenschap voor aangrenzende gebiedsdelen.</Text>

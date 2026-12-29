@@ -5,13 +5,13 @@
 			<Text>ONDERZOEK VOLTOOID</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_TECHNOLOGY_RESEARCH_COMPLETE_BLURB">
-			<Text>Hartelijk gefeliciteerd! U heeft {1_TechnologyName} onderzocht!</Text>
+			<Text>Hartelijk gefeliciteerd! Je hebt {1_TechnologyName} onderzocht!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_CIVIC_PROGRESS_COMPLETE">
 			<Text>ONTPLOOIING VOLTOOID</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_CIVIC_PROGRESS_COMPLETE_BLURB">
-			<Text>Met uw mensen enthousiast om {1_CivicName} te proberen, zijn wijzigingen in het overheidsbeleid en het sociale beleid deze beurt GRATIS.</Text>
+			<Text>Met je mensen enthousiast om {1_CivicName} te proberen, zijn wijzigingen in het overheidsbeleid en het sociale beleid deze beurt GRATIS.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

@@ -110,7 +110,7 @@
 			<Text>Ingeschakeld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_ENABLE_INCLUDE">
-			<Text>Als u dit inschakelt, kunt u ook het volgende inschakelen:</Text>
+			<Text>Als je dit inschakelt, kun je ook het volgende inschakelen:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_ENABLE_ERROR">
 			<Text>Kan niet inschakelen vanwege het volgende:</Text>

@@ -44,7 +44,7 @@
 			<Text>een opkomst van ontevreden partizanen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_SABOTAGE_REWARD">
-			<Text>plunderen van alle gebouwen in de industriewijk</Text>
+			<Text>plunderen van alle gebouwen in het industriegebied</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_SIPHON_REWARD">
 			<Text>de [ICON_Gold] goudoutput van de stad gedurende de volgende {1_Num} beurten</Text>
@@ -53,13 +53,13 @@
 			<Text>plunderen van de vijandelijke ruimtehavenwijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_TECH_REWARD">
-			<Text>een technologische bespoediging</Text>
+			<Text>een Eureka</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_GAIN_SOURCES">
 			<Text>MISSION BRIEFING[NEWLINE][NEWLINE]Je missie: Verkrijg bronnen[NEWLINE]Duur: {1_Num} beurten[NEWLINE][NEWLINE]Als de spion de vereiste tijd heeft besteed aan het vinden van lokale contacten, is deze missie automatisch geslaagd. Het zal de kansen vergroten voor alle spionageactiviteiten en deze stad voor de volgende {2_Duration} beurten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_LISTENING_POST">
-			<Text>MISSION BRIEFING[NEWLINE][NEWLINE]Je missie: Afluisterpost[NEWLINE]Duur: {1_Num} beurten[NEWLINE][NEWLINE]Deze missie is autmatisch succesvol. Het zal je diplomatieke zichtbaarheid met 1 niveau verbeteren bij deze beschaving.</Text>
+			<Text>MISSION BRIEFING[NEWLINE][NEWLINE]Je missie: Afluisterpost[NEWLINE]Duur: {1_Num} beurten[NEWLINE][NEWLINE]Deze missie is automatisch succesvol. Het zal je diplomatieke zichtbaarheid met 1 niveau verbeteren bij deze beschaving.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_ESCAPE_PANEL_HEADER">
 			<Text>VOLGORDE ACHTERVOLGING</Text>
@@ -197,7 +197,7 @@
 			<Text>Plunder alle gebouwen in het industriegebied.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_SIPHON_FUNDS">
-			<Text>Verkrijg de goudopbrenst van {1_CityName} gedurende de duur van de missie. ({2_GoldString})</Text>
+			<Text>Verkrijg de goudopbrengst van {1_CityName} gedurende de duur van de missie. ({2_GoldString})</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_DISRUPT_ROCKETRY">
 			<Text>Maak de ruimtehaven in de stad onklaar.</Text>
@@ -206,7 +206,7 @@
 			<Text>Creeer rebellen binnen de stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_STEAL_TECH_BOOST">
-			<Text>Steel een technologische bespoediging.</Text>
+			<Text>Steel een Eureka.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGECHOOSER_COUNTERSPY">
 			<Text>Bescherm {1_District} (en alle aangrenzende wijken) tegen vijandelijke spionnen.</Text>
@@ -350,7 +350,7 @@
 			<Text>Geen Groots Werk om te stelen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_NO_TECH_BOOST_TO_STEAL">
-			<Text>Geen technologische bespoediging om te stelen</Text>
+			<Text>Geen Eureka om te stelen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSION_HISTORY_HEADER">
 			<Text>Missiehistorie</Text>
@@ -401,7 +401,7 @@
 			<Text>Na ontwijken ontdekking {1_LootName} gestolen van de stad {2_CityName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_SUCCESS_DETECTED_ESCAPED">
-			<Text>Missie in de stad {1_CityName} was syccesvol en de spion heeft na ontdekking weten te ontsnappen.</Text>
+			<Text>Missie in de stad {1_CityName} was succesvol en de spion heeft na ontdekking weten te ontsnappen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_SUCCESS_DETECTED_CAPTURED">
 			<Text>Missie in de stad {1_CityName} was succesvol, maar de spion is na ontdekking gevangengenomen.</Text>

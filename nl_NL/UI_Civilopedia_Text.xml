@@ -65,13 +65,13 @@
 			<Text>Benodigde ontplooiingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_REQUIRED_TECHNOLOGIES">
-			<Text>Benodigde technologiën</Text>
+			<Text>Benodigde technologieën</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_UNLOCKS">
 			<Text>Maakt vrij</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_BOOSTS">
-			<Text>Bespoedigingen</Text>
+			<Text>Boosts</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_FOLLOWERS">
 			<Text>Volgers</Text>
@@ -116,7 +116,7 @@
 			<Text>Verplaatsingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_MELEE_STRENGTH">
-			<Text>Nauwe strijd kracht</Text>
+			<Text>Meleekracht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_RANGED_STRENGTH">
 			<Text>Afstand kracht</Text>

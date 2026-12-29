@@ -35,7 +35,7 @@
 			<Text>Ontplooiing voltooid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_CITY_STATE_INFLUENCE">
-			<Text>Stadstaten beinvloed</Text>
+			<Text>Stadstaten beïnvloed</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_DENOUNCED">
 			<Text>Aanklachten</Text>
@@ -113,7 +113,7 @@
 			<Text>{1_CivName} wordt geconfronteerd met een overval van barbaren bij {2_CityName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_BEACH_RESORT_CREATED">
-			<Text>{1_CivName} heeft gehoord dat je uitstekend kunt zonnebaden in het nieuwe verblijfsoord aan de kust buiten {2_CityName}.</Text>
+			<Text>{1_CivName} heeft gehoord dat je uitstekend kunt zonnebaden in het nieuwe badplaats buiten {2_CityName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_CHANGE_GOVERNMENT">
 			<Text>{1_CivName} is van regering geswitched naar {2_Government}.</Text>
@@ -155,7 +155,7 @@
 			<Text>{1_CivName} heeft onlangs een buitenlandse delegatie ontvangen. Het blijkt dat ze uit {2_CivName} kwamen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_DENOUNCED">
-			<Text>{1_CivName} heeft de kwaadaardige verrichtingen van {2_CivName} aangeklaagd.</Text>
+			<Text>{1_CivName} heeft de kwaadaardige verrichtingen van {2_CivName} veroordeeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_EMBASSY">
 			<Text>Een nieuw gebouw is verschenen in de hoofdstad van {1_CivName}: een permanente ambassade van {2_CivName}.</Text>
@@ -317,7 +317,7 @@
 			<Text>een 'verloren' stad</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_TECH">
-			<Text>Printtechnologie onderzocht</Text>
+			<Text>Boekdrukkunst onderzocht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_TRADER">
 			<Text>Handelsroute gerealiseerd</Text>
@@ -338,7 +338,7 @@
 			<Text>Mary Katherine Goddard's Grote Koopman-effect</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_ACTION_TECH">
-			<Text>Onderzoek de printtechnologie.</Text>
+			<Text>Onderzoek boekdrukkunst.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_ACTION_TRADER">
 			<Text>Realiseer een handelsroute.</Text>

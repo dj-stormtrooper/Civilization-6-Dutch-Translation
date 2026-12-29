@@ -59,7 +59,7 @@
 			<Text>Sumeriaanse rijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AMSTERDAM_DESCRIPTION">
-			<Text>tadstaat Amsterdam</Text>
+			<Text>stadstaat Amsterdam</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BRUSSELS_DESCRIPTION">
 			<Text>stadstaat Brussel</Text>
@@ -277,13 +277,13 @@
 			<Text>Amazone</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_AMAZON_DESCRIPTION">
-			<Text>Regenwoudgebiedsdelen voorzien in +1 nabijheidsbonus voor campus, commerdieel centrum, Heilige Plaats en theatercomplex. Voorzien ook in +1 [ICON_Housing] huisvesting voor aangrenzende buurtschappen.</Text>
+			<Text>Regenwoudgebiedsdelen voorzien in +1 nabijheidsbonus voor campus, commercieel centrum, Heilige Plaats en theaterplein. Voorzien ook in +1 [ICON_Housing] huisvesting voor aangrenzende woonwijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DYNASTIC_CYCLE_NAME">
 			<Text>Dynastic Cycle</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DYNASTIC_CYCLE_DESCRIPTION">
-			<Text>[ICON_TechBoosted]Technologiën en [ICON_CivicBoosted]ontplooiingen worden met 60% bespoedigd in plaats van 50%.</Text>
+			<Text>[ICON_TechBoosted] Eureka's en [ICON_CivicBoosted] Inspiraties leveren 60% van technologieën en ontplooiingen op in plaats van 50%.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_INEXPENSIVE_BUILDERS_NAME">
 			<Text>Goedkope bouwers</Text>
@@ -301,7 +301,7 @@
 			<Text>British Museum</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DOUBLE_ARCHAEOLOGY_SLOTS_DESCRIPTION">
-			<Text>Ieder archeologisch museum biedt plaast aan 6 [ICON_GreatWork_Artifact] artefacten in plaats van 3 en kan tweee archeologen tegelijk ondersteunen. Zij zijn automatisch gethematiseerd als ze 6 [ICON_GreatWork_Artifact] artefacten bevatten.</Text>
+			<Text>Ieder archeologisch museum biedt plaats aan 6 [ICON_GreatWork_Artifact] artefacten in plaats van 3 en kan twee archeologen tegelijk ondersteunen. Zij zijn automatisch gethematiseerd als ze 6 [ICON_GreatWork_Artifact] artefacten bevatten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_EXTRA_LIGHT_CAVALRY_NAME">
 			<Text>People of the Steppe</Text>
@@ -319,13 +319,13 @@
 			<Text>Epic Quests</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_FIRST_CIVILIZATION_DESCRIPTION">
-			<Text>Wanneer je een barbaarse buitenpost inneemt ontvang je een 'klein dorpje'-beloning bovenop het gebruikelijke [ICON_Gold] goud. Betaal de helft van de gebruikelijke kosten om stadstaateenheden te werven.</Text>
+			<Text>Wanneer je een barbaarse buitenpost inneemt ontvang je een 'stamdorp'-beloning bovenop het gebruikelijke [ICON_Gold] goud. Betaal de helft van de gebruikelijke kosten om stadstaateenheden te werven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_ITERU_NAME">
 			<Text>Iteru</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_ITERU_DESCRIPTION">
-			<Text>+15% [ICON_Production] productie richting wijken en wonderen indien geplaatst langs een rivier. Watervlakten blokkeren geen wijken en wonderen.</Text>
+			<Text>+15% [ICON_Production] productie richting wijken en wonderen indien geplaatst langs een rivier. Overstromingsvlakten blokkeren geen wijken en wonderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_PLATOS_REPUBLIC_NAME">
 			<Text>Plato's Republic</Text>
@@ -349,7 +349,7 @@
 			<Text>Nkisi</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_NKISI_DESCRIPTION">
-			<Text>+2 [ICON_Food] voedsel, +2 [ICON_Production] productie en +4 [ICON_Gold] goud van iedere [ICON_GreatWork_Relic] relikwie, [ICON_GreatWork_Artifact] artefact en [ICON_GreatWork_Sculpture] Groot Kunstwerk bovenop de gebruikelijke [ICON_Culture] cultuur. Ontvang dubbele [ICON_GreatWriter] Grote Schrijver-, [ICON_GreatArtist] Grote Artiest-, [ICON_GreatMusician] Grote Muzikant- en [ICON_GreatMerchant] Grote Koopmanpunten. Het paleis heeft plaats voor 5 Grootse Werken.</Text>
+			<Text>+2 [ICON_Food] voedsel, +2 [ICON_Production] productie en +4 [ICON_Gold] goud van iedere [ICON_GreatWork_Relic] relikwie, [ICON_GreatWork_Artifact] artefact en [ICON_GreatWork_Sculpture] Groot Kunstwerk bovenop de gebruikelijke [ICON_Culture] cultuur. Ontvang dubbele [ICON_GreatWriter] Grote Schrijver-, [ICON_GreatArtist] Grote Kunstenaar-, [ICON_GreatMusician] Grote Muzikant- en [ICON_GreatMerchant] Grote Koopmanpunten. Het paleis heeft plaats voor 5 Grootse Werken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_TREASURE_FLEET_NAME">
 			<Text>Treasure Fleet</Text>
@@ -391,7 +391,7 @@
 			<Text>Knarr</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_EARLY_OCEAN_NAVIGATION_DESCRIPTION">
-			<Text>Eenheden kunnen oceaangebiedsdelen betreden na onderzoek van scheepsbouw. Zeevarende melee-eenheden genezen op neutraal terrein. Eenheden negeren extra [ICON_Movement] verplaatsingeskosten vorr aan en van boord gaan.</Text>
+			<Text>Eenheden kunnen oceaangebiedsdelen betreden na onderzoek van scheepsbouw. Zeevarende melee-eenheden genezen op neutraal terrein. Eenheden negeren extra [ICON_Movement] verplaatsingskosten voor aan en van boord gaan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_LOCATION">
 			<Text>Location</Text>
@@ -652,7 +652,7 @@
 			<Text>Griekse unieke eenheid: Hopliet</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_IMPROVEMENT_STEPWELL_NAME">
-			<Text>Indiase unieke verbetering: Trappenbron</Text>
+			<Text>Indiase unieke verbetering: Trapput</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_BUILDING_ELECTRONICS_FACTORY_NAME">
 			<Text>Japans uniek gebouw: Elektronicafabriek</Text>

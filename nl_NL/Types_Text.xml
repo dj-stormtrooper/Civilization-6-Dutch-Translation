@@ -82,7 +82,7 @@
 			<Text>Bank</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_BARRACKS_NAME">
-			<Text>Barakken</Text>
+			<Text>Kazerne</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_BIG_BEN_NAME">
 			<Text>Big Ben</Text>
@@ -250,7 +250,7 @@
 			<Gender>Masculine:no_article</Gender>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_POWER_PLANT_NAME">
-			<Text>Krachtcentrale</Text>
+			<Text>Elektriciteitscentrale</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_PYRAMIDS_NAME">
 			<Text>Piramiden</Text>
@@ -347,10 +347,10 @@
 			<Text>Militaire traditie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_STATE_WORKFORCE_NAME">
-			<Text>Staatsmacht</Text>
+			<Text>Staatsarbeid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_EARLY_EMPIRE_NAME">
-			<Text>Oud rijk</Text>
+			<Text>Vroeg rijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_MYSTICISM_NAME">
 			<Text>Mysticisme</Text>
@@ -380,10 +380,10 @@
 			<Text>Scheepvaarttraditie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_FEUDALISM_NAME">
-			<Text>Standenmaatschappij</Text>
+			<Text>Feodalisme</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_CIVIL_SERVICE_NAME">
-			<Text>Civiele diensten</Text>
+			<Text>Ambtenarij</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_MERCENARIES_NAME">
 			<Text>Huurlingen</Text>
@@ -434,10 +434,10 @@
 			<Text>Verstedelijking</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_SCORCHED_EARTH_NAME">
-			<Text>Geteisterde aarde</Text>
+			<Text>Verschroeide aarde</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_CONSERVATION_NAME">
-			<Text>Conservatie</Text>
+			<Text>Natuurbehoud</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_MASS_MEDIA_NAME">
 			<Text>Massamedia</Text>
@@ -449,7 +449,7 @@
 			<Text>Kapitalisme</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_NUCLEAR_PROGRAM_NAME">
-			<Text> Nucleair programma</Text>
+			<Text>Nucleair programma</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_IDEOLOGY_NAME">
 			<Text>Ideologie</Text>
@@ -761,7 +761,7 @@
 			<Text>Onvriendelijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_STATE_DENOUNCED_NAME">
-			<Text>Aangeklaagd</Text>
+			<Text>Veroordeeld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_STATE_WAR_NAME">
 			<Text>In oorlog</Text>
@@ -824,14 +824,14 @@
 			<Text>Heilige Plaats</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_THEATER_NAME">
-			<Text>Theatercomplex</Text>
+			<Text>Theaterplein</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_INDUSTRIAL_ZONE_NAME">
 			<Text>Industriegebied</Text>
 			<Gender>Masculine:an</Gender>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_NEIGHBORHOOD_NAME">
-			<Text>Buurtschap</Text>
+			<Text>Woonwijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_AQUEDUCT_NAME">
 			<Text>Aquaduct</Text>
@@ -944,10 +944,10 @@
 			<Text>zeer groot</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_FLOODPLAINS_NAME">
-			<Text>Watervlakten</Text>
+			<Text>Overstromingsvlakte</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_FOREST_NAME">
-			<Text>Bosssen</Text>
+			<Text>Bossen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_ICE_NAME">
 			<Text>IJs</Text>
@@ -1614,10 +1614,10 @@
 			<Text>extatisch</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_BARBARIAN_CAMP_NAME">
-			<Text>Barbarenkamp</Text>
+			<Text>Barbaarse buitenpost</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_GOODY_HUT_NAME">
-			<Text>Klein dorpje</Text>
+			<Text>Stamdorp</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_FARM_NAME">
 			<Text>Boerderij</Text>
@@ -1641,7 +1641,7 @@
 			<Text>Kamp</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_LUMBER_MILL_NAME">
-			<Text>Houtmolen</Text>
+			<Text>Houtzagerij</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_OIL_WELL_NAME">
 			<Text>Oliebron</Text>
@@ -1650,7 +1650,7 @@
 			<Text>Booreiland</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_BEACH_RESORT_NAME">
-			<Text>Verblijfsoord aan kust</Text>
+			<Text>Badplaats</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_FORT_NAME">
 			<Text>Fort</Text>
@@ -1680,7 +1680,7 @@
 			<Text>Sfinx</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_STEPWELL_NAME">
-			<Text>Trappenbron</Text>
+			<Text>Trapput</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ZIGGURAT_NAME">
 			<Text>Ziggoerat</Text>
@@ -1701,7 +1701,7 @@
 			<Text>Bastions</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_CARAVANSARIES_NAME">
-			<Text>Woonkazernes</Text>
+			<Text>Karavanserais</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_CHARISMATIC_LEADER_NAME">
 			<Text>Charismatisch leider</Text>
@@ -1758,7 +1758,7 @@
 			<Text>Onteigening</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_FEUDAL_CONTRACT_NAME">
-			<Text>Horigen</Text>
+			<Text>Feodaal contract</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_FINEST_HOUR_NAME">
 			<Text>Their Finest Hour</Text>
@@ -1785,7 +1785,7 @@
 			<Text>Grande Armée</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_GUNBOAT_DIPLOMACY_NAME">
-			<Text>Geweldsdiplomatie</Text>
+			<Text>Kanonneerbootdiplomatie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_HERITAGE_TOURISM_NAME">
 			<Text>Erfgoedtoerisme</Text>
@@ -1797,7 +1797,7 @@
 			<Text>Inspiratie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_INSULAE_NAME">
-			<Text>Eilanden</Text>
+			<Text>Insulae</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_INTEGRATED_SPACE_CELL_NAME">
 			<Text>Geïntegreerde ruimte cel</Text>
@@ -1827,7 +1827,7 @@
 			<Text>Blitzkrieg</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_LIMES_NAME">
-			<Text>Limoenen</Text>
+			<Text>Limes</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_LITERARY_TRADITION_NAME">
 			<Text>Literaire traditie</Text>
@@ -1842,7 +1842,7 @@
 			<Text>Manoeuvre</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_MARITIME_INDUSTRIES_NAME">
-			<Text>Zeevarende industrie</Text>
+			<Text>Maritieme industrie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_MARKET_ECONOMY_NAME">
 			<Text>Markteconomie</Text>
@@ -1860,7 +1860,7 @@
 			<Text>Meritocratie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_MILITARY_FIRST_NAME">
-			<Text>Leger belangrijkst</Text>
+			<Text>Leger eerst</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_MILITARY_ORGANIZATION_NAME">
 			<Text>Militaire organisatie</Text>
@@ -1875,10 +1875,10 @@
 			<Text>Inheemse verovering</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_NATURAL_PHILOSOPHY_NAME">
-			<Text>Natuurlijke filosofie</Text>
+			<Text>Natuurfilosofie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_NAVAL_INFRASTRUCTURE_NAME">
-			<Text>Zeevarende infrastructuur</Text>
+			<Text>Maritieme infrastructuur</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_NAVIGATION_NAME">
 			<Text>Navigatie</Text>
@@ -1902,7 +1902,7 @@
 			<Text>Politiestaat</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_PRESS_GANGS_NAME">
-			<Text>Persleger</Text>
+			<Text>Ronselaars</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_PROFESSIONAL_ARMY_NAME">
 			<Text>Beroepsleger</Text>
@@ -1911,10 +1911,10 @@
 			<Text>Propaganda</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_PUBLIC_TRANSPORT_NAME">
-			<Text>Publiek transport</Text>
+			<Text>Openbaar vervoer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_PUBLIC_WORKS_NAME">
-			<Text>Publieke werken</Text>
+			<Text>Openbare werken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_RAJ_NAME">
 			<Text>Raj</Text>
@@ -1932,13 +1932,13 @@
 			<Text>Resource management</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_RETAINERS_NAME">
-			<Text>Vazallen</Text>
+			<Text>Gevolg</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_REVELATION_NAME">
 			<Text>Onthulling</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_SACK_NAME">
-			<Text>Container</Text>
+			<Text>Plundering</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_SATELLITE_BROADCASTS_NAME">
 			<Text>Satellietuitzending</Text>
@@ -1947,7 +1947,7 @@
 			<Text>Heilig boek</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_SERFDOM_NAME">
-			<Text>Slavernij</Text>
+			<Text>Lijfeigenschap</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_SIMULTANEUM_NAME">
 			<Text>Simultaneum</Text>
@@ -1962,10 +1962,10 @@
 			<Text>Strategische luchtmacht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_STRATEGOS_NAME">
-			<Text>Strategie</Text>
+			<Text>Strategos</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_SURVEY_NAME">
-			<Text>Peiling</Text>
+			<Text>Terreinverkenning</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_SYMPHONIES_NAME">
 			<Text>Symfonieën</Text>
@@ -1974,7 +1974,7 @@
 			<Text>Derde alternatief</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_TOWN_CHARTERS_NAME">
-			<Text>Stadsbevrachters</Text>
+			<Text>Stadsrechten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_TRADE_CONFEDERATION_NAME">
 			<Text>Handelsconfederatie</Text>
@@ -2112,7 +2112,7 @@
 			<Text>Initieer [ICON_TradeRoute] handelsroute</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_QUEST_CLEAR_BARBARIAN_CAMP_NAME">
-			<Text>Vernietig barbaars kamp binnen 5 gebiedsdelen</Text>
+			<Text>Vernietig barbaarse buitenpost binnen 5 gebiedsdelen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_QUEST_TRAIN_UNIT_TYPE_NAME">
 			<Text>Train eenheden</Text>
@@ -2121,10 +2121,10 @@
 			<Text>Leg wijk aan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_QUEST_TRIGGER_TECH_BOOST_NAME">
-			<Text>Maak de bespoediging van technologie vrij</Text>
+			<Text>Activeer Eureka</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_QUEST_TRIGGER_CIVIC_BOOST_NAME">
-			<Text>Maak de bespoediging een ontplooiing vrij</Text>
+			<Text>Activeer Inspiratie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_QUEST_RECRUIT_GREAT_PERSON_CLASS_NAME">
 			<Text>Rekruteer Belangrijk Persoon</Text>
@@ -2151,7 +2151,7 @@
 			<Text>Koper</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RESOURCE_CRABS_NAME">
-			<Text>Kreeften</Text>
+			<Text>Krabben</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RESOURCE_DEER_NAME">
 			<Text>Herten</Text>
@@ -2208,7 +2208,7 @@
 			<Text>Marmer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RESOURCE_MERCURY_NAME">
-			<Text>Chroom</Text>
+			<Text>Kwik</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RESOURCE_PEARLS_NAME">
 			<Text>Parels</Text>
@@ -2364,7 +2364,7 @@
 			<Text>Chemie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_COMBINED_ARMS_NAME">
-			<Text>Gemengd wapentuig</Text>
+			<Text>Gecombineerde wapens</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_COMBUSTION_NAME">
 			<Text>Verbranding</Text>
@@ -2391,7 +2391,7 @@
 			<Text>Elektriciteit</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_ENGINEERING_NAME">
-			<Text>Techniekontwikkeling</Text>
+			<Text>Techniek</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_FLIGHT_NAME">
 			<Text>Luchtvaart</Text>
@@ -2403,7 +2403,7 @@
 			<Text>Toekomstige techniek</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_GUIDANCE_SYSTEMS_NAME">
-			<Text>Begeleidingssysteem</Text>
+			<Text>Geleidingssystemen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_GUNPOWDER_NAME">
 			<Text>Buskruit</Text>
@@ -2472,7 +2472,7 @@
 			<Text>Kunststoffen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_PRINTING_NAME">
-			<Text>Printen</Text>
+			<Text>Boekdrukkunst</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_RADIO_NAME">
 			<Text>Radio</Text>
@@ -2481,7 +2481,7 @@
 			<Text>Vervangbare delen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_RIFLING_NAME">
-			<Text>Schroefdraad</Text>
+			<Text>Getrokken loop</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_ROBOTICS_NAME">
 			<Text>Robottechniek</Text>
@@ -2493,7 +2493,7 @@
 			<Text>Zeilkunst</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_SANITATION_NAME">
-			<Text>Sanitair</Text>
+			<Text>Sanitaire voorzieningen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_SATELLITES_NAME">
 			<Text>Satellieten</Text>
@@ -2620,13 +2620,13 @@
 			<Text>Barbaarse bereden boogschutter</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BARBARIAN_GALLEY_NAME">
-			<Text>Barbaars galei</Text>
+			<Text>Barbaarse galei</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BATTERING_RAM_NAME">
 			<Text>Stormram</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BATTLESHIP_NAME">
-			<Text>Oorlogsschip</Text>
+			<Text>Slagschip</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BUILDER_NAME">
 			<Text>Bouwer</Text>
@@ -2638,10 +2638,10 @@
 			<Text>Bommenwerper</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BOMBARD_NAME">
-			<Text>Mortierwapen</Text>
+			<Text>Bombarde</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_CARAVEL_NAME">
-			<Text>Zeilschip</Text>
+			<Text>Karveel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_CATAPULT_NAME">
 			<Text>Katapult</Text>
@@ -2650,7 +2650,7 @@
 			<Text>Cavalerie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_DESTROYER_NAME">
-			<Text>Slagschip</Text>
+			<Text>Torpedobootjager</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_CROSSBOWMAN_NAME">
 			<Text>Kruisboogschutter</Text>
@@ -2710,10 +2710,10 @@
 			<Text>Grote Schrijver</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_CLASS_ARTIST_NAME">
-			<Text>Grote Artiest</Text>
+			<Text>Grote Kunstenaar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GREAT_ARTIST_NAME">
-			<Text>Grote Artiest</Text>
+			<Text>Grote Kunstenaar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_CLASS_MUSICIAN_NAME">
 			<Text>Grote Muzikant</Text>
@@ -2758,7 +2758,7 @@
 			<Text>Gemechaniseerde infanterie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MEDIC_NAME">
-			<Text>Dokter</Text>
+			<Text>Hospik</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MILITARY_ENGINEER_NAME">
 			<Text>Militair ingenieur</Text>
@@ -2789,13 +2789,13 @@
 			<Gender>Masculine:een</Gender>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_PIKEMAN_NAME">
-			<Text>Lansier</Text>
+			<Text>Piekenier</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_PRIVATEER_NAME">
 			<Text>Vrijbuiter</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_QUADRIREME_NAME">
-			<Text>Galei</Text>
+			<Text>Quadrireem</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_RANGER_NAME">
 			<Text>Commando</Text>
@@ -2819,7 +2819,7 @@
 			<Text>Slingeraar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SPEARMAN_NAME">
-			<Text>Speerwerper</Text>
+			<Text>Speerdrager</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SPY_NAME">
 			<Text>Spion</Text>
@@ -2837,7 +2837,7 @@
 			<Text>Handelaar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_WARRIOR_NAME">
-			<Text>Strijder</Text>
+			<Text>Krijger</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_WARRIOR_MONK_NAME">
 			<Text>Oorlogsmonnik</Text>
@@ -2858,7 +2858,7 @@
 			<Text>Soemerische strijdwagen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_AMERICAN_ROUGH_RIDER_NAME">
-			<Text>Wilde ruiter</Text>
+			<Text>Rough Rider</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_ENGLISH_REDCOAT_NAME">
 			<Text>Roodrok</Text>

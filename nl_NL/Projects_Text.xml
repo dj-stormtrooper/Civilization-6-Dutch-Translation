@@ -23,10 +23,10 @@
 			<Text>Wijkgericht project dat voorziet in [ICON_Science] wetenschap en [ICON_GreatScientist] Grote Wetenschapper-punten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_ENHANCE_DISTRICT_THEATER_DESCRIPTION">
-			<Text>Wijkgericht project dat voorziet in [ICON_Culture] cultuur en een klein aantal [ICON_GreatWriter] Grote Schrijver-, [ICON_GreatArtist] Grote Artiest- en [ICON_GreatMusician] Grote Muzikant-punten.</Text>
+			<Text>Wijkgericht project dat voorziet in [ICON_Culture] cultuur en een klein aantal [ICON_GreatWriter] Grote Schrijver-, [ICON_GreatArtist] Grote Kunstenaar- en [ICON_GreatMusician] Grote Muzikant-punten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_CARNIVAL_DESCRIPTION">
-			<Text>+1 [ICON_Amenities] Voorzieningen en [ICON_GreatPerson] Belangrijk Persoon-punten voor [ICON_GreatEngineer] Grote Ingenieurs, [ICON_GreatMerchant] Grote Kooplieden, [ICON_GreatWriter] Grote Schrijvers, [ICON_GreatArtist] Grote Artiesten en [ICON_GreatMusician] Grote Muzikanten.</Text>
+			<Text>+1 [ICON_Amenities] Voorzieningen en [ICON_GreatPerson] Belangrijk Persoon-punten voor [ICON_GreatEngineer] Grote Ingenieurs, [ICON_GreatMerchant] Grote Kooplieden, [ICON_GreatWriter] Grote Schrijvers, [ICON_GreatArtist] Grote Kunstenaars en [ICON_GreatMusician] Grote Muzikanten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_EARTH_SATELLITE_DESCRIPTION">
 			<Text>Ruimtewedloopproject dat een kleine satelliet in een baan om de aarde brengt. Onthult iedere onbekende hoek van de wereld en markeert de eerste stap richting een wetenschappelijke overwinning.</Text>

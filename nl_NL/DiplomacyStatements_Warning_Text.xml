@@ -35,7 +35,7 @@
 			<Text>De mysteries van het verleden zijn gratis voor iedereen. Je kunt ze niet claimen!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_POSITIVE_ANY_ANY">
-			<Text>Hoewel ik respect heb voor je wensen, ben ik teleurgeteld dat je de fout van je handelwijze niet inziet.</Text>
+			<Text>Hoewel ik respect heb voor je wensen, ben ik teleurgesteld dat je de fout van je handelwijze niet inziet.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_NEGATIVE_ANY_ANY">
 			<Text>Nee, nee. Dit is echt het beste. Je zult het zien, dat verzeker ik je.</Text>
@@ -53,7 +53,7 @@
 			<Text>Net als het Oog van Ra zie ik alles. Denk je dat ik je leger aan mijn grenzen niet heb opgemerkt? Ik stel voor dat je het verplaatst.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_BARBAROSSA_ANY">
-			<Text>Als je denkt dat we je leger niet zien, ben je naief. Verplaats ze uit Duitsland of ervaar de consequenties.</Text>
+			<Text>Als je denkt dat we je leger niet zien, ben je naïef. Verplaats ze uit Duitsland of ervaar de consequenties.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_GANDHI_ANY">
 			<Text>Vriend, verplaats je soldaten alsjeblieft van mijn grenzen. Ze maken een vredelievend man als ik nerveus.</Text>
@@ -83,7 +83,7 @@
 			<Text>Geloof maar niet dat je je soldaten aan mijn grenzen kunt houden. Verplaats ze onmiddellijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_QIN_ANY">
-			<Text>Je leger heeft het voordeel van verrassing teniet gedaan. Trek je troepen tergug en bedenk een nieuwe strategie.</Text>
+			<Text>Je leger heeft het voordeel van verrassing teniet gedaan. Trek je troepen terug en bedenk een nieuwe strategie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_SALADIN_ANY">
 			<Text>Hoe zou ik je leger nou niet voor me kunnen zien. Verplaats het alsjeblieft van onze grenzen, tenzij je een oorlog van plan bent?</Text>
@@ -95,7 +95,7 @@
 			<Text>Je troepen komen te dicht bij mijn grenzen. Ik hoop dat je alleen maar ons pittoreske landschap komt bewonderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_TRAJAN_ANY">
-			<Text>Je soldaten zijn maar een paar stappen verwijderd van het zijn van indringers. Verplaats ze onmiddelijk!</Text>
+			<Text>Je soldaten zijn maar een paar stappen verwijderd van het zijn van indringers. Verplaats ze onmiddellijk!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_VICTORIA_ANY">
 			<Text>Je leger is niet welkom aan onze grenzen. Verplaats het onmiddellijk.</Text>
@@ -122,7 +122,7 @@
 			<Text>Als je ons land niet respecteert zal ik jou niet respecteren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_LEADER_ANY_ANY">
-			<Text>Je bekeerders zijn niet welkom onder mijn volk. Ik moet je verzoeken hen onmiddelijk te verwijderen.</Text>
+			<Text>Je bekeerders zijn niet welkom onder mijn volk. Ik moet je verzoeken hen onmiddellijk te verwijderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_HUMAN_RESPONSE_POSITIVE_ANY_ANY">
 			<Text>Bedankt.</Text>
@@ -137,7 +137,7 @@
 			<Text>Sorry, ik zal voortaan ergens anders kijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_CHOICE_NEGATIVE">
-			<Text>Je hebt je terecht zorgen gemaakt (verkaar oorlog)!</Text>
+			<Text>Je hebt je terecht zorgen gemaakt (verklaar oorlog)!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_CHOICE_POSITIVE">
 			<Text>Mijn troepen lopen alleen maar voorbij.</Text>

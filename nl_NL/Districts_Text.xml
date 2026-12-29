@@ -53,16 +53,16 @@
 			<Text>Een wijk die de stad voorziet van zoet water van een aangrenzende rivier, meer, oase of berg. Steden die nog niet beschikken over zoet water ontvangen tot 6 [ICON_Housing] huisvesting. Steden met zoet water ontvangen in plaats daarvan +2 [ICON_Housing] huisvesting. Moet worden gebouwd naast het stadscentrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_AERODROME_DESCRIPTION">
-			<Text>Een wijk die je de mogelijkheid geeft om vliegtuien te bouwen en onderdak te bieden. Kan niet worden gebouwd op een heuvel.</Text>
+			<Text>Een wijk die je de mogelijkheid geeft om vliegtuigen te bouwen en onderdak te bieden. Kan niet worden gebouwd op een heuvel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_SPACEPORT_DESCRIPTION">
 			<Text>Een wijk die vereist is om wetenschappelijke projecten t.b.v. een wetenschappelijke overwinning te kunnen bouwen. Het betreft lanceren van satelliet, maanlanding en Marskolonie (bewoning en reactor). Kan niet worden gebouwd op een heuvel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION">
-			<Text>Een culturele wijk uniek voor Griekenland. Vervangt de theaterwijk.</Text>
+			<Text>Een culturele wijk uniek voor Griekenland. Vervangt het theaterplein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION_ADJACENCY">
-			<Text>Nabijheid: stadaard [ICON_Culture] cultuurbonus voor aangrenzend stadscentrum. Standaard [ICON_Culture] cultuurbonus voor ieder aangrenzend wonder en aangrenzende wijk. Kan alleen worden gebouwd op een heuvel.</Text>
+			<Text>Nabijheid: standaard [ICON_Culture] cultuurbonus voor aangrenzend stadscentrum. Standaard [ICON_Culture] cultuurbonus voor ieder aangrenzend wonder en aangrenzende wijk. Kan alleen worden gebouwd op een heuvel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_BATH_DESCRIPTION">
 			<Text>Een wijk uniek voor Rome t.b.v. stadsgroei. Vervangt de aquaductwijk.[NEWLINE][NEWLINE]Het voorziet de stad van een bron van zoet water van aangrenzende rivier, meer, oase of berg. Steden die nog niet beschikken over zoet water ontvangen tot 6 [ICON_Housing] huisvesting. Steden met zoet water ontvangen in plaats daarvan +2 [ICON_Housing] huisvesting. Moet worden gebouwd naast het stadscentrum. In ieder geval voorziet het badhuis in een extra bonus van +2 [ICON_Housing] huisvesting en +1 [ICON_Amenities] voorzieningen. Moet worden gebouwd naast het stadscentrum.</Text>
@@ -71,13 +71,13 @@
 			<Text>Een wijk uniek voor Duitsland voor industriële activiteiten. Vervangt de industriële wijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_HANSA_DESCRIPTION_ADJACENCY">
-			<Text>Nabijheid: grote [ICON_Production] productiebonus indien grenzend aan commerciële wijk. Standaard [ICON_Production] productiebonus voor iedere aangrenzende hulpbron. Kleine [ICON_Production] productiebonus voor aangrenzende wijkgebiedsdelen.</Text>
+			<Text>Nabijheid: grote [ICON_Production] productiebonus indien grenzend aan commercieel centrum. Standaard [ICON_Production] productiebonus voor iedere aangrenzende hulpbron. Kleine [ICON_Production] productiebonus voor aangrenzende wijkgebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_LAVRA_DESCRIPTION">
 			<Text>Een wijk uniek voor Rusland voor religieuze activiteit. Vervangt de Heilige Plaats-wijk.[NEWLINE][NEWLINE]Iedere keer dat een Belangrijk Persoon opdoemt, breidt je stad zich met een gebiedsdeel uit.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_MBANZA_DESCRIPTION">
-			<Text>Een wijk uniek voor Congo, alleen te bouwen in bos of regenwoud. Vervangt de buurtschap, maar is al eerder beschikbaar. Voorziet in +5 [ICON_Housing] huisvesting, +2 [ICON_Food] voedsel en +4 [ICON_Gold] goud, ongeacht lokkracht.</Text>
+			<Text>Een wijk uniek voor Congo, alleen te bouwen in bos of regenwoud. Vervangt de woonwijk, maar is al eerder beschikbaar. Voorziet in +5 [ICON_Housing] huisvesting, +2 [ICON_Food] voedsel en +4 [ICON_Gold] goud, ongeacht aantrekkingskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_STREET_CARNIVAL_DESCRIPTION">
 			<Text>Een wijk uniek voor Brazilië. Vervangt de uitgaanscentrum en voorziet in +2 [ICON_Amenities] voorzieningen. Ontsluit ook het project carnaval, dat zorgt voor een bijkomstige +1 [ICON_Amenities] voorziening tijdens werk eraan en een verscheidenheid van [ICON_GreatPerson] Belangrijk Persoon-punten wanneer eenmaal voltooid.</Text>
@@ -182,7 +182,7 @@
 			<Text>+{1_num} [ICON_Gold] goud van aangrenzende {1_Num : plural 1?wijk; other?wijken;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_CITY_CENTER_GOLD">
-			<Text>+{1_num} [ICON_Gold] goud van aangenzende stadscentrumwijk.</Text>
+			<Text>+{1_num} [ICON_Gold] goud van aangrenzende stadscentrumwijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_DISTRICT_1_GOLD">
 			<Text>+{1_num} [ICON_Gold] goud van aangrenzende {1_Num : plural 1?wijk; other?wijken;}.</Text>
@@ -224,19 +224,19 @@
 			<Text>+{1_num} [ICON_Production] productie van aangrenzende {1_Num : plural 1?hulpbron; other?hulpbronnen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_APPEAL_SCIENCE">
-			<Text>+{1_num} [ICON_Science] wetenschap van lokkracht gebiedsdeel.</Text>
+			<Text>+{1_num} [ICON_Science] wetenschap van aantrekkingskracht gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_APPEAL_CULTURE">
-			<Text>+{1_num} [ICON_Culture] cultuur van lokkracht gebiedsdeel.</Text>
+			<Text>+{1_num} [ICON_Culture] cultuur van aantrekkingskracht gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_APPEAL_PRODUCTION">
-			<Text>+{1_num} [ICON_Production] productie van lokkracht gebiedsdeel.</Text>
+			<Text>+{1_num} [ICON_Production] productie van aantrekkingskracht gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_APPEAL_GOLD">
-			<Text>+{1_num} [ICON_Gold] goud van lokkracht gebiedsdeel.</Text>
+			<Text>+{1_num} [ICON_Gold] goud van aantrekkingskracht gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_APPEAL_FAITH">
-			<Text>+{1_num} [ICON_Faith] geloof van lokkracht gebiedsdeel.</Text>
+			<Text>+{1_num} [ICON_Faith] geloof van aantrekkingskracht gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_BLOCKED_IMPROVEMENT">
 			<Text>[COLOR_RED]De verbetering zal worden verwijderd als je de wijk aanlegt. [ENDCOLOR]</Text>

@@ -56,7 +56,7 @@
 			<Text>Wil je een bondgenootschap aangaan?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_T_ROOSEVELT_ANY">
-			<Text>Je hebt mijn respect verdiend. Zullen we eeen bondgenootschap aangaan?</Text>
+			<Text>Je hebt mijn respect verdiend. Zullen we een bondgenootschap aangaan?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_TOMYRIS_ANY">
 			<Text>Wil je een bondgenootschap aangaan?</Text>

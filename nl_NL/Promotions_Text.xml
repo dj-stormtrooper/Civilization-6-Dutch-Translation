@@ -245,7 +245,7 @@
 			<Text>Folding Wings</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SCOUT_PLANES_NAME">
-			<Text>Scout Planes</Text>
+			<Text>Verkenner Planes</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_ADVANCED_ENGINES_NAME">
 			<Text>Advanced Engines</Text>
@@ -344,10 +344,10 @@
 			<Text>Sneller [ICON_Movement] verplaatsing in heuvels.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SENTRY_DESCRIPTION">
-			<Text>Kan door bos en jungle heen zien.</Text>
+			<Text>Kan door bos en regenwoud heen zien.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPYGLASS_DESCRIPTION">
-			<Text>+1 vergezicht.</Text>
+			<Text>+1 zicht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GUERRILLA_DESCRIPTION">
 			<Text>Kan zich verplaatsen na aanvallen.</Text>
@@ -359,7 +359,7 @@
 			<Text>+20 [ICON_Strength] gevechtskracht in alle situaties.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CAMOUFLAGE_DESCRIPTION">
-			<Text>Alleen mabije vijandelijke eenheden kunnen deze eenheid onthullen.</Text>
+			<Text>Alleen nabije vijandelijke eenheden kunnen deze eenheid onthullen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_BATTLECRY_DESCRIPTION">
 			<Text>+7 [ICON_Strength] gevechtskracht tegen melee- en afstandseenheden.</Text>
@@ -410,13 +410,13 @@
 			<Text>+5 [ICON_Strength] gevechtskracht tegen cavalerie-eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_THRUST_DESCRIPTION">
-			<Text>+10 [ICON_Strength] gevechtskracht tegen nauwe strijd-eenheden.</Text>
+			<Text>+10 [ICON_Strength] gevechtskracht tegen melee-eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SQUARE_DESCRIPTION">
 			<Text>Dubbele ondersteuningsbonus.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SCHILTRON_DESCRIPTION">
-			<Text>+10 [ICON_Strength] gevechtskracht bij verdediging tegen nauwe strijd-eenheden.</Text>
+			<Text>+10 [ICON_Strength] gevechtskracht bij verdediging tegen melee-eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_REDEPLOY_DESCRIPTION">
 			<Text>+1 [ICON_Movement] verplaatsing.</Text>
@@ -437,7 +437,7 @@
 			<Text>+10 [ICON_Strength] gevechtskracht tegen zeevarende eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CHOKE_POINTS_DESCRIPTION">
-			<Text>+7 [ICON_Strength] gevechtskracht indien verdedigend in bos, jungle, heuvels of moeras.</Text>
+			<Text>+7 [ICON_Strength] gevechtskracht indien verdedigend in bos, regenwoud, heuvels of moeras.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_HOLD_THE_LINE_DESCRIPTION">
 			<Text>Nabije eenheden van een andere klasse krijgen +10 [ICON_Strength] gevechtskracht tegen cavalerie.</Text>
@@ -464,7 +464,7 @@
 			<Text>+1 [ICON_Movement] verplaatsing.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CHARGE_DESCRIPTION">
-			<Text>+10 [ICON_Strength] gevechtskracht tegen versterkte verdediger.</Text>
+			<Text>+10 [ICON_Strength] gevechtskracht tegen verschanste verdediger.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_BARDING_DESCRIPTION">
 			<Text>+7 [ICON_Strength] gevechtskracht bij verdediging tegen aanvallen van afstand.</Text>
@@ -509,7 +509,7 @@
 			<Text>+7 [ICON_Strength] gevechtskracht bij verdediging tegen jachtvliegtuigen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_EVASIVE_MANEUVERS_DESCRIPTION">
-			<Text>+7 [ICON_Strength] gevechtskrachtbij verdediging tegen anti-air.</Text>
+			<Text>+7 [ICON_Strength] gevechtskracht bij verdediging tegen anti-air.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_TORPEDO_BOMBER_DESCRIPTION">
 			<Text>+17 [ICON_Strength] gevechtskracht tegen zeevarende eenheden.</Text>
@@ -533,7 +533,7 @@
 			<Text>+10 [ICON_Strength] gevechtskracht bij verdediging tegen aanvallen van afstand.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_RUTTER_DESCRIPTION">
-			<Text>+1 vergezicht.</Text>
+			<Text>+1 zicht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_HELMSMAN_DESCRIPTION">
 			<Text>+1 [ICON_Movement] verplaatsing.</Text>
@@ -578,7 +578,7 @@
 			<Text>+1 extra plaats voor vliegtuig.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SCOUT_PLANES_DESCRIPTION">
-			<Text>+1 vergezicht.</Text>
+			<Text>+1 zicht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_ADVANCED_ENGINES_DESCRIPTION">
 			<Text>+1 [ICON_Movement] verplaatsing.</Text>
@@ -599,7 +599,7 @@
 			<Text>+1 [ICON_Movement] verplaatsing.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_OBSERVATION_DESCRIPTION">
-			<Text>+1 vergezicht.</Text>
+			<Text>+1 zicht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_HOMING_TORPEDOES_DESCRIPTION">
 			<Text>+10 [ICON_Strength] gevechtskracht tegen zeevarende eenheden.</Text>
@@ -620,7 +620,7 @@
 			<Text>Religieuze verspreiding is driemaal zo krachtig in steden van andere beschavingen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_PILGRIM_DESCRIPTION">
-			<Text>Verwerf 3 extra verspreidingen wannneer je je voor de eerste keer verplaatst naast een natuurlijk wonder.</Text>
+			<Text>Verwerf 3 extra verspreidingen wanneer je je voor de eerste keer verplaatst naast een natuurlijk wonder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_INDULGENCE_VENDOR_DESCRIPTION">
 			<Text>Verdien [ICON_Gold] 100 goud als deze eenheid voor de eerste keer een stad bekeert naar jouw religie.</Text>
@@ -632,10 +632,10 @@
 			<Text>+20 [ICON_Religion] religieuze kracht in theologische strijd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_MARTYR_DESCRIPTION">
-			<Text>Als deze apostel sterft in theologische strijd zal een relikwie worden gecreeerd.</Text>
+			<Text>Als deze apostel sterft in theologische strijd zal een relikwie worden gecreëerd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CHAPLAIN_DESCRIPTION">
-			<Text>Apostel gaat tewerk als medicus en voorziet in extra genezing van eenhededen binnen een gebiedsdeel.</Text>
+			<Text>Apostel gaat tewerk als medicus en voorziet in extra genezing van eenheden binnen een gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPY_TECHNOLOGIST_DESCRIPTION">
 			<Text>Steel technologie alsof je ervaring 2 niveaus hoger ligt.</Text>
@@ -716,7 +716,7 @@
 			<Text>Schaduwaanval</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_MONK_SWEEPING_WIND_DESCRIPTION">
-			<Text>+1 extra aanval per beurt als [ICON_Movement] beweging dit toelaat.</Text>
+			<Text>+1 extra aanval per beurt als je [ICON_Movement] verplaatsing dit toelaat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_MONK_SWEEPING_WIND_NAME">
 			<Text>Vegende wind</Text>

@@ -128,7 +128,7 @@
 			<Text>Dat is heel erg. Ik dacht dat we vrienden waren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_ANY_SURPRISE_WAR">
-			<Text>(Verklaart een verassingsoorlog tegen je)</Text>
+			<Text>(Verklaart een verrassingsoorlog tegen je)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_ANY_FORMAL_WAR">
 			<Text>(Verklaart een formele oorlog tegen je)</Text>
