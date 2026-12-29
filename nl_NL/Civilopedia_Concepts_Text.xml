@@ -80,7 +80,7 @@
 			<Text>In Civilization VI zitten gebouwen niet langer vast in je stadscentrum, maar kunnen ze zich als deel van wijken over je grondgebied verspreiden. De kaart is belangrijker dan ooit omdat je te maken krijgt met belangrijke strategische plaatsingsbeslissingen. De Campus en de Heilige Plaats krijgen elk een speciale boost door plaatsing bij Berggebiedsdelen, maar de Campus profiteert ook van een nabijgelegen Regenwoudgebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_10_CHAPTER_CONTENT_PARA_2">
-			<Text>Een stad moet zijn [ICON_Citizen] -populatie uitbreiden voordat het meerdere wijken kan aanleggen:[NEWLINE]• 1 [ICON_Citizen] Bevolking voor 1 wijk[NEWLINE]• 4 [ICON_Citizen] Bevolking voor 2 wijken[NEWLINE]• 7 [ICON_Citizen] Bevolking voor 3 wijken[NEWLINE]• Elke extra wijk vereist +3 [ICON_Citizen] Bevolking[NEWLINE]Het Aquaduct, Wijken en Ruimtehavens negeren deze [ICON_Citizen] Bevolkingseis.</Text>
+			<Text>Een stad moet haar [ICON_Citizen] bevolking laten groeien voordat ze meerdere wijken kan bouwen:[NEWLINE]• 1 [ICON_Citizen] bevolking voor 1 wijk[NEWLINE]• 4 [ICON_Citizen] bevolking voor 2 wijken[NEWLINE]• 7 [ICON_Citizen] bevolking voor 3 wijken[NEWLINE]• Elke extra wijk vereist +3 [ICON_Citizen] bevolking[NEWLINE]Voor het aquaduct, de woonwijk, de ruimtehaven, de dam en het kanaal geldt deze [ICON_Citizen] bevolkingseis niet. Wijken die een bepaalde hoeveelheid [ICON_Citizen] bevolking vereisen, zijn gespecialiseerde wijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_10_CHAPTER_CONTENT_PARA_3">
 			<Text>Als een stad klaar is om iets te bouwen, verschijnt de knop Productie kiezen. Als een wijk kan worden gebouwd, verschijnt deze in dit menu. Klik op de wijk om de stad te laten beginnen met de bouw en de lens voor stadsplaatsing te openen. Hier krijg je een overzicht van de verschillende rendementsresultaten die beschikbaar zijn op de gebiedsdelen rondom je stadscentrum en kun je beter een beslissing nemen over waar je je wijk kunt plaatsen. Deze lens laat ook zien welke gebiedsdelen niet beschikbaar zijn, omdat sommige wijken zeer specifieke plaatsingseisen hebben (het kampement kan bijvoorbeeld niet naast een stadscentrum worden gebouwd). Bovendien moeten alle wijken binnen 3 gebiedsdelen van een stadscentrum worden gebouwd.</Text>
@@ -119,7 +119,7 @@
 			<Text>+2: elk aangrenzend natuurwonder en stadspark</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_10">
-			<Text>+1: elke aangrenzende Heilige Plaats, elk theaterplein, uitgaanscentrum of wonder</Text>
+			<Text>+1: elke aangrenzende Heilige Plaats, elk theaterplein, uitgaanscentrum, kanaal, elke dam of elk wonder</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_11">
 			<Text>+1: elke aangrenzende berg, kust, bos of oase</Text>
@@ -239,7 +239,7 @@
 			<Text>Luxe middelen verhogen het geluk van je beschaving door [ICON_Amenities] voorzieningen te bieden en een kleine bonus te bieden voor de opbrengst van de hex. Slechts één bron van een specifieke Luxe hulpbron biedt voorzieningen [ICON_Amenities].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_2_CHAPTER_CONTENT_PARA_4">
-			<Text>Strategische bronnen zijn niet altijd zichtbaar aan het begin van het spel - ze kunnen kennis van een bepaalde technologie vereisen voordat ze op een kaart verschijnen. Strategische middelen stellen je in staat om bepaalde eenheden te bouwen. Wanneer je een verbetering bouwt aan een strategische resource-hex, kun je eenheden bouwen waarvoor die bron nodig is (dwz musketmen vereisen niter) in elk van je steden met een geschikt wijk-kampement voor landeenheden, haven voor marine-eenheden of luchthaven voor luchteenheden. Als je een verbetering bouwt op 2 exemplaren van die bron, kun je die eenheden in elke stad bouwen of kopen, ongeacht of deze de juiste wijk heeft of niet.</Text>
+			<Text>Strategische hulpbronnen zijn niet altijd zichtbaar aan het begin van het spel: soms moet je eerst een bepaalde technologie kennen voordat ze op de kaart verschijnen. Met strategische hulpbronnen kun je bepaalde eenheden bouwen. Als je een landverbetering bouwt op een gebiedsdeel met een strategische hulpbron, kun je in al je steden eenheden bouwen die die hulpbron nodig hebben (musketiers hebben bijvoorbeeld salpeter nodig).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_3_CHAPTER_CONTENT_TITLE">
 			<Text>Natuurwonderen</Text>
@@ -257,7 +257,7 @@
 			<Text>Stamdorpen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_5_CHAPTER_CONTENT_PARA_1">
-			<Text>Stamdorpen zijn minder geciviliseerd dan andere beschavingen, maar zijn toch vriendelijk. Het bezoeken van tribale dorpen biedt een willekeurig voordeel voor de beschaving van de eenheid die voor het eerst zijn gebiedsdeel betreedt. Het dorp verdwijnt nadat de geschenken zijn geclaimd. Geschenken zijn onder meer overlevenden, zoals bouwers of handelaren, technologie- of technologieboost, militaire eenheden, [ICON_Faith] Geloof, [ICON_Gold] Gold, [ICON_GreatWork_Relic] relikwieën, of civic-boosts.</Text>
+			<Text>Stamdorpen zijn minder geciviliseerd dan andere beschavingen, maar wel vriendelijk. Een bezoek aan een stamdorp geeft een willekeurig voordeel aan de beschaving waarvan een eenheid het gebiedsdeel als eerste betreedt. Het dorp verdwijnt nadat het geschenk is opgeëist. Geschenken kunnen overlevenden zijn, zoals bouwers of handelaren, maar ook technologieën of boosts daarvoor, militaire eenheden, [ICON_Faith] geloof, [ICON_Gold] goud, [ICON_GreatWork_Relic] relikwieën, boosts voor ontplooiingen, [ICON_Envoy] gezanten, gouverneurstitels, [ICON_Favor] diplomatieke gunst of strategische hulpbronnen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_6_CHAPTER_CONTENT_TITLE">
 			<Text>Barbarians</Text>
@@ -284,7 +284,7 @@
 			<Text>Lenzen zijn een hulpmiddel dat je kunt gebruiken om je kijk op de wereld te veranderen. Elke lens legt belangrijke informatie over die je zal helpen strategische beslissingen te nemen in het spel. Sommige lenzen worden automatisch geactiveerd, bijvoorbeeld wanneer je ervoor kiest om een wijk te plaatsen in het Productiemenu van een stad. Anderen kunnen handmatig worden geactiveerd via de knop Lenzen op de minikaart. Dit zijn de lenzen die je in het spel kunt gebruiken en wat ze doen:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_7_CHAPTER_CONTENT_PARA_2">
-			<Text>Aantrekkingskracht. Toont de aantrekkingskracht van elk gebiedsdeel.[NEWLINE][NEWLINE]Continent. Toont de geografische omvang van elk continent.[NEWLINE][NEWLINE]Wijkplaatsing. Toont geldige locaties voor wonderen en wijken, en de nabijheidsbonussen die wijken daar kunnen krijgen. Dit verschijnt alleen als je een wijk of wonder probeert te bouwen.[NEWLINE][NEWLINE]Regering. Toont de verdeling van regeringen op de kaart.[NEWLINE][NEWLINE]Politiek. Toont de eigenaar van elk gebiedsdeel.[NEWLINE][NEWLINE]Religie. Toont de meerderheidsreligie en de verdeling van aanhangers op de kaart. Dit verschijnt als er een religieuze eenheid is geselecteerd.[NEWLINE][NEWLINE]Kolonist. Toont aanbevolen stadslocaties en de beschikbaarheid van water, en ook eventuele loyaliteitsstraffen op elk gebiedsdeel.[NEWLINE][NEWLINE]Toerisme. Toont het aantal [ICON_Tourism] toeristen dat een gebiedsdeel aantrekt.[NEWLINE][NEWLINE]Rijk. Toont je stadsgrenzen en de locaties van wijken met nabijheidsbonussen.</Text>
+			<Text>Aantrekkingskracht. Toont de aantrekkingskracht van elk gebiedsdeel.[NEWLINE][NEWLINE]Continent. Toont de geografische omvang van elk continent.[NEWLINE][NEWLINE]Wijkplaatsing. Toont geldige locaties voor wonderen en wijken, en de nabijheidsbonussen die wijken daar kunnen krijgen. Dit verschijnt alleen als je een wijk of wonder probeert te bouwen.[NEWLINE][NEWLINE]Regering. Toont de verdeling van regeringen op de kaart.[NEWLINE][NEWLINE]Politiek. Toont de eigenaar van elk gebiedsdeel.[NEWLINE][NEWLINE]Religie. Toont de meerderheidsreligie en de verdeling van aanhangers op de kaart. Dit verschijnt als er een religieuze eenheid is geselecteerd.[NEWLINE][NEWLINE]Kolonist. Toont aanbevolen stadslocaties en de beschikbaarheid van water, en ook eventuele loyaliteitsstraffen op elk gebiedsdeel.[NEWLINE][NEWLINE]Toerisme. Toont het aantal [ICON_Tourism] toeristen dat een gebiedsdeel aantrekt.[NEWLINE][NEWLINE]Rijk. Toont je stadsgrenzen en de locaties van wijken met nabijheidsbonussen.[NEWLINE][NEWLINE]Stroom. Toont de stroombronnen in je steden en het regionale bereik van de stroom.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGEGROUP_COMBAT_NAME">
 			<Text>gevecht</Text>
@@ -299,7 +299,7 @@
 			<Text>Verklarende oorlog</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_2_CHAPTER_CONTENT_PARA_1">
-			<Text>Er zijn twee manieren om oorlog te verklaren. De eerste vereist dat je een militaire eenheid verplaatst die je bestuurt in de eenheid van een andere beschaving. Er verschijnt dan een pop-upbericht met de vraag of je een oorlog wilt starten. Als alternatief kan oorlog verklaard worden in het diplomatie-venster. In dat venster heb je altijd de mogelijkheid om een verrassende oorlogsverklaring af te leggen, behalve tegen je verklaarde bondgenoten. Je beschaving zal een dure oorlogsstraf krijgen als je een verrassende oorlogsverklaring maakt. Om een deel van deze straf (maar niet alles) te vermijden, moet je de aanstootgevende beschaving veroordelen en binnenkort zal de mogelijkheid om formeel oorlog te verklaren in het diplomatie-venster verschijnen.</Text>
+			<Text>Er zijn een paar manieren om de oorlog te verklaren. Je kunt een militaire eenheid van jou naar een eenheid van een andere beschaving verplaatsen. Er verschijnt dan een venster met de vraag of je een oorlog wilt beginnen. Je kunt de oorlog ook in het diplomatievenster verklaren. Daar heb je altijd de mogelijkheid om een verrassingsoorlog te verklaren, behalve tegen je bondgenoten. Een verrassingsoorlog bezorgt je beschaving veel [ICON_STAT_GRIEVANCE] grieven. Om dat deels (maar niet helemaal) te vermijden, kun je de andere beschaving eerst veroordelen. Kort daarna verschijnt in het diplomatievenster de optie om een formele oorlog te verklaren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_3_CHAPTER_CONTENT_TITLE">
 			<Text>War Weariness</Text>
@@ -728,7 +728,7 @@
 			<Text>Casus Belli</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_1">
-			<Text>Casus belli is Latijn voor “een reden voor oorlog”. In het recht zijn dit wettelijk erkende redenen voor landen om met elkaar in oorlog te gaan. In Civilization VI zijn het de redenen die je opgeeft om een andere beschaving de oorlog te verklaren. Ze beïnvloeden de houding van andere beschavingen tegenover jou, wat je terugziet in de straf voor oorlogszucht in de diplomatie (zie ook het gedeelte over oorlogszucht onder Gevechten).</Text>
+			<Text>Casus belli is Latijn voor "een reden voor oorlog". In het recht zijn dit wettelijk erkende redenen voor landen om met elkaar in oorlog te gaan. In Civilization VI zijn het de redenen die je opgeeft om een andere beschaving de oorlog te verklaren. Ze beïnvloeden de houding van andere beschavingen tegenover jou, wat je terugziet in de grieven in de diplomatie (zie ook het gedeelte over grieven).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_13_CHAPTER_CONTENT_TITLE">
 			<Text>agenda</Text>
@@ -737,7 +737,7 @@
 			<Text>Diplomatieke agenda's zijn een belangrijke drijvende kracht in je relatie met andere leiders. Ze drijven de verlangens en het gedrag van die leiders. Je kunt Agendas gebruiken om te weten hoe je aan de goede kant van een leider kunt komen of wat je moet doen om te voorkomen dat ze boos worden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_13_CHAPTER_CONTENT_PARA_2">
-			<Text>Leiders hebben een historische agenda en een verborgen agenda. De historische agenda is gebaseerd op de historische persoonlijkheid en prestaties van die leider. De verborgen agenda wordt aan het begin van elke game toegewezen en kan een breed scala aan dingen zijn - misschien houden ze van andere beschavingen met veel cultuur of goud, of misschien houden ze niet van oorlogsstokers. Het onthullen van de verborgen agenda is belangrijk om te weten wat een leider wel en niet lust. Verhoog je diplomatieke zichtbaarheid met elke beschaving om uit te zoeken wat de verborgen agenda's van hun leiders zijn.</Text>
+			<Text>Leiders hebben een historische agenda en 2 verborgen agenda's. De historische agenda is gebaseerd op de persoonlijkheid en prestaties van die leider in de echte geschiedenis. De verborgen agenda's worden aan het begin van elk spel toegewezen (één voor halverwege het spel en één voor de late fase) en kunnen van alles zijn: misschien houden ze van beschavingen met veel cultuur of goud, of juist niet van oorlogsstokers. Het is belangrijk om de verborgen agenda te onthullen, zodat je weet wat een leider wel en niet bevalt. Verhoog je diplomatieke zichtbaarheid bij elke beschaving om te ontdekken wat de verborgen agenda's van hun leiders zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_4_CHAPTER_CONTENT_TITLE">
 			<Text>Diplomatieke zichtbaarheid en geruchten</Text>
@@ -749,7 +749,7 @@
 			<Text>Je moet het niveau van diplomatieke zichtbaarheid voor elke beschaving apart opbouwen. Je krijgt een gevechtsbonus als jouw zichtbaarheid op je tegenstander hoger is dan die van je tegenstander op jou. Je kunt niveaus verdienen met verschillende bronnen van geruchten, waaronder:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_4_CHAPTER_CONTENT_PARA_3">
-			<Text>Traders. Breng een [ICON_TradeRoute] handelsroute naar een beschaving tot stand om de zichtbaarheid met één niveau te verhogen.[NEWLINE][NEWLINE]Een delegatie verzenden. Stuur een delegatie naar een beschaving om de zichtbaarheid met één niveau te verhogen. Zodra ambassades beschikbaar zijn, zal het installeren van een ambassade dit vervangen.[NEWLINE][NEWLINE]Stuur een spion op een luistermissie. Het uitvoeren van de Luister Post-missie in de stad van een andere beschaving verhoogt de zichtbaarheid met één niveau.[NEWLINE][NEWLINE]Een alliantie vormen. Als alternatief voor spionage kun je een alliantie vormen met een vriendelijke beschaving. Deze twee acties voegen geen afzonderlijke diplomatieke zichtniveaus toe - het is niet goed om je bondgenoten te bespioneren![NEWLINE][NEWLINE]Onderzoek de technologie van de drukpers. Dit zal je zichtbaarheid met ALLE beschavingen op één niveau vergroten.[NEWLINE][NEWLINE]Speel als Catherine de Medici. Ze geeft Frankrijk altijd een niveau van toegang boven het normale niveau met beschavingen die ze heeft ontmoet.</Text>
+			<Text>Handelaren. Breng een [ICON_TradeRoute] handelsroute naar een beschaving tot stand om de zichtbaarheid met één niveau te verhogen.[NEWLINE][NEWLINE]Stuur een delegatie. Stuur een delegatie naar een beschaving om de zichtbaarheid met één niveau te verhogen. Zodra ambassades beschikbaar zijn, komt een ambassade hiervoor in de plaats.[NEWLINE][NEWLINE]Stuur een spion voor de missie Afluisterpost. Deze missie in de stad van een andere beschaving verhoogt de zichtbaarheid met één of twee niveaus (afhankelijk van de ervaring van de spion).[NEWLINE][NEWLINE]Sluit een bondgenootschap. In plaats van te spioneren kun je ook een bondgenootschap sluiten met een bevriende beschaving. Deze twee acties tellen niet bij elkaar op: het heeft geen zin om je bondgenoten te bespioneren![NEWLINE][NEWLINE]Onderzoek de technologie Boekdrukkunst. Dit verhoogt je zichtbaarheid bij ALLE beschavingen met één niveau.[NEWLINE][NEWLINE]Speel als Catherine de Medici. Zij geeft Frankrijk altijd één toegangsniveau meer dan normaal bij beschavingen die ze heeft ontmoet.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_5_CHAPTER_CONTENT_TITLE">
 			<Text>Spionnen en spionage</Text>
@@ -854,7 +854,7 @@
 			<Text>Op het land kan een [ICON_TradeRoute] handelsroute bestemmingen binnen een bereik van 15 gebiedsdelen bereiken. Zodra de speler de technologie onderzoekt die inscheping mogelijk maakt, kunnen traders ook over water bewegen. Op water is het bereik 30 gebiedsdelen. Als je een [ICON_TradingPost] handelsplaats in de stad hebt, "vult" de handelaar zijn vergoeding voor het nieuwe reisdomein in en kan hij verder gaan. Anders moet het stoppen in die stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_3_CHAPTER_CONTENT_PARA_2">
-			<Text>Wisselen tussen land en water kan alleen worden gedaan in een stadscentrum of havengebied en de uitkering wordt niet overgedragen.</Text>
+			<Text>Wisselen tussen land en water kan alleen in een stadscentrum, haven of kanaal en bij bepaalde wonderen, zoals het Panamakanaal. Overgebleven bereik wordt niet meegenomen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_4_CHAPTER_CONTENT_TITLE">
 			<Text>Handelsposten</Text>
@@ -872,7 +872,7 @@
 			<Text>Een [ICON_TradeRoute] handelsroute biedt elke beurt opbrengst naar de oorspronkelijke stad, voornamelijk op basis van welke wijken zich op de plaats van bestemming bevinden. Handelen met een stad met een Heilige Plaats zal bijvoorbeeld [ICON_Faith] Geloof bieden en handel drijven met een stad met een theaterplein geeft [ICON_Culture] cultuur.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_5_CHAPTER_CONTENT_PARA_2">
-			<Text>Het krijgt ook opbrengsten op basis van het pad dat het neemt. Als het door een [ICON_TradingPost] handelspost gaat die je bezit in een buitenlandse stad, is het een extra 1 [ICON_Gold] goud waard. Lange paden die door meerdere [ICON_TradingPost] handelsposten gaan, zijn erg waardevol.</Text>
+			<Text>De handelsroute krijgt ook opbrengsten op basis van de weg die ze aflegt. Als ze over water of spoorwegen of door kanalen of bergtunnels gaat, wordt het [ICON_Gold] goud dat wijken op de bestemming aan de route geven vermenigvuldigd. Als ze door een [ICON_TradingPost] handelspost van jou in een buitenlandse stad gaat, levert dat 1 [ICON_Gold] goud extra op. Lange routes door meerdere [ICON_TradingPost] handelsposten zijn erg waardevol.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_6_CHAPTER_CONTENT_TITLE">
 			<Text>Opbrengsten voor steden op route</Text>
@@ -926,7 +926,7 @@
 			<Text>Diplomatiek: dit beleid is het beste voor spelers met een sterke interesse in het opbouwen van relaties, en kan helpen de banden met stadstaten te versterken of spionageactiviteiten te verbeteren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_4_CHAPTER_CONTENT_PARA_5">
-			<Text>Vrije keuze: dit beleid versnelt de snelheid van [ICON_GreatPerson] Belangrijk Persoon-productie.</Text>
+			<Text>Vrije keuze: dit beleid heeft uiteenlopende en krachtige effecten, maar kan alleen op een plaats voor vrije keuze worden gebruikt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_5_CHAPTER_CONTENT_TITLE">
 			<Text>Anarchie</Text>
@@ -1043,10 +1043,10 @@
 			<Text>Nucleaire besmetting</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_NUKES_3_CHAPTER_CONTENT_PARA_1">
-			<Text>Na een nucleaire aanval vervuilt de neerslag elk gebiedsdeel dat door de explosie wordt beïnvloed. Alle eenheden die hun beurt eindigen in een besmet gebiedsdeel, nemen elke beurt 50 schade op. [ICON_Production] Productie kan niet worden toegepast op alles in gebiedsdelen met contaminatie, zoals het repareren van gebouwen en wijken. Gebiedsdelen die vervuild zijn, kunnen niet door de stad worden bewerkt totdat de vervuilingstimer is verlopen of totdat het gebiedsdeel is "schoongemaakt".</Text>
+			<Text>Na een kernaanval of kernramp besmet radioactieve neerslag elk gebiedsdeel dat door de explosie of het ongeluk is getroffen. Eenheden die hun beurt in een besmet gebiedsdeel eindigen, krijgen elke beurt 50 schade. In besmette gebiedsdelen kan [ICON_Production] productie nergens voor worden gebruikt, ook niet om gebouwen en wijken te herstellen. De stad kan besmette gebiedsdelen niet bewerken tot de besmetting is verlopen of het gebiedsdeel is "schoongemaakt".</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_NUKES_3_CHAPTER_CONTENT_PARA_2">
-			<Text>Nucleaire besmetting kan worden "schoongemaakt" van betroffen gebiedsdelen door eenheden van bouwers en militairen. Het reinigen van een vervuild gebiedsdeel kost 1 bouwlading. Bouwers en militair ingenieurseenheden die in staat zijn om vervuilde hexes te reinigen, zullen minder schade oplopen als ze hun beurt in zo'n hex eindigen. Elke stadsgebiedsdeel die niet rechtstreeks door de nucleaire explosie wordt getroffen, zal nog steeds normaal functioneren en bijdragen aan de opbrengst van de stad.</Text>
+			<Text>Bouwers en militair ingenieurs kunnen besmette gebiedsdelen "schoonmaken". Dat kost 1 bouwactie. Bouwers, militair ingenieurs en Romeinse legioenen, die besmette gebiedsdelen kunnen schoonmaken, krijgen minder schade als ze hun beurt op zo'n gebiedsdeel eindigen. Gebiedsdelen van de stad die niet rechtstreeks door de besmetting zijn getroffen, blijven normaal werken en dragen bij aan de opbrengst van de stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGEGROUP_TOURISM_NAME">
 			<Text>Toerisme</Text>
@@ -1121,34 +1121,34 @@
 			<Text>Science Victory</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_PARA_1">
-			<Text>De Science Victory wordt bereikt door de eerste speler die een kolonie op de planeet Mars vestigt. Zodra de Space Race onderweg is en iemand zijn eerste satelliet heeft gelanceerd, zullen alle spelers weten wie deze overwinning probeert. Spelers ontvangen bonussen voor het bereiken van elke mijlpaal op weg naar de overwinning. De volgende stappen moeten worden voltooid in de volgorde:</Text>
+			<Text>De wetenschappelijke overwinning gaat naar de eerste speler die een kolonie sticht op een planeet buiten ons zonnestelsel. De speler moet een reeks steeds moeilijkere projecten voltooien, met als hoogtepunt het project Exoplaneetexpeditie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_PARA_2">
-			<Text>Lanceer een satelliet in de ruimte:</Text>
+			<Text>Eerst moet je het project Lanceer satelliet voltooien in een stad met een ruimtehaven. Daarna volgen het project Lanceer maanraket en het project Lanceer Marskolonie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_PARA_3">
-			<Text>In 1957 doet het denken aan Spoetnik en je kunt een satelliet bouwen om de ruimte in te gaan na onderzoek naar raketten en het bouwen van een ruimtehaven. Na het voltooien van het Earth Satellite-project wordt je satelliet gelanceerd en krijg je de volledige kaart zichtbaar.</Text>
+			<Text>De laatste stap naar de wetenschappelijke overwinning is de Exoplaneetexpeditie. Als dit project is voltooid, krijgt de speler elke beurt punten voor de wetenschappelijke overwinning. Hoeveel punten er nodig zijn, hangt af van de spelsnelheid. Met extra projecten krijg je meer punten per beurt: het Lagrange-laserstation en het Laserstation op aarde leveren allebei elke beurt extra punten op. Ook de winnaar van het project Internationaal Ruimtestation in het Wereldcongres krijgt elke beurt punten voor de wetenschappelijke overwinning.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_PARA_4">
-			<Text>Land een mens op de maan:</Text>
+			<Text>Als de Exoplaneetexpeditie eenmaal is gelanceerd, kun je een wetenschappelijke overwinning van een speler alleen nog voorkomen door eerder een andere overwinning te behalen of door die speler te veroveren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_PARA_5">
-			<Text>Net als de Apollo 11-missie in 1969 stuur je een mens naar de maan. Dit is ontgrendeld na onderzoek van de technologische satellieten en kan worden gebouwd in elke stad met een Spaceport. Kies ervoor om het Moon Landing-project te produceren om deze missie te beginnen. Nadat de raket is gelanceerd, wordt je onmiddellijk een forfaitair bedrag van [ICON_Culture] cultuur beloond.</Text>
+			<Text>WETENSCHAPPELIJKE TEAMOVERWINNING</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_PARA_6">
-			<Text>Vestig een kolonie op Mars:</Text>
+			<Text>Voor een wetenschappelijke teamoverwinning moet één teamlid aan de gewone eisen voor een wetenschappelijke overwinning voldoen. Het voltooien van eisen wordt niet gedeeld. Teamgenoten kunnen het best samenwerken met gedeeld teamonderzoek. Zie de pagina Teams.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_PARA_7">
-			<Text>Sciencefiction voor nu misschien - maar nu kun je de eerste zijn die je mensen naar Mars stuurt. Nadat je Robotica, kernsplijting en nanotechnologie hebt onderzocht, kun je de module Reactor, Habitation en Hydroponics bouwen in elke stad met een Spaceport. Merk op dat meer dan één Spaceport parallelle productie betekent!</Text>
+			<Text></Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_PARA_8">
-			<Text>Zodra elk stuk is gelanceerd, heb je het spel gewonnen.</Text>
+			<Text></Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_PARA_9">
-			<Text>TEAM WETENSCHAP OVERWINNING</Text>
+			<Text></Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_PARA_10">
-			<Text>Om een Team Science Victory te winnen, moet een individueel teamlid de standaard Science Victory-vereisten invullen. Eisvoltooiing wordt niet gedeeld. Teamgenoten worden aangemoedigd om samen te werken aan een Team Science Victory met Team Shared Research. Zie de Teams-pagina.</Text>
+			<Text></Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_4_CHAPTER_CONTENT_TITLE">
 			<Text>Cultuur overwinning</Text>

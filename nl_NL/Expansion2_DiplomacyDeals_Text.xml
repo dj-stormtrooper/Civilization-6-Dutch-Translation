@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_INTEL_GRIEVANCES">
+			<Text>Grieven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_DECLARE_WAR">
+			<Text>[SIZE_16]Verklaar oorlog[NEWLINE][SIZE_12]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_WAR_NAME">
+			<Text>Verklaar oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_WAR_DESCRIPTION">
+			<Text>Hiermee begin je onmiddellijk een oorlog.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="DIPLOACTION_KEEP_DONT_ATTACK_CITY_STATE">
+			<Text>Beloof geen stadstaten aan te vallen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="DIPLOACTION_KEEP_DONT_ATTACK_ALLY">
+			<Text>Beloof mijn bondgenoten niet aan te vallen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_GENERATES_GRIEVANCES_INFO">
+			<Text>Levert [COLOR_Civ6DarkRed]{1_WarmongerLevel}[ENDCOLOR] [ICON_STAT_GRIEVANCE] grieven op</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_GENERATES_GRIEVANCES_INFO_SUZERAIN">
+			<Text>Levert [COLOR_Civ6DarkRed]{1_WarmongerLevel}[ENDCOLOR] [ICON_STAT_GRIEVANCE] grieven op (suzerein)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_GENERATES_GRIEVANCES_INFO_ENVOYS_PRESENT">
+			<Text>Levert [COLOR_Civ6DarkRed]{1_WarmongerLevel}[ENDCOLOR] [ICON_STAT_GRIEVANCE] grieven op (gezanten aanwezig)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_WORLD_CONGRESS_TAB_TOOLTIP">
+			<Text>Bekijk het logboek van [ICON_STAT_GRIEVANCE] grieven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_INTEL_REPORT_GRIEVANCES">
+			<Text>Inlichtingenrapport: grievenlogboek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GRIEVANCE_LOG_COMING_SOON">
+			<Text>Grievenlogboek volgt binnenkort...</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_INTEL_AMOUNT">
+			<Text>Aantal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_INTEL_TURN">
+			<Text>Beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_INTEL_REASON">
+			<Text>Reden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_INTEL_NO_GRIEVANCES">
+			<Text>Er is geen geschiedenis van [ICON_STAT_GRIEVANCE] grieven met deze leider.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DEAL_PLAYER_HAS_NO_CAP_ROOM">
+			<Text>Je hebt hiervan al de maximale hoeveelheid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DEAL_AI_HAS_NO_CAP_ROOM">
+			<Text>Ze hebben hiervan al de maximale hoeveelheid.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

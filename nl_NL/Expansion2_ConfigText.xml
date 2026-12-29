@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_VICTORY_DIPLOMATIC_NAME">
+			<Text>Diplomatieke overwinning</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_MATTHIAS_CORVINUS_NAME">
+			<Text>Matthias Corvinus</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_LAURIER_NAME">
+			<Text>Wilfrid Laurier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_MANSA_MUSA_NAME">
+			<Text>Mansa Musa</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_KUPE_NAME">
+			<Text>Kupe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_KRISTINA_NAME">
+			<Text>Kristina</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_ELEANOR_NAME">
+			<Text>Eleanor van Aquitaine</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EXPANSION2_NAME">
+			<Text>Uitbreiding: Gathering Storm</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EXPANSION2_DESCRIPTION">
+			<Text>Dit is een spel met de uitbreiding Gathering Storm, met het Wereldcongres, milieueffecten en rampen, stroom en meer. Kun jij omgaan met een onvoorspelbare, veranderende wereld en een beschaving bouwen die de tand des tijds doorstaat?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_REALISM">
+			<Text>Intensiteit van rampen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_REALISM_DESCRIPTION">
+			<Text>Stel de intensiteit van natuurrampen in. Kies een waarde van 0 (minder vaak en minder zware natuurrampen) tot 4 (vaak en zware natuurrampen). Let op: bij 3 en 4 kunnen zware vulkaanuitbarstingen ook gebiedsdelen op twee vakken afstand beschadigen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_VICTORY_DIPLOMATIC_TT">
+			<Text>Je laat de wereld zien dat samenwerking tussen landen de enige weg is naar een duurzame en rechtvaardige vrede. Behaal deze overwinning met respect en via het Wereldcongres.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_VICTORY_DIPLOMATIC_TEXT">
+			<Text>Harmonie en vrede komen in de plaats van oorlog en geweld. Verschillen en meningsverschillen tussen mensen zijn met goede wil altijd op te lossen. Nu alle conflicten achter ons liggen, welke glorie brengt onze gezamenlijke toekomst?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_CONTINENTS_ISLANDS_NAME">
+			<Text>Continenten en eilanden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_PRIMORDIAL_NAME">
+			<Text>Oertijd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_SPLINTERED_FRACTAL_NAME">
+			<Text>Versplinterde fractal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_TILTED_AXIS_NAME">
+			<Text>Gekantelde as</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_CONTINENTS_ISLANDS_DESCRIPTION">
+			<Text>Een paar grote landmassa's omringd door eilanden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_PRIMORDIAL_DESCRIPTION">
+			<Text>Een kaart uit de oertijd met onvoorspelbare continenten en eilanden. De omstandigheden zijn grilliger, met extra laaggelegen kustgebied en vulkanen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_SPLINTERED_FRACTAL_DESCRIPTION">
+			<Text>Een zeer willekeurige kaart, vaak met smalle, kronkelende continenten en eilanden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_TILTED_AXIS_DESCRIPTION">
+			<Text>Een kaart met continenten rond de pool.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CANADA_NAME">
+			<Text>Canada</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CANADA_ADJECTIVE">
+			<Text>Canadese</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CANADA_DESCRIPTION">
+			<Text>Canadese rijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ICE_HOCKEY_RINK_NAME">
+			<Text>IJshockeybaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ICE_HOCKEY_RINK_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een ijshockeybaan te bouwen, uniek voor Canada.[NEWLINE][NEWLINE]+1 [ICON_AMENITIES] voorziening. +1 [ICON_CULTURE] cultuur voor elk aangrenzend gebiedsdeel met toendra, toendraheuvels, sneeuw of sneeuwheuvels. Levert [ICON_Tourism] toerisme uit cultuur op zodra Luchtvaart is ontsloten. +2 [ICON_FOOD] voedsel en [ICON_PRODUCTION] productie zodra de ontplooiing Profsporten is ontsloten. +4 [ICON_CULTURE] cultuur naast een stadion. Kan worden gebouwd op toendra, toendraheuvels, sneeuw en sneeuwheuvels. Eén per stad. +2 aantrekkingskracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_CANADA_MOUNTIE_NAME">
+			<Text>Mountie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_CANADA_MOUNTIE_DESCRIPTION">
+			<Text>Unieke Canadese eenheid uit de moderne tijd. Kan een nationaal park stichten. +5 [ICON_Strength] gevechtskracht bij gevechten binnen 2 gebiedsdelen van een nationaal park. Nog eens +5 [ICON_Strength] gevechtskracht bij gevechten binnen 2 gebiedsdelen van een nationaal park dat van jou is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_HUNGARY_ADJECTIVE">
+			<Text>Hongaarse</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_HUNGARY_DESCRIPTION">
+			<Text>Hongaarse rijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_THERMAL_BATH_NAME">
+			<Text>Thermaalbad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_THERMAL_BATH_DESCRIPTION">
+			<Text>Een gebouw uniek voor Hongarije. +2 [ICON_AMENITIES] voorzieningen en +2 [ICON_PRODUCTION] productie voor elk stadscentrum binnen 6 gebiedsdelen. Deze bonussen gelden één keer per stad; meerdere exemplaren van dit gebouw binnen 6 gebiedsdelen van een stadscentrum geven geen extra bonussen.[NEWLINE][NEWLINE]Deze stad krijgt +3 [ICON_TOURISM] toerisme en +2 extra [ICON_AMENITIES] voorzieningen als er minstens één geothermische spleet binnen de stadsgrenzen ligt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_HUNGARY_BLACK_ARMY_NAME">
+			<Text>Zwarte Leger</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_HUNGARY_BLACK_ARMY_DESCRIPTION">
+			<Text>Unieke Hongaarse eenheid uit de middeleeuwen die de renruiter vervangt. +3 [ICON_Strength] gevechtskracht voor elke aangrenzende gevorderde eenheid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_HUNGARY_HUSZAR_NAME">
+			<Text>Huszár</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_HUNGARY_HUSZAR_DESCRIPTION">
+			<Text>Unieke Hongaarse eenheid uit het industriële tijdperk die de cavalerie vervangt. +3 [ICON_Strength] gevechtskracht voor elk actief bondgenootschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_INCA_NAME">
+			<Text>Inca's</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_INCA_ADJECTIVE">
+			<Text>Inca</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_INCA_DESCRIPTION">
+			<Text>Incarijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_PACHACUTI_NAME">
+			<Text>Pachacuti</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_TERRACE_FARM_NAME">
+			<Text>Terrasboerderij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_TERRACE_FARM_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een terrasboerderij te bouwen, uniek voor de Inca's.[NEWLINE][NEWLINE]+1 [ICON_FOOD] voedsel. Geeft +1 [ICON_Housing] huisvesting per twee terrasboerderijen. +1 [ICON_FOOD] voedsel voor elke aangrenzende berg. +2 [ICON_PRODUCTION] productie voor elk aangrenzend aquaduct. +1 [ICON_PRODUCTION] productie als er zoet water naast ligt maar geen aquaduct. Extra [ICON_FOOD] voedsel voor aangrenzende terrasboerderijen naarmate je verder komt in de ontplooiingen- en technologieboom. Kan worden gebouwd op graslandheuvels, vlakteheuvels en woestijnheuvels.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_INCA_WARAKAQ_NAME">
+			<Text>Warak'aq</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_INCA_WARAKAQ_DESCRIPTION">
+			<Text>Unieke Inca-eenheid uit de middeleeuwen die de schermutselaar vervangt. Sterker op afstand dan de schermutselaar en +1 extra aanval per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MOUNTAIN_ROAD_NAME">
+			<Text>Qhapaq Ñan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MOUNTAIN_ROAD_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een Qhapaq Ñan te bouwen, uniek voor Pachacuti.[NEWLINE][NEWLINE]Werkt als doorgang in een bergketen: eenheden kunnen er naar binnen gaan en er bij een andere ingang weer uit komen voor 2 [ICON_Movement] verplaatsing. [ICON_TradeRoute] Handelsroutes die erdoorheen gaan, kunnen het [ICON_Gold] goud vermenigvuldigen dat ze van wijken op hun bestemming krijgen. Kan alleen op een aangrenzende berg worden gebouwd. Kan niet worden geplunderd of verwijderd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MALI_NAME">
+			<Text>Mali</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MALI_ADJECTIVE">
+			<Text>Malinese</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MALI_DESCRIPTION">
+			<Text>Malinese rijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_SUGUBA_NAME">
+			<Text>Suguba</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_SUGUBA_DESCRIPTION">
+			<Text>Een wijk uniek voor Mali, gespecialiseerd in financiën en handel, die het Commercieel centrum vervangt. Eenheden, gebouwen en wijken zijn in deze stad 20% goedkoper te koop met [ICON_GOLD] goud en [ICON_FAITH] geloof.[NEWLINE][NEWLINE]+2 [ICON_Gold] goud voor elke aangrenzende Heilige Plaats. +2 [ICON_Gold] goud als het gebiedsdeel aan een rivier ligt. +1 [ICON_Gold] goud voor elke twee aangrenzende wijkgebiedsdelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_MALI_MANDEKALU_CAVALRY_NAME">
+			<Text>Mandekalu-cavalerie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_MALI_MANDEKALU_CAVALRY_DESCRIPTION">
+			<Text>Unieke Malinese eenheid uit de middeleeuwen die de ridder vervangt. Handelaren op land kunnen niet worden geplunderd binnen 4 gebiedsdelen van een Mandekalu-cavalerie. Gewonnen gevechten leveren [ICON_GOLD] goud op gelijk aan 100% van de [ICON_Strength] basisgevechtskracht van die eenheid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MAORI_NAME">
+			<Text>Maori</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MAORI_ADJECTIVE">
+			<Text>Maori</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MAORI_DESCRIPTION">
+			<Text>Maoririjk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_MARAE_NAME">
+			<Text>Marae</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_MARAE_DESCRIPTION">
+			<Text>Een gebouw uniek voor de Maori. +1 [ICON_CULTURE] cultuur en [ICON_FAITH] geloof voor alle gebiedsdelen van deze stad met een toegankelijk landschapskenmerk of natuurlijk wonder. Na het onderzoek naar Luchtvaart +1 [ICON_TOURISM] toerisme voor alle gebiedsdelen van deze stad met een landschapskenmerk of natuurlijk wonder. Kost geen onderhoud. Heeft geen plaats voor Grootse Werken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_MAORI_TOA_NAME">
+			<Text>Toa</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_MAORI_TOA_DESCRIPTION">
+			<Text>Unieke Maori-melee-eenheid uit de klassieke oudheid. Aangrenzende vijandelijke eenheden krijgen -5 [ICON_STRENGTH] gevechtskracht. Kan de unieke landverbetering Pā bouwen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MAORI_PA_NAME">
+			<Text>Pā</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MAORI_PA_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de Toa om een Pā te bouwen, uniek voor de Maori.[NEWLINE][NEWLINE]Een eenheid op dit gebiedsdeel krijgt +4 [ICON_Strength] verdedigingskracht en is automatisch 2 beurten verschanst. Een Maori-eenheid in een Pā geneest zelfs als ze zich net heeft verplaatst of heeft aangevallen. Moet op een heuvel worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_OTTOMAN_NAME">
+			<Text>Ottomanen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_OTTOMAN_ADJECTIVE">
+			<Text>Ottomaanse</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_OTTOMAN_DESCRIPTION">
+			<Text>Ottomaanse rijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_SULEIMAN_NAME">
+			<Text>Suleiman</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GRAND_BAZAAR_NAME">
+			<Text>Grote Bazaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GRAND_BAZAAR_DESCRIPTION">
+			<Text>Een gebouw uniek voor de Ottomanen. Verzamel 1 extra strategische hulpbron voor elk type strategische hulpbron dat deze stad heeft verbeterd. Ontvang 1 [ICON_AMENITIES] voorziening voor elke luxehulpbron die deze stad heeft verbeterd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_OTTOMAN_BARBARY_CORSAIR_NAME">
+			<Text>Barbarijse zeerover</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_OTTOMAN_BARBARY_CORSAIR_DESCRIPTION">
+			<Text>Unieke Ottomaanse zeevarende eenheid uit de middeleeuwen die de vrijbuiter vervangt. Kustovervallen kosten geen [ICON_Movement] verplaatsing. Is alleen zichtbaar voor andere zeerovers, tenzij ernaast. Onthult zeerovers binnen het zicht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_SULEIMAN_JANISSARY_NAME">
+			<Text>Janitsaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_SULEIMAN_JANISSARY_DESCRIPTION">
+			<Text>Unieke Ottomaanse eenheid uit de Renaissance die de musketier vervangt. Begint met een gratis promotie. Sterker en goedkoper dan de musketier. Om een janitsaar te trainen moet een stad een bevolking van minstens 2 hebben. Een door de Ottomanen gestichte stad die een janitsaar traint, verliest 1 bevolking.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PHOENICIA_NAME">
+			<Text>Fenicië</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PHOENICIA_ADJECTIVE">
+			<Text>Fenicische</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PHOENICIA_DESCRIPTION">
+			<Text>Fenicische rijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_DIDO_NAME">
+			<Text>Dido</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_COTHON_NAME">
+			<Text>Cothon</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_COTHON_DESCRIPTION">
+			<Text>Een wijk uniek voor Fenicië voor zeevaartactiviteiten in je stad. Vervangt de haven en is goedkoper te bouwen. Moet worden gebouwd op kust of meer grenzend aan land.[NEWLINE][NEWLINE]+50% [ICON_PRODUCTION] productie voor zeevarende eenheden en kolonisten in deze stad. Alle gewonde zeevarende eenheden binnen de grenzen van deze stad genezen elke beurt +100 HP.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_PHOENICIA_BIREME_NAME">
+			<Text>Bireem</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_PHOENICIA_BIREME_DESCRIPTION">
+			<Text>Unieke Fenicische eenheid uit de oudheid die de galei vervangt. Meer [ICON_Strength] gevechtskracht en [ICON_Movement] verplaatsing. Handelaren op water kunnen niet worden geplunderd binnen 4 gebiedsdelen van een bireem.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_STEPWELL_EXPANSION2_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een trapput te bouwen, uniek voor India.[NEWLINE][NEWLINE]+1 [ICON_Food] voedsel en +1 [ICON_Housing] huisvesting. +1 [ICON_Faith] geloof naast een Heilige Plaats. +1 [ICON_Food] voedsel naast een boerderij. Extra [ICON_Housing] huisvesting, [ICON_Faith] geloof en [ICON_Food] voedsel naarmate je verder komt in de technologie- en ontplooiingenboom. Voorkomt [ICON_Food] voedselverlies bij droogte. Kan niet op heuvels of naast een andere trapput worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_ELECTRONICS_FACTORY_EXPANSION2_DESCRIPTION">
+			<Text>Een gebouw uniek voor Japan. Geeft deze stad +4 [ICON_Culture] cultuur na het onderzoek naar de technologie Elektriciteit. De [ICON_Production] productiebonus geldt voor alle stadscentra binnen 6 gebiedsdelen die nog geen bonus van dit type gebouw hebben.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_BATH_EXPANSION2_DESCRIPTION">
+			<Text>Een wijk uniek voor Rome voor stadsgroei. Vervangt het aquaduct en is goedkoper te bouwen.[NEWLINE][NEWLINE]Voorziet deze stad van zoet water uit een aangrenzende rivier, meer, oase of berg. Steden zonder zoet water krijgen tot 6 [ICON_Housing] huisvesting. Steden die al zoet water hebben, krijgen in plaats daarvan +2 [ICON_Housing] huisvesting. Naast een geothermische spleet +1 [ICON_Amenities] voorziening. In alle gevallen geeft het bad nog een bonus van +2 [ICON_Housing] huisvesting en +1 [ICON_Amenities] voorziening. Voorkomt [ICON_Food] voedselverlies bij droogte. Moet naast het stadscentrum worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_BATH_EXPANSION2_ALT_DESCRIPTION">
+			<Text>Een wijk uniek voor Rome voor stadsgroei. Vervangt het aquaduct en is goedkoper te bouwen.[NEWLINE][NEWLINE]Voorziet deze stad van zoet water uit een aangrenzende rivier, meer, oase of berg. Steden zonder zoet water krijgen tot 6 [ICON_Housing] huisvesting. Steden die al zoet water hebben, krijgen in plaats daarvan +2 [ICON_Housing] huisvesting. Naast een geothermische spleet +1 [ICON_Amenities] voorziening. In alle gevallen geeft het bad nog een bonus van +2 [ICON_Housing] huisvesting en +1 [ICON_Amenities] voorziening. Voorkomt [ICON_Food] voedselverlies bij droogte. Moet naast het stadscentrum worden gebouwd. Militair ingenieurs kunnen een bouwactie gebruiken om 20% van de productie van een bad te voltooien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SWEDEN_ADJECTIVE">
+			<Text>Zweedse</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SWEDEN_DESCRIPTION">
+			<Text>Zweedse rijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_OPEN_AIR_MUSEUM_NAME">
+			<Text>Openluchtmuseum</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_OPEN_AIR_MUSEUM_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een openluchtmuseum te bouwen, uniek voor Zweden.[NEWLINE][NEWLINE]Geeft +2 loyaliteit per beurt in deze stad. +2 [ICON_Culture] cultuur en +2 [ICON_Tourism] toerisme voor elk type terrein (sneeuw, toendra, woestijn, vlakte of grasland) waarop minstens één Zweedse stad is gesticht. Eén per stad. Gebiedsdelen met een openluchtmuseum kunnen niet worden geruild.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_QUEENS_BIBLIOTHEQUE_NAME">
+			<Text>Koninklijke Bibliotheek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_QUEENS_BIBLIOTHEQUE_DESCRIPTION">
+			<Text>Een gebouw uniek voor Zweden. Dit gebouw heeft 2 plaatsen voor [ICON_GreatWork_WRITING] geschriften, [ICON_GreatWork_MUSIC] muziek en elk type [ICON_GreatWork_Landscape] kunst.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_SWEDEN_CAROLEAN_NAME">
+			<Text>Karolijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_SWEDEN_CAROLEAN_DESCRIPTION">
+			<Text>Unieke Zweedse eenheid uit de Renaissance die Piek en musket vervangt. Sneller dan Piek en musket. +3 [ICON_Strength] gevechtskracht per ongebruikt punt [ICON_Movement] verplaatsing.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_FUTURE_NAME">
+			<Text>Toekomst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_FUTURE_DESCRIPTION">
+			<Text>De wereld bevat wonderen waar oude profeten niet van konden dromen, en verschrikkingen erger dan elke apocalyps. Machines zoeken naar betekenis en nieuwe materie weeft droomachtige vormen. Keuzes van lang geleden hebben in dit tijdperk ernstige gevolgen en vragen om vastberaden antwoorden. Ga nu, en verwezenlijk je visie op de toekomst van de beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_VICTORY_SCIENCE_TT_XP2">
+			<Text>Voltooi als eerste de exoplaneetexpeditie naar een ander sterrenstelsel om een wetenschapsoverwinning te behalen. Deze overwinning is rechttoe rechtaan, maar kan lastig te behalen zijn voordat de tijd om is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_WATER_STREET_CARNIVAL_EXPANSION2_NAME">
+			<Text>Copacabana</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_WATER_STREET_CARNIVAL_EXPANSION2_DESCRIPTION">
+			<Text>Een wijk die uniek is voor Brazilië. Vervangt het waterpark en geeft +2 [ICON_Amenities] voorzieningen. Ontgrendelt ook het project Carnaval, dat tijdens de uitvoering nog eens +1 [ICON_Amenities] voorziening geeft en na voltooiing diverse punten voor [ICON_GreatPerson] Belangrijke Personen oplevert. Kan niet worden gebouwd in een stad met een straatcarnaval. Kan niet op een rif worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_STREET_CARNIVAL_EXPANSION2_DESCRIPTION">
+			<Text>Een wijk die uniek is voor Brazilië. Vervangt het uitgaanscentrum en geeft +2 [ICON_Amenities] voorzieningen. Ontgrendelt ook het project Carnaval, dat tijdens de uitvoering nog eens +1 [ICON_Amenities] voorziening geeft en na voltooiing diverse punten voor [ICON_GreatPerson] Belangrijke Personen oplevert. Kan niet worden gebouwd in een stad met een Copacabana.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_GREAT_WALL_EXPANSION2_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om de Grote Muur te bouwen, uniek voor China.[NEWLINE][NEWLINE]+2 [ICON_GOLD] goud. Verhoogt de [ICON_Strength] verdediging. Bonus op [ICON_Gold] goud naast andere delen. Extra [ICON_Culture] cultuur en [ICON_Tourism] toerisme voor aangrenzende delen naarmate je verder komt in de technologieboom. Moet in een lijn langs de grenzen van je rijk worden gebouwd. Kan door natuurrampen alleen worden geplunderd (nooit verwoest).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SPHINX_EXPANSION2_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een sfinx te bouwen, uniek voor Egypte.[NEWLINE][NEWLINE]+1 [ICON_Faith] geloof en +1 [ICON_Culture] cultuur. +2 aantrekkingskracht. +2 [ICON_Faith] geloof naast een wonder. +1 [ICON_CULTURE] cultuur op een overstromingsvlakte. Extra [ICON_CULTURE] cultuur na de ontdekking van Natuurhistorie. Levert [ICON_TOURISM] toerisme op na het onderzoek naar Luchtvaart. Kan niet naast een andere sfinx worden gebouwd. Kan niet op sneeuw of sneeuwheuvels worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_EGYPTIAN_CHARIOT_ARCHER_EXPANSION2_DESCRIPTION">
+			<Text>Unieke Egyptische afstandseenheid uit de oudheid. 4 [ICON_Movement] verplaatsing bij een start in open terrein.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ROYAL_NAVY_DOCKYARD_EXPANSION2_DESCRIPTION">
+			<Text>Een wijk die uniek is voor Engeland, voor zeevaartactiviteiten in je stad. Vervangt de haven. Heft ook de [ICON_Movement] verplaatsingsstraf op voor het in- en ontschepen op dit gebiedsdeel. Moet worden gebouwd op kust of meer grenzend aan land.[NEWLINE][NEWLINE]+1 [ICON_Movement] verplaatsing voor alle zeevarende eenheden die in de marinewerf zijn gebouwd[NEWLINE]+2 [ICON_Gold] goud en +4 loyaliteit per beurt indien gebouwd op een vreemd continent. Kan niet op een rif worden gebouwd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_CHATEAU_EXPANSION2_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een château te bouwen, uniek voor Frankrijk.[NEWLINE][NEWLINE]+2 [ICON_Culture] cultuur. +1 aantrekkingskracht. +1 [ICON_Culture] cultuur voor elk aangrenzend wonder (wordt +2 na het onderzoek naar Luchtvaart). +1 [ICON_Gold] goud voor elke aangrenzende luxehulpbron. Levert [ICON_TOURISM] toerisme op na het onderzoek naar Luchtvaart. Kan alleen naast rivieren worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_ORDU_EXPANSION2_DESCRIPTION">
+			<Text>Een gebouw uniek voor Mongolië. Geeft zware en lichte cavalerie die in deze stad wordt getraind een vaardigheid met +1 [ICON_MOVEMENT] verplaatsing. +25% gevechtservaring voor alle cavalerie-eenheden die in deze stad worden getraind.[NEWLINE]Voorraadruimte voor strategische hulpbronnen +10 (op standaardsnelheid).[NEWLINE][NEWLINE]Kan niet worden gebouwd in een kampement met een kazerne.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MISSION_EXPANSION2_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een missie te bouwen, uniek voor Spanje.[NEWLINE][NEWLINE]+2 [ICON_Faith] geloof. +2 [ICON_Faith] geloof, +1 [ICON_PRODUCTION] productie en +1 [ICON_FOod] voedsel op een ander continent dan je [ICON_Capital] hoofdstad. +1 [ICON_Science] wetenschap voor elke aangrenzende campus en Heilige Plaats. Extra [ICON_SCIENCE] wetenschap na de ontdekking van Cultureel erfgoed.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_HANSA_EXPANSION2_DESCRIPTION">
+			<Text>Een wijk uniek voor Duitsland voor industriële activiteiten. Vervangt het industriegebied en is goedkoper te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Production] productie voor elk aangrenzend Commercieel centrum, aquaduct, kanaal en elke aangrenzende dam. +1 [ICON_Production] productie voor elke aangrenzende hulpbron. +1 [ICON_Production] productie voor elke twee aangrenzende wijkgebiedsdelen.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_BECAME_CIV_SUMMARY">
+			<Text>Omdat de loyaliteit naar 0 is gedaald, is {1_CityName} in opstand gekomen en heeft de stad zich aangesloten bij {2_CivName}. Om haar weer in handen te krijgen, moet je er opnieuw loyaliteit opbouwen of militair geweld gebruiken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GAIN_DIPLO_POINTS_MESSAGE">
+			<Text>Diplomatieke overwinningspunten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GAIN_DIPLO_POINTS_SUMMARY">
+			<Text>Het Wereldcongres heeft je {1_Value} diplomatieke overwinningspunten toegekend.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_VOLCANO_ACTIVE_MESSAGE">
+			<Text>Vulkaan wordt actief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_VOLCANO_ACTIVE_SUMMARY">
+			<Text>{1_VolcanoName} is nu actief. De vulkaan kan elk moment uitbarsten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_VOLCANO_INACTIVE_MESSAGE">
+			<Text>Vulkaan komt tot rust</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_VOLCANO_INACTIVE_SUMMARY">
+			<Text>{1_VolcanoName} is nu slapend. Er is geen gevaar meer voor een uitbarsting.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_VOLCANO_ERUPTS_SEV0_MESSAGE">
+			<Text>Lichte vulkaanuitbarsting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_VOLCANO_ERUPTS_SEV0_SUMMARY">
+			<Text>{1_VolcanoName} is uitgebarsten. Gelukkig lijkt de schade mee te vallen ({2_Tiles} {2_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {3_Pop} [ICON_CITIZEN] bevolking verloren, {4_Units} {4_Units: plural 1?eenheid; other?eenheden;} gedood, grond vruchtbaarder in {5_Yields} {5_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;}).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_VOLCANO_ERUPTS_SEV1_MESSAGE">
+			<Text>Catastrofale vulkaanuitbarsting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_VOLCANO_ERUPTS_SEV1_SUMMARY">
+			<Text>{1_VolcanoName} is uitgebarsten. De schade in het gebied is groot ({2_Tiles} {2_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {3_Pop} [ICON_CITIZEN] bevolking verloren, {4_Units} {4_Units: plural 1?eenheid; other?eenheden;} gedood, grond vruchtbaarder in {5_Yields} {5_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;}).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_VOLCANO_ERUPTS_SEV2_MESSAGE">
+			<Text>Megakolossale vulkaanuitbarsting!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_VOLCANO_ERUPTS_SEV2_SUMMARY">
+			<Text>{1_VolcanoName} is uitgebarsten in een van de dodelijkste explosies die de mensheid ooit heeft gekend ({2_Tiles} {2_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {3_Pop} [ICON_CITIZEN] bevolking verloren, {4_Units} {4_Units: plural 1?eenheid; other?eenheden;} gedood, grond vruchtbaarder in {5_Yields} {5_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;}).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RIVER_FLOODS_SEV0_MESSAGE">
+			<Text>Rivier overstroomt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RIVER_FLOODS_SEV0_SUMMARY">
+			<Text>De rivier {1_RiverName} is overstroomd. Gelukkig lijkt de schade mee te vallen ({2_Tiles} {2_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {3_Pop} [ICON_CITIZEN] bevolking verloren, {4_Units} {4_Units: plural 1?eenheid; other?eenheden;} gedood, grond vruchtbaarder in {5_Yields} {5_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;}).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RIVER_FLOODS_SEV1_MESSAGE">
+			<Text>Zware rivieroverstroming</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RIVER_FLOODS_SEV1_SUMMARY">
+			<Text>De rivier {1_RiverName} is overstroomd. De schade in het gebied is groot ({2_Tiles} {2_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {3_Pop} [ICON_CITIZEN] bevolking verloren, {4_Units} {4_Units: plural 1?eenheid; other?eenheden;} gedood, grond vruchtbaarder in {5_Yields} {5_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;}).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RIVER_FLOODS_SEV2_MESSAGE">
+			<Text>Recordoverstroming van rivier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RIVER_FLOODS_SEV2_SUMMARY">
+			<Text>De rivier {1_RiverName} is overstroomd en heeft het gebied verwoest als nooit tevoren ({2_Tiles} {2_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {3_Pop} [ICON_CITIZEN] bevolking verloren, {4_Units} {4_Units: plural 1?eenheid; other?eenheden;} gedood, grond vruchtbaarder in {5_Yields} {5_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;}).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RIVER_FLOOD_MITIGATED_MESSAGE">
+			<Text>Rivieroverstroming voorkomen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RIVER_FLOOD_MITIGATED_SUMMARY">
+			<Text>De zware regenval langs de rivier {1_RiverName} had een groot probleem kunnen worden. Gelukkig {2_BuildingOrDistrict: plural 1?was; other?waren;} {LOC_GRAMMAR_A_AN &lt;&lt; {2_BuildingOrDistrict}} aanwezig om het stijgende water te beheersen. (Grond vruchtbaarder in {3_Yields} {3_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_STORM_ARRIVED_MESSAGE">
+			<Text>Zware storm!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_STORM_ARRIVED_SUMMARY">
+			<Text>Er is een storm ontstaan: {1_StormType} {2_StormName}. Hij trekt richting het {3_Direction} en zal de komende twee beurten verwoesting aanrichten. (Bij aankomst: {4_Tiles} {4_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {5_Pop} [ICON_CITIZEN] bevolking verloren, {6_Units} {6_Units: plural 1?eenheid; other?eenheden;} gedood, grond vruchtbaarder in {7_Yields} {7_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_STORM_ARRIVED_LOSSES_SUMMARY">
+			<Text>Er is een storm ontstaan: {1_StormType} {2_StormName}. Hij trekt richting het {3_Direction} en zal de komende twee beurten verwoesting aanrichten. (Bij aankomst: {4_Tiles} {4_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {5_Pop} [ICON_CITIZEN] bevolking verloren, {6_Units} {6_Units: plural 1?eenheid; other?eenheden;} gedood, grond minder vruchtbaar in {7_Yields} {7_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_STORM_MOVED_MESSAGE">
+			<Text>Storm raast voort</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_STORM_MOVED_SUMMARY">
+			<Text>{1_StormType} {2_StormName} trekt verder en beweegt nu richting het {3_Direction}. (Deze beurt: {4_Tiles} {4_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {5_Pop} [ICON_CITIZEN] bevolking verloren, {6_Units} {6_Units: plural 1?eenheid; other?eenheden;} gedood, grond vruchtbaarder in {7_Yields} {7_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_STORM_MOVED_LOSSES_SUMMARY">
+			<Text>{1_StormType} {2_StormName} trekt verder en beweegt nu richting het {3_Direction}. (Deze beurt: {4_Tiles} {4_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {5_Pop} [ICON_CITIZEN] bevolking verloren, {6_Units} {6_Units: plural 1?eenheid; other?eenheden;} gedood, grond minder vruchtbaar in {7_Yields} {7_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_STORM_DISSIPATED_MESSAGE">
+			<Text>Storm gaat liggen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_STORM_DISSIPATED_SUMMARY">
+			<Text>{1_StormType} {2_StormName} is afgezwakt en heeft zich voor het laatst over de kaart verplaatst. (Deze beurt: {3_Tiles} {3_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {4_Pop} [ICON_CITIZEN] bevolking verloren, {5_Units} {5_Units: plural 1?eenheid; other?eenheden;} gedood, grond vruchtbaarder in {6_Yields} {6_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_STORM_DISSIPATED_LOSSES_SUMMARY">
+			<Text>{1_StormType} {2_StormName} is afgezwakt en heeft zich voor het laatst over de kaart verplaatst. (Deze beurt: {3_Tiles} {3_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {4_Pop} [ICON_CITIZEN] bevolking verloren, {5_Units} {5_Units: plural 1?eenheid; other?eenheden;} gedood, grond minder vruchtbaar in {6_Yields} {6_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DROUGHT_ARRIVED_MESSAGE">
+			<Text>Droogte!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DROUGHT_ARRIVED_SUMMARY">
+			<Text>Het gebied is getroffen door droogte: {1_DroughtType} {2_DroughtName}. Dit ernstige gebrek aan regen kan landverbeteringen beschadigen en beperkt de opbrengst van [ICON_Food] voedsel in de komende {3_Duration} beurten. ({4_Tiles} {4_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DROUGHT_ARRIVED_LOSSES_SUMMARY">
+			<Text>Het gebied is getroffen door droogte: {1_DroughtType} {2_DroughtName}. Dit ernstige gebrek aan regen kan landverbeteringen beschadigen en beperkt de opbrengst van [ICON_Food] voedsel in de komende {3_Duration} beurten. ({4_Tiles} {4_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, grond minder vruchtbaar in {5_Yields} {5_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DROUGHT_CLEARED_MESSAGE">
+			<Text>Welkome regen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DROUGHT_CLEARED_SUMMARY">
+			<Text>Eindelijk is er regen gevallen die het leed verzacht ({1_DroughtType}). Onze gewassen herstellen zich al en de droogte {2_DroughtName} is nu slechts een voetnoot in de geschiedenisboeken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EVENT_AVOIDED_MESSAGE">
+			<Text>Crisis afgewend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EVENT_AVOIDED_SUMMARY">
+			<Text>{2_civName} heeft een ramp voorkomen ({1_RandomEvent}), waardoor de beschaving geen schade heeft opgelopen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RISING_SEA_LEVEL_FLOODED_MESSAGE">
+			<Text>Permanente kustoverstroming</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RISING_SEA_LEVEL_FLOODED_SUMMARY">
+			<Text>De zeespiegel is gestegen. Alle laaggelegen kustgebieden met de aanduiding '{1_Name}' zijn permanent overstroomd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RISING_SEA_LEVEL_SUBMERGED_MESSAGE">
+			<Text>Kustgebieden verloren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RISING_SEA_LEVEL_SUBMERGED_SUMMARY">
+			<Text>De zeespiegel is verder gestegen. Alle laaggelegen kustgebieden met de aanduiding '{1_Name}' zijn onder water verdwenen en aan de zee verloren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RISING_SEA_LEVEL_SUMMARY_TEMPLATE">
+			<Text>{1_Summary}[NEWLINE][NEWLINE]{2_LongDescription}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_UNPOWERED_MESSAGE">
+			<Text>Stad zonder stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_UNPOWERED_SUMMARY">
+			<Text>Gebouwen of projecten in {1_CityName} kunnen worden versterkt met {2_PowerRequired} [ICON_Power] stroom, maar de stad heeft slechts {3_PowerAvailable}. Ze zijn minder effectief totdat er weer genoeg [ICON_Power] stroom is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_WMD_DISARMAMENT_MESSAGE">
+			<Text>Nucleaire ontwapening</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_WMD_DISARMAMENT_SUMMARY">
+			<Text>Door een besluit van het Wereldcongres ben je gedwongen je kernarsenaal te ontmantelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_WMD_POSITIVE_ADJUSTMENT_MESSAGE">
+			<Text>Kernwapens gelijkgetrokken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_WMD_POSITIVE_ADJUSTMENT_SUMMARY">
+			<Text>Door een besluit van het Wereldcongres is je kernarsenaal uitgebreid tot het niveau van dat van andere beschavingen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_WMD_NEGATIVE_ADJUSTMENT_MESSAGE">
+			<Text>Wapenvermindering</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_WMD_NEGATIVE_ADJUSTMENT_SUMMARY">
+			<Text>Door een besluit van het Wereldcongres ben je gedwongen je kernarsenaal te verkleinen tot het niveau van dat van andere beschavingen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_BREACH_DAM_MESSAGE">
+			<Text>Dam doorbroken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_BREACH_DAM_SUMMARY">
+			<Text>Je agent {1_unitName} heeft de dam in de stad {2_cityName} doorbroken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ENEMY_BREACH_DAM_MESSAGE">
+			<Text>Vijandelijke spion doorbreekt dam</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ENEMY_BREACH_DAM_SUMMARY">
+			<Text>Een vijandelijke spion heeft de dam in de stad {1_cityName} doorbroken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NUCLEAR_ACCIDENT_SEV0_MESSAGE">
+			<Text>Radioactieve stoom ontsnapt!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NUCLEAR_ACCIDENT_SEV0_SUMMARY">
+			<Text>Een kerncentrale in {1_CityName} kreeg een storing en moest een kleine hoeveelheid radioactieve stoom afblazen om een grote ramp te voorkomen. (Deze beurt: {2_Tiles} {2_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} getroffen, {3_Pop} [ICON_CITIZEN] bevolking verloren en {4_Units} {4_Units: plural 1?eenheid; other?eenheden;} gedood.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NUCLEAR_ACCIDENT_SEV1_MESSAGE">
+			<Text>Stralingslek!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NUCLEAR_ACCIDENT_SEV1_SUMMARY">
+			<Text>Een kerncentrale in {1_CityName} kreeg een zware storing waardoor er een scheur in de reactor ontstond. Er is een grote hoeveelheid radioactiviteit in de omgeving vrijgekomen. (Deze beurt: {2_Tiles} {2_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} getroffen, {3_Pop} [ICON_CITIZEN] bevolking verloren en {4_Units} {4_Units: plural 1?eenheid; other?eenheden;} gedood.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NUCLEAR_ACCIDENT_SEV2_MESSAGE">
+			<Text>Kernsmelting!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NUCLEAR_ACCIDENT_SEV2_SUMMARY">
+			<Text>Een kerncentrale in {1_CityName} kreeg een catastrofale storing die leidde tot een volledige kernsmelting. Er is een dodelijke hoeveelheid radioactiviteit in de omgeving vrijgekomen. (Deze beurt: {2_Tiles} {2_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} getroffen, {3_Pop} [ICON_CITIZEN] bevolking verloren en {4_Units} {4_Units: plural 1?eenheid; other?eenheden;} gedood.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_NO_PROMISE_FROM_BUT_REPEATED_MESSAGE">
+			<Text>Extra grieven tegen tegenstander</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_NO_PROMISE_FROM_BUT_REPEATED_SUMMARY">
+			<Text>Je hebt {1_CivName} om een belofte gevraagd ({2_PromiseType}) en die werd geweigerd. Ze zijn er zelfs mee doorgegaan, wat je 25 extra [ICON_STAT_GRIEVANCE] grieven tegen hen oplevert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_NO_PROMISE_TO_BUT_REPEATED_MESSAGE">
+			<Text>Extra grieven tegen jou</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_NO_PROMISE_TO_BUT_REPEATED_SUMMARY">
+			<Text>{1_CivName} heeft je om een belofte gevraagd ({2_PromiseType}) en je hebt geweigerd. Je bent er zelfs mee doorgegaan, wat hun 25 extra [ICON_STAT_GRIEVANCE] grieven tegen jou oplevert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WORLD_CONGRESS_SPECIAL_SESSION_BLOCKING_MESSAGE">
+			<Text>Wereldcongres komt bijeen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WORLD_CONGRESS_SPECIAL_SESSION_NON_BLOCKING_MESSAGE">
+			<Text>Wereldcongres komt bijeen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WORLD_CONGRESS_SPECIAL_SESSION_BLOCKING_SUMMARY">
+			<Text>Iemand heeft een speciale zitting van het Wereldcongres bijeengeroepen. Kies wat je tijdens deze zitting eventueel wilt bespreken. De zitting begint aan het einde van deze beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WORLD_CONGRESS_SPECIAL_SESSION_NON_BLOCKING_SUMMARY">
+			<Text>Iemand heeft een speciale zitting van het Wereldcongres bijeengeroepen. De zitting begint aan het einde van deze beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WORLD_CONGRESS_SPECIAL_SESSION_CAN_BE_CALLED_MESSAGE">
+			<Text>Bespreekpunten beschikbaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WORLD_CONGRESS_SPECIAL_SESSION_CAN_BE_CALLED_SUMMARY">
+			<Text>Je kunt nu een speciale zitting van het Wereldcongres bijeenroepen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WORLD_CONGRESS_EMERGENCY_CAN_BE_CALLED_MESSAGE">
+			<Text>Nieuw bespreekpunt beschikbaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WORLD_CONGRESS_EMERGENCY_CAN_BE_CALLED_SUMMARY">
+			<Text>Door recente gebeurtenissen in de wereld heb je nieuwe zorgen die je in een speciale zitting aan het Wereldcongres kunt voorleggen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GRIEVANCES_AGAINST_YOU_MESSAGE">
+			<Text>Grieven tegen jou</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GRIEVANCES_AGAINST_YOU_SUMMARY">
+			<Text>{1_DeclaringCivName} heeft de oorlog verklaard aan {2_TargetCivName}, een van je vrienden of bondgenoten. Je hebt nu {3_NumGrievances} nieuwe [ICON_STAT_GRIEVANCE] grieven tegen hen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_LIBERATED_TO_YOU_MESSAGE">
+			<Text>Je stad is bevrijd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_LIBERATED_TO_YOU_SUMMARY">
+			<Text>Je burgers in {1_CityName} juichen om hun bevrijding. Dankzij deze edelmoedige daad van {2_LiberatingLeader} sluiten ze zich weer aan bij je rijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SCORED_COMPETITION_BEGUN_MESSAGE">
+			<Text>Competitie met score begonnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SCORED_COMPETITION_BEGUN_SUMMARY">
+			<Text>Na een besluit van het Wereldcongres is er een competitie met score begonnen: {1_CompetitionName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_REQUEST_FOR_AID_BEGUN_SUMMARY">
+			<Text>Er is een competitie met score begonnen om {1_CivName} in nood te helpen: een hulpverzoek.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SCORED_COMPETITION_OVER_MESSAGE">
+			<Text>Competitie met score afgelopen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SCORED_COMPETITION_OVER_SUMMARY">
+			<Text>De competitie met score {1_CompetitionName} is afgelopen. De deelnemers hebben hun beloningen ontvangen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RECEIVED_AID_MESSAGE">
+			<Text>Hulp ontvangen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RECEIVED_AID_SUMMARY">
+			<Text>{1_PlayerName} heeft je {2_Amount} [ICON_Gold] goud als hulp gestuurd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_ROCK_BANDS_PROHIBITED_MESSAGE">
+			<Text>{LOC_GRAMMAR_LEADER_UPPER &lt;&lt; {1_leader}} censureert rockmuziek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_ROCK_BANDS_PROHIBITED_SUMMARY">
+			<Text>{LOC_GRAMMAR_LEADER_UPPER &lt;&lt; {1_leader}} {1_leader: plural 1?verbiedt; other?verbieden;} voortaan rockconcerten. Je rockbands binnen dat rijk zijn verplaatst naar een gebiedsdeel net buiten de grens.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

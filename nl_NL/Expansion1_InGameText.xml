@@ -344,7 +344,7 @@
 			<Text>+15% productie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_DEMOCRACY_XP1">
-			<Text>25% korting op aankopen met [ICON_Gold] goud.</Text>
+			<Text>15% korting op aankopen met [ICON_Gold] goud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_UNLOCKS_POLICY_CARD">
 			<Text>Ontgrendelt de beleidskaart {1_PolicyName}.</Text>
@@ -509,19 +509,19 @@
 			<Text>Redoute</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_REDOUBT_DESCRIPTION">
-			<Text>Verhoogt de [ICON_Strength] gevechtskracht van het stadsgarnizoen met +5.</Text>
+			<Text>Verhoogt de [ICON_Strength] gevechtskracht van het stadsgarnizoen met +5. Vestigt zich in 3 beurten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_GARRISON_COMMANDER_NAME">
 			<Text>Garnizoenscommandant</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_GARRISON_COMMANDER_DESCRIPTION">
-			<Text>Eenheden die verdedigen binnen het gebied van de stad krijgen +5 [ICON_Strength] gevechtskracht.</Text>
+			<Text>Eenheden die verdedigen binnen het gebied van de stad krijgen +5 [ICON_Strength] gevechtskracht. Je andere steden binnen 9 gebiedsdelen krijgen +4 loyaliteit per beurt aan jouw beschaving.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EMBRASURE_NAME">
 			<Text>Schietgat</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EMBRASURE_DESCRIPTION">
-			<Text>De stad krijgt per beurt een extra [ICON_Ranged] aanval van afstand.</Text>
+			<Text>De stad krijgt per beurt een extra [ICON_Ranged] aanval van afstand. Militaire eenheden die in deze stad worden opgeleid, beginnen met een gratis promotie als ze die niet al hebben.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_DEFENSE_LOGISTICS_NAME">
 			<Text>Defensielogistiek</Text>
@@ -533,7 +533,7 @@
 			<Text>Vijandelijke spionnen opereren in deze stad 2 niveaus lager dan normaal.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_DEFENSE_LOGISTICS_DESCRIPTION">
-			<Text>De stad kan niet worden belegerd.</Text>
+			<Text>De stad kan niet worden belegerd. Strategische hulpbronnen die de stad opbouwt, leveren +1 extra per beurt op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AIR_DEFENSE_INITIATIVE_NAME">
 			<Text>Luchtverdedigingsinitiatief</Text>
@@ -605,13 +605,13 @@
 			<Text>+10 [ICON_Religion] religieuze kracht in theologische strijd in gebiedsdelen van deze stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_DIVINE_ARCHITECT_DESCRIPTION">
-			<Text>+20% [ICON_Production] productie voor gebouwen van de Heilige Plaats in de stad.</Text>
+			<Text>De stad kan wijken kopen met [ICON_FAITH] geloof.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_LAYING_ON_OF_HANDS_DESCRIPTION">
-			<Text>Religieuze eenheden van de speler van deze [ICON_Governor] gouverneur genezen in één beurt volledig in gebiedsdelen van deze stad.</Text>
+			<Text>Alle eenheden van de speler van deze [ICON_Governor] gouverneur genezen in één beurt volledig in gebiedsdelen van deze stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_CITADEL_OF_GOD_DESCRIPTION">
-			<Text>De stad negeert druk en gevechtseffecten van religies die niet door de speler van deze [ICON_Governor] gouverneur zijn gesticht.</Text>
+			<Text>De stad negeert religieuze druk van religies die niet door de speler van deze [ICON_Governor] gouverneur zijn gesticht. Als er een gebouw wordt voltooid, krijg je [ICON_FAITH] geloof ter waarde van 25% van de bouwkosten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_PATRON_SAINT_DESCRIPTION">
 			<Text>Apostelen en oorlogsmonniken die in de stad zijn opgeleid, krijgen 1 extra promotie bij hun eerste promotie.</Text>
@@ -632,25 +632,25 @@
 			<Text>Bevoorrading</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_EXPEDITION_DESCRIPTION">
-			<Text>+20% [ICON_Production] voor gebouwen van het industriegebied in de stad. Kolonisten die in de stad worden opgeleid, kosten geen [ICON_Citizen] bevolking.</Text>
+			<Text>Kolonisten die in de stad worden opgeleid, kosten geen [ICON_Citizen] bevolking.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_INDUSTRIALIST_NAME">
 			<Text>Industrieel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_INDUSTRIALIST_DESCRIPTION">
-			<Text>+1 [ICON_Production] productie per beurt van elke strategische hulpbron in de stad.</Text>
+			<Text>Verhoogt de [ICON_POWER] stroom die elke hulpbron in de kolencentrale, oliecentrale en kerncentrale levert met 1 en de [ICON_Production] productie met +2.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_BLACK_MARKETEER_NAME">
 			<Text>Zwarthandelaar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_BLACK_MARKETEER_DESCRIPTION">
-			<Text>In deze stad zijn geen strategische hulpbronnen nodig om eenheden te bouwen die daarvan afhankelijk zijn.</Text>
+			<Text>Eenheden kosten 80% minder strategische hulpbronnen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_VERTICAL_INTEGRATION_NAME">
 			<Text>Verticale integratie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_VERTICAL_INTEGRATION_DESCRIPTION">
-			<Text>Deze stad krijgt [ICON_Production] productie van alle industriegebieden binnen 6 gebiedsdelen, niet alleen van het eerste.</Text>
+			<Text>Deze stad krijgt [ICON_Production] productie van alle gebouwen met een regionale bonus in industriegebieden in de buurt, niet alleen van het eerste.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_BUILDER_GUILDMASTER_NAME">
 			<Text>Gildemeester</Text>
@@ -668,13 +668,13 @@
 			<Text>Aquacultuur</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AQUACULTURE_DESCRIPTION">
-			<Text>De unieke landverbetering visserij kan in de stad op kustgebiedsdelen worden gebouwd. Levert 1 [ICON_Food] voedsel op en +1 [ICON_Food] voedsel als deze grenst aan een hulpbron op zee.</Text>
+			<Text>Kan de landverbetering visserij bouwen. +1 [ICON_Food] voedsel, +0,5 [ICON_Housing] huisvesting en +1 [ICON_Food] voedsel als deze grenst aan een hulpbron op zee. +1 [ICON_PRODUCTION] productie als Liang in de stad is.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_PARKS_RECREATION_NAME">
 			<Text>Parken en recreatie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_PARKS_RECREATION_DESCRIPTION">
-			<Text>De unieke landverbetering stadspark kan in de stad worden gebouwd. Levert 2 aantrekkingskracht en 1 [ICON_Culture] cultuur op. +1 [ICON_Amenities] voorziening indien grenzend aan water.</Text>
+			<Text>Kan de landverbetering stadspark in deze stad bouwen. +1 [ICON_Culture] cultuur en +2 aantrekkingskracht. +1 [ICON_Amenities] voorziening indien grenzend aan water. Stadsparken leveren +3 [ICON_CULTURE] cultuur op als Liang in de stad is.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_ZONING_COMMISSIONER_NAME">
 			<Text>Stedelijk planoloog</Text>
@@ -698,13 +698,13 @@
 			<Text>Kunstkenner</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_CONNOISSEUR_DESCRIPTION">
-			<Text>+20% [ICON_Production] productie voor gebouwen van het theaterplein in de stad.</Text>
+			<Text>+1 [ICON_CULTURE] cultuur per beurt voor elke [ICON_Citizen] burger in de stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_RESEARCHER_NAME">
 			<Text>Onderzoeker</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_RESEARCHER_DESCRIPTION">
-			<Text>+20% [ICON_Production] productie voor gebouwen van de campus in de stad.</Text>
+			<Text>+1 [ICON_SCIENCE] wetenschap per beurt voor elke [ICON_Citizen] burger in de stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_GRANTS_NAME">
 			<Text>Beurzen</Text>
@@ -728,7 +728,7 @@
 			<Text>Grondverwerving</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_LAND_ACQUISITION_DESCRIPTION">
-			<Text>Verkrijgt sneller nieuwe gebiedsdelen in de stad.</Text>
+			<Text>Verkrijgt sneller nieuwe gebiedsdelen in de stad. +3 [ICON_Gold] goud per beurt van elke buitenlandse [ICON_TradeRoute] handelsroute die door de stad loopt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_HARBORMASTER_NAME">
 			<Text>Havenmeester</Text>
@@ -866,10 +866,10 @@
 			<Text>Geeft belegeringseenheden binnen 1 gebiedsdeel +5 [ICON_Bombard] bombardeerkracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_GENGHIS_KHAN_CAVALRY_BONUS_DESCRIPTION">
-			<Text>+3 [ICON_Strength] gevechtskracht (Mongoolse Horde).</Text>
+			<Text>+3 [ICON_Strength] gevechtskracht (Genghis Khan).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_GENGHIS_KHAN_CAVALRY_CAPTURE_CAVALRY_DESCRIPTION">
-			<Text>Kan verslagen cavalerie-eenheden gevangennemen (Mongoolse Horde).</Text>
+			<Text>Kan verslagen cavalerie-eenheden gevangennemen (Genghis Khan).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_REEF_NAME">
 			<Text>Rif</Text>
@@ -965,7 +965,7 @@
 			<Text>Nabije rivaliserende [ICON_Citizen] burgers</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_NEARBY_OWNED_GOVERNORS">
-			<Text>Nabije [ICON_Governor] gouverneur (Diplomaat)</Text>
+			<Text>[ICON_Governor] Gouverneur in de buurt (Slotvoogd)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_NEARBY_FOREIGN_GOVERNORS">
 			<Text>Nabije rivaliserende [ICON_Governor] gouverneurs (Diplomaat)</Text>
@@ -1142,7 +1142,7 @@
 			<Text>Gevestigd in stad</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_GOVERNOR_ASSIGNED_SPECIFIC">
-			<Text>[ICON_Governor] Gouverneur {1_GovernorName} toegewezen aan stad</Text>
+			<Text>[ICON_Governor] {1_GovernorName} toegewezen aan stad</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_GOVERNOR_ESTABLISHED_SPECIFIC">
 			<Text>[ICON_Governor] Gouverneur {1_GovernorName} gevestigd in stad</Text>
@@ -1187,7 +1187,7 @@
 			<Text>De groei van de stad staat op {1_GrowthReduction}%[NEWLINE]De opbrengsten van de stad zijn verlaagd met {2_YieldPercentage}%</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_PARTICIPANTS">
-			<Text>DEELNEMERS:</Text>
+			<Text>LEDEN VAN DE NOODSITUATIE:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_PENDING">
 			<Text>In afwachting: {1_TypeEmergency}</Text>
@@ -1226,7 +1226,7 @@
 			<Text>Als de leden slagen:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET_REWARDS_EXPLANATION">
-			<Text>Als de leden falen:</Text>
+			<Text>Als de tijd om is voordat de leden hun doelen hebben voltooid:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBERS_HAVE_WON_REWARDS">
 			<Text>Door de overwinning van de leden:</Text>
@@ -1790,13 +1790,13 @@
 			<Text>Visserij</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_FISHERY_DESCRIPTION">
-			<Text>Een unieke landverbetering van de [ICON_Governor] gouverneur, die kan worden gebouwd in een stad met een Landmeter met de promotie Aquacultuur. Levert 1 [ICON_Food] voedsel op en nog eens +1 [ICON_Food] voedsel als deze grenst aan een hulpbron op zee. Moet op een kustgebiedsdeel worden gebouwd.</Text>
+			<Text>Een unieke landverbetering van de [ICON_Governor] gouverneur, die kan worden gebouwd in een stad met een Landmeter met de promotie Aquacultuur. Levert 1 [ICON_Food] voedsel, +0,5 [ICON_Housing] huisvesting en nog eens +1 [ICON_Food] voedsel op als deze grenst aan een hulpbron op zee. +1 [ICON_PRODUCTION] productie in een stad met een Landmeter met de promotie Aquacultuur. Moet op een kustgebiedsdeel worden gebouwd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_CITY_PARK_NAME">
 			<Text>Stadspark</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_CITY_PARK_DESCRIPTION">
-			<Text>Een unieke landverbetering van de [ICON_Governor] gouverneur, die kan worden gebouwd in een stad met een Landmeter met de promotie Parken en recreatie. Levert 2 aantrekkingskracht en 1 [ICON_Culture] cultuur op. +1 [ICON_Amenities] voorziening indien grenzend aan water. Kan niet grenzen aan een ander stadspark.</Text>
+			<Text>Een unieke landverbetering van de [ICON_Governor] gouverneur, die kan worden gebouwd in een stad met een Landmeter met de promotie Parken en recreatie. Levert 2 aantrekkingskracht en 1 [ICON_Culture] cultuur op. +1 [ICON_Amenities] voorziening indien grenzend aan water. +3 [ICON_CULTURE] cultuur in een stad met een Landmeter met de promotie Parken en recreatie. Kan niet grenzen aan een ander stadspark.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NOT_ABLE_TO_DECLARE_SURPRISE_WAR">
 			<Text>Je beschaving mag geen verrassingsoorlog verklaren; dit geldt ook voor oorlog aan een stadstaat.</Text>

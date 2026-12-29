@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AKKAD_NAME">
+			<Text>Akkad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BOLOGNA_NAME">
+			<Text>Bologna</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CAHOKIA_NAME">
+			<Text>Cahokia</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CARDIFF_NAME">
+			<Text>Cardiff</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_FEZ_NAME">
+			<Text>Fez</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_FEZ_ADJECTIVE">
+			<Text>Fez</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MEXICO_CITY_NAME">
+			<Text>Mexico-Stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MEXICO_CITY_ADJECTIVE">
+			<Text>Mexico-Stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NAZCA_NAME">
+			<Text>Nazca</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NAZCA_ADJECTIVE">
+			<Text>Nazca</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NGAZARGAMU_NAME">
+			<Text>Ngazargamu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NGAZARGAMU_ADJECTIVE">
+			<Text>Ngazargamu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_RAPA_NUI_NAME">
+			<Text>Rapa Nui</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_RAPA_NUI_ADJECTIVE">
+			<Text>Rapa Nui</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_SAPA_INCA_NAME">
+			<Text>Sapa Inca</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_ANGEVIN_EMPIRE_NAME">
+			<Text>Angevijnse Rijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_CANADIAN_EXPEDITIONARY_NAME">
+			<Text>Canadees expeditiekorps</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_KAITIAKITANGA_NAME">
+			<Text>Kaitiakitanga</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_LAWGIVER_NAME">
+			<Text>Wetgever</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_LORD_OF_MINES_NAME">
+			<Text>Heer van de mijnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_RAVEN_BANNER_NAME">
+			<Text>Ravenbanier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_PATRON_OF_ARTS_NAME">
+			<Text>Bibliofiel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_SICILIAN_WARS_NAME">
+			<Text>Siciliaanse Oorlogen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_DEMAGOGUE_NAME">
+			<Text>Demagoog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_DESTINATION_CIV_NAME">
+			<Text>Topbestemming</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_EXPANSIONIST_NAME">
+			<Text>Expansionist</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_FLAT_EARTHER_NAME">
+			<Text>Platte-aarder</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_GREAT_WHITE_FLEET_NAME">
+			<Text>Grote Witte Vloot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_INTOLERANT_NAME">
+			<Text>Onverdraagzaam</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_LIBERTARIAN_NAME">
+			<Text>Libertariër</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_PILLAGER_NAME">
+			<Text>Plunderaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_TURTLER_NAME">
+			<Text>Schildpad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_ZEALOT_NAME">
+			<Text>Zeloot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_ANGEVIN_EMPIRE_DESCRIPTION">
+			<Text>Bouwt dichtbevolkte steden. Houdt van beschavingen waarvan de nabijgelegen steden een grote [ICON_Citizen] bevolking hebben. Heeft een hekel aan beschavingen met kleine steden in de buurt die gemakkelijk ontrouw kunnen worden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_CANADIAN_EXPEDITIONARY_DESCRIPTION">
+			<Text>Reageert op zoveel mogelijk noodsituaties en competities met score. Houdt van wie ook aan zulke activiteiten deelneemt en heeft een hekel aan wie zich afzijdig houdt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_KAITIAKITANGA_DESCRIPTION">
+			<Text>Behoudt natuurlijke landschapskenmerken in het eigen rijk en bouwt nationale parken. Houdt van beschavingen die het milieu respecteren en heeft een hekel aan wie de planeet slecht behandelt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_LAWGIVER_DESCRIPTION">
+			<Text>Houdt zijn burgers tevreden en loyaal. Is onder de indruk van wie dezelfde prioriteiten heeft, vooral als hun steden door veel verschillende spelers zijn gesticht. Heeft een hekel aan wie problemen heeft met tevredenheid of loyaliteit, of weinig steden heeft veroverd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_LORD_OF_MINES_DESCRIPTION">
+			<Text>Probeert zoveel mogelijk [ICON_Gold] goud uit steden en [ICON_TradeRoute] handelsroutes te halen. Respecteert beschavingen die hetzelfde doen en heeft een hekel aan wie dat niet doet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_RAVEN_BANNER_DESCRIPTION">
+			<Text>Vordert troepen van stadstaten. Houdt van beschavingen die ook troepen van stadstaten inzetten en heeft een hekel aan wie zulke huurlingen mijdt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_PATRON_OF_ARTS_DESCRIPTION">
+			<Text>Wil meer Grootse Werken hebben dan wie dan ook. Houdt van wie de Grootse Werken aan haar overlaat en heeft een hekel aan wie ook veel Grootse Werken heeft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_SAPA_INCA_DESCRIPTION">
+			<Text>Wil zich bij bergen vestigen. Houdt van wie de gebieden bij bergen aan hem overlaat en heeft een hekel aan wie zich ook bij bergen vestigt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_SICILIAN_WARS_DESCRIPTION">
+			<Text>Wil steden aan de kust stichten. Houdt van wie zich in het binnenland vestigt. Heeft een hekel aan wie vooral kuststeden heeft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_DEMAGOGUE_DESCRIPTION">
+			<Text>Wil de beschaving zijn die de meeste [ICON_FAVOR] diplomatieke gunst verdient en heeft een hekel aan wie ook om [ICON_FAVOR] diplomatieke gunst strijdt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_DESTINATION_CIV_DESCRIPTION">
+			<Text>Wil de beschaving met het meeste [ICON_Tourism] toerisme zijn en heeft een hekel aan wie ook om [ICON_Tourism] toerisme strijdt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_FLAT_EARTHER_DESCRIPTION">
+			<Text>Wil voorkomen dat de mensheid om de wereld vaart of de ruimte in gaat.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_LIBERTARIAN_DESCRIPTION">
+			<Text>Heeft een hekel aan elke beschaving die serieus probeert een diplomatieke overwinning te behalen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_PILLAGER_DESCRIPTION">
+			<Text>Probeert zoveel mogelijk gebiedsdelen te plunderen. Respecteert andere beschavingen die plunderen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_TURTLER_DESCRIPTION">
+			<Text>Wil veilig zijn voor verovering. Heeft een hekel aan wie de oorspronkelijke hoofdstad van andere spelers heeft veroverd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_ZEALOT_DESCRIPTION">
+			<Text>Probeert een religieuze overwinning te behalen. Houdt van beschavingen die zijn of haar religie al hebben overgenomen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AKKAD_DESCRIPTION">
+			<Text>stadstaat Akkad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AKKAD_ADJECTIVE">
+			<Text>Akkadisch</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_AKKAD_NAME">
+			<Text>Suzereinbonus van Akkad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_AKKAD_DESCRIPTION">
+			<Text>Aanvallen van melee- en anti-cavalerie-eenheden richten volledige schade aan de stadsmuren aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BOLOGNA_DESCRIPTION">
+			<Text>stadstaat Bologna</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_BOLOGNA_NAME">
+			<Text>Suzereinbonus van Bologna</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_BOLOGNA_DESCRIPTION">
+			<Text>Je wijken met een gebouw geven +1 [ICON_GreatPerson] Belangrijk Persoon-punt van hun type ([ICON_GreatWriter] Grote Schrijver, [ICON_GreatArtist] Grote Kunstenaar en [ICON_GreatMusician] Grote Muzikant voor theaterpleinen met een gebouw).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BOLOGNA_ADJECTIVE">
+			<Text>Bolognees</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CAHOKIA_DESCRIPTION">
+			<Text>stadstaat Cahokia</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CAHOKIA_ADJECTIVE">
+			<Text>Cahokiaans</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_CAHOKIA_NAME">
+			<Text>Suzereinbonus van Cahokia</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_CAHOKIA_DESCRIPTION">
+			<Text>Je bouwers kunnen nu Cahokiaheuvels bouwen.[NEWLINE][NEWLINE]Cahokiaheuvels leveren +3 [ICON_GOLD] goud op. Steden krijgen +1 [ICON_AMENITIES] voorziening van hun eerste Cahokiaheuvels. Na de ontdekking van Natuurhistorie krijgen steden +1 [ICON_AMENITIES] voorziening van hun tweede Cahokiaheuvels. +1 [ICON_FOOD] voedsel voor elke 2 aangrenzende wijken zodra Feodalisme is ontdekt, of voor elke aangrenzende wijk zodra Verwisselbare onderdelen is onderzocht. Levert +1 [ICON_HOUSING] huisvesting op. Krijg extra [ICON_HOUSING] huisvesting zodra Cultureel erfgoed is ontdekt. Kan niet naast andere Cahokiaheuvels worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CARDIFF_DESCRIPTION">
+			<Text>stadstaat Cardiff</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CARDIFF_ADJECTIVE">
+			<Text>Cardiffs</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_CARDIFF_NAME">
+			<Text>Suzereinbonus van Cardiff</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_CARDIFF_DESCRIPTION">
+			<Text>Steden krijgen +2 [ICON_Power] stroom voor elk havengebouw.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_FEZ_DESCRIPTION">
+			<Text>stadstaat Fez</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_FEZ_NAME">
+			<Text>Suzereinbonus van Fez</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_FEZ_DESCRIPTION">
+			<Text>Wanneer je een stad voor het eerst met een religieuze eenheid bekeert, verdien je 20 [ICON_SCIENCE] wetenschap per [ICON_Citizen] bevolking van die stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MEXICO_CITY_DESCRIPTION">
+			<Text>stadstaat Mexico-Stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_HATTUSA_EXPANSION2_DESCRIPTION">
+			<Text>Levert per beurt 2 op van elke strategische hulpbron die je hebt onthuld maar nog niet hebt ontgonnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_MEXICO_CITY_NAME">
+			<Text>Suzereinbonus van Mexico-Stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_MEXICO_CITY_DESCRIPTION">
+			<Text>Regionale effecten van je industriegebieden en uitgaanscentra reiken 3 gebiedsdelen verder.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NAZCA_DESCRIPTION">
+			<Text>stadstaat Nazca</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_NAZCA_NAME">
+			<Text>Suzereinbonus van Nazca</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_NAZCA_DESCRIPTION">
+			<Text>Je bouwers kunnen nu Nazcalijnen aanleggen.[NEWLINE][NEWLINE]Nazcalijnen leveren +1 [ICON_Faith] geloof op voor aangrenzende gebiedsdelen. +1 [ICON_Faith] geloof voor aangrenzende gebiedsdelen met een hulpbron. +1 [ICON_FOOD] voedsel voor aangrenzende woestijn en woestijnheuvels na de ontdekking van Ambtenarij. +1 [ICON_PRODUCTION] productie voor aangrenzende vlakke gebiedsdelen na onderzoek naar Massaproductie. +1 aantrekkingskracht. Kan alleen op vlakke woestijn worden aangelegd. Dit gebiedsdeel kan niet worden bewerkt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NGAZARGAMU_DESCRIPTION">
+			<Text>stadstaat Ngazargamu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_NGAZARGAMU_NAME">
+			<Text>Suzereinbonus van Ngazargamu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_NGAZARGAMU_DESCRIPTION">
+			<Text>Landgevechtseenheden en ondersteunende eenheden zijn 20% goedkoper om met [ICON_GOLD] goud te kopen voor elk gebouw in de kampementswijk van die stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_RAPA_NUI_DESCRIPTION">
+			<Text>stadstaat Rapa Nui</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_RAPA_NUI_NAME">
+			<Text>Suzereinbonus van Rapa Nui</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_RAPA_NUI_DESCRIPTION">
+			<Text>Je bouwers kunnen nu moai bouwen.[NEWLINE][NEWLINE]Moai leveren +1 [ICON_Culture] cultuur op. +1 [ICON_Culture] cultuur voor elke 2 aangrenzende moai. +2 [ICON_Culture] cultuur op of naast vulkanische grond. +1 [ICON_Culture] cultuur naast een kust- of meergebiedsdeel. Extra [ICON_Culture] cultuur en [ICON_Tourism] toerisme naarmate je vordert in de ontplooiingen- en technologieboom. Kan worden gebouwd op vlakte, vlakteheuvels, grasland, graslandheuvels of vulkanische grond. Kan niet naast bossen of regenwoud worden geplaatst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_ARMAGH_EXPANSION2_DESCRIPTION">
+			<Text>Je bouwers kunnen nu kloosters bouwen.[NEWLINE][NEWLINE]Kloosters leveren +2 [ICON_Faith] geloof op. +15 HP genezing voor een bevriende religieuze eenheid op dit gebiedsdeel die deze beurt niet heeft aangevallen. +1 [ICON_FAITH] geloof voor elke 2 aangrenzende wijken. Levert +1 [ICON_HOUSING] huisvesting op. Krijg extra [ICON_HOUSING] huisvesting zodra Kolonialisme is ontdekt. Kan niet naast een ander klooster worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_LA_VENTA_EXPANSION2_DESCRIPTION">
+			<Text>Je bouwers kunnen nu Grote Hoofden bouwen.[NEWLINE][NEWLINE]Grote Hoofden leveren +2 [ICON_Faith] geloof op. +1 [ICON_Faith] geloof voor elke 2 aangrenzende gebiedsdelen met regenwoud, of voor elk aangrenzend gebiedsdeel met regenwoud zodra Humanisme is ontdekt. +1 [ICON_Faith] geloof voor elke 2 aangrenzende gebiedsdelen met bossen, of voor elk aangrenzend gebiedsdeel met bossen zodra Humanisme is ontdekt. [ICON_TOURISM] Toerisme uit [ICON_FAITH] geloof zodra Luchtvaart is ontdekt. Kan niet op sneeuw of sneeuwheuvels worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_GRANADA_EXPANSION2_DESCRIPTION">
+			<Text>Je bouwers kunnen nu alcázars bouwen.[NEWLINE][NEWLINE]Alcázars leveren +2 [ICON_Culture] cultuur op. Levert [ICON_SCIENCE] wetenschap op gelijk aan 50% van de aantrekkingskracht van het gebiedsdeel. Een eenheid op dit gebiedsdeel krijgt +4 [ICON_Strength] verdedigingskracht en automatisch 2 beurten verschansing. Levert [ICON_TOURISM] toerisme op na onderzoek naar Luchtvaart. Kan niet naast een andere alcázar worden gebouwd.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

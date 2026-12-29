@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_GEOTHERMAL_PLANT_NAME">
+			<Text>Aardwarmtecentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_GEOTHERMAL_PLANT_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een aardwarmtecentrale te bouwen.[NEWLINE][NEWLINE]+1 [ICON_Science] wetenschap. +2 [ICON_Production] productie. Levert 4 [ICON_Power] stroom per beurt. Moet op een geothermische spleet worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SOLAR_FARM_NAME">
+			<Text>Zonnepark</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SOLAR_FARM_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een zonnepark te bouwen.[NEWLINE][NEWLINE]+1 [ICON_Gold] goud. +1 [ICON_Production] productie. Levert 2 [ICON_Power] stroom per beurt. Moet op vlak terrein worden gebouwd. Kan niet op sneeuw worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_WIND_FARM_NAME">
+			<Text>Windpark</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_WIND_FARM_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een windpark te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Gold] goud. +1 [ICON_Production] productie. Levert 2 [ICON_Power] stroom per beurt. Moet op heuvels worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_OFFSHORE_WIND_FARM_NAME">
+			<Text>Windpark op zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_OFFSHORE_WIND_FARM_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een windpark op zee te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Production] productie. Levert 2 [ICON_Power] stroom per beurt. Moet op kust- of meergebied worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SEASTEAD_NAME">
+			<Text>Drijvende nederzetting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SEASTEAD_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een drijvende nederzetting te bouwen.[NEWLINE][NEWLINE]+2 [ICON_FOOD] voedsel. +1 [ICON_Production] productie voor elke aangrenzende vissersboot. Vissersboten krijgen +1 [ICON_Production] productie voor elke aangrenzende drijvende nederzetting. +1 [ICON_Culture] cultuur en [ICON_Tourism] toerisme voor elk aangrenzend rif. +2 [ICON_HOUSING] huisvesting. Moet op kust-, meer- of oceaangebied worden gebouwd. Kan niet naast een andere drijvende nederzetting worden geplaatst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MOAI_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een moai te bouwen.[NEWLINE][NEWLINE]+1 [ICON_Culture] cultuur. +1 [ICON_Culture] cultuur voor elke 2 aangrenzende moai. +2 [ICON_Culture] cultuur op of naast vulkanische grond. +1 [ICON_Culture] cultuur naast een kust- of meergebiedsdeel. Extra [ICON_Culture] cultuur en [ICON_Tourism] toerisme naarmate je verder komt in de ontplooiingen- en technologieboom. Kan worden gebouwd op vlaktes, vlakteheuvels, grasland, graslandheuvels of vulkanische grond. Kan niet naast bossen of regenwoud worden geplaatst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MOUND_NAME">
+			<Text>Cahokiaheuvels</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MOUND_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om Cahokiaheuvels te bouwen.[NEWLINE][NEWLINE]+3 [ICON_GOLD] goud. Steden krijgen +1 [ICON_AMENITIES] voorziening van hun eerste Cahokiaheuvels. Na de ontdekking van Natuurhistorie krijgen steden ook +1 [ICON_AMENITIES] voorziening van hun tweede Cahokiaheuvels. +1 [ICON_FOOD] voedsel voor elke 2 aangrenzende wijken na de ontdekking van Feodalisme, of voor elke aangrenzende wijk na het onderzoek naar Verwisselbare onderdelen. Geeft +1 [ICON_HOUSING] huisvesting. Geeft nog een [ICON_HOUSING] huisvesting na de ontdekking van Cultureel erfgoed. Kan niet naast andere Cahokiaheuvels worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_NAZCA_LINE_NAME">
+			<Text>Nazcalijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_NAZCA_LINE_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een Nazcalijn te bouwen.[NEWLINE][NEWLINE]+1 [ICON_Faith] geloof voor aangrenzende gebiedsdelen. +1 [ICON_Faith] geloof voor aangrenzende gebiedsdelen met een hulpbron. +1 [ICON_FOOD] voedsel voor aangrenzende woestijn en woestijnheuvels na de ontdekking van Ambtenarij. +1 [ICON_PRODUCTION] productie voor aangrenzende vlakke gebiedsdelen na het onderzoek naar Massaproductie. +1 aantrekkingskracht. Kan alleen op vlakke woestijn worden gebouwd. Dit gebiedsdeel kan niet worden bewerkt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MOAI_NAME">
+			<Text>Moai</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SKI_RESORT_NAME">
+			<Text>Skioord</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SKI_RESORT_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een skioord te bouwen.[NEWLINE][NEWLINE]Levert [ICON_Tourism] toerisme op gelijk aan de aantrekkingskracht van het gebiedsdeel. Geeft een [ICON_AMENITIES] voorziening. Kan alleen op een berg worden gebouwd. Kan niet naast een ander skioord worden gebouwd. Kan niet worden geplunderd, bewerkt of verwijderd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MOUNTAIN_TUNNEL_NAME">
+			<Text>Bergtunnel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MOUNTAIN_TUNNEL_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de militair ingenieur om een bergtunnel te bouwen.[NEWLINE][NEWLINE]Werkt als doorgang in een bergketen: eenheden kunnen er naar binnen gaan en er bij een andere tunnelingang weer uit komen voor 2 [ICON_Movement] verplaatsing. [ICON_TradeRoute] Handelsroutes die erdoorheen gaan, kunnen het [ICON_Gold] goud vermenigvuldigen dat ze van wijken op hun bestemming krijgen. Kan alleen op een aangrenzende berg worden gebouwd. Kan niet worden geplunderd of verwijderd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOODYHUT_DIPLOMACY_GOVERNOR_TITLE_DESCRIPTION">
+			<Text>[COLOR_FLOAT_DIPLOMATIC]+1 [ICON_Governor] gouverneurstitel[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOODYHUT_DIPLOMACY_ENVOY_DESCRIPTION">
+			<Text>[COLOR_FLOAT_DIPLOMATIC]+{1_Num} [ICON_Envoy] gezant[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOODYHUT_DIPLOMACY_FAVOR_DESCRIPTION">
+			<Text>[COLOR_FLOAT_DIPLOMATIC]+{1_Num} [ICON_FAVOR] diplomatieke gunst[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_RESOURCES_DESCRIPTION">
+			<Text>[COLOR_FLOAT_MILITARY]+{1_Num} [ICON_{2_Icon}] {3_Resources}[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ALCAZAR_EXPANSION2_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een alcázar te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Culture] cultuur. Levert [ICON_SCIENCE] wetenschap op gelijk aan 50% van de aantrekkingskracht van het gebiedsdeel. Een eenheid op dit gebiedsdeel krijgt +4 [ICON_Strength] verdedigingskracht en is automatisch 2 beurten verschanst. Levert [ICON_TOURISM] toerisme op na het onderzoek naar Luchtvaart. Kan niet naast een andere alcázar worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_CAMP_EXPANSION2_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om kampen te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Gold] goud. Kan alleen op geschikte hulpbronnen worden gebouwd.[NEWLINE][NEWLINE]Indien gebouwd op een luxehulpbron kan de stad die hulpbron gebruiken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_COLOSSAL_HEAD_EXPANSION2_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een Groot Hoofd te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Faith] geloof. +1 [ICON_Faith] geloof voor elke 2 aangrenzende regenwouden, of voor elk aangrenzend regenwoud na de ontdekking van Humanisme. +1 [ICON_Faith] geloof voor elke 2 aangrenzende bossen, of voor elk aangrenzend bos na de ontdekking van Humanisme. [ICON_TOURISM] Toerisme uit [ICON_FAITH] geloof na het onderzoek naar Luchtvaart. Kan niet op sneeuw of sneeuwheuvels worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MONASTERY_EXPANSION2_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een klooster te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Faith] geloof. Bevriende religieuze eenheden op dit gebiedsdeel die deze beurt niet hebben aangevallen, genezen +15 HP. +1 [ICON_FAITH] geloof voor elke 2 aangrenzende wijken. Geeft +1 [ICON_HOUSING] huisvesting. Geeft nog een [ICON_HOUSING] huisvesting na de ontdekking van Kolonialisme. Kan niet naast een ander klooster worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_LUMBER_MILL_EXPANSION2_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een houtzagerij te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Production] productie. Kan alleen in bossen worden gebouwd. Na Mercantilisme ook in regenwoud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BARB_CAMP_DISPERSAL_DESCRIPTION_HEALING">
+			<Text>[COLOR_FLOAT_FAITH]+{1_Num} HP[ENDCOLOR]</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

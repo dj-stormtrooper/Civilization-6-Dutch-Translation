@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SOURCE_HIGHLEVEL_SPY">
+			<Text>Je spion {1_Name} vond documenten waaruit blijkt dat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SPY_DAM_BREACHED_DETECTED">
+			<Text>{LOC_GRAMMAR_CIVNAME &lt;&lt; {1_CivName}}: een dam in {2_CityName} is doorgebroken door het werk van een spion van {3_SpyPlayer}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SPY_DAM_BREACHED_UNDETECTED">
+			<Text>{LOC_GRAMMAR_CIVNAME &lt;&lt; {1_CivName}}: een dam in {2_CityName} is doorgebroken door het werk van een onbekende spion.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOSSIP_ROCK_CONCERT">
+			<Text>De krant in {1_City_Name} publiceerde een recensie met de titel "{2_ResultName}" over het concert van {3_BandName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOSSIP_POWERED_CITY">
+			<Text>{LOC_GRAMMAR_CIVNAME &lt;&lt; {1_CivName}} {1_CivName : plural 1?heeft; other?hebben;} de magie van elektriciteit naar de stad {2_CityName} gebracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOSSIP_RANDOM_EVENT">
+			<Text>{LOC_GRAMMAR_CIVNAME &lt;&lt; {1_CivName}} {1_CivName : plural 1?heeft; other?hebben;} aanzienlijke schade geleden door een {2_NaturalDisasterName}.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

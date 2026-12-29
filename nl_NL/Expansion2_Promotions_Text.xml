@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_ROCK_BAND_NAME">
+			<Text>Rockband</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_ALBUM_COVER_ART_NAME">
+			<Text>Albumhoes</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_ARENA_ROCK_NAME">
+			<Text>Arenarock</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GLAM_ROCK_NAME">
+			<Text>Glamrock</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GOES_TO_NAME">
+			<Text>Gaat tot 11</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_INDIE_NAME">
+			<Text>Indie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_MUSIC_FESTIVAL_NAME">
+			<Text>Muziekfestival</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_POP_NAME">
+			<Text>Popster</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_REGGAE_ROCK_NAME">
+			<Text>Reggaerock</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_RELIGIOUS_ROCK_NAME">
+			<Text>Religieuze rock</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_ROADIES_NAME">
+			<Text>Roadies</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPACE_ROCK_NAME">
+			<Text>Spacerock</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SURF_ROCK_NAME">
+			<Text>Surfband</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPY_SATCHEL_CHARGES_NAME">
+			<Text>Springladingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPY_SURVEILLANCE_NAME">
+			<Text>Surveillance</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPY_POLYGRAPH_NAME">
+			<Text>Leugendetector</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_ALBUM_COVER_ART_DESCRIPTION">
+			<Text>Treedt bij wonderen op alsof de band 1 niveau ervarener is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_ARENA_ROCK_DESCRIPTION">
+			<Text>Treedt in uitgaanscentra op alsof de band 2 niveaus ervarener is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GLAM_ROCK_DESCRIPTION">
+			<Text>Treedt op Theaterpleinen op alsof de band 2 niveaus ervarener is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GOES_TO_DESCRIPTION">
+			<Text>Beschavingen binnen 10 gebiedsdelen ontvangen 50% van het [ICON_TOURISM] toerisme van dit concert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_INDIE_DESCRIPTION">
+			<Text>Een concert laat de stad 40 loyaliteit verliezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_MUSIC_FESTIVAL_DESCRIPTION">
+			<Text>Treedt op in nationale parken en bij natuurwonderen voor een verwachte 1000 [ICON_TOURISM] toerisme, alsof de band 1 niveau ervarener is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_POP_DESCRIPTION">
+			<Text>Verdien [ICON_GOLD] goud gelijk aan 25% van het opgeleverde [ICON_Tourism] toerisme.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_REGGAE_ROCK_DESCRIPTION">
+			<Text>Treedt in waterparken op alsof de band 2 niveaus ervarener is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_RELIGIOUS_ROCK_DESCRIPTION">
+			<Text>Geeft een concert dat de meerderheidsreligie van die stad bekeert tot de religie die de speler heeft gesticht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_ROADIES_DESCRIPTION">
+			<Text>+4 [ICON_Movement] verplaatsing.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPACE_ROCK_DESCRIPTION">
+			<Text>Treedt op bij ruimtehavens en campussen voor +500 [ICON_TOURISM] toerisme (+1000 [ICON_TOURISM] toerisme als de campus een universiteit heeft), alsof de band 1 niveau ervarener is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SURF_ROCK_DESCRIPTION">
+			<Text>Treedt op in badplaatsen en havens voor +500 [ICON_TOURISM] toerisme (+1000 [ICON_TOURISM] toerisme als de haven een scheepswerf heeft), alsof de band 1 niveau ervarener is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPY_SATCHEL_CHARGES_DESCRIPTION">
+			<Text>Blaast dammen op alsof de spion 2 niveaus ervarener is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPY_SURVEILLANCE_DESCRIPTION">
+			<Text>Bij contraspionage worden alle stadswijken verdedigd (en +1 niveau bij wijken binnen 1 gebiedsdeel).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPY_POLYGRAPH_DESCRIPTION">
+			<Text>Als deze spion in eigen gebied is, opereren vijandelijke spionnen in je land 1 niveau lager dan normaal.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_GIANT_DEATH_ROBOT_NAME">
+			<Text>Doodsrobot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_AA_DEFENSE_NAME">
+			<Text>Drone-luchtverdediging</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_AA_DEFENSE_DESCRIPTION">
+			<Text>[ICON_AntiAir_Large] Luchtafweerkracht verhoogd naar 130.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_SIEGE_LASER_NAME">
+			<Text>Deeltjeskanon</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_SIEGE_LASER_DESCRIPTION">
+			<Text>Afstandsaanvallen op steden en kampementen zijn 100% effectief en krijgen +30 [ICON_Ranged] afstandskracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_BONUS_MOVEMENT_NAME">
+			<Text>Verbeterde mobiliteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_BONUS_MOVEMENT_DESCRIPTION">
+			<Text>+3 [ICON_Movement] verplaatsing. Kan springen om bergen over te steken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_ARMOR_UPGRADE_NAME">
+			<Text>Versterkte bepantsering</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_ARMOR_UPGRADE_DESCRIPTION">
+			<Text>+10 [ICON_Strength] gevechtskracht bij verdediging tegen land- en zeevarende eenheden.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

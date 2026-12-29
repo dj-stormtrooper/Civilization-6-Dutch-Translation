@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_CYBER_WARFARE_COMBAT_BONUS_NAME">
+			<Text>Cyberoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GUIDE_MOVEMENT_AOE_RELIGIOUS_NAME">
+			<Text>Gids</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_SAGE_COMBAT_AOE_RELIGIOUS_NAME">
+			<Text>Wijze</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GURU_MOVEMENT_NAME">
+			<Text>Goeroe: verplaatsing in de omgeving</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GURU_STRENGTH_NAME">
+			<Text>Goeroe: wijsheid in de omgeving</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_MEDITERRANEAN_COLONIES_NAME">
+			<Text>Mediterrane koloniën</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_BIREME_PROTECT_TRADER_NAME">
+			<Text>Handelsbescherming door bireem</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_TRADER_PROTECTED_BY_BIREME_NAME">
+			<Text>Handelaar beschermd door bireem</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_THE_RAVEN_KING_NAME">
+			<Text>Ravenkoning</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_HUSZAR_NAME">
+			<Text>Kuruc</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_BLACK_ARMY_NAME">
+			<Text>Fekete Sereg</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_MOUNTIE_NAME">
+			<Text>Parkbeschermer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_MANDEKALU_NAME">
+			<Text>Goudgever</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_TRADER_PROTECTED_BY_MANDEKALU_NAME">
+			<Text>Handelaar beschermd door Mandekalu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_CORBACI_NAME">
+			<Text>Çorbaci</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GREAT_TURKISH_BOMBARD_NAME">
+			<Text>Grote Turkse bombarde</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_CAROLEAN_NAME">
+			<Text>Gå På</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_CORSAIR_NAME">
+			<Text>Corsair</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ROCK_BAND_ENTER_FOREIGN_LANDS_NAME">
+			<Text>Vreemd gebied betreden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_FINEST_HOUR_FRIENDLY_TERRITORY_NAME">
+			<Text>Their Finest Hour</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_CHOLA_NAVAL_COMBAT_NAME">
+			<Text>Rajendra Chola</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ERIKSON_NAVAL_SIGHT_NAME">
+			<Text>Leif Erikson</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GUIDE_MOVEMENT_AOE_RELIGIOUS_DESCRIPTION">
+			<Text>Geeft verplaatsing aan religieuze eenheden in de buurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_SAGE_COMBAT_AOE_RELIGIOUS_DESCRIPTION">
+			<Text>Geeft extra gevechtskracht aan religieuze eenheden in de buurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GURU_MOVEMENT_DESCRIPTION">
+			<Text>+1 verplaatsing</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GURU_STRENGTH_DESCRIPTION">
+			<Text>+5 kracht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_MEDITERRANEAN_COLONIES_DESCRIPTION">
+			<Text>+2 [ICON_Movement] verplaatsing en +2 zicht wanneer ingescheept.[NEWLINE][ICON_Bullet]Negeert extra [ICON_Movement] verplaatsingskosten voor in- en ontschepen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_BIREME_PROTECT_TRADER_DESCRIPTION">
+			<Text>Beschermt handelseenheden in de buurt tegen plundering op water.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_TRADER_PROTECTED_BY_BIREME_DESCRIPTION">
+			<Text>Handelseenheden in de buurt van je bireem kunnen niet worden geplunderd op water.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_THE_RAVEN_KING_DESCRIPTION">
+			<Text>+2 [ICON_Movement] verplaatsing en +5 [ICON_Strength] gevechtskracht voor gevorderde eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_BLACK_ARMY_DESCRIPTION">
+			<Text>+3 [ICON_Strength] gevechtskracht voor elke aangrenzende gevorderde eenheid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_HUSZAR_DESCRIPTION">
+			<Text>+3 [ICON_Strength] gevechtskracht voor elk actief bondgenootschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_MOUNTIE_DESCRIPTION">
+			<Text>Kan een nationaal park stichten.[NEWLINE][ICON_Bullet]+5 [ICON_Strength] gevechtskracht bij gevechten binnen 2 gebiedsdelen van een nationaal park.[NEWLINE][ICON_Bullet]+5 [ICON_Strength] gevechtskracht bij gevechten binnen 2 gebiedsdelen van een nationaal park dat van jou is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_MANDEKALU_DESCRIPTION">
+			<Text>Beschermt handelseenheden op land in de buurt tegen plundering.[NEWLINE][ICON_Bullet]Verdien [ICON_GOLD] goud gelijk aan 100% van de [ICON_Strength] basisgevechtskracht van die eenheid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_MANDEKALU_PROTECT_TRADER_DESCRIPTION">
+			<Text>Deze Mandekalu-cavalerie beschermt handelseenheden in de buurt tegen plundering op land.[NEWLINE][ICON_Bullet]Verdien [ICON_GOLD] goud gelijk aan 100% van de [ICON_Strength] basisgevechtskracht van die eenheid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_TRADER_PROTECTED_BY_MANDEKALU_DESCRIPTION">
+			<Text>Handelseenheden in de buurt van je Mandekalu-cavalerie kunnen niet worden geplunderd op land.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_CORBACI_DESCRIPTION">
+			<Text>Begint met een gratis promotie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_EXPERT_MARKSMAN_DESCRIPTION">
+			<Text>+1 extra aanval per beurt als de eenheid niet al haar verplaatsing heeft gebruikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GREAT_TURKISH_BOMBARD_DESCRIPTION">
+			<Text>+5 [ICON_Strength] gevechtskracht tegen wijkverdediging. (Grote Turkse bombarde)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_CAROLEAN_DESCRIPTION">
+			<Text>+3 [ICON_Strength] gevechtskracht per ongebruikt punt [ICON_Movement] verplaatsing.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_CORSAIR_DESCRIPTION">
+			<Text>Kustovervallen kosten geen [ICON_Movement] verplaatsing.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ROCK_BAND_ENTER_FOREIGN_LANDS_DESCRIPTION">
+			<Text>Zelfs zonder open grenzen kan deze eenheid buitenlands gebied betreden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_FINEST_HOUR_FRIENDLY_TERRITORY_DESCRIPTION">
+			<Text>+5 [ICON_Strength] gevechtskracht in of naast je eigen gebied door Their Finest Hour</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_CYBER_WARFARE_COMBAT_BONUS_DESCRIPTION">
+			<Text>+10 [ICON_Strength] gevechtskracht tegen eenheden uit het informatie- en toekomsttijdperk door Cyberoorlog.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_TOA_DESCRIPTION">
+			<Text>Aangrenzende vijandelijke eenheden krijgen -5 [ICON_STRENGTH] gevechtskracht.[NEWLINE][ICON_Bullet]Kan de unieke landverbetering Pā bouwen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_MANA_DESCRIPTION">
+			<Text>+2 [ICON_Movement] verplaatsing wanneer ingescheept.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_UNIT_WMD_RESISTANCE_DESCRIPTION">
+			<Text>Bestand tegen massavernietigingswapens.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_UNIT_FIGHT_WHILE_EMBARKED_DESCRIPTION">
+			<Text>Kan zich in water verplaatsen en er vechten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_DIGITAL_DEMOCRACY_DEBUFF_DESCRIPTION">
+			<Text>-3 [ICON_Strength] gevechtskracht door Digitale democratie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ENABLE_WALL_PROMOTION_CLASS_ATTACK_DESCRIPTION">
+			<Text>Naast een vijandelijke stad doen melee- en anti-cavalerie-eenheden volledige schade aan de stadsmuren. Heeft geen effect op steden met middeleeuwse muren of Renaissance-muren. Niet effectief tegen stedelijke verdediging.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_BYPASS_WALLS_PROMOTION_CLASS_DESCRIPTION">
+			<Text>Naast een vijandelijke stad kunnen bevriende melee- en anti-cavalerie-eenheden de stadsmuren omzeilen en de stad direct aanvallen. Heeft geen effect op steden met Renaissance-muren. Niet effectief tegen stedelijke verdediging.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_CHOLA_NAVAL_COMBAT_DESCRIPTION">
+			<Text>+3 [ICON_Strength] gevechtskracht voor alle zeevarende eenheden. (Rajendra Chola)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ERIKSON_NAVAL_SIGHT_DESCRIPTION">
+			<Text>+1 zicht voor alle zeevarende eenheden. (Leif Erikson)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GURU_STRENGTH_XP2_DESCRIPTION">
+			<Text>+{Amount} door een goeroe in de buurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_RAVEN_LEVY_COMBAT_DESCRIPTION">
+			<Text>+{Amount} gevechtskracht door de eigenschap Ravenkoning</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_ADJACENT_LEVIED_BONUS_DESC">
+			<Text>+{1_Amount} gevechtskracht door aangrenzende gevorderde eenheden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_NUMBER_ALLIES_BONUS_DESC">
+			<Text>+{1_Amount} gevechtskracht voor actieve bondgenootschappen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALL_PARK_COMBAT_BONUS_DESCRIPTION">
+			<Text>+{1_Amount} gevechtskracht binnen 2 gebiedsdelen van een nationaal park</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OWNER_PARK_COMBAT_BONUS_DESCRIPTION">
+			<Text>+{1_Amount} gevechtskracht binnen 2 gebiedsdelen van een nationaal park van deze speler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREAT_TURKISH_BOMBARD_COMBAT_BONUS_DESCRIPTION">
+			<Text>+{1_Amount} gevechtskracht door de eigenschap Grote Turkse bombarde</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_TOA_NEGATIVE_COMBAT_MODIFIER_DESCRIPTION">
+			<Text>{1_Amount} gevechtskracht naast een vijandelijke Toa</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_UNUSED_MOVEMENT_COMBAT_BONUS_DESC">
+			<Text>+{1_Amount} gevechtskracht voor ongebruikte [ICON_Movement] verplaatsing</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_CITY_FRIENDLY_COMBAT_BONUS">
+			<Text>+{1_Amount} gevechtskracht door de Oppervalkenier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_DIGITAL_DEMOCRACY_COMBAT_DEBUFF">
+			<Text>{1_Amount} gevechtskracht door Digitale democratie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_ABILITY_GLOBAL_COALITION_FRIENDLY_TERRITORY_DESCRIPTION">
+			<Text>+{1_Amount} gevechtskracht door Wereldwijde coalitie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_CYBER_WARFARE_INFO_FUTURE_BUFF">
+			<Text>+{1_Amount} gevechtskracht door Cyberoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_ABILITY_MANA_DESCRIPTION">
+			<Text>+{1_Amount} gevechtskracht wanneer ingescheept</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_CHOLA_NAVAL_UNITS_COMBAT_STRENGTH_DESCRIPTION">
+			<Text>+{1_Amount} gevechtskracht door Rajendra Chola</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

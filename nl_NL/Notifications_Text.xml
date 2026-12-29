@@ -671,13 +671,13 @@
 			<Text>Belofte aan jou gebroken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PROMISE_FROM_BROKEN_SUMMARY">
-			<Text>De belofte van {1_CivName} aan jou om {2_PromiseType} is gebroken.</Text>
+			<Text>De belofte van {1_CivName} aan jou om {2_PromiseType} is gebroken (levert 100 [ICON_STAT_GRIEVANCE] grieven op).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PROMISE_TO_BROKEN_MESSAGE">
 			<Text>Je belofte gebroken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PROMISE_TO_BROKEN_SUMMARY">
-			<Text>Je belofte aan {1_CivName} om {2_PromiseType} is gebroken.</Text>
+			<Text>Je belofte aan {1_CivName} om {2_PromiseType} is gebroken (levert 100 [ICON_STAT_GRIEVANCE] grieven op).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PROMISE_TYPE_ARTIFACTS">
 			<Text>geen artefacten meer op te graven</Text>

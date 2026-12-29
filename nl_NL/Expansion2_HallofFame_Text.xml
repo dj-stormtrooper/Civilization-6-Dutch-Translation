@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_ERASCORE">
+			<Text>Tijdperkscore van speler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_GOVERNOR_TITLES">
+			<Text>Verdiende gouverneurstitels</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_DIPLOMATIC_FAVOR">
+			<Text>Diplomatieke gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_DIPLOMATIC_FAVOR">
+			<Text>Diplomatieke gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_SCIENCE_VP">
+			<Text>Afgelegde lichtjaren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_SCIENCE_VP">
+			<Text>Afgelegde lichtjaren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_SCIENCE_VP">
+			<Text>Afgelegde lichtjaren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_DIPLOMATIC_VP">
+			<Text>Verdiende diplomatieke overwinningspunten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_DIPLOMATIC_VP">
+			<Text>Verdiende diplomatieke overwinningspunten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_CO2">
+			<Text>CO2-uitstoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CO2">
+			<Text>CO2-uitstoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_CO2">
+			<Text>CO2-uitstoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_DIPLOMATIC_VP">
+			<Text>Diplomatieke overwinningspunten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_DIPLOMATIC_FAVOR">
+			<Text>Diplomatieke gunst van speler</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

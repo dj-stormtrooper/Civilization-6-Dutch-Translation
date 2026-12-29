@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_SAPA_INCA_LOW_MOUNTAIN_CITIES">
+			<Text>Pachacuti is blij dat je weinig steden bij bergen hebt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_SAPA_INCA_HIGH_MOUNTAIN_CITIES">
+			<Text>Pachacuti is ontevreden omdat je veel steden bij bergen hebt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_SICILIAN_WARS_LOW_COASTAL_CITES">
+			<Text>Dido is blij dat je weinig kuststeden hebt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_SICILIAN_WARS_HIGH_COASTAL_CITIES">
+			<Text>Dido is ontevreden omdat je veel kuststeden hebt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_EXPANSIONIST">
+			<Text>Ze houden van rijken die veel land opeisen en hebben een hekel aan rijken die dat niet doen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_GREAT_WHITE_FLEET">
+			<Text>Ze houden van rijken met een flinke marine</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_FLAT_EARTHER">
+			<Text>Ze hebben een hekel aan wie de aarde probeert te verlaten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_FAVOR">
+			<Text>Ze vinden het niet prettig dat je zo actief om gunst strijdt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_FAVOR">
+			<Text>Ze zijn blij dat je weinig gunst verdient</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_TOURISM">
+			<Text>Ze zijn ontevreden omdat je toerisme zo sterk is</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_TOURISM">
+			<Text>Ze zijn blij dat je niet met hen om toerisme strijdt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_INTOLERANT_SAME">
+			<Text>Ze zijn blij dat jullie dezelfde religie hebben</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_INTOLERANT_ENCROACHING">
+			<Text>Ze zijn boos dat jouw religie in hun rijk aanwezig is</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_DIPLOVP">
+			<Text>Ze zijn boos dat je dichter bij een diplomatieke overwinning komt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_DIPLOVP">
+			<Text>Ze zijn blij dat je geen bedreiging bent voor de diplomatieke overwinning</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_PILLAGE">
+			<Text>Ze zijn blij een andere beschaving te zien die graag plundert</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_PILLAGE">
+			<Text>Ze zouden graag zien dat je tegenstanders vaker plundert</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

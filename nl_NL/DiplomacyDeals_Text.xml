@@ -254,7 +254,7 @@
 			<Text>Hiermee maak je formeel kenbaar dat je ontevreden bent over deze macht. Een formele oorlogsverklaring (met of zonder casus belli) kan volgen nadat nog eens 5 beurten zijn verstreken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_SURPRISE_WAR_DESCRIPTION">
-			<Text>Hiermee begin je meteen een oorlog. Normale straffen voor oorlogszucht worden met 50% verhoogd.</Text>
+			<Text>Hiermee begin je meteen een oorlog. Je veroorzaakt 50% meer [ICON_STAT_GRIEVANCE] grieven dan normaal.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_MAKE_PEACE_DESCRIPTION">
 			<Text>Onderhandel een deal met deze macht om een einde aan de huidige oorlog te maken.</Text>
@@ -269,22 +269,22 @@
 			<Text>Hiermee verklaar je de oorlog aan een speler die jou heeft veroordeeld of die jij minstens 5 beurten geleden hebt veroordeeld. Geen beperkingen aan welke steden je mag innemen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_HOLY_WAR_DESCRIPTION">
-			<Text>Hiermee verklaar je de oorlog aan een macht die een van je steden tot een andere religie heeft bekeerd. Alle straffen voor oorlogszucht worden gehalveerd.</Text>
+			<Text>Hiermee verklaar je de oorlog aan een macht die een van je steden tot een andere religie heeft bekeerd. Je veroorzaakt de helft van de gebruikelijke [ICON_STAT_GRIEVANCE] grieven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_LIBERATION_WAR_DESCRIPTION">
-			<Text>Hiermee verklaar je de oorlog aan een macht die een stad van een van je vrienden of bondgenoten heeft ingenomen.  Geen straf voor oorlogszucht bij het bevrijden van zo'n stad.</Text>
+			<Text>Hiermee verklaar je de oorlog aan een macht die een stad van een van je vrienden of bondgenoten heeft ingenomen.  Je veroorzaakt geen [ICON_STAT_GRIEVANCE] grieven voor het bevrijden van die steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_RECONQUEST_WAR_DESCRIPTION">
-			<Text>Hiermee verklaar je de oorlog aan een macht die een van je steden heeft ingenomen. Er gelden geen straffen voor oorlogszucht.</Text>
+			<Text>Hiermee verklaar je de oorlog aan een macht die een van je steden heeft ingenomen. Je veroorzaakt geen [ICON_STAT_GRIEVANCE] grieven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_PROTECTORATE_WAR_DESCRIPTION">
-			<Text>Hiermee verklaar je de oorlog aan een macht die een van de met jou verbonden stadstaten heeft aangevallen. Geen straf voor oorlogszucht bij het bevrijden van die stadstaat.</Text>
+			<Text>Hiermee verklaar je de oorlog aan een macht die een van de met jou verbonden stadstaten heeft aangevallen. Je veroorzaakt geen [ICON_STAT_GRIEVANCE] grieven voor het bevrijden van die stadstaat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_COLONIAL_WAR_DESCRIPTION">
-			<Text>Hiermee verklaar je de oorlog aan een macht die twee technologische tijdperken op je achterligt. Alle straffen voor oorlogszucht worden gehalveerd.</Text>
+			<Text>Hiermee verklaar je de oorlog aan een macht die twee technologische tijdperken op je achterligt. Je veroorzaakt de helft van de gebruikelijke [ICON_STAT_GRIEVANCE] grieven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_TERRITORIAL_WAR_DESCRIPTION">
-			<Text>Hiermee verklaar je de oorlog aan een macht die aan jouw rijk grenst. Je moet 2 steden hebben binnen 10 gebiedsdelen van 2 steden van de tegenstander. Straffen voor oorlogszucht worden met 25% verlaagd.</Text>
+			<Text>Hiermee verklaar je de oorlog aan een macht die aan jouw rijk grenst. Je moet 2 steden hebben binnen 10 gebiedsdelen van 2 steden van de tegenstander. Je veroorzaakt 25% minder [ICON_STAT_GRIEVANCE] grieven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_PROPOSE_TRADE_DESCRIPTION">
 			<Text>Open handelsbesprekingen met deze macht.</Text>

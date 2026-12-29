@@ -1,0 +1,2090 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_CITY_STATE_PANEL_HAS_VISIER">
+			<Text>Ottomaanse grootvizier toegewezen aan deze stadstaat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_IBRAHIM_NAME">
+			<Text>Ibrahim</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_POWER_TOOLTIP">
+			<Text>Stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_PANEL_POWER_HEADER">
+			<Text>Stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_GLOBAL_TEMPERATURE">
+			<Text>Mondiale temperatuur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_RESULTS_WORLD_EVENT_RESOLUTIONS">
+			<Text>Resoluties</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PROPOSAL_SUBMISSION_WORLD_EVENT_RESOLUTIONS">
+			<Text>Resoluties</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_OCCUPATION_XP2">
+			<Text>Bezetting ([ICON_GRIEVANCE] grieven met stichter van de stad)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_FILTER_CLIMATE">
+			<Text>[ICON_GOSSIP_CLIMATE] Klimaat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_Grievances_XP2">
+			<Text>Grieven met stichter van de stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_BANNER_POWERED_CITY">
+			<Text>Deze stad kan {1_PowerRequired} [ICON_Power] stroom benutten en wordt volledig van stroom voorzien.[NEWLINE][ICON_Bullet]{2_PowerFromFreeSources} [ICON_Power] stroom uit lokale hernieuwbare bronnen[NEWLINE][ICON_Bullet]{3_PowerFromResources} [ICON_Power] stroom uit hulpbronnen die deze beurt zijn verbruikt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_BANNER_UNPOWERED_CITY">
+			<Text>Deze stad kan {1_PowerRequired} [ICON_Power] stroom benutten, maar wordt niet volledig van stroom voorzien. Gebouwen of projecten die [ICON_Power] stroom verbruiken, zijn tijdelijk minder effectief.[NEWLINE][ICON_Bullet]{2_PowerFromFreeSources} [ICON_Power] stroom uit lokale hernieuwbare bronnen[NEWLINE][ICON_Bullet]{3_PowerFromResources} [ICON_Power] stroom uit hulpbronnen die deze beurt zijn verbruikt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_BANNER_POWERED_CITY_FROM_ACTIVE_PROJECT">
+			<Text>[ICON_Bullet]Volledige [ICON_Power] stroom door het actieve project van de stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_RIBBON_FAVOR">
+			<Text>Saldo diplomatieke gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_REQUIREMENT_MISC">
+			<Text>{LOC_PROJECT_TERRESTRIAL_LASER_SHORT_NAME}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_TEMPORARY_ACTIVE_PROJECT_SOURCE_ENTRY">
+			<Text>{LOC_PROJECT_ENHANCE_DISTRICT_INDUSTRIAL_ZONE_NAME}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_TEMPORARY_SOURCE_ENTRY">
+			<Text>[ICON_{2_ResourceTypeName}] {3_FromCityName} [ICON_PowerRight] {1_ThisCityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_GENERATED_SOURCE_ENTRY">
+			<Text>[ICON_{2_ResourceTypeName}] {1_ThisCityName} [ICON_PowerRight] {3_ToCityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_FREE_SOURCE_ENTRY">
+			<Text>{1_FreePowerSourceName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_STATUS_NO_POWER_NEEDED_NAME">
+			<Text>Normaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_STATUS_NO_POWER_NEEDED_DESCRIPTION">
+			<Text>Deze stad heeft geen [ICON_Power] stroom nodig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_STATUS_POWERED_NAME">
+			<Text>[ICON_Power] Met stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_STATUS_POWERED_DESCRIPTION">
+			<Text>Gebouwen of projecten die [ICON_Power] stroom nodig hebben, zijn volledig effectief.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_STATUS_UNPOWERED_NAME">
+			<Text>[ICON_PowerInsufficient] Te weinig stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_STATUS_UNPOWERED_DESCRIPTION">
+			<Text>Gebouwen of projecten die [ICON_Power] stroom nodig hebben, zijn tijdelijk minder effectief.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FREE_POWER_SOURCE_GEOTHERMAL">
+			<Text>Aardwarmte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FREE_POWER_SOURCE_SOLAR">
+			<Text>Zonne-energie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FREE_POWER_SOURCE_WATER">
+			<Text>Waterkracht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FREE_POWER_SOURCE_WIND">
+			<Text>Wind</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FREE_POWER_SOURCE_MISC">
+			<Text>Overig</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_LENS_KEY_POWER_SOURCE">
+			<Text>Stroombron</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_LENS_KEY_FULLY_POWERED">
+			<Text>Volledig van stroom voorzien</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_LENS_KEY_UNDERPOWERED">
+			<Text>Te weinig stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_LENS_KEY_POWER_RANGE">
+			<Text>Stroombereik</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_WORLD_CONGRESS_SPECIAL_SESSION">
+			<Text>Voorstellen overwegen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_WORLD_CONGRESS_SPECIAL_SESSION_TOOLTIP">
+			<Text>Laatste kans om beschikbare voorstellen bij het congres in te dienen voordat een speciale zitting begint.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FLOAT_RESOURCE_CONVERTED_TO_POWER">
+			<Text>{2_ResourceIcon}{1_NumConverted} [ICON_PowerRight]{3_NumPower}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_GENERATED_SOURCE_ON_PLOT">
+			<Text>{2_ResourceIcon}{1_NumConverted} [ICON_PowerRight]{3_NumPower}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_FREE_SOURCE_ON_PLOT">
+			<Text>[ICON_Power]{1_NumPower}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_POWER_REQUIRED">
+			<Text>Stroomverbruik: {1_PowerRequired} [ICON_Power] stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_POWER_IN_CITY_NEEDED_FOR_EFFECTS">
+			<Text>Levert ook op als deze stad volledige [ICON_Power] stroom heeft:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_YIELD_POWERED">
+			<Text>{1_Amount: number +#,###;-#,###} {2_Icon} {3_Name} ([ICON_Power] met stroom)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_YIELD_UNPOWERED">
+			<Text>{1_Amount: number +#,###;-#,###} {2_Icon} {3_Name} ([ICON_PowerInsufficient] zonder stroom)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_YIELD_POWER_ENHANCEMENT">
+			<Text>{1_Amount: number +#,###;-#,###} {2_Icon} {3_Name} extra met [ICON_Power] stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_AMENITY_ENTERTAINMENT_POWER_ENHANCEMENT">
+			<Text>{1_Amount: number +#,###;-#,###} [ICON_Amenities] extra {1_Amount : plural 1?voorziening; other?voorzieningen;} door vermaak met [ICON_Power] stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_PANEL_CONSUMED">
+			<Text>[SIZE:16]{1_PowerAmount} [SIZE:12]bruikbaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_PANEL_OF">
+			<Text>van</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_PANEL_REQUIRED">
+			<Text>[SIZE:16]{1_PowerAmount} [SIZE:12]vereist</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_PANEL_STATUS">
+			<Text>Status:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_PANEL_REQUIRED_POWER">
+			<Text>Vereiste stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_PANEL_CONSUMED_POWER">
+			<Text>Bruikbare stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POWER_PANEL_GENERATED_POWER">
+			<Text>Opbrengst elektriciteitscentrales</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GRIEVANCE_LOG_TITLE">
+			<Text>HUIDIG SALDO VAN GRIEVEN:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GRIEVANCE_LOG_AGAINST_YOU">
+			<Text>Grieven die ze tegen je hebben:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GRIEVANCE_LOG_AGAINST_THEM">
+			<Text>Grieven die je tegen hen hebt:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GRIEVANCE_LOG_HISTORY">
+			<Text>Geschiedenis van grieven:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GRIEVANCE_LOG_WORLD_FAVORS">
+			<Text>De wereld staat nu aan de kant van {1_Favored}!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GRIEVANCE_LOG_WORLD_FAVORS_YOU">
+			<Text>De wereld staat nu aan JOUW kant!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GRIEVANCE_LOG_WORLD_FAVORS_NONE">
+			<Text>De wereld heeft nu geen voorkeur.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_GRIEVANCES_WITH_US_SIMPLE">
+			<Text>{1_Grievances} [ICON_STAT_GRIEVANCE] grieven tegen ons.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_GRIEVANCES_WITH_THEM_SIMPLE">
+			<Text>{1_Grievances} [ICON_STAT_GRIEVANCE] grieven tegen hen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_GRIEVANCES_NONE_SIMPLE">
+			<Text>Geen grieven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GRIEVANCE_LOG_DESCRIPTION_POSITIVE">
+			<Text>Wereldleiders hebben gezien hoe je door {1_Target} hebt geleden. Ze zien de volgende [ICON_GRIEVANCE] {2_Grievances} grieven die je bij {1_Target} veroorzaakt door de vingers.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GRIEVANCE_LOG_DESCRIPTION_NEGATIVE">
+			<Text>Wereldleiders hebben gezien hoe {1_Target} door jou heeft geleden. Ze zien de volgende [ICON_GRIEVANCE] {2_Grievances} grieven die {1_Target} bij jou veroorzaakt door de vingers.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GRIEVANCE_LOG_DESCRIPTION_DEFAULT">
+			<Text>De leiders van de wereld letten goed op je relatie met {1_Target}. Op dit moment zijn er {2_Grievances} [ICON_GRIEVANCE] grieven genoteerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_GRIEVANCES">
+			<Text>Grieven tegen ons</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_DIPLOMACY_CONGRESS_BUTTON">
+			<Text>Diplomatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_THIRD_PARTY_WARMONGER">
+			<Text>Grieven van andere spelers tegen ons</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_RESUME_CONGRESS">
+			<Text>Keer terug naar het Wereldcongres</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESUME_CONGRESS">
+			<Text>Congres hervatten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_YIELD_FROM_FLOODS">
+			<Text>{Value : number +#.#;-#.#} van overstromingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_YIELD_FROM_POWER">
+			<Text>{Value : number +#;-#}% ({ActualValue : number +#.#;-#.#}) van [ICON_Power] stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_FAVOR_PER_TURN_BASE">
+			<Text>{Value : number +#.#;-#.#} diplomatieke basisgunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_FAVOR_PER_TURN_EXTRA">
+			<Text>{Value : number +#.#;-#.#} extra diplomatieke gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_FAVOR_PER_TURN_FROM_SUZERAIN">
+			<Text>{Value : number +#.#;-#.#} als suzerein</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_FAVOR_PER_TURN_FROM_TOURISM">
+			<Text>{Value : number +#.#;-#.#} van toerisme</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_FAVOR_PER_TURN_FROM_POLICIES">
+			<Text>{Value : number +#.#;-#.#} van beleid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_FAVOR_PER_TURN_FROM_BUILDINGS">
+			<Text>{Value : number +#.#;-#.#} van gebouwen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_FAVOR_PER_TURN_FROM_CO2">
+			<Text>{Value : number +#.#;-#.#} straf voor CO2-uitstoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_FAVOR_PER_TURN_FROM_GRIEVANCES">
+			<Text>{Value : number +#.#;-#.#} straf voor te veel grieven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_FAVOR_PER_TURN_FROM_ORIGINAL_CAPITALS">
+			<Text>{Value : number +#.#;-#.#} straf voor bezette oorspronkelijke hoofdsteden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_FAVOR_PER_TURN_FROM_GOVERNMENT">
+			<Text>{Value : number +#.#;-#.#} van regering</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_FAVOR_PER_TURN_FROM_TRADE_PARTNERS">
+			<Text>{Value : number +#.#;-#.#} van handelspartners</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_FAVOR_PER_TURN_FROM_ALLIANCES">
+			<Text>{Value : number +#.#;-#.#} van bondgenootschappen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_FAVOR_PER_TURN_FROM_ALLIANCES_BENEFIT">
+			<Text>+{1_Amount} [ICON_Favor] gunst per beurt voor jou en je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_FAITH_FROM_UNUSED_GREAT_PEOPLE_POINTS">
+			<Text>{Value : number +#.#;-#.#} van overtollige punten voor [ICON_GREATPERSON] Belangrijke Personen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_THRESHOLD_SHIFT_ERA_DEFINED">
+			<Text>{1_EraName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_ITEM_IN_STOCKPILE">
+			<Text> in voorraad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_ITEM_IN_RESERVE">
+			<Text> gereserveerd voor productie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_REPORTS_ITEM_IN_RESERVE">
+			<Text>Gereserveerd voor productie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_ACCUMULATION_PER_TURN">
+			<Text>Opbouw: +{1_Amount} per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_ACCUMULATION_PER_TURN_EXTRACTED">
+			<Text>[ICON_Bullet]{1_Amount} van landverbeteringen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_ACCUMULATION_PER_TURN_TRADED">
+			<Text>[ICON_Bullet]{1_Amount} van handel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_ACCUMULATION_PER_TURN_FROM_CITY_STATES">
+			<Text>[ICON_Bullet]{1_Amount} van stadstaten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_REPORTS_CITY_STATES">
+			<Text>Stadstaatbonus</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_ACCUMULATION_PER_TURN_FROM_BONUS_SOURCES">
+			<Text>[ICON_Bullet]{1_Amount} van bonusbronnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_CONSUMPTION">
+			<Text>Verbruik: -{1_Amount} per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_UNIT_CONSUMPTION_PER_TURN">
+			<Text>[COLOR_RED][ICON_Bullet]-{1_Amount} voor eenheden[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_POWER_CONSUMPTION_PER_TURN">
+			<Text>[COLOR_RED][ICON_Bullet]-{1_Amount} voor stroom[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_ACCUMULATION_WHEN_IMPROVED">
+			<Text>Levert +{1_Amount} {2_Icon} {3_ResourceName} per beurt op na verbetering.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_ACCUMULATION_BUILD_IMPROVEMENT">
+			<Text>+{1_Amount} {2_Icon} {3_ResourceName} per beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_ACCUMULATION_EXISTING_IMPROVEMENT">
+			<Text>{1_Amount} {2_Icon} {3_ResourceName} per beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVICS_TREE_UNREVEALED_CIVIC">
+			<Text>Nog niet onthuld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_TREE_UNREVEALED_TECH">
+			<Text>Nog niet onthuld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVICS_TREE_UNREVEALED_TOOLTIP">
+			<Text>Onderzoek eerdere ontplooiingen om deze ontplooiing en wat ze ontsluit te onthullen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_TREE_UNREVEALED_TOOLTIP">
+			<Text>Onderzoek eerdere technologieën om deze technologie en wat ze ontsluit te onthullen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_MOVE_JUMP_DESCRIPTION">
+			<Text>Springen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_CONDEMN_HERETIC_BANNED_WORLD_CONGRESS">
+			<Text>Een religieuze eenheid op dit gebiedsdeel kan door een besluit van het Wereldcongres niet als ketter worden veroordeeld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_CONSTRUCT_REQUIRES_RESOURCE_AMOUNT">
+			<Text>Onvoldoende hulpbronnen. Dit gebouw vereist {1_Amount} {3_ResourceIcon} {2_Resource} om te worden geproduceerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_CONSTRUCT_REQUIRES_RESOURCE_AMOUNT_PARTIAL">
+			<Text>Onvoldoende hulpbronnen. Dit gebouw vereist nog {1_Amount} {3_ResourceIcon} {2_Resource} om te worden geproduceerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_ADVANCE_REQUIRES_RESOURCE_AMOUNT">
+			<Text>Onvoldoende hulpbronnen. Dit project vereist {1_Amount} {3_ResourceIcon} {2_Resource} om te worden geproduceerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_ADVANCE_REQUIRES_RESOURCE_AMOUNT_PARTIAL">
+			<Text>Onvoldoende hulpbronnen. Dit project vereist nog {1_Amount} {3_ResourceIcon} {2_Resource} om te worden geproduceerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_TRAIN_REQUIRES_RESOURCE_AMOUNT">
+			<Text>Onvoldoende hulpbronnen. Deze eenheid vereist {1_Amount} {3_ResourceIcon} {2_Resource} om te worden geproduceerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_TRAIN_REQUIRES_RESOURCE_AMOUNT_PARTIAL">
+			<Text>Onvoldoende hulpbronnen. Deze eenheid vereist nog {1_Amount} {3_ResourceIcon} {2_Resource} om te worden geproduceerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_UPGRADE_REQUIRES_RESOURCE_AMOUNT">
+			<Text>Onvoldoende hulpbronnen. {1_Amount} {2_ResourceIcon} {3_Resource} vereist om dit type eenheid te verbeteren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_UPGRADE_REQUIRES_RESOURCE_AMOUNT_PARTIAL">
+			<Text>Onvoldoende hulpbronnen. Nog {1_Amount} {2_ResourceIcon} {3_Resource} vereist om dit type eenheid te verbeteren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_INSUFFICIENT_FUEL_DESC">
+			<Text>[COLOR_RED]-{1_Value}[ENDCOLOR] Onvoldoende {2_ResourceName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_SIEGE_CANNON_UPGRADE">
+			<Text>Deeltjeskanon: volledige kracht tegen vestingwerken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_UNIT_LOW_FUEL_WARNING_FLOATER">
+			<Text>[COLOR_RED]WEINIG {1_Resource}[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_PRODUCTION_FUEL_CONSUMPTION">
+			<Text>Verbruikt: {1_Amount} {2_Icon} {3_FuelName} per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CIVICS_TREE_AWARD_FAVOR">
+			<Text>Levert {1_FavorAmount} [ICON_Favor] diplomatieke gunst op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_BUILD_ROUTE_BY_TYPE">
+			<Text>Leg verbinding aan: {1_RouteTypeName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_BUILD_ROUTE_REQUIRES_BUILD_CHARGES">
+			<Text>[ICON_Bullet]Gebruikt {1_Amount} {1_Amount : plural 1?bouwactie; other?bouwacties;}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_BUILD_ROUTE_REQUIRES_RESOURCE_AMOUNT_MET">
+			<Text>[ICON_Bullet]Vereist {1_Amount} {2_ResourceName} om aan te leggen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_BUILD_ROUTE_REQUIRES_RESOURCE_AMOUNT_UNMET">
+			<Text>[ICON_Bullet]Onvoldoende hulpbronnen. Vereist {1_Amount} {2_ResourceName} om aan te leggen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOURISM_LENS_FEATURE_APPEAL_TOOLTIP">
+			<Text>Ecotoeristen genieten van deze ongerepte natuur.[NEWLINE]Levert +{1_CurrentTourists} [ICON_Tourism] toerisme op[NEWLINE]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_FAVOR_REWARD">
+			<Text>Deelnemende beschavingen krijgen elk {1_Amount} [ICON_Favor] diplomatieke gunst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET_FAVOR_REWARD">
+			<Text>Het doelwit ontvangt {1_Amount} [ICON_Favor] diplomatieke gunst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_COMPETING_PARTICIPANTS">
+			<Text>Leden:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_COMPETITION_COMPLETE">
+			<Text>Competitie voltooid!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_COMPETITION_BUFFS_EXPLANATION">
+			<Text>Tijdens deze competitie:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_FAVOR_INFO">
+			<Text>[NEWLINE][SIZE_12]Kost {1_Cost} [ICON_Favor] diplomatieke gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_PANEL_ROCK_BAND_ALBUM_SALES">
+			<Text>Albumverkoop</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_PANEL_ROCK_BAND_LEVEL">
+			<Text>Niveau rockband</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROCK_BAND_FLOAT_ON">
+			<Text>[COLOR_FLOAT_CULTURE]+{1_Num}[ICON_TOURISM] toerisme[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_REPAIR_LOCATION_FLOODED">
+			<Text>Kan niet worden hersteld, locatie is overstroomd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_PROJECT_REACTOR_AGE">
+			<Text>Leeftijd reactor: {1_Age}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_PROJECT_REACTOR_ACCIDENT1_POSSIBLE">
+			<Text>[COLOR_RED]Radioactief stoomlek mogelijk[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_PROJECT_REACTOR_ACCIDENT2_POSSIBLE">
+			<Text>[COLOR_RED]Stralingslek mogelijk[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_PROJECT_REACTOR_ACCIDENT3_POSSIBLE">
+			<Text>[COLOR_RED]Kernsmelting mogelijk[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_DESERT_LABELS">
+			<Text>Woestijnnamen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_DESERT_LABELS_TOOLTIP">
+			<Text>Woestijnnamen tonen/verbergen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_MOUNTAIN_RANGE_LABELS">
+			<Text>Namen van bergketens</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_MOUNTAIN_RANGE_LABELS_TOOLTIP">
+			<Text>Namen van bergketens tonen/verbergen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_LAKE_LABELS">
+			<Text>Namen van meren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_LAKE_LABELS_TOOLTIP">
+			<Text>Namen van meren tonen/verbergen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_OCEAN_LABELS">
+			<Text>Namen van oceanen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_OCEAN_LABELS_TOOLTIP">
+			<Text>Namen van oceanen tonen/verbergen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_SEA_LABELS">
+			<Text>Namen van zeeën</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_SEA_LABELS_TOOLTIP">
+			<Text>Namen van zeeën tonen/verbergen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_NATIONAL_PARK_LABELS">
+			<Text>Namen van nationale parken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_NATIONAL_PARK_LABELS_TOOLTIP">
+			<Text>Namen van nationale parken tonen/verbergen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_NATURAL_WONDER_LABELS">
+			<Text>Namen van natuurlijke wonderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_NATURAL_WONDER_LABELS_TOOLTIP">
+			<Text>Namen van natuurlijke wonderen tonen/verbergen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_RIVER_LABELS">
+			<Text>Namen van rivieren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_RIVER_LABELS_TOOLTIP">
+			<Text>Namen van rivieren tonen/verbergen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_VOLCANO_LABELS">
+			<Text>Namen van vulkanen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TOGGLE_VOLCANO_LABELS_TOOLTIP">
+			<Text>Namen van vulkanen tonen/verbergen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_ERUPTING">
+			<Text>Barst uit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_ACTIVE">
+			<Text>Actief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_VOLCANO_ACTIVE">
+			<Text>Actief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_COASTAL_LOWLAND">
+			<Text>Laaggelegen kustgebied</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_SUBMERGED">
+			<Text>Onder water verdwenen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_FLOODED">
+			<Text>Overstroomd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_STORM">
+			<Text>Storm</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_DROUGHT">
+			<Text>Droogte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_HIDDEN_AGENDAS_TT_LATE">
+			<Text>Bereik toegangsniveau [ICON_VisSecret] GEHEIM om de verborgen agenda voor latere tijdperken te zien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_ANGEVIN_EMPIRE">
+			<Text>Houdt van buurbeschavingen met dichtbevolkte steden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_CANADIAN_EXPEDITIONARY">
+			<Text>Houdt van beschavingen die ook deelnemen aan noodsituaties</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_KAITIAKITANGA">
+			<Text>Houdt van beschavingen die het milieu respecteren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_LAWGIVER">
+			<Text>Houdt van beschavingen die hun burgers gelukkig en loyaal houden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_LORD_OF_MINES">
+			<Text>Houdt van beschavingen met veel goudinkomsten per beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_PATRON_OF_ARTS">
+			<Text>Houdt van beschavingen die niet met haar wedijveren om Grootse Werken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_RAVEN_BANNER">
+			<Text>Houdt van beschavingen die ook troepen van stadstaten gebruiken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_FLAT_EARTHER">
+			<Text>Houdt van beschavingen die niet om de wereld varen en geen ruimtehavens bouwen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_TURTLER">
+			<Text>Houdt van beschavingen die geen hoofdsteden hebben ingenomen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_ZEALOT">
+			<Text>Houdt van beschavingen die hun religie hebben aangenomen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_CLIMATE_CHANGE_PHASE_0">
+			<Text>Klimaatverandering - geen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SCREEN_NORTHEAST">
+			<Text>RICHTING NO</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SCREEN_EAST">
+			<Text>RICHTING O</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SCREEN_SOUTHEAST">
+			<Text>RICHTING ZO</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SCREEN_SOUTHWEST">
+			<Text>RICHTING ZW</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SCREEN_WEST">
+			<Text>RICHTING W</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SCREEN_NORTHWEST">
+			<Text>RICHTING NW</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SCREEN_WATER">
+			<Text>Water</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SCREEN_GLOBAL">
+			<Text>Wereldwijd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SCREEN_LOCATION">
+			<Text>( {1_Location} )</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SCREEN_LOCATION_DIRECTION">
+			<Text>( {1_Location}, {2_Direction} )</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REALISM_SETTING_MINIMAL_NAME">
+			<Text>Minimaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REALISM_SETTING_LIGHT_NAME">
+			<Text>Licht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REALISM_SETTING_MODERATE_NAME">
+			<Text>Matig</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REALISM_SETTING_HEAVY_NAME">
+			<Text>Zwaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REALISM_SETTING_HYPERREAL_NAME">
+			<Text>Hyperrealistisch</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DROUGHT_TOOLTIP_STRING">
+			<Text>{1_DroughtName} (nog {2_Turns} beurten)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TAB_CO2_BY_CIVILIZATION">
+			<Text>CO2 per beschaving</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TAB_CO2_BY_RESOURCE">
+			<Text>CO2 per hulpbron</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TAB_DEFORESTATION">
+			<Text>Ontbossing</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_CONTRIBUTING_TO_CLIMATE_CHANGE">
+			<Text>Bijdrage aan klimaatverandering</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_FORECAST">
+			<Text>Voorspelling</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_CO2_LEVELS">
+			<Text>CO2-niveaus</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_WORLD_SETTINGS">
+			<Text>Wereldinstellingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TODO">
+			<Text>[WIP] ???</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TEMPERATURE">
+			<Text>+{1_TEMP}°</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TEMPERATURE_SUBTEXT">
+			<Text>(verandering in Celsius sinds de oudheid)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TEMPERATURE_TOOLTIP">
+			<Text>Ontbossingsniveau: {1_Level}[NEWLINE][NEWLINE]{2_Description}[NEWLINE][NEWLINE]Door dit ontbossingsniveau is de snelheid waarmee de wereldtemperatuur door CO2-uitstoot stijgt met {3_CO2Mod}% veranderd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_WORLD_AGE">
+			<Text>Leeftijd van de wereld: {1_Name}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_REALISM">
+			<Text>Intensiteit van rampen: {1_NAME}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SHOW_ON_MAP">
+			<Text>Toon op kaart</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_AMOUNT_FROM_CLIMATE_CHANGE">
+			<Text>({1_Amount}% door klimaatverandering)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_VOLCANO_VOLATILE">
+			<Text>Instabiel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_VOLCANO_INACTIVE">
+			<Text>Inactief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_VOLCANO_ERUPTED">
+			<Text>Uitgebarsten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_VOLCANO_VOLATILE_NUM">
+			<Text>{1_Num} instabiel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_VOLCANO_INACTIVE_NUM">
+			<Text>{1_Num} inactief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_VOLCANO_ACTIVE_NUM">
+			<Text>{1_Num} actief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_VOLCANO_ERUPTED_NUM">
+			<Text>{1_Num} uitgebarsten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_POLAR_ICE">
+			<Text>Poolijs</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_LOST">
+			<Text>{1_Amount}% verloren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SEA_LEVEL">
+			<Text>Zeespiegel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_COASTAL_TILES_FLOODED_NUM">
+			<Text>Overstroomde kustgebiedsdelen: {1_Num}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_COASTAL_TILES_SUBMERGED_NUM">
+			<Text>Onder water verdwenen: {1_Num}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_CLIMATE_CHANGE_POINTS_TOOLTIP">
+			<Text>Klimaatveranderingspunten {1_Current}/{2_Required}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_FROM_WORLD_REALISM_NUM_TOOLTIP">
+			<Text>[ICON_Bullet]{1_Num} door intensiteit van rampen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_FROM_GLOBAL_TEMPERATURE_NUM_TOOLTIP">
+			<Text>[ICON_Bullet]{1_Num} door wereldtemperatuur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_EFFECTS_ADDED_THIS_PHASE_TOOLTIP">
+			<Text>Nieuwe effecten in deze fase</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_CHANCE_OF_STORMS_TOOLTIP">
+			<Text>Kans op stormen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_CHANCE_OF_RIVER_FLOODING_TOOLTIP">
+			<Text>Kans op rivieroverstroming</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_INCREASE_NUM_TOOLTIP">
+			<Text>Stijgt met +{1_Num}%</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SEA_LEVEL_RISE">
+			<Text>+{1_Num} meter</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SEA_LEVEL_RISES_NUM_TOOLTIP">
+			<Text>Zeespiegel stijgt met +{1_Num} meter</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TILES_AT_OR_BELOW_FLOOD_TOOLTIP">
+			<Text>[NEWLINE]Laaggelegen gebiedsdelen overstromen op of onder:[NEWLINE] {1_Name}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TILES_AT_OR_BELOW_SUBMERGE_TOOLTIP">
+			<Text>[NEWLINE]Laaggelegen gebiedsdelen verdwijnen onder water op of onder:[NEWLINE] {1_Name}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_POLAR_ICE_MELT_TOOLTIP">
+			<Text>Poolijs gesmolten {1_Num}%</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_PERCENT_CHANCE">
+			<Text>{1_Num}% kans</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_STORM_EVENT_DESCRIPTION_TOOLTIP">
+			<Text>STORM[NEWLINE][NEWLINE]Bij deze gebeurtenis:[NEWLINE]- Ontstaat een van vier mogelijke stormen (sneeuwstorm, stofstorm, orkaan of tornado), afhankelijk van het terrein op de plek van oorsprong.[NEWLINE]- Trekt de storm nog twee beurten over de kaart. Hij beschadigt gebouwen en landverbeteringen en maakt getroffen gebiedsdelen mogelijk vruchtbaarder.[NEWLINE][NEWLINE]Naarmate de wereldtemperatuur door de uitstoot van broeikasgassen stijgt, neemt de kans op stormen toe. Met schonere energiebronnen stijgt de wereldtemperatuur minder en blijft de kans op stormen kleiner.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_RIVER_FLOOD_EVENT_DESCRIPTION_TOOLTIP">
+			<Text>RIVIEROVERSTROMING[NEWLINE][NEWLINE]Bij deze gebeurtenis:[NEWLINE]- Overstromen de overstromingsvlaktes langs de getroffen rivier, die daardoor mogelijk vruchtbaarder worden.[NEWLINE]- Kunnen gebouwen en landverbeteringen op overstroomde gebiedsdelen worden geplunderd of verwoest.[NEWLINE][NEWLINE]Voorkom overstromingsschade door een dam of het wonder Groot Bad langs de getroffen rivier te bouwen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_VOLCANO_EVENT_DESCRIPTION_TOOLTIP">
+			<Text>VULKAAN[NEWLINE][NEWLINE]Bij deze gebeurtenis:[NEWLINE]- Krijgen gebiedsdelen zonder berg naast de uitbarsting vulkanische grond, waardoor ze mogelijk vruchtbaarder worden.[NEWLINE]- Kunnen gebouwen en landverbeteringen op die gebiedsdelen worden geplunderd of verwoest.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_DROUGHT_EVENT_DESCRIPTION_TOOLTIP">
+			<Text>DROOGTE[NEWLINE][NEWLINE]Bij deze gebeurtenis:[NEWLINE]- Worden boerderijen, kampen, plantages en weiden geplunderd, net als mekewaps, outbackstations en Cahokiaheuvels.[NEWLINE]- Kunnen deze landverbeteringen pas na de droogte worden herbouwd.[NEWLINE]- Leveren alle getroffen gebiedsdelen 1 [Icon_Food] voedsel minder op dan normaal.[NEWLINE][NEWLINE]Bouw een aquaduct, dam of trapput in je stad om [Icon_Food] voedselverlies door droogte te voorkomen. Droogte treft gebieden zonder landschapskenmerken. Houd wat bossen, regenwoud of moeras in de buurt van je steden om de kans op droogte te verkleinen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_POLAR_ICE_MELT_DESCRIPTION_TOOLTIP">
+			<Text>SMELTEND POOLIJS[NEWLINE][NEWLINE]Klimaatverandering bepaalt hoeveel gebiedsdelen met poolijs verloren gaan.[NEWLINE][NEWLINE]Gesmolten poolijs kan gunstige vaarroutes openen, maar draagt ook bij aan de stijging van de zeespiegel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_POLAR_ICE_MELT_ALERT_TOOLTIP">
+			<Text>De hoeveelheid gesmolten poolijs is onlangs bijgewerkt door klimaatverandering.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SEA_LEVEL_RISE_DESCRIPTION_TOOLTIP">
+			<Text>STIJGENDE ZEESPIEGEL[NEWLINE][NEWLINE]De zeespiegel is door klimaatverandering {1_Num} meter gestegen.[NEWLINE][NEWLINE]Door de stijgende zeespiegel krijgen steeds meer gebiedsdelen te maken met overstroming van de kust.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SEA_LEVEL_RISE_ALERT_TOOLTIP">
+			<Text>De zeespiegel is onlangs bijgewerkt door klimaatverandering.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_GLOBAL_CONTRIBUTIONS">
+			<Text>Wereldwijde bijdragen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_YOUR_CO2_CONTRIBUTION">
+			<Text>Jouw CO2-bijdrage</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_RESOURCE_CONSUMPTION_NUM_NAME">
+			<Text>door verbruik van {1_Amount} {2_ResourceName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_NO_ONE">
+			<Text>Niemand</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_YOU">
+			<Text>{1_CivName} (jij)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TOTAL_NUM">
+			<Text>Totaal: {1_Num}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TOTAL_NUM_W_MOD">
+			<Text>Totaal: {1_Num} ({2_Modifier}%)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_EVENT_HISTORY">
+			<Text>Eerdere gebeurtenissen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TOP_CONTRIBUTOR_NUM">
+			<Text>Grootste bijdrage: {1_Num}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_MY_CONTRIBUTION_NUM">
+			<Text>Mijn bijdrage: {1_Num}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_COLUMN_EVENT">
+			<Text>Gebeurtenis</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_COLUMN_NAME">
+			<Text>Naam</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_COLUMN_SEVERITY_LEVEL">
+			<Text>Ernst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_COLUMN_LOCATION">
+			<Text>Locatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_COLUMN_TRAITS">
+			<Text>Eigenschappen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_COLUMN_EFFECT">
+			<Text>Effect</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_COLUMN_AREA_EFFECTED">
+			<Text>Getroffen gebied</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_COLUMN_OCCURENCE">
+			<Text>Aantal keren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_COLUMN_DATE">
+			<Text>Datum</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_ENTRY_SEVERITY">
+			<Text>{1_Num}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_ENTRY_DATE">
+			<Text>BEURT {1_Turn}[NEWLINE]{2_Date}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_LOST_FERTILIZED_TILES">
+			<Text>Gebiedsdelen met minder vruchtbaarheid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_FERTILIZED_TILES">
+			<Text>Vruchtbaardere gebiedsdelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_DAMAGED_TILES">
+			<Text>Beschadigde gebiedsdelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_UNITS_LOST">
+			<Text>Verloren eenheden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_POP_LOST">
+			<Text>Verloren bevolking</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SEA_LEVEL_RISE_X_TURNS">
+			<Text>Volgende verandering van de zeespiegel verwacht over {1_Turns} beurten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_POLAR_ICE_MELT_X_TURNS">
+			<Text>Volgende smelt van poolijs verwacht over {1_Turns} beurten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_CO2_TOTAL_TOOLTIP">
+			<Text>De totale CO2-uitstoot is met {1_Modifier} procent aangepast vanwege het ontbossingsniveau van de planeet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_LAUNCHBAR_BANG_TOOLTIP">
+			<Text>De klimaatverandering is sterker geworden en heeft de volgende fase bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_MITIGATED">
+			<Text>( Tegengehouden )</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_RESOURCE_CONSUMED_LAST_TURN">
+			<Text>Je rijk heeft vorige beurt {1_Number} {2_Resource} verbruikt en daarmee {3_CO2Number : plural 1?{3_CO2Number} eenheid; other?{3_CO2Number} eenheden;} CO2 aan de atmosfeer toegevoegd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROCK_CONCERT_HEADER">
+			<Text>Rockconcert</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROCK_CONCERT_PERFORMANCE_BY">
+			<Text>Optreden van:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROCK_CONCERT_RESULTS">
+			<Text>Resultaat van het optreden:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_LEGENDS_OF_ROCK_TIER">
+			<Text>Optreden van topniveau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_LEGENDS_OF_ROCK_DESCRIPTION">
+			<Text>Je had erbij moeten zijn! Het was geweldig! Ik ging helemaal uit mijn dak! Hier kan niets tegenop! Vanaf nu koop ik elk album dat ze maken en ga ik naar elk concert dat ze geven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_HEADLINERS_TIER">
+			<Text>Optreden van het 2e niveau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_HEADLINERS_DESCRIPTION">
+			<Text>De laatste noot van het triomfantelijke slotnummer galmt na en versmelt met het geschreeuw en gejuich van het publiek. Iedereen gaat tevreden naar huis en neuriet de beste nummers van de band.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_RISING_STARS_TIER">
+			<Text>Optreden van het 3e niveau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_RISING_STARS_DESCRIPTION">
+			<Text>Het mooiste aan het concert van vanavond is straks, over een halfjaar. Dan zegt iedereen dat hij fan is en kan ik zeggen: "Ja, maar ik vond ze al goed voordat ze populair waren."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_OPENING_ACT_TIER">
+			<Text>Optreden van het 4e niveau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_OPENING_ACT_DESCRIPTION">
+			<Text>We gingen voor de hoofdact, maar het voorprogramma was veel beter dan ik had verwacht. Ik heb een shirt en een album gekocht. Moet je eens luisteren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_CREATIVE_DIFFERENCES_TIER">
+			<Text>Optreden van het 5e niveau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_CREATIVE_DIFFERENCES_DESCRIPTION">
+			<Text>Het was een meesterlijk en gevoelvol optreden, maar voor de band een bitterzoet moment. De leden maken al plannen voor nieuwe, eigen projecten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_AGING_ROCKERS_TIER">
+			<Text>Optreden van het laagste niveau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_AGING_ROCKERS_DESCRIPTION">
+			<Text>Het leven op tournee is zwaar en het publiek is minder talrijk en enthousiast dan vroeger. Maar het ergst waren de mensen die het optreden ironisch leuk vonden. Tijd om de gitaar aan de wilgen te hangen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROCK_CONCERT_RESULT_TOURISM">
+			<Text>Opgeleverd toerisme</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROCK_CONCERT_RESULT_TOURISM_TOOLTIP">
+			<Text>Het [ICON_Tourism] toerisme van dit optreden telt mee tegenover de speler die eigenaar is van deze concertlocatie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROCK_CONCERT_RESULT_ALBUMS">
+			<Text>Verkochte albums</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROCK_CONCERT_RESULT_ALBUMS_TOOLTIP">
+			<Text>Een hogere albumverkoop verhoogt het [ICON_Tourism] basistoerisme dat deze band met volgende concerten verdient.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROCK_CONCERT_RESULT_PROMOTION">
+			<Text>Promotie beschikbaar!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROCK_CONCERT_RESULT_PROMOTION_TOOLTIP">
+			<Text>De band mag een van de willekeurig aangeboden promoties kiezen om zijn vaardigheden te verbeteren voor het volgende optreden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROCK_CONCERT_RESULT_LEVEL_UP">
+			<Text>Niveau omhoog!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROCK_CONCERT_RESULT_LEVEL_UP_TOOLTIP">
+			<Text>Een hoger niveau vergroot de kans van deze band op een gunstig resultaat bij volgende concerten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROCK_CONCERT_RESULT_UNIT_LOST">
+			<Text>Eenheid verloren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROCK_CONCERT_RESULT_UNIT_LOST_TOOLTIP">
+			<Text>Balen, man!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_NEARBY_GREAT_WORKS">
+			<Text>Grootse Werken in de buurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_TOURISM_BOMB_DESCRIPTION">
+			<Text>Geef rockconcert</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_TOURISMBOMB_REQUIRES_NAME">
+			<Text>Je band heeft een naam nodig voordat hij het podium op kan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_BUILD_IMPROVEMENT_ADJACENT_DESCRIPTION">
+			<Text>Bouw landverbetering op aangrenzend gebiedsdeel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_UPGRADE_RESOURCE_INFO">
+			<Text>Vereist: {1_Amount} {2_ResourceIcon} {3_ResourceName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_PRODUCTION_RESOURCE_COST">
+			<Text>Vereist: {1_Amount} {2_ResourceIcon} {3_ResourceName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_BASE_RESOURCE_COST">
+			<Text>Basiskosten aan hulpbronnen: {1_Amount} {2_ResourceIcon} {3_ResourceName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_FEATURE_NATURAL_DISASTER_DISCOVERY">
+			<Text>Natuurramp aan de gang</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_FEATURE_NUCLEAR_DISASTER_DISCOVERY">
+			<Text>Kernramp aan de gang</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_BUILDING_PRODUCTION_DESCRIPTION">
+			<Text>Voeg [ICON_Production] productie toe aan een gebouw.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGETING_UNMET_PLAYER">
+			<Text>Deze noodsituatie is gericht op een speler die je nog niet hebt ontmoet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET_CITY">
+			<Text>DOELSTAD: {1_Target}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_KILL_ENEMY_MILITARY_DESC">
+			<Text>Eenheden van het doelwit uitschakelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_ATTACK_CITY_DESC">
+			<Text>Steden van het doelwit aanvallen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_MILITARY_IN_LAND_DESC">
+			<Text>Eenheden in het gebied van het doelwit houden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_RELIGION_IN_LAND_DESC">
+			<Text>Religieuze eenheden in het gebied van de doelstad houden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_GPP_DESC">
+			<Text>Punten voor [ICON_GREATPERSON] Belangrijke Personen per beurt verdienen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISCUSSION_EMERGENCY_MILITARY_TARGET_NAME">
+			<Text>Militaire noodsituatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISCUSSION_EMERGENCY_CITY_STATE_TARGET_NAME">
+			<Text>Stadstaatnoodsituatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISCUSSION_EMERGENCY_RELIGIOUS_TARGET_NAME">
+			<Text>Religieuze noodsituatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISCUSSION_EMERGENCY_NUCLEAR_TARGET_NAME">
+			<Text>Nucleaire noodsituatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISCUSSION_EMERGENCY_BACKSTAB_TARGET_NAME">
+			<Text>Verraadnoodsituatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISCUSSION_EMERGENCY_AID_REQUEST_TARGET_NAME">
+			<Text>Hulpverzoek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REQUEST_AID_NAME">
+			<Text>Hulpverzoek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISCUSSION_NOBEL_PRIZE_LITERATURE_NAME">
+			<Text>Nobelprijs voor de Literatuur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_NOBEL_PRIZE_LITERATURE_NAME">
+			<Text>Nobelprijs voor de Literatuur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISCUSSION_EMERGENCY_NOBEL_PRIZE_PHYSICS_NAME">
+			<Text>Nobelprijs voor de Natuurkunde</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_NOBEL_PHYSICS_NAME">
+			<Text>Nobelprijs voor de Natuurkunde</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISCUSSION_EMERGENCY_NOBEL_PRIZE_PEACE_NAME">
+			<Text>Nobelprijs voor de Vrede</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_NOBEL_PRIZE_PEACE_NAME">
+			<Text>Nobelprijs voor de Vrede</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_FLAVOR_SCORE_COMPETITION_CULTURAL">
+			<Text>"Laten we bewijzen welk land echt de thuisbasis van de knapste koppen is!"</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_SCORE_COMPETITION_CULTURAL">
+			<Text>Onze briljante [ICON_GREATPERSON] Belangrijke Personen wijzen de weg. Wie van ons steunt zijn eigen talenten het best?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_FLAVOR_SPACE_STATION">
+			<Text>"De ruimte is het volgende grote avontuur. Laten we samen de sprong wagen!"</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_SPACE_STATION">
+			<Text>We moeten samen een internationaal ruimtestation bouwen, met het beste van de wetenschap en techniek van alle landen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_FLAVOR_WORLD_GAMES">
+			<Text>"We hoeven niet met wapens te strijden. Laten we op de Spelen zien wie de beste is."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_WORLD_GAMES">
+			<Text>Onze beste atleten nemen het op tegen de besten van de wereld. Welk land gaat met het goud naar huis?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_FLAVOR_CLIMATE_ACCORDS">
+			<Text>"We delen allemaal deze planeet. Voor onze kinderen en hun kinderen moeten we haar beschermen."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_CLIMATE_ACCORDS">
+			<Text>We moeten allemaal ons steentje bijdragen om de CO2-voetafdruk van de mensheid te verkleinen. Toekomstige generaties zullen dankbaar zijn voor wie het meest doet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_WORLDS_FAIR_NAME">
+			<Text>Wereldtentoonstelling</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SPACE_STATION_NAME">
+			<Text>Internationaal ruimtestation</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_CLIMATE_ACCORDS_NAME">
+			<Text>Klimaatakkoord</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_WORLD_GAMES_NAME">
+			<Text>Wereldspelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_SPACEPORTS_DESC">
+			<Text>Ruimtehavens in stand houden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_CAMPUSES_DESC">
+			<Text>Campussen in stand houden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_ASTRONAUT_PROJECT_DESC">
+			<Text>Het project Train astronauten voltooien</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_CO2_FOOTPRINT_DESC">
+			<Text>Een veel lagere CO2-uitstoot hebben dan de grootste CO2-vervuiler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_DECOMMISSION_COAL_POWER_PLANT_DESC">
+			<Text>Het project Ontmantel kolencentrale voltooien</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_DECOMMISSION_OIL_POWER_PLANT_DESC">
+			<Text>Het project Ontmantel oliecentrale voltooien</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_DECOMMISSION_NUCLEAR_POWER_PLANT_DESC">
+			<Text>Het project Ontmantel kerncentrale voltooien</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_ATHLETE_PROJECT_DESC">
+			<Text>Het project Train atleten voltooien</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_STADIUMS_DESC">
+			<Text>Stadions in stand houden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_AQUATIC_CENTERS_DESC">
+			<Text>Zwemstadions in stand houden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_FLAVOR_GREAT_ARTISTS">
+			<Text>"Kunst overstijgt nationaliteit en is een zegen voor ons allen. Laten we hen eren die ons een glimp van hemel en hel laten zien."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_GREAT_ARTISTS">
+			<Text>Zweden reikt een Nobelprijs voor de Literatuur uit. Laten we bewijzen dat wij de grootste kunstenaars zijn en deze prestigieuze prijs winnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_GREAT_ARTISTS_DESC">
+			<Text>Punten voor [ICON_GreatWriter] Grote Schrijvers, [ICON_GreatArtist] Kunstenaars en [ICON_GreatMusician] Muzikanten verdienen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_EXTRA_EFFECTS_GREAT_ARTISTS">
+			<Text>+200% [ICON_Tourism] toerisme van Grootse Werken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_FLAVOR_GREAT_STEMS">
+			<Text>"Studie stuwt de mensheid naar de toekomst. Laten we de reuzen eren op wier schouders wij staan."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_GREAT_STEMS">
+			<Text>Zweden reikt een Nobelprijs voor de Natuurkunde uit. Laten we bewijzen dat wij het meest wetenschappelijk zijn ingesteld en deze prestigieuze prijs winnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_GREAT_STEMS_DESC">
+			<Text>Punten voor [ICON_GreatEngineer] Grote Ingenieurs, [ICON_GreatScientist] Wetenschappers en [ICON_GreatMerchant] Kooplieden verdienen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_EXTRA_EFFECTS_GREAT_STEMS">
+			<Text>+2 willekeurige [ICON_TechBoosted] Eureka's en +50% op productie van wijken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_FLAVOR_FAVOR">
+			<Text>"Niets verdient zoveel eer als een bijzonder streven naar vrede."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_FAVOR">
+			<Text>Zweden reikt een Nobelprijs voor de Vrede uit. Laten we bewijzen dat wij het vreedzaamst zijn en deze prestigieuze prijs winnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_FAVOR_DESC">
+			<Text>[ICON_Favor] Diplomatieke gunst verdienen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_EXTRA_EFFECTS_FAVOR">
+			<Text>De winnaar krijgt 2 gratis [ICON_GreatPerson] Belangrijke Personen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_SWEDEN_GAINS_FAVOR_DESCRIPTION">
+			<Text>Zweden ontvangt +50 [ICON_FAVOR] diplomatieke gunst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_FLAVOR_REQUEST_AID">
+			<Text>"We mogen andere beschavingen niet laten bezwijken onder het geweld van de natuur. Eén voor allen, allen voor één."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_REQUEST_AID">
+			<Text>{TargetName} is onlangs getroffen door een natuurramp. Onze hulp bij het herstel levert ons aanzien op bij het Wereldcongres.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_SEND_AID_GOLD_DESC">
+			<Text>[ICON_Gold] Goud aan het doelwit schenken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_SEND_AID_CO2_DESC">
+			<Text>CO2 uitstoten verlaagt je score.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_SEND_AID_WAR_DESC">
+			<Text>In oorlog zijn met het doelwit verlaagt je score.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_SEND_AID_PROJECT_DESC">
+			<Text>Het project Stuur hulp voltooien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REQUEST_MILITARY_AID_NAME">
+			<Text>Verzoek om militaire hulp</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_FLAVOR_REQUEST_MILITARY_AID">
+			<Text>"We moeten de slachtoffers van ongeremde agressie helpen."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_REQUEST_MILITARY_AID">
+			<Text>{TargetName} is het doelwit van een ongerechtvaardigde oorlog door een macht waartegen veel grieven bestaan. Onze hulp draagt bij aan het herstel van de vrede.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_POSITION_AND_HOW_TO">
+			<Text>Je staat op plaats {1_Position}. Verdien punten door:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_HOW_TO">
+			<Text>Verdien punten door:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_BUFF_DESCRIPTION_ACCESS_TO_SEND_AID_PROJECT">
+			<Text>Leden hebben toegang tot het project Stuur hulp.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_BUFF_DESCRIPTION_ACCESS_TO_TRAIN_ATHLETES_PROJECT">
+			<Text>Leden hebben toegang tot het project Train atleten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_BUFF_DESCRIPTION_ACCESS_TO_TRAIN_ASTRONAUTS_PROJECT">
+			<Text>Leden hebben toegang tot het project Train astronauten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_BUFF_DESCRIPTION_ACCESS_TO_DECOMMISSION_POWER_PLANT_PROJECTS">
+			<Text>Leden hebben toegang tot projecten om elektriciteitscentrales in hun steden te ontmantelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_TENTATIVE_COMPETE_WITH_OTHERS">
+			<Text>De leden strijden om de hoogste score binnen [ICON_Turn] {Turns} beurten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_COMPETE_WITH_OTHERS">
+			<Text>De leden strijden om de hoogste score.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_SHORT_COMPETE_WITH_OTHERS">
+			<Text>Strijd om de hoogste score</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_LIST_COMPETE_WITH_OTHERS">
+			<Text>Behaal een hoge score</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_SHORT_TARGET_RECEIVE_AID">
+			<Text>Ontvang hulp</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_REWARDS_HOSTILE_EXPLANATION">
+			<Text>Als de leden alle doelen voltooien voordat de tijd om is:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NON_HOSTILE_DESCRIPTION">
+			<Text>Als de tijd om is, worden de leden beloond op basis van hun score:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_FIRST_PLACE_DESCRIPTION">
+			<Text>Alleen het lid met de hoogste score ontvangt:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_TOP_TIER_DESCRIPTION">
+			<Text>Leden in de hoogste 25% van de scores ontvangen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_BOTTOM_TIER_DESCRIPTION">
+			<Text>Leden in de volgende 25% van de scores ontvangen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NO_TIER_DESCRIPTION">
+			<Text>Leden zonder score of in de laagste 50% van de scores ontvangen niets.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NO_SCORE_DESCRIPTION">
+			<Text>Leden zonder score ontvangen geen beloning.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_EXTRA_EFFECTS_DESCRIPTION">
+			<Text>Daarnaast:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_SINGLE_FIRST_PLACE_VICTORY_POINT_DESCRIPTION">
+			<Text>1 diplomatiek overwinningspunt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_CLIMATE_ACCORDS_FIRST_PLACE_VICTORY_POINT_DESCRIPTION">
+			<Text>1 diplomatiek overwinningspunt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_AID_REQUEST_FIRST_PLACE_VICTORY_POINT_DESCRIPTION">
+			<Text>2 diplomatieke overwinningspunten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_AID_REQUEST_TOP_TIER_FAVOR_DESCRIPTION">
+			<Text>100 [ICON_Favor] diplomatieke gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_CLIMATE_ACCORDS_TOP_TIER_FAVOR_DESCRIPTION">
+			<Text>100 [ICON_Favor] diplomatieke gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_AID_REQUEST_BOTTOM_TIER_FAVOR_DESCRIPTION">
+			<Text>50 [ICON_Favor] diplomatieke gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_WORLD_FAIR_TOP_TIER_FAVOR_DESCRIPTION">
+			<Text>50 [ICON_Favor] diplomatieke gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_WORLD_GAMES_TOP_TIER_FAVOR_DESCRIPTION">
+			<Text>50 [ICON_Favor] diplomatieke gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_ISS_TOP_TIER_FAVOR_DESCRIPTION">
+			<Text>50 [ICON_Favor] diplomatieke gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_CLIMATE_ACCORDS_BOTTOM_TIER_FAVOR_DESCRIPTION">
+			<Text>50 [ICON_Favor] diplomatieke gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_WORLD_FAIR_FIRST_PLACE_GREAT_PERSON_POINTS_DESCRIPTION">
+			<Text>100 punten voor [ICON_GREATPERSON] Belangrijke Personen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_WORLD_FAIR_TOP_TIER_CULTURE_DESCRIPTION">
+			<Text>2 boosts voor ontplooiingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_WORLD_FAIR_BOTTOM_TIER_CULTURE_DESCRIPTION">
+			<Text>1 boost voor een ontplooiing</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_WORLD_GAMES_FIRST_PLACE_CAMPUS_TOURISM_DESCRIPTION">
+			<Text>2 [ICON_Tourism] toerisme voor elke campus</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_WORLD_GAMES_TOP_TIER_STADIUMS_TOURISM_DESCRIPTION">
+			<Text>2 [ICON_Tourism] toerisme voor elk stadion</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_WORLD_GAMES_TOP_TIER_AQUATIC_CENTERS_TOURISM_DESCRIPTION">
+			<Text>2 [ICON_Tourism] toerisme voor elk zwemstadion</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_WORLD_GAMES_BOTTOM_TIER_STADIUMS_TOURISM_DESCRIPTION">
+			<Text>1 [ICON_Tourism] toerisme voor elk stadion</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_WORLD_GAMES_BOTTOM_TIER_AQUATIC_CENTERS_TOURISM_DESCRIPTION">
+			<Text>1 [ICON_Tourism] toerisme voor elk zwemstadion</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_ISS_FIRST_PLACE_SPACESHIP_SPEED_DESCRIPTION">
+			<Text>+3 lichtjaar per beurt voor het exoplaneetschip</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_ISS_TOP_TIER_SPACE_RACE_PRODUCTION_DESCRIPTION">
+			<Text>+40% [ICON_Production] productie voor ruimtewedloopprojecten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_ISS_BOTTOM_TIER_SPACE_RACE_PRODUCTION_DESCRIPTION">
+			<Text>+20% [ICON_Production] productie voor ruimtewedloopprojecten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NOBEL_PRIZE_LIT_FIRST_PLACE_ROCK_BAND_BUFF_DESCRIPTION">
+			<Text>+50 albumverkoop voor rockbands</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NOBEL_PRIZE_LIT_FIRST_PLACE_ROCK_BAND_CHEAPER_DESCRIPTION">
+			<Text>Rockbands zijn 20% goedkoper te koop</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NOBEL_PRIZE_LIT_TOP_TIER_ROCK_BAND_BUFF_DESCRIPTION">
+			<Text>+75 albumverkoop voor rockbands</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NOBEL_PRIZE_LIT_BOTTOM_TIER_ROCK_BAND_BUFF_DESCRIPTION">
+			<Text>+25 albumverkoop voor rockbands</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NOBEL_PRIZE_PHY_FIRST_PLACE_TECH_BOOST_DESCRIPTION">
+			<Text>1 boost voor een technologie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NOBEL_PRIZE_PHY_TOP_TIER_TECH_BOOST_DESCRIPTION">
+			<Text>1 boost voor een technologie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NOBEL_PRIZE_PHY_BOTTOM_TIER_TECH_BOOST_DESCRIPTION">
+			<Text>1 boost voor een technologie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NOBEL_PRIZE_PHY_FIRST_PLACE_UNIVERSITY_RESOURCES_DESCRIPTION">
+			<Text>Steden met een universiteit bouwen 1 extra van hun hulpbronnen op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NOBEL_PRIZE_PHY_TOP_TIER_UNIVERSITY_RESOURCES_DESCRIPTION">
+			<Text>Steden met een laboratorium bouwen 1 extra van hun hulpbronnen op</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NOBEL_PRIZE_PEACE_FIRST_PLACE_GREAT_MUSICIAN_DESCRIPTION">
+			<Text>1 [ICON_GreatMusician] Grote Muzikant</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NOBEL_PRIZE_PEACE_FIRST_PLACE_GREAT_SCIENTIST_DESCRIPTION">
+			<Text>1 [ICON_GreatScientist] Grote Wetenschapper</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NOBEL_PRIZE_PEACE_TOP_TIER_GREAT_ENGINEER_DESCRIPTION">
+			<Text>1 [ICON_GreatEngineer] Grote Ingenieur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NOBEL_PRIZE_PEACE_TOP_TIER_GREAT_ARTIST_DESCRIPTION">
+			<Text>1 [ICON_GreatArtist] Grote Kunstenaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_NOBEL_PRIZE_PEACE_BOTTOM_TIER_GREAT_ARTIST_DESCRIPTION">
+			<Text>1 [ICON_GreatArtist] Grote Kunstenaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_MEMBERS_GAIN_FAVOR_DESCRIPTION">
+			<Text>Leden krijgen 100 [ICON_Favor] diplomatieke gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_TARGET_GAINS_FAVOR_DESCRIPTION">
+			<Text>Het doelwit krijgt 200 [ICON_Favor] diplomatieke gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_IBRAHIM_TITLE">
+			<Text>De Grootvizier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_IBRAHIM_SHORT_TITLE">
+			<Text>Grootvizier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_GRAND_VISIER_NAME">
+			<Text>Grootvizier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_IBRAHIM_DESCRIPTION">
+			<Text>{LOC_GOVERNOR_IBRAHIM_NAME}, de vizier van Suleiman, is een gouverneur die zich richt op leger en diplomatie. Hij heeft een unieke promotieboom en is bovendien de enige gouverneur die naast eigen steden ook aan de hoofdstad van een andere beschaving kan worden toegewezen. Hij is geschikt om militaire operaties te ondersteunen, maar is ook een bekwaam diplomaat die de banden met bevriende beschavingen versterkt en spanningen met rivalen vermindert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_PASHA_NAME">
+			<Text>Pasja</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_PASHA_DESCRIPTION">
+			<Text>+20% [ICON_Production] productie voor alle militaire eenheden in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_HEAD_FALCONER_NAME">
+			<Text>Oppervalkenier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_HEAD_FALCONER_DESCRIPTION">
+			<Text>Alle bevriende eenheden die binnen het gebied van de stad vechten, krijgen +5 [ICON_Strength] gevechtskracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_SERASKER_NAME">
+			<Text>Serasker</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_SERASKER_DESCRIPTION">
+			<Text>Geeft alle eenheden binnen 10 gebiedsdelen van het stadscentrum +10 [ICON_Strength] gevechtskracht bij aanvallen op verdedigbare wijken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_CITY_GOVERNOR_ATTACK_DISTRICT_COMBAT_BONUS">
+			<Text>+{1_Amount} Serasker</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_KHASS_ODA_BASHI_NAME">
+			<Text>Khass-Oda-Bashi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_KHASS_ODA_BASHI_DESCRIPTION">
+			<Text>Indien gevestigd in de buitenlandse [ICON_Capital] hoofdstad van een bondgenoot, stijgen je bondgenootschapspunten met de eigenaar met nog eens 0,5 per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CAPOU_AGHA_NAME">
+			<Text>Capou Agha</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CAPOU_AGHA_DESCRIPTION">
+			<Text>Indien gevestigd in een buitenlandse [ICON_Capital] hoofdstad, nemen de [ICON_STAT_GRIEVANCE] grieven van de eigenaar van de stad tegen je per beurt met 1 extra af.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_GRAND_VISIER_DESCRIPTION">
+			<Text>Indien gevestigd in een buitenlandse [ICON_Capital] hoofdstad, oefent geen enkele stad van de eigenaar loyaliteitsdruk uit op jouw steden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_RENEWABLE_ENERGY_NAME">
+			<Text>Subsidie voor duurzame energie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_RENEWABLE_ENERGY_DESCRIPTION">
+			<Text>Alle windparken op zee, zonneparken, windparken, aardwarmtecentrales en waterkrachtcentrales in deze stad krijgen +2 [ICON_POWER] stroom en +2 [ICON_Gold] goud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_FORESTRY_MANAGEMENT_NAME">
+			<Text>Bosbeheer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_FORESTRY_MANAGEMENT_DESCRIPTION">
+			<Text>Deze stad krijgt +2 [ICON_Gold] goud van elk onverbeterd landschapskenmerk. Gebiedsdelen naast onverbeterde landschapskenmerken krijgen in deze stad +1 aantrekkingskracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_VICTORY_DIPLOMATIC_DESCRIPTION">
+			<Text>Voor een [COLOR:DiplomaticLabelCS]DIPLOMATIEKE[ENDCOLOR] overwinning moet je als eerste het vereiste aantal diplomatieke punten verzamelen. Als je bij een resolutie van het Wereldcongres stemt op de combinatie van doelwit en optie die wordt aangenomen, verdien je één diplomatiek punt. Extra punten verdien je met het voorstel Diplomatieke overwinning in het Wereldcongres, met de hoogste score bij hulpverzoeken, of door de technologie Drijvende nederzettingen, de ontplooiing Klimaatmaatregelen of een van de wonderen Vrijheidsbeeld, Mahabodhi tempel of Potalapaleis te voltooien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_VICTORY_DIPLOMATIC_BLURB">
+			<Text>Je eeuwenoude en eeuwige inzet voor een gezamenlijke vrede wordt het fundament van de wereld van morgen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_VICTORY_DIPLOMATIC_REQUIREMENT">
+			<Text>Diplomatieke punten: {1_NumDiplomaticPoints}/{2_TotalDiplomaticPoints}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_DIPLOMATIC_POINTS_TT">
+			<Text>Diplomatieke punten: {1_NumDiplomaticPoints}/{2_TotalDiplomaticPoints}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_LOCAL_INFORMANTS_NAME">
+			<Text>Lokale informanten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_FOREIGN_INVESTOR_NAME">
+			<Text>Buitenlandse investeerder</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_FOREIGN_INVESTOR_DESCRIPTION">
+			<Text>Indien gevestigd in een stadstaat, verzamel je de strategische hulpbronnen ervan. Als suzerein ontvang je twee keer zoveel van die strategische hulpbronnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_LOCAL_INFORMANTS_DESCRIPTION">
+			<Text>Vijandelijke spionnen opereren in deze stad 3 niveaus lager dan normaal.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_REINFORCED_INFRASTRUCTURE_NAME">
+			<Text>Versterkte materialen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_REINFORCED_INFRASTRUCTURE_DESCRIPTION">
+			<Text>De landverbeteringen, gebouwen en wijken van deze stad kunnen niet worden beschadigd door milieueffecten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_WATER_WORKS_NAME">
+			<Text>Waterwerken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_WATER_WORKS_DESCRIPTION">
+			<Text>+2 [ICON_HOUSING] huisvesting voor elke woonwijk en elk aquaduct in deze stad. +1 [ICON_AMENITIES] voorziening voor elk kanaal en elke dam in deze stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_CANNOT_ASSIGN_TO_UNREVEALED_CITY">
+			<Text>[COLOR_RED]De locatie van deze stad is nog niet bekend.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_AT_WAR_WITH_CIVILIZATION">
+			<Text>[COLOR_RED]Je bent in oorlog met deze beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_DENOUNCE_NO_GRIEVANCE">
+			<Text>Veroordeel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_GRIEVANCES_WITH_US">
+			<Text>{1_DiploState},[NEWLINE][COLOR_RED]{2_Grievances} [ICON_STAT_GRIEVANCE] grieven tegen ons.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_GRIEVANCES_WITH_THEM">
+			<Text>{1_DiploState},[NEWLINE][COLOR_GREEN]{2_Grievances} [ICON_STAT_GRIEVANCE] grieven tegen hen.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_GRIEVANCES_NONE">
+			<Text>{1_DiploState},[NEWLINE]Geen grieven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_XP2_RAZE_CITY_RAZE_FREE_CITY_EXPLANATION">
+			<Text>Verwoest de stad en verwijder haar met alle wijken en gebouwen van de kaart. Deze optie moet worden gekozen in de beurt waarin de stad wordt veroverd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_XP2_RAZE_CITY_KEEP_FREE_CITY_EXPLANATION">
+			<Text>Als je deze Vrije Stad houdt, leidt dat niet tot [ICON_STAT_GRIEVANCE] grieven met andere spelers.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_XP2_RAZE_CITY_LIBERATE_WARMONGER_EXPLANATION">
+			<Text>Als je deze stad bevrijdt, verdien je {1_Favor} [ICON_Favor] diplomatieke gunst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_XP2_RAZE_CITY_KEEP_WARMONGER_EXPLANATION">
+			<Text>Als je deze stad houdt, krijgt deze tegenstander {1_Grievances} [ICON_STAT_GRIEVANCE] grieven tegen ons.[NEWLINE][NEWLINE]Aan het eind van de oorlog worden de [ICON_STAT_GRIEVANCE] grieven teruggegeven of verdubbeld, afhankelijk van of je de stad houdt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_XP2_RAZE_CITY_KEEP_LAST_CITY_EXPLANATION">
+			<Text>Als je de laatste stad van deze tegenstander houdt, krijgen alle grootmachten {1_Grievances} [ICON_STAT_GRIEVANCE] grieven tegen ons (minder voor machten die ook in oorlog zijn met deze uitgeschakelde vijand).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_XP2_RAZE_CITY_RAZE_WARMONGER_EXPLANATION">
+			<Text>Als je deze stad verwoest, krijgt deze tegenstander {1_Grievances} [ICON_STAT_GRIEVANCE] grieven tegen ons!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_XP2_RAZE_CITY_RAZE_LAST_CITY_EXPLANATION">
+			<Text>Als je de laatste stad van deze tegenstander verwoest, krijgen alle grootmachten {1_Grievances} [ICON_STAT_GRIEVANCE] grieven tegen ons (minder voor machten die ook in oorlog zijn met deze uitgeschakelde vijand).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ACTION_FAILURE_REASON_INSUFFICIENT_FAVOR">
+			<Text>Niet mogelijk: {1_ActionType}[NEWLINE][COLOR_RED]Je hebt {2_FavorRequirement} [ICON_Favor] diplomatieke gunst nodig.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_WAR_DECLARED">
+			<Text>Oorlog tussen ons verklaard</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_CITY_STATE_WAR_DECLARED">
+			<Text>Oorlog verklaard aan stadstaat: {1_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_WAR_DECLARED_ALLY">
+			<Text>Oorlog verklaard aan bondgenoot: {1_CivName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_WAR_DECLARED_FRIEND">
+			<Text>Oorlog verklaard aan vriend: {1_CivName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_CITY_OCCUPIED">
+			<Text>Stad bezet: {1_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_LAST_CITY_OCCUPIED">
+			<Text>Laatste stad ingenomen: {1_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_CITY_RAZED">
+			<Text>Stad verwoest: {1_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_CITY_CEDED">
+			<Text>Stad afgestaan: {1_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_CITY_RETURNED">
+			<Text>Stad teruggegeven: {1_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_CITY_LIBERATED">
+			<Text>Stad bevrijd: {1_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_CITY_STATE_CONQUERED">
+			<Text>Stadstaat veroverd: {1_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_CITY_STATE_RAZED">
+			<Text>Stadstaat verwoest: {1_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_PROMISE_REFUSED">
+			<Text>Belofte geweigerd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_PROMISE_BROKEN">
+			<Text>Belofte gebroken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_TOOLTIP_DECAY_DOUBLED">
+			<Text>[NEWLINE]{1_Amount} door dubbele afname per beurt in deze periode: {2_Era}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_PROMISE_BEHAVIOR_CONTINUED">
+			<Text>Belofte geweigerd en gedrag voortgezet</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_DENOUNCED">
+			<Text>Veroordeeld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_TOOLTIP_HEADER">
+			<Text>{1_Grievances} [ICON_STAT_GRIEVANCE] grieven opgebouwd tegen {2_Civilization}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_TOOLTIP_AT_WAR">
+			<Text>IN OORLOG [ICON_STAT_GRIEVANCE] Grieven nemen pas af als de oorlog voorbij is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_TOOLTIP_DISABLED">
+			<Text>UITGESCHAKELD [ICON_STAT_GRIEVANCE] Grieven nemen niet af door een beleid dat je hebt ingevoerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_TOOLTIP_GAINING">
+			<Text>TOENAME VAN [ICON_STAT_GRIEVANCE] grieven per beurt door:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_TOOLTIP_LOSING">
+			<Text>AFNAME VAN [ICON_STAT_GRIEVANCE] grieven per beurt door:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_TOOLTIP_UNCHANGED">
+			<Text>STABIEL [ICON_STAT_GRIEVANCE] Het aantal grieven per beurt verandert niet:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_TOOLTIP_DECAY">
+			<Text>[NEWLINE]{1_Amount} door afname per beurt in deze periode: {2_Era}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_TOOLTIP_GOVERNOR">
+			<Text>[NEWLINE]{1_Amount} door een buitenlandse gouverneur die spanningen vermindert in de [ICON_Capital] hoofdstad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_TOOLTIP_POSSESS_CAPITAL">
+			<Text>[NEWLINE]{1_Amount} voor het bezetten van de oorspronkelijke [ICON_Capital] hoofdstad van de tegenstander.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_TOOLTIP_POSSESS_NON_CAPITAL">
+			<Text>[NEWLINE]{1_Amount} voor het bezetten van een stad van de tegenstander.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_TOOLTIP_DECAY_MODIFIER">
+			<Text>[NEWLINE][NEWLINE]Afname is +{1_Amount}% sneller bij deze leider.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_CULTURE_TOURIST_TOOLTIP_REDUCTION_MODIFIER">
+			<Text>{1_Tooltip}[NEWLINE]Totaal [ICON_Tourism] toerisme {2_Percent}% lager door hun andere effecten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNMENT_FAVOR_BONUS">
+			<Text>Opbouw van gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_FAVOR_PER_TURN">
+			<Text>Verdien {1_FavorPerTurn} [ICON_FAVOR] diplomatieke gunst per [ICON_Turn] beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_POLICY_REQUIRES_GOVERNMENT">
+			<Text>{1_NumGovernments : plural 1?VEREIST REGERINGSVORM; other?VEREIST REGERINGSVORM (een van deze);}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_STATE_PANEL_UNIQUE_SUZERAIN_BONUS_DISABLED">
+			<Text>(Uitgeschakeld door Wereldcongres)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_POINTS_FROM_YOUR_GOVERNOR">
+			<Text>[NEWLINE]{1_Amount} punten van je gouverneur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_POINTS_FROM_THEIR_GOVERNOR">
+			<Text>[NEWLINE]{1_Amount} punten van de gouverneur van je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TOP_PANEL_FAVOR_TOOLTIP">
+			<Text>Dit is diplomatieke gunst, een valuta om stemmen mee te kopen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_INTRO_TITLE">
+			<Text>WELKOM BIJ HET WERELDCONGRES</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SPECIAL_CONGRESS_INTRO_TITLE">
+			<Text>SPECIALE ZITTING VAN HET WERELDCONGRES</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_IS_CURRENTLY_IN_SESSION">
+			<Text>Het Wereldcongres is nu in zitting.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_IS_CURRENTLY_IN_A_SPECIAL_SESSION">
+			<Text>Het Wereldcongres houdt nu een speciale zitting.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_INTRO_BODY_1">
+			<Text>Het Wereldcongres is nu in zitting! Elke wereldleider moet stemmen over de voorliggende voorstellen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_INTRO_BODY_2">
+			<Text>Zodra iedereen heeft gestemd, worden de winnende voorstellen van kracht tot de volgende bijeenkomst van het Wereldcongres.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SPECIAL_CONGRESS_INTRO_BODY_1">
+			<Text>Het Wereldcongres is bijeengeroepen voor een speciale zitting om bespreekpunten te behandelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SPECIAL_CONGRESS_INTRO_BODY_2">
+			<Text>Zodra iedereen heeft gestemd, worden aangenomen bespreekpunten van kracht en beginnen de bijbehorende noodsituaties.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TITLE">
+			<Text>HET WERELDCONGRES: IN ZITTING</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_CHOOSE_TITLE">
+			<Text>HET WERELDCONGRES: IN ZITTING</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_END">
+			<Text>HET WERELDCONGRES: ZITTING VOLTOOID!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NOT_IN_SESSION">
+			<Text>HET WERELDCONGRES: NIET IN ZITTING</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_VOTE_NORMAL_SESSION_DESCRIPTION">
+			<Text>Bedenk hoe je je kansen in het Wereldcongres het best kunt benutten. Gebruik je verzamelde [ICON_FAVOR] diplomatieke gunst om te stemmen over voorstellen die belangrijk zijn voor jou en je volk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_VOTE_SPECIAL_SESSION_DESCRIPTION">
+			<Text>Recente gebeurtenissen vragen de aandacht van het Wereldcongres. Gebruik je verzamelde [ICON_FAVOR] diplomatieke gunst om te stemmen over bespreekpunten die belangrijk zijn voor jou en je volk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_SUBMIT_PROPOSALS_CONFIRM">
+			<Text>Weet je zeker dat je deze voorstellen wilt indienen?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_SPECIAL_SESSION_CONFIRM">
+			<Text>Weet je zeker dat je deze voorstellen wilt indienen?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_SPECIAL_SESSION_TITLE">
+			<Text>HET WERELDCONGRES: SPECIALE ZITTING</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_SPECIAL_SESSION_END">
+			<Text>HET WERELDCONGRES: SPECIALE ZITTING VOLTOOID!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_SPECIAL_SESSION_INSTRUCTIONS">
+			<Text>Gebruik [ICON_FAVOR] diplomatieke gunst om over deze bespreekpunten te stemmen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_RESULTS_TITLE">
+			<Text>HET WERELDCONGRES: RESULTATEN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_RESULTS_DESCRIPTION">
+			<Text>Bekijk de uitkomst van de laatste zitting van het Wereldcongres.[NEWLINE]Het congres komt over {1_Turns} beurten weer bijeen, of eerder als er een speciale zitting wordt aangevraagd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_EFFECTS_DESCRIPTION">
+			<Text>Deze voorstellen (uit alle eerdere zittingen van het Wereldcongres) zijn nu van kracht:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_AVAILABLE_PROPOSALS_DESCRIPTION">
+			<Text>Hier kun je een speciale zitting van het Wereldcongres aanvragen als je genoeg [ICON_FAVOR] diplomatieke gunst hebt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_INTRO_ACCEPT">
+			<Text>Begin met stemmen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_GRIEVANCE_VALUE">
+			<Text>[ICON_GRIEVANCE] {1_Grievances}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_GRIEVANCE_DEFINITION">
+			<Text>Je hebt [ICON_GRIEVANCE_TT] {1_Grievances} grieven tegen deze leider</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NEXT">
+			<Text>Volgende</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREV">
+			<Text>Vorige</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_SUBMIT">
+			<Text>Indienen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_RETURN">
+			<Text>Terug naar spel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_FAVOR">
+			<Text>[ICON_FAVOR] {1_Favor}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_CATEGORY_FAVOR">
+			<Text>Kosten: [ICON_FAVOR] {1_Favor}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_FAVOR_TITLE">
+			<Text>[ICON_FAVOR_LARGE] {1_Favor}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BETWEEN_TURNS_TITLE">
+			<Text>Wachten op andere spelers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BETWEEN_TURNS_TITLE_YOU">
+			<Text>Wachten op jou</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BETWEEN_TURNS_WAITING">
+			<Text>Wachten op voorstellen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BETWEEN_TURNS_SUBMITTED">
+			<Text>Voorstel ingediend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BETWEEN_TURNS_READY">
+			<Text>Alle voorstellen ingediend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BETWEEN_TURNS_DESCRIPTION">
+			<Text>Het Wereldcongres komt weer bijeen zodra de overige spelers hun voorstellen hebben ingediend.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_HUD_BAR_TIME_UNTIL_NEXT_SESSION">
+			<Text>Tijd tot volgende zitting:{1_Turns : plural 1? {1_Turns} beurt; other? {1_Turns} beurten;}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_MEMBERS">
+			<Text>Congresleden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_RESULTS_PROPOSALS_ENACTED">
+			<Text>Aangenomen voorstellen: ({1_Proposals})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_DELIBERATION_PROPOSED_TARGET">
+			<Text>Kies een doelwit voor deze resolutie:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PROPOSED_BY">
+			<Text>Voorgesteld door {1_Senders}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PROPOSAL_PASSED">
+			<Text> - [COLOR:Civ6Green]AANGENOMEN[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PROPOSAL_PASSED_TIE">
+			<Text> - [COLOR:Civ6Green]AANGENOMEN NA STAKING VAN STEMMEN[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PROPOSAL_FAILED">
+			<Text> - [COLOR:Civ6Red]VERWORPEN[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PROPOSAL_FAILED_TIE">
+			<Text> - [COLOR:Civ6Red]VERWORPEN NA STAKING VAN STEMMEN[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_LEADER_FAVOR">
+			<Text>Deze leider heeft [ICON_FAVOR] {1_Num} diplomatieke gunst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_PLAYER_FAVOR">
+			<Text>Je hebt [ICON_FAVOR] {1_Num} diplomatieke gunst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_PLAYER_FAVOR_TO_SPEND">
+			<Text>Zoveel [ICON_FAVOR] diplomatieke gunst kun je nog uitgeven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_RESOLUTIONS_FAVOR_COST_WITH_REFUND">
+			<Text>Je geeft [ICON_FAVOR] {1_Num} diplomatieke gunst uit aan resoluties. Als het Wereldcongres het niet eens is met je keuzes, krijg je een deel van je gunst terug.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_DISCUSIONS_FAVOR_COST_WITH_REFUND">
+			<Text>Je geeft [ICON_FAVOR] {1_Num} diplomatieke gunst uit aan deze bespreekpunten. Als het Wereldcongres het niet eens is met je stemmen, krijg je een deel van je gunst terug.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_DISCUSIONS_FAVOR_COST_NO_REFUND">
+			<Text>Je geeft [ICON_FAVOR] {1_Num} diplomatieke gunst uit om deze bespreekpunten voor te stellen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_INSUFFICIENT_FAVOR_COST">
+			<Text>Onvoldoende [ICON_FAVOR] diplomatieke gunst. Je hebt minstens [ICON_FAVOR] {1_Num} diplomatieke gunst nodig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_NO_VOTING_DOWN">
+			<Text>Stem op het doelwit waarvoor deze resolutie moet gelden en op het effect dat moet worden ingevoerd. Je eerste stem is gratis.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_PLEASE_VOTE_AGAINST_TARGET">
+			<Text>Stem tegen dit bespreekpunt. Als het wordt aangenomen, word jij het doelwit van deze noodsituatie. Je eerste stem is gratis.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_PLEASE_VOTE_AGAINST">
+			<Text>Stem tegen dit bespreekpunt. Zelfs als het wordt aangenomen, doe je niet mee aan de competitie met score die eruit volgt. Je eerste stem is gratis.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_PLEASE_VOTE_FOR">
+			<Text>Stem voor dit bespreekpunt. Als het wordt aangenomen, doe je mee aan de competitie met score die eruit volgt. Je eerste stem is gratis.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_TIE_EXPLANATION">
+			<Text>Als de stemmen staken, wint het doelwit waaraan beschavingen bij het stemmen het grootste percentage van hun [ICON_Favor] diplomatieke gunst hebben besteed.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_SELECT_ONE">
+			<Text>Je moet minstens één voorstel indienen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_SELECT_ALL">
+			<Text>Je moet over alle ingediende voorstellen stemmen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_GAME_PAUSED">
+			<Text>Je kunt niet verder terwijl het spel is gepauzeerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_PROPOSAL_COST">
+			<Text>Dit bespreekpunt kost {1_Num} [ICON_FAVOR] diplomatieke gunst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_CATEGORY_COST">
+			<Text>Alle bespreekpunten in deze categorie kosten {1_Num} [ICON_FAVOR] diplomatieke gunst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_PROPOSAL_REFUND">
+			<Text>Verwijder dit bespreekpunt en krijg {1_Num} [ICON_FAVOR] diplomatieke gunst terug.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_VOTE_UP">
+			<Text>Voeg een stem toe voor {1_Num} [ICON_FAVOR] diplomatieke gunst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_VOTE_DOWN">
+			<Text>Verwijder een stem en krijg {1_Num} [ICON_FAVOR] diplomatieke gunst terug.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_VOTE_UP_SUMMARY">
+			<Text>Je staat op het punt {1_Votes} {1_Votes : plural 1?stem; other?stemmen;} voor dit bespreekpunt uit te brengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_VOTE_DOWN_SUMMARY">
+			<Text>Je staat op het punt {1_Votes} {1_Votes : plural 1?stem; other?stemmen;} tegen dit bespreekpunt uit te brengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_VOTE_COST">
+			<Text>{1_Icon} {2_Votes} {2_Votes : plural 1?stem kost; other?stemmen kosten;} {3_Cost} [ICON_FAVOR] diplomatieke gunst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_NEW_RESOLUTION">
+			<Text>Deze resolutie is aangenomen tijdens de laatste zitting van het Wereldcongres.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_NEW_PROPOSAL">
+			<Text>Dit bespreekpunt is aangenomen tijdens de laatste zitting van het Wereldcongres.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_MAX_ONE_PROPOSAL">
+			<Text>Je kunt per speler maar één resolutie voorstellen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_A_VOTES">
+			<Text>A:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_A_VOTES_TT">
+			<Text>De volgende spelers kozen uitkomst A:[NEWLINE][NEWLINE]{1_players}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREFERRED_VOTES_TT">
+			<Text>De volgende spelers hebben een voorkeur voor deze uitkomst:[NEWLINE][NEWLINE]{1_players}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_A_VOTES_TT_SUMMARY">
+			<Text>Je staat op het punt {1_Amount} {1_Amount : plural 1?stem; other?stemmen;} voor uitkomst A uit te brengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_B_VOTES">
+			<Text>B:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_B_VOTES_TT">
+			<Text>De volgende spelers kozen uitkomst B:[NEWLINE][NEWLINE]{1_players}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_B_VOTES_TT_SUMMARY">
+			<Text>Je staat op het punt {1_Amount} {1_Amount : plural 1?stem; other?stemmen;} voor uitkomst B uit te brengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_SELECT_TARGET">
+			<Text>Kies een doelwit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_LAST_SESSION_RESULTS">
+			<Text>Resultaten van de laatste zitting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_ACTIVE_EFFECTS">
+			<Text>Actieve effecten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_AVAILABLE_PROPOSALS">
+			<Text>Beschikbare voorstellen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_CONFIRM_SUBMIT_PROPOSALS">
+			<Text>Het indienen van de gekozen bespreekpunten kost [ICON_FAVOR] {1_NumFavor} diplomatieke gunst en leidt tot een speciale zitting van het Wereldcongres in de volgende beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_REVIEW_PROPOSAL_TARGET">
+			<Text>Gekozen doelwit:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_REVIEW_PROPOSAL_OUTCOME">
+			<Text>Gekozen uitkomst: {1_ChoiceLabel}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIEW_PROPOSAL_TARGET">
+			<Text>Gekozen doelwit:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIEW_PROPOSAL_OUTCOME">
+			<Text>Gekozen uitkomst: {1_ChoiceLabel}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_REVIEW_PROPOSAL_REJECTED_OUTCOME">
+			<Text>Verworpen uitkomst: {1_ChoiceLabel}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_REVIEW_VOTER_TARGET">
+			<Text>Koos doelwit:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_REVIEW_VOTER_OUTCOME">
+			<Text>Koos uitkomst: {1_ChoiceLabel}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NO_AVAILABLE_PROPOSALS_TT">
+			<Text>Je hebt geen voorstellen om bij het Wereldcongres in te dienen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TURNS_LEFT_TT">
+			<Text>Dit effect van het Wereldcongres vervalt over [ICON_TURN] {1_Turns} {1_Turns : plural 1?beurt; other?beurten;}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TARGET_RESOLUTION_TT">
+			<Text>Is het doelwit van deze resolutie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TARGET_PROPOSAL_TT">
+			<Text>Is het doelwit van deze competitie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_REVIEW_A_VOTES_TT">
+			<Text>{1_Votes} {1_Votes : plural 1?stem is; other?stemmen zijn;} uitgebracht voor uitkomst A.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_REVIEW_B_VOTES_TT">
+			<Text>{1_Votes} {1_Votes : plural 1?stem is; other?stemmen zijn;} uitgebracht voor uitkomst B.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_REVIEW_UP_VOTES_TT">
+			<Text>{1_Votes} {1_Votes : plural 1?stem is; other?stemmen zijn;} uitgebracht voor deze competitie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_REVIEW_DOWN_VOTES_TT">
+			<Text>{1_Votes} {1_Votes : plural 1?stem is; other?stemmen zijn;} uitgebracht tegen deze competitie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_REVIEW_A_VOTES_PLAYER_TT">
+			<Text>{1_PlayerName} bracht {2_Votes} {2_Votes : plural 1?stem; other?stemmen;} uit voor uitkomst A.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_REVIEW_B_VOTES_PLAYER_TT">
+			<Text>{1_PlayerName} bracht {2_Votes} {2_Votes : plural 1?stem; other?stemmen;} uit voor uitkomst B.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_REVIEW_UP_VOTES_PLAYER_TT">
+			<Text>{1_PlayerName} bracht {2_Votes} {2_Votes : plural 1?stem; other?stemmen;} uit voor deze competitie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_REVIEW_DOWN_VOTES_PLAYER_TT">
+			<Text>{1_PlayerName} bracht {2_Votes} {2_Votes : plural 1?stem; other?stemmen;} uit tegen deze competitie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_EMPTY">
+			<Text>Over {1_Turns} {1_Turns : plural 1?beurt; other?beurten;} begint een zitting van het Wereldcongres.[NEWLINE][NEWLINE]Je kunt het congres ook voor een speciale zitting bijeenroepen door een beschikbaar voorstel te kiezen. Bij crises in de wereld komen nieuwe voorstellen beschikbaar.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_OR">
+			<Text>OF</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_CHOICE_A">
+			<Text>A</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_CHOICE_B">
+			<Text>B</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PASS">
+			<Text>Overslaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_ADD_PROPOSALS">
+			<Text>Voorstellen toevoegen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_CITY_STATE_EMERGENCY_SUMMARY">
+			<Text>"{TargetName} heeft {OldCityName} ingenomen. We moeten de onafhankelijkheid van de stad herstellen."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_RELIGIOUS_EMERGENCY_SUMMARY">
+			<Text>"{TargetName} heeft {OldCityName} bekeerd tot {NewReligion}. We moeten dit nieuwe geloof uitroeien."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BETRAYAL_EMERGENCY_SUMMARY">
+			<Text>"{TargetName} heeft {OldPlayerName} verraden. We moeten dit verraad bestraffen."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_MILITARY_EMERGENCY_SUMMARY">
+			<Text>"{TargetName} heeft {OldCityName} ingenomen. We moeten ons tegen deze agressie verzetten."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NUCLEAR_EMERGENCY_SUMMARY">
+			<Text>"{TargetName} heeft een kernwapen gebruikt. We moeten deze verachtelijke daad bestraffen."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_AID_REQUEST_SUMMARY">
+			<Text>"{TargetName} is getroffen door een natuurramp. We moeten helpen bij het herstel."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_MILITARY_AID_REQUEST_SUMMARY">
+			<Text>"{TargetName} is het doelwit van een agressieve vijand. We moeten de verdediging bekostigen."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_CLIMATE_ACCORD_SUMMARY">
+			<Text>"We delen allemaal deze planeet. Voor onze kinderen en hun kinderen moeten we haar beschermen."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_WORLD_GAMES_SUMMARY">
+			<Text>"Atletisch vermogen hoef je niet op het slagveld te bewijzen. Laten we met sport uitmaken wie de sterkste is."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_WORLDS_FAIR_SUMMARY">
+			<Text>"Welk land heeft de beste makers en uitvinders? Laten we kijken wie de knapste koppen heeft."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_ISS_SUMMARY">
+			<Text>"De ruimte is te groot voor één beschaving. Laten we samen dit onbekende gebied verkennen."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NOBEL_PRIZE_PEACE_SUMMARY">
+			<Text>"Zweden wil het vreedzaamste land eren. We zullen zien wie van ons dat is."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NOBEL_PRIZE_LITERATURE_SUMMARY">
+			<Text>"Zweden wil uitmuntend schrijverschap eren. We zullen zien wie de beste literatuur voortbrengt."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NOBEL_PRIZE_SCIENCE_SUMMARY">
+			<Text>"Zweden wil wetenschappelijk leiderschap eren. We zullen zien wie de wetenschap het best stimuleert."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_EMERGENCY_COMPLETED">
+			<Text>{1_Name} VOLTOOID</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_EMERGENCY_ONGOING">
+			<Text>LOPEND: {1_Name}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_COMPETITION_COMPLETED">
+			<Text>COMPETITIE VOLTOOID</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_COMPETITION_ONGOING">
+			<Text>LOPENDE COMPETITIE</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_YOU_WIN">
+			<Text>JIJ WINT!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_LEADER_WINS">
+			<Text>{1_Name} WINT!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_MEMBERS_WIN">
+			<Text>LEDEN WINNEN!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_TARGET_WINS">
+			<Text>DOELWIT WINT!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_YOU_EARNED_BRONZE">
+			<Text>Je hebt [ICON_Reward_Bronze] BRONZEN beloningen verdiend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_YOU_EARNED_SILVER">
+			<Text>Je hebt [ICON_Reward_Silver] ZILVEREN beloningen verdiend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_YOU_EARNED_GOLD">
+			<Text>Je hebt [ICON_Reward_Gold] GOUDEN beloningen verdiend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_YOU_EARNED_NONE">
+			<Text>Je hebt [ICON_Reward_None] geen beloningen verdiend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_YOU_EARNED_TARGET">
+			<Text>Je hebt [ICON_Reward_Target] beloningen voor het doelwit verdiend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_YOU_EARNED_MEMBER">
+			<Text>Je hebt [ICON_Reward_Member] beloningen voor leden verdiend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_GOLD_TIER">
+			<Text>[ICON_Reward_Gold] GOUD</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_SILVER_TIER">
+			<Text>[ICON_Reward_Silver] ZILVER</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_BRONZE_TIER">
+			<Text>[ICON_Reward_Bronze] BRONS</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_MEMBERS_TIME_SUCCESS">
+			<Text>De leden hebben hun doel op tijd voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_MEMBERS_TIME_FAIL">
+			<Text>De leden hebben hun doel niet op tijd voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_AID_REQUEST_SUCCESS">
+			<Text>De leden hebben binnen de gestelde tijd alle hulp gestuurd die ze konden. Eén weldoener steekt boven de rest uit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_COMPETITION_SUCCESS">
+			<Text>Deze vreedzame competitie tussen wereldmachten is ten einde. Eén beschaving steekt boven de rest uit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_NOBEL_PRIZE_LITERATURE_SUCCESS">
+			<Text>Zweden heeft de prestigieuze Nobelprijs voor de Literatuur uitgereikt aan de meest kunstzinnige beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_NOBEL_PRIZE_PEACE_SUCCESS">
+			<Text>Zweden heeft de prestigieuze Nobelprijs voor de Vrede uitgereikt aan de vreedzaamste beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_NOBEL_PRIZE_SCIENCE_SUCCESS">
+			<Text>Zweden heeft de prestigieuze Nobelprijs voor de Natuurkunde uitgereikt aan de meest wetenschappelijk ingestelde beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_SILVER_TIER_CHILD">
+			<Text>Alle zilveren beloningen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_GOLD_TIER_TITLE">
+			<Text>[ICON_Reward_Gold] Gouden beloningen (voor de hoogste score):</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_SILVER_TIER_TITLE">
+			<Text>[ICON_Reward_Silver] Zilveren beloningen (voor de hoogste 25% van de scores):</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_BRONZE_TIER_TITLE">
+			<Text>[ICON_Reward_Bronze] Bronzen beloningen (voor de volgende 25% van de scores):</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_TARGET_TIER_TITLE">
+			<Text>[ICON_Reward_Target] Beloningen voor het doelwit (als de tijd om is):</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_MEMBER_TIER_TITLE">
+			<Text>[ICON_Reward_Member] Beloningen voor leden (als de doelen op tijd worden voltooid):</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_NO_TIER_TITLE_BOTTOM">
+			<Text>[ICON_Reward_None] Spelers die buiten de prijzen vallen, ontvangen geen beloning</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCORED_COMPETITION_NO_TIER_TITLE_NONE">
+			<Text>[ICON_Reward_None] Leden zonder score ontvangen geen beloning</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_TOURISMBOMB_DESCRIPTION">
+			<Text>Je manager verwacht op deze locatie {1_Tourism} [ICON_TOURISM] toerisme op te leveren.[NEWLINE][NEWLINE]De kans is {2_Death}% dat deze rockers hier hun laatste optreden geven en daarna stoppen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_TOURISMBOMB_DIFFERENT_OWNER">
+			<Text>Moet op een gebiedsdeel van een andere grote beschaving zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_TOURISMBOMB_LOCATION">
+			<Text>Vereist een geschikte locatie, zoals een wonder, een wijk met een van de vereiste gebouwen, of een speciale plek die een promotie van de band toestaat.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_TOURISMBOMB_NOTPLAYED">
+			<Text>Je mag niet meerdere keren op hetzelfde gebiedsdeel optreden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_REPAIR_BLOCKED_BY_DROUGHT">
+			<Text>Deze landverbetering kan niet worden hersteld tijdens een droogte.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_IMPROVEMENT_BLOCKED_BY_DROUGHT">
+			<Text>Deze landverbetering kan niet worden gebouwd tijdens een droogte.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_HIGHLEVEL_SPY">
+			<Text>Spion is geheim agent of beter</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_ACTION_HIGHLEVEL_SPY">
+			<Text>   (extra zichtbaarheid bij geheim agent of meesterspion)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_SPY_BREACH_DAM_DESCRIPTION">
+			<Text>Blaas dam op</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_BREACH_DAM_REWARD">
+			<Text>plundert de dam zodat het water de riviervallei overstroomt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_BREACH_DAM">
+			<Text>De riviervallei met een dam onder water zetten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_VIEW_ENABLED_TT">
+			<Text>[NEWLINE]Klik om stadsdetails te bekijken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_VIEW_DISABLED_TT">
+			<Text>[NEWLINE][COLOR_RED]Verhoog het toegangsniveau om de details van deze stad te bekijken[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_ADDITIONAL_FERTILITY">
+			<Text>Kan extra opbrengst krijgen door milieueffecten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_MAY_ERUPT">
+			<Text>Kan uitbarsten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_SCIENCE_DETAILS_EXP2">
+			<Text>Voor een [COLOR:ResScienceLabelCS]WETENSCHAPS[ENDCOLOR]overwinning moet je 4 grote mijlpalen bereiken:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_SCIENCE_NO_LAUNCH">
+			<Text>Exoplaneetexpeditie is nog niet gelanceerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_SCIENCE_HAS_MOVED">
+			<Text>Exoplaneetexpeditie heeft {1_LightYearsTraveled} / {2_LightYearsTotalNeeded} {2_LightYearsTotalNeeded : plural 1?lichtjaar; other?lichtjaren;} afgelegd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_SCIENCE_IS_MOVING">
+			<Text>Exoplaneetexpeditie reist {1_LightYearsPerTurn} {1_LightYearsPerTurn : plural 1?lichtjaar; other?lichtjaren;} per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_SCIENCE_LIGHT_YEARS">
+			<Text>lichtjaar.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_SCIENCE_LIGHT_YEARS_PER_TURN">
+			<Text>lichtjaar per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_SCIENCE_REQUIREMENT_4">
+			<Text>Lanceer een exoplaneetexpeditie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_SCIENCE_REQUIREMENT_FINAL">
+			<Text>Laat de exoplaneetexpeditie {1_NumLightYears} lichtjaar afleggen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_PANEL_POWER_CURRENT_POWER">
+			<Text>Opgewekt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_PANEL_POWER_REQUIRED_POWER">
+			<Text>Vereist</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_PANEL_POWER_FULLY_POWERED_STATUS">
+			<Text>Deze stad wordt volledig van stroom voorzien. Alle bouwwerken die [ICON_Power] stroom gebruiken, werken op volle kracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_PANEL_POWER_UNPOWERED_STATUS">
+			<Text>Deze stad wordt niet volledig van stroom voorzien. Alle bouwwerken die [ICON_Power] stroom gebruiken, zijn minder effectief.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

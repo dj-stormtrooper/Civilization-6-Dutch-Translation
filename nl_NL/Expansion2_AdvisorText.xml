@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_INTRO_TO_WORLD_CONGRESS">
+			<Text>We zijn uitgenodigd voor het Wereldcongres. Op dit internationale toneel beslissen we over belangrijke zaken die de hele wereld aangaan en stemmen we over resoluties en overeenkomsten tussen wereldleiders.[NEWLINE][NEWLINE]Het Wereldcongres komt elke 30 beurten bijeen (op standaardsnelheid). Tijdens het congres stemmen spelers met hun verzamelde [ICON_Favor] diplomatieke gunst over resoluties en bespreekpunten. Zo beïnvloeden ze hoe de spelregels veranderen tot het volgende congres.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_WORLD_CONGRESS_STAGE_2">
+			<Text>We zijn opgeroepen voor deze speciale zitting van het Wereldcongres. Een noodsituatie vraagt de aandacht van de wereld.[NEWLINE][NEWLINE]Een speciale zitting kan elke 15 beurten (op standaardsnelheid) worden bijeengeroepen door spelers die last hebben van omstandigheden die een noodsituatie kunnen veroorzaken. Dat kan door een andere speler komen (zoals bij een militaire noodsituatie) of door het milieu (zoals bij een verzoek om hulp). In deze fase moeten spelers die bij de noodsituatie betrokken kunnen raken, over het bespreekpunt stemmen. Als het wordt aangenomen, doen de spelers die ervoor stemden mee aan de noodsituatie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_WORLD_CONGRESS_STAGE_OVER">
+			<Text>Het Wereldcongres is afgelopen. Het komt binnenkort weer bijeen, maar profiteer intussen van de nieuwe spelregels! Je kunt ze bekijken via Diplomatie, door op het bovenste pictogram links te klikken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_FLOODPLAIN_REVEAL">
+			<Text>Deze rivier heeft overstromingsvlaktes. Hij is dus al eens overstroomd en kan opnieuw buiten zijn oevers treden. Een overstroming kan in de toekomst op elk moment plaatsvinden. Dat brengt risico's mee, maar mogelijk ook voordelen.[NEWLINE][NEWLINE]Een overstroming kan elk gebiedsdeel langs de rivier treffen. Op een overstroomd gebiedsdeel worden landverbeteringen geplunderd of verwoest en wijken geplunderd, maar de opbrengst van het gebiedsdeel kan ook toenemen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_VOLCANO_REVEAL">
+			<Text>Deze vulkaan is nu rustig, maar kan ooit opnieuw uitbarsten. Hij kan een gevaar zijn voor ons volk, of een onverwachte zegen.[NEWLINE][NEWLINE]Een uitbarsting kan elk gebiedsdeel naast de vulkaan treffen. Landverbeteringen worden geplunderd of verwoest en wijken geplunderd, maar de opbrengst van het gebiedsdeel kan ook toenemen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_GEOTHERMAL_REVEAL">
+			<Text>Hier sist stoom uit de grond die in wervelende wolken opstijgt. Dit is een geothermische spleet: een plek waar de warmte van de planeet via natuurlijke openingen ontsnapt.[NEWLINE][NEWLINE]Later kun je technologieën onderzoeken waarmee je deze natuurverschijnselen kunt benutten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_FIRST_CLIMATE_CHANGE">
+			<Text>De wereld warmt op en dat kan ernstige gevolgen hebben. Een deel van het poolijs is gesmolten en laaggelegen nederzettingen lopen in de toekomst misschien gevaar. Als de temperatuur verder stijgt, kan meer laaggelegen kustgebied overstromen en uiteindelijk onder de golven verdwijnen. Misschien moeten we in bedreigde steden een waterkering bouwen. Klimaatverandering leidt ook tot zwaardere en frequentere stormen en droogtes, die het land zelfs van eerder gewonnen vruchtbaarheid kunnen beroven. Op het klimaatscherm vind je altijd informatie over het klimaat van de wereld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CONSUME_POWER_RESOURCE">
+			<Text>Ons volk heeft een nieuwe energiebron gemaakt. Terwijl de mensen juichen, stijgen er rookpluimen op. Door brandstof te verbranden, voegen we CO2 toe aan de atmosfeer. Als we daarmee doorgaan, warmt de planeet uiteindelijk op.[NEWLINE][NEWLINE]Op een warmere planeet stijgt de zeespiegel en overstromen kustgebieden. Die dreiging ligt nog in de toekomst, maar bedenk alvast wat overstroming van de kust voor je steden en beschaving zou betekenen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_STORM_REVEAL">
+			<Text>De wind huilt en de regen striemt: een zware storm raast over het land! Dat is gevaarlijk, maar biedt ook kansen.[NEWLINE][NEWLINE]De storm trekt over een aantal gebiedsdelen voordat hij gaat liggen. Op elk gebiedsdeel dat hij passeert, worden landverbeteringen geplunderd of verwoest en wijken geplunderd, maar de opbrengst van het gebiedsdeel kan ook toenemen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_DAM_TECHNOLOGY_UNLOCK">
+			<Text>Dankzij de ontdekking van ons volk kunnen we de loop van rivieren regelen en zelfs zware overstromingen voorkomen. Je kunt nu de wijk Dam bouwen.[NEWLINE][NEWLINE]Je kunt één dam per rivier bouwen, die overstromingen langs die rivier voorkomt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CANAL_TECHNOLOGY_UNLOCK">
+			<Text>Ons volk droomt van een waterweg waar er nog geen is, en met deze nieuwe ontdekking kunnen ze die misschien aanleggen. Je kunt nu kanalen bouwen.[NEWLINE][NEWLINE]Daarmee kunnen zeevarende eenheden en handelskaravanen door het land varen. Een kanaal verhoogt de opbrengst van elke handelsroute die erdoorheen gaat.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_WORLD_CONGRESS_CONVENE">
+			<Text>Wijze geesten in vele landen willen geschillen tussen beschavingen met vreedzaam overleg oplossen. Geven we gehoor aan de oproep voor een Wereldcongres?[NEWLINE][NEWLINE]Het Wereldcongres is een organisatie van alle beschavingen ter wereld. Goed gebruikmaken van deze organisatie is essentieel voor de diplomatieke overwinning.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PLAYER_DISCUSSION_ACCEPT">
+			<Text>Onze welsprekende argumenten hebben de andere beschavingen van de wereld overtuigd: ons bespreekpunt is aangenomen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PLAYER_DISCUSSION_FAIL">
+			<Text>Ondanks onze pleidooien konden we de andere beschavingen van de wereld niet voor onze zaak winnen. Ons bespreekpunt is verworpen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_INTERVENTION_AVAILABLE">
+			<Text>We kunnen andere spelers vragen om samen een noodsituatie aan te pakken. Zullen we dit voorstellen aan het Wereldcongres?[NEWLINE][NEWLINE]Als aan de voorwaarden voor een noodsituatie is voldaan, kunnen getroffen spelers [ICON_Favor] diplomatieke gunst uitgeven om een speciale zitting van het Wereldcongres aan te vragen. Daar stemmen spelers of er een competitie met score moet komen om de situatie te bestrijden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_INTERVENTION_PROPOSED_AND_WE_CAN_ADD">
+			<Text>Een andere beschaving heeft een speciale zitting van het Wereldcongres aangevraagd om een noodsituatie te bespreken. We hebben zelf ook een noodsituatie: zullen we die op de agenda zetten?[NEWLINE][NEWLINE]Tijdens één speciale zitting kunnen meerdere noodsituaties worden besproken. Na een speciale zitting kan er pas na een bepaald aantal beurten weer een worden bijeengeroepen. Als je iets wilt voorstellen, doe het dan nu.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_INTERVENTION_PASS">
+			<Text>Het Wereldcongres vindt dat beschavingen zich moeten verenigen voor een gezamenlijk doel. We kunnen met de andere beschavingen samenwerken om hun goedkeuring te winnen, of ervoor kiezen niet aan deze interventie mee te doen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_EMERGENCY_1_XP2">
+			<Text>We hebben ons met andere beschavingen verenigd tegen een grotere dreiging. Als we slagen, worden we beloond. Maar als onze missie mislukt, wordt de vijand sterker.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_SCORED_COMPETITION_BEGUN">
+			<Text>We nemen het nu op tegen andere beschavingen in een vreedzame competitie. Wie blijkt hier het beste in? Als we goed presteren, houden we er krachtige bonussen aan over.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PLAYER_DENOUNCED">
+			<Text>Uit frustratie of kwaadwilligheid is een andere beschaving boos over ons gedrag. Ze heeft ons voor de ogen van de wereld veroordeeld om haar ongenoegen te tonen. Misschien wil ze zo een toekomstige oorlog met ons rechtvaardigen. We moeten op onze hoede zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PLAYER_GENERATES_GRIEVANCE">
+			<Text>We zijn tegen de wil van een andere beschaving ingegaan en hebben haar boos gemaakt. Ze heeft een grief tegen ons, waardoor samenwerken in de toekomst lastiger kan worden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_AI_GENERATES_GRIEVANCE">
+			<Text>De daden van een andere beschaving tasten onze waardigheid aan. We hebben een grief tegen haar, waarmee we ons optreden tegen haar misschien kunnen rechtvaardigen tegenover de andere beschavingen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PLAYER_GAINS_FAVOR">
+			<Text>Het Wereldcongres keurt ons gedrag rond deze resolutie goed. We hebben diplomatieke gunst gewonnen bij de andere beschavingen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PLAYER_CB_REVOKED">
+			<Text>Het Wereldcongres heeft bepaald dat onze casus belli voor de huidige oorlog niet gerechtvaardigd was. We hebben er geen diplomatiek voordeel meer van. We moeten voorzichtig zijn, anders raken we diplomatiek geïsoleerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CIV_MAKES_REQUEST">
+			<Text>Een andere beschaving heeft een formeel verzoek aan je gericht. Je antwoord op dit diplomatieke gebaar bepaalt op dit cruciale moment de toekomst van jullie relatie.[NEWLINE][NEWLINE]Afhankelijk van je antwoord op het verzoek en je gedrag daarna, kan deze beschaving andere opties krijgen, zoals een casus belli.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PLAYER_ABLE_REQUEST">
+			<Text>Er is een belangrijke politieke situatie ontstaan rond een andere beschaving. Je mag een verzoek aan een andere beschaving richten. Zulke verzoeken zijn cruciale momenten in je relatie met de andere beschavingen.[NEWLINE][NEWLINE]Afhankelijk van het antwoord van de andere beschaving kun je andere diplomatieke opties krijgen, zoals een casus belli om een oorlog met die beschaving te rechtvaardigen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_STRATEGIC_RESOURCE_AVAILABLE">
+			<Text>We verzamelen nu een strategische hulpbron! Ons volk weet dat deze nieuwe hulpbron onmisbaar kan zijn voor bepaalde militaire eenheden en legt er een voorraad van aan voor later. We moeten er verstandig mee omgaan om er het meeste uit te halen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_UNIT_REQUIRES_FUEL_BUILT">
+			<Text>We kunnen nu een militaire eenheid trainen die een strategische hulpbron vereist. Als we niet genoeg van die hulpbron in voorraad houden, is ze in een gevecht veel minder effectief.[NEWLINE][NEWLINE]Deze eenheden hebben een constante aanvoer van hulpbronnen nodig. We moeten zorgen dat we die op voorraad hebben.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_POWER_REQUIRED_BUILDABLE">
+			<Text>Onze knapste koppen hebben een nieuw apparaat ontworpen, maar het heeft een vaste bron van stroom nodig die menselijke kracht te boven gaat. Om het te gebruiken, moeten we een manier vinden om onze steden van stroom te voorzien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_DIRTY_POWER_AVAILABLE">
+			<Text>We weten nu hoe we onze stad van stroom kunnen voorzien, maar daarvoor moeten we brandstof verbranden. Dat veroorzaakt rook en vervuiling, dus we moeten de voor- en nadelen goed afwegen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CLEAN_POWER_AVAILABLE">
+			<Text>Uitstekend nieuws! We hebben een nieuwe manier om stroom op te wekken, een die de wereld niet vervuilt door brandstof te verbranden. Zo kunnen we onze steden van stroom voorzien zonder schade aan het milieu.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CITY_POWER_SHORTAGE">
+			<Text>Het werk in deze stad verloopt met horten en stoten, want de stad heeft te weinig stroom. Als we niet genoeg hulpbronnen in voorraad hebben, komen onze eenheden, steden en beschaving niet volledig tot hun recht.[NEWLINE][NEWLINE]We moeten een gebouw bouwen dat deze stad van stroom voorziet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_NEGATIVE_RESOURCE_RATE">
+			<Text>De vraag naar onze hulpbronnen is nu groter en onze voorraden dreigen op te raken. Als dat gebeurt, worden onze eenheden veel minder effectief.[NEWLINE][NEWLINE]Als een hulpbron op is, is elke eenheid die hem nodig heeft veel minder effectief in gevechten. Misschien moeten we minder eenheden bouwen, of de hulpbronnen die we hebben beter benutten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_EXOPLANET_PROJECT_AVAILABLE">
+			<Text>Onze wetenschappers en ingenieurs denken dat ze een schip kunnen bouwen dat kolonisten naar een nieuw thuis op een verre wereld kan brengen. Dat zou de grootste technologische prestatie uit de geschiedenis van de mensheid zijn en onze beschaving een plek in de geschiedenis geven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_EXOPLANET_SUPPORT_PROJECT_AVAILABLE">
+			<Text>Ons ruimteschip is vertrokken om een verre wereld te koloniseren, maar we kunnen het onderweg nog verder helpen. Met extra projecten kunnen we de reis versnellen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_FUTURE_ERA_IMMINENT">
+			<Text>De mysteries van de wetenschap en de vragen van de cultuur liggen nog voor ons open, maar de verbanden tussen ontdekkingen zijn nu verleidelijk vaag. Naarmate ons onderzoek vordert, wordt de samenhang tussen technologieën en ontplooiingen vanzelf duidelijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_BUILD_ROUTE_MOUNTAIN_AVAILABLE">
+			<Text>Bergen die tot de hemel reiken, schrikken anderen misschien af, maar ons volk weet hoe het ze kan oversteken. Zo reizen onze eenheden makkelijker, maar die van onze vijanden ook.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_BUILD_RAILROAD_AVAILABLE">
+			<Text>Een spoorweg is een kostbare onderneming, maar versterkt onze handel en de snelheid van onze eenheden langs de lijn. We moeten bedenken waar we die aanleggen. Voor dit werk zijn militair ingenieurs nodig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_BUILD_ROCKBAND_AVAILABLE">
+			<Text>Onze beschaving kan rockbands rekruteren! Deze artiesten van wereldklasse kun je in een stad met geloof kopen. Stuur ze op tournee naar verre landen om concerten te geven en toerisme op te leveren voor onze beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_BUILD_COASTAL_LOWLANDS">
+			<Text>Ons volk heeft een stad gesticht aan de lage kust, waar je de golven van de oceaan hoort. Maar dit is laag land, dat overstroomt als de zeespiegel stijgt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_WELCOME">
+			<Text>Welkom bij Civilization VI: Gathering Storm! Deze gids laat je kennismaken met de nieuwe onderdelen van deze uitbreiding. Meer informatie vind je in de Civilopedia en de tips van de adviseur.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_WORLD_CONGRESS">
+			<Text>In het Wereldcongres laat je je stem horen tussen de andere beschavingen van de wereld. Het is ook een belangrijk onderdeel van de nieuwe diplomatieke overwinning. Over voorstellen wordt in het Wereldcongres gestemd. Er zijn twee soorten: resoluties en bespreekpunten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_WORLD_CONGRESS_DETAILS">
+			<Text>{LOC_TUTORIAL_XP2_INTRO_WORLD_CONGRESS_DETAILS_1}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP2_INTRO_WORLD_CONGRESS_DETAILS_2}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP2_INTRO_WORLD_CONGRESS_DETAILS_3}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_WORLD_CONGRESS_DETAILS_1">
+			<Text>Resoluties gelden voor alle beschavingen, zoals een verbod op een luxehulpbron of extra [ICON_Amenities] voorzieningen voor elk exemplaar van die hulpbron.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_WORLD_CONGRESS_DETAILS_2">
+			<Text>Bespreekpunten zijn mogelijke competities met score of noodsituaties waaraan leden van het Wereldcongres kunnen meedoen, zoals Wereldspelen of een religieuze noodsituatie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_WORLD_CONGRESS_DETAILS_3">
+			<Text>Leden kunnen een speciale zitting bijeenroepen als ze een noodsituatie hebben die aandacht vraagt, zoals een verzoek om hulp na een natuurramp.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_FAVOR">
+			<Text>[ICON_Favor] Diplomatieke gunst is een nieuwe valuta in het spel. Met je diplomatieke acties verdien je [ICON_Favor] diplomatieke gunst, die je in het Wereldcongres kunt gebruiken om jezelf te helpen of anderen te hinderen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_FAVOR_DETAILS">
+			<Text>{LOC_TUTORIAL_XP2_INTRO_FAVOR_DETAILS_1}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP2_INTRO_FAVOR_DETAILS_2}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP2_INTRO_FAVOR_DETAILS_3}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_FAVOR_DETAILS_1">
+			<Text>Je verdient [ICON_Favor] diplomatieke gunst met bondgenootschappen, stadstaten waarvan je suzerein bent, succes in competities met score en meer.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_FAVOR_DETAILS_2">
+			<Text>In een spel kun je op grote en kleine manieren [ICON_Favor] diplomatieke gunst verdienen. Sommige acties leveren in één keer veel gunst op, andere geleidelijk. Probeer ook gunst van andere spelers te ruilen om sterker te staan in het Wereldcongres.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_FAVOR_DETAILS_3">
+			<Text>Met je [ICON_Favor] diplomatieke gunst kun je andere spelers beloften ontlokken, speciale zittingen van het congres bijeenroepen en stemmen kopen in het Wereldcongres. Of spaar je diplomatieke gunst het hele spel op om in latere tijdperken achter diplomatieke overwinningspunten aan te gaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_DIPLO_VICTORY">
+			<Text>Verzamel diplomatieke overwinningspunten voor de nieuwe diplomatieke overwinning.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_DIPLO_VICTORY_DETAILS">
+			<Text>{LOC_TUTORIAL_XP2_INTRO_DIPLO_VICTORY_DETAILS_1}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP2_INTRO_DIPLO_VICTORY_DETAILS_2}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP2_INTRO_DIPLO_VICTORY_DETAILS_3}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_DIPLO_VICTORY_DETAILS_1">
+			<Text>Als het Wereldcongres bijeenkomt, wordt er over een aantal resoluties beslist. Na de stemming krijgen alle spelers een diplomatiek overwinningspunt voor elke resolutie waarbij ze het winnende doelwit en de winnende optie kozen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_DIPLO_VICTORY_DETAILS_2">
+			<Text>Vanaf de moderne tijd kunnen spelers hun [ICON_Favor] diplomatieke gunst in het Wereldcongres inzetten om diplomatieke overwinningspunten te winnen. Win de resolutie om dichter bij de overwinning te komen, of om te voorkomen dat andere spelers winnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_DIPLO_VICTORY_DETAILS_3">
+			<Text>Noodsituaties zoals hulpverzoeken en Wereldspelen leveren diplomatieke overwinningspunten op voor de spelers met de hoogste score.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_GRIEVANCES">
+			<Text>Het vroegere systeem voor oorlogszucht is vervangen door een nieuwe manier om te tonen hoe andere spelers je oorlogszuchtige daden zien: [ICON_STAT_GRIEVANCE] grieven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_GRIEVANCES_DETAILS">
+			<Text>{LOC_TUTORIAL_XP2_INTRO_GRIEVANCES_DETAILS_1}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP2_INTRO_GRIEVANCES_DETAILS_2}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP2_INTRO_GRIEVANCES_DETAILS_3}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_GRIEVANCES_DETAILS_1">
+			<Text>Als andere spelers je iets aandoen, door je te veroordelen, je de oorlog te verklaren of een van je steden in te nemen of te verwoesten, krijg je [ICON_STAT_GRIEVANCE] grieven tegen hen en mag je met goedkeuring van de wereld terugslaan. Je wordt niet langer veroordeeld als je na een ongerechtvaardigde oorlog een stad inneemt als eerlijke vergelding.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_GRIEVANCES_DETAILS_2">
+			<Text>Je kunt [ICON_STAT_GRIEVANCE] grieven ook gebruiken om andere spelers om beloften te vragen. Als de andere speler tegen je wensen in blijft gaan, veroorzaakt dat steeds meer [ICON_STAT_GRIEVANCE] grieven, waarmee je een oorlog tegen die speler kunt rechtvaardigen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_GRIEVANCES_DETAILS_3">
+			<Text>Maar de rest van de wereld let ook op het totaal aan [ICON_STAT_GRIEVANCE] grieven dat andere spelers tegen jou hebben. Als jij anderen meer hebt aangedaan dan zij jou, valt dat derden op en beïnvloedt het hun mening over je.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_ENVIRONMENT">
+			<Text>In Civilization VI: Gathering Storm is de omgeving levendiger dan ooit. Natuurrampen zoals overstromingen, stormen en vulkaanuitbarstingen kunnen je landverbeteringen en wijken plunderen of verwoesten, maar ze kunnen het land daarna ook vernieuwen en verrijken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_ENVIRONMENT_DETAILS">
+			<Text>{LOC_TUTORIAL_XP2_INTRO_ENVIRONMENT_DETAIL_1}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP2_INTRO_ENVIRONMENT_DETAIL_2}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_ENVIRONMENT_DETAIL_1">
+			<Text>Van sneeuwstormen tot stofstormen en van tornado's tot orkanen: stormen zijn een nieuwe uitdaging.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_ENVIRONMENT_DETAIL_2">
+			<Text>Overstroomde rivieren kunnen je landverbeteringen beschadigen, maar ook de [ICON_Food] voedselopbrengst van een gebiedsdeel verhogen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_VOLCANOES">
+			<Text>Een nederzetting bij een vulkaan is riskant, maar kan veel opleveren. Vulkaanuitbarstingen kunnen landverbeteringen, wijken en gebouwen plunderen of verwoesten en zelfs eenheden doden of beschadigen. Maar vulkanische grond is zeer waardevol en vruchtbaar.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_GEOTHERMAL">
+			<Text>Geothermische spleten zijn nieuwe landschapskenmerken die gebouwen of wijken in de buurt voordelen geven, zoals extra [ICON_Amenities] voorzieningen of [ICON_Tourism] toerisme.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_STRATEGIC_RESOURCES">
+			<Text>Strategische hulpbronnen zijn verdeeld in twee typen: brandstof en materiaal. Brandstof voorziet in de [ICON_Power] stroombehoefte van je steden, terwijl materiaal nodig is voor eenheden die van hulpbronnen afhankelijk zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_STRATEGIC_RESOURCES_DETAILS">
+			<Text>{LOC_TUTORIAL_XP2_INTRO_STRATEGIC_RESOURCES_DETAIL_1}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP2_INTRO_STRATEGIC_RESOURCES_DETAIL_2}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_STRATEGIC_RESOURCES_DETAIL_1">
+			<Text>Beheer de [ICON_Power] stroom in je stad om gebouwen uit latere tijdperken effectiever te maken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_STRATEGIC_RESOURCES_DETAIL_2">
+			<Text>Handel met andere beschavingen in materiaal en brandstof.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_RESOURCES">
+			<Text>Hoe je met hulpbronnen omgaat, heeft direct invloed op de temperatuur van de wereld en kan de zeespiegel laten stijgen. Sommige kustgebiedsdelen lopen het risico te overstromen of helemaal onder water te verdwijnen. Houd bij het stichten van steden rekening met deze laaggelegen kustgebiedsdelen, maar bedenk dat je ze in het atoomtijdperk met waterkeringen kunt beschermen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_RESOURCES_DETAILS">
+			<Text>{LOC_TUTORIAL_XP2_INTRO_RESOURCES_DETAIL_1}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP2_INTRO_RESOURCES_DETAIL_2}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP2_INTRO_RESOURCES_DETAIL_3}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_RESOURCES_DETAIL_1">
+			<Text>Door het verbranden van brandstof warmt de atmosfeer op. Daardoor smelten de ijskappen en stijgt de zeespiegel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_RESOURCES_DETAIL_2">
+			<Text>Je kolonist laat nu zien of je een stad bouwt in een laaggelegen gebied bij de kust.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_RESOURCES_DETAIL_3">
+			<Text>De waterkering helpt je stad te beschermen tegen de stijgende zee.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_MORE">
+			<Text>Er valt nog veel meer te ontdekken in Civilization VI: Gathering Storm, zoals nieuwe tijdperken in de technologie- en ontplooiingenboom, nieuwe historische momenten, nieuwe eenheden voor iedereen waaronder de Gigantische Doodsrobot, en leiders en beschavingen die goed aansluiten bij de nieuwe systemen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_END">
+			<Text>Doorstaat jouw beschaving de naderende storm? Hoe zul jij regeren in Sid Meier's Civilization VI?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_END_DETAILS_1">
+			<Text>Je kunt deze informatie altijd teruglezen via de adviseur, in de Civilopedia of door deze uitleg opnieuw te openen in het pauzemenu.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_POWER_INTRO">
+			<Text>STROOM OPWEKKEN:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_POWER_PLANTS">
+			<Text>[NEWLINE][NEWLINE]Bouw een elektriciteitscentrale in deze stad of een stad in de buurt, en zorg voor een voorraad van de hulpbron die ze gebruikt ([ICON_RESOURCE_COAL] steenkool, [ICON_RESOURCE_OIL] olie of [ICON_RESOURCE_URANIUM] uranium)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_HYDROELECTRIC_DAM">
+			<Text>[NEWLINE][NEWLINE]Bouw een dam met een waterkrachtcentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_RENEWABLE_ENERGY">
+			<Text>[NEWLINE][NEWLINE]Onderzoek geavanceerde technologieën en bouw landverbeteringen zoals het zonnepark, windpark, windpark op zee of de aardwarmtecentrale</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

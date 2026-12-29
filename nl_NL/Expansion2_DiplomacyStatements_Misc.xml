@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Je voorwaarden zijn goed. Laat onze kanselarijen de details uitwerken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Je voorwaarden zijn goed. Laat onze kanselarijen de details uitwerken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_PACHACUTI_ANY">
+			<Text>Ja, de Inca's zullen je dit toestaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_DIDO_ANY">
+			<Text>Wanneer twee grote volkeren als de onze zo'n goede verstandhouding hebben, is het terecht om hen vrienden te noemen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_DIDO_ANY">
+			<Text>Je vleit jezelf. Fenicië erkent het bestaan van je natie, maar een wederzijdse vriendschap erkennen we niet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_DIDO_ANY">
+			<Text>Kom, genadige heerser, en verklaar aan de wereld dat je een vriend van Fenicië bent!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_DIDO_ANY">
+			<Text>Ja. Dit zweer ik.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_DIDO_ANY">
+			<Text>Ik stem hier niet mee in.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_DIDO_ANY">
+			<Text>Ik stem hier niet mee in.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_DIDO_ANY">
+			<Text>Je delegatie is welkom en zal bij ons rust vinden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_DIDO_ANY">
+			<Text>Fenicië heeft geen behoefte aan je delegatie, want we kennen je volk al.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_DIDO_ANY">
+			<Text>Aanvaard deze geschenken: purper van de murexslak, ceders van de Libanon en olijven. Het is slechts een voorproefje van de rijkdom van Fenicië.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_DIDO_ANY">
+			<Text>Je senatoren roepen op tot onze vernietiging en jij durft hen als redenaars te prijzen? Je loopt blind je ondergang tegemoet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_DIDO_ANY">
+			<Text>Ik bid dat je voor Moloch het vuur in wordt gestuurd! Ik bid dat je aan Mot wordt geofferd! Ik bid dat Jam verrijst en je verslindt! (Veroordeelt je.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_DIDO_ANY">
+			<Text>Je bent teruggekeerd. Welkom.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_DIDO_ANY">
+			<Text>Je bent rechtvaardig en oprecht geweest tegenover Fenicië. Wil je de volgende stap zetten en verklaren dat we bondgenoten zijn?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_DIDO_ANY">
+			<Text>Je hebt je punt gemaakt. Laten we vrede sluiten, voordat we de wereld in puin leggen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_DIDO_ANY">
+			<Text>Nee. Je vraagt het tevergeefs.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_DIDO_ANY">
+			<Text>Ik bied je vrede aan: een betere keuze dan ingestorte muren en klaagzangen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_DIDO_ANY">
+			<Text>Ja. Vrije doorgang door onze landen zal beide volkeren verrijken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_DIDO_ANY">
+			<Text>Ik zie er weinig voordeel in om je eenheden onze landen te laten vertrappen. Blijf buiten de grenzen van Fenicië.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_DIDO_ANY">
+			<Text>Hardnekkig vasthouden aan de fictie van grenzen is iets voor mindere heersers. Laten we onze grenzen voor elkaar openstellen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_DIDO_ANY">
+			<Text>Wat voor verraad ben je van plan? Haal je legers onmiddellijk weg bij onze grenzen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_DIDO_ANY">
+			<Text>Roem niet op je verovering. Op een dag zie je misschien je eigen hoofdstad in vlammen opgaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_DIDO_ANY">
+			<Text>Een aanvaardbaar aanbod.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Ja, je bent inderdaad een goede vriend van mij, en ik erken dat met genoegen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Ja, je bent inderdaad een goede vriend van mij, en ik erken dat met genoegen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Je bewondering is vleiend, maar ik wijs haar af.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Je bewondering is vleiend, maar ik wijs haar af.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Zo weinigen begrijpen de kunst van het heersen zoals wij. Moeten we de wereld niet vertellen dat we vrienden zijn?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Zo weinigen begrijpen de kunst van het heersen zoals wij. Moeten we de wereld niet vertellen dat we vrienden zijn?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Hoe zou ik zo'n charmant aanbod kunnen afslaan?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Hoe zou ik zo'n charmant aanbod kunnen afslaan?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Nee, wat lief van je.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Nee, wat lief van je.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Je delegatie is als gast aan mijn hof verwelkomd. Ik stuur je een afschrift van de gedichten die voor de gelegenheid zijn geschreven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Je delegatie is als gast aan mijn hof verwelkomd. Ik stuur je een afschrift van de gedichten die voor de gelegenheid zijn geschreven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Armzalige waar, slecht aangeboden, hoort niet thuis aan mijn hof.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Armzalige waar, slecht aangeboden, hoort niet thuis aan mijn hof.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Aanvaard mijn geschenken: een kristallen vaas, wijn, truffels en een dozijn troubadours om je hof op te vrolijken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Aanvaard mijn geschenken: een kristallen vaas, wijn, truffels en een dozijn troubadours om je hof op te vrolijken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Er komt een tijd dat je voor je wandaden zult boeten. En daarna een tijd waarin je naam alleen nog voortleeft als de schurk uit komische verzen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Er komt een tijd dat je voor je wandaden zult boeten. En daarna een tijd waarin je naam alleen nog voortleeft als de schurk uit komische verzen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Omdat je daden slechts duisternis en bedrog brengen, sta ik tegenover jou, en sta ik voor liefde en lachen! (Veroordeelt je.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Omdat je daden slechts duisternis en bedrog brengen, sta ik tegenover jou, en sta ik voor liefde en lachen! (Veroordeelt je.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Ah! We hadden het net over je.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Ah! We hadden het net over je.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Zijn we het niet al lang met elkaar eens? Laten we dit bekrachtigen met een bondgenootschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Zijn we het niet al lang met elkaar eens? Laten we dit bekrachtigen met een bondgenootschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Als we deze oorlog laten voortduren, vervalt lofwaardige dapperheid tot betreurenswaardige slachting. Sluit vrede met mij.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Als we deze oorlog laten voortduren, vervalt lofwaardige dapperheid tot betreurenswaardige slachting. Sluit vrede met mij.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Zeer zeker niet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Zeer zeker niet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Gefeliciteerd, je krijgskunst is bewezen. Heb je ook een hart voor vrede, of reikt je karakter niet verder dan dit?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Gefeliciteerd, je krijgskunst is bewezen. Heb je ook een hart voor vrede, of reikt je karakter niet verder dan dit?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Laat onze grenzen dan open zijn!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Laat onze grenzen dan open zijn!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Mijn landen openstellen voor je spionnen en zwervers? Zeker niet. Wees tevreden met je eigen grenzen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Mijn landen openstellen voor je spionnen en zwervers? Zeker niet. Wees tevreden met je eigen grenzen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Ik stel mijn landen open voor je eenheden die erdoorheen willen trekken, maar vraag jou om hetzelfde.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Ik stel mijn landen open voor je eenheden die erdoorheen willen trekken, maar vraag jou om hetzelfde.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Zo met je troepen pronken getuigt van wanhopige zwakte, niet van kracht. Haal ze weg bij mijn grenzen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Zo met je troepen pronken getuigt van wanhopige zwakte, niet van kracht. Haal ze weg bij mijn grenzen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Als je machtswellust je ertoe drijft mijn heerschappij te vernietigen, dan zij het zo! Ik zal nog altijd over het hof der liefde heersen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Als je machtswellust je ertoe drijft mijn heerschappij te vernietigen, dan zij het zo! Ik zal nog altijd over het hof der liefde heersen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Wat kostelijk! Nee.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Wat kostelijk! Nee.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_KRISTINA_ANY">
+			<Text>Ik beschouw je inderdaad als een vriend! Ik deel dit maar al te graag met de wereld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_KRISTINA_ANY">
+			<Text>Ik denk dat je je bewondering voor mij verwart met vriendschap. We zijn nog geen vrienden. Misschien ooit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_KRISTINA_ANY">
+			<Text>Zullen we de wereld samen vertellen dat onze naties bevriend zijn? We zullen ze vast allemaal inspireren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_KRISTINA_ANY">
+			<Text>Ik ga akkoord.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_KRISTINA_ANY">
+			<Text>Dat kan niet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_KRISTINA_ANY">
+			<Text>Ik aanvaard je delegatie, en de leden zullen als mijn eregasten blijven. Mijn dramaturg heeft een nieuw werk voor hen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_KRISTINA_ANY">
+			<Text>Zweden heeft geen behoefte aan deze prullen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_KRISTINA_ANY">
+			<Text>Ik stuur je een geschenk van bandysticks, ingelegde haring, lingonsylt en knäckebröd. Eet de bandysticks niet op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_KRISTINA_ANY">
+			<Text>Ik zal de hele wereld vertellen over je schurkenstreken, je lompheid en je trouweloosheid!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_KRISTINA_ANY">
+			<Text>In Zweden hebben we veel vermakelijke volksliedjes waarin jij de schurk bent. Zelfs de eenvoudigste kunst volgt de waarheid van het leven. (Veroordeelt je.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_KRISTINA_ANY">
+			<Text>Ik ben blij je weer te zien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_LAURIER_ANY">
+			<Text>Ik ben blij je weer te zien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_KRISTINA_ANY">
+			<Text>Ik geloof dat het tijd is om de wereld onze harmonieuze band te tonen en openlijk een bondgenootschap te verklaren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_KRISTINA_ANY">
+			<Text>Nu we geen van beiden aan elkaars moed twijfelen, kunnen we een waardige vrede sluiten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_KRISTINA_ANY">
+			<Text>Nee, dit sta ik niet toe.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_KRISTINA_ANY">
+			<Text>Eist het lijden van ons volk niet dat we nu vrede sluiten?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_KRISTINA_ANY">
+			<Text>Je eenheden mogen ongehinderd door Zweden trekken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_KRISTINA_ANY">
+			<Text>Nee, dit is niet in het belang van Zweden. Respecteer onze grenzen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_KRISTINA_ANY">
+			<Text>We kunnen er veel bij winnen als we vrij over elkaars grenzen mogen, vind je niet?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_KRISTINA_ANY">
+			<Text>Laat je eenheden niet heen en weer langs onze grens marcheren als een kind dat met speelgoedsoldaatjes speelt. Haal ze nu weg.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_KRISTINA_ANY">
+			<Text>Ik heb nooit van macht gehouden, en nu moet ik het zonder kunst stellen. Alleen spijt en verlies resten mij.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_KRISTINA_ANY">
+			<Text>Ik kan dit aanbod niet aanvaarden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_KRISTINA_ANY">
+			<Text>Dit is een eerlijke ruil.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_KUPE_ANY">
+			<Text>Ja, je bent wel oké. Wij Maori zijn graag je vriend.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_KUPE_ANY">
+			<Text>Mwah, nee, de Maori zijn nog niet klaar voor openlijke vriendschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_KUPE_ANY">
+			<Text>Er zijn zeker ergere mensen op de wereld dan jij. Vind je het goed als ik de anderen vertel dat je geen complete eikel bent?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_KUPE_ANY">
+			<Text>Prima.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_KUPE_ANY">
+			<Text>Nee, ik dacht het niet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_KUPE_ANY">
+			<Text>Je eert ons met deze mooie geschenken, het teken van je mana.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_KUPE_ANY">
+			<Text>Nee. Stuur ons je geschenken niet. We willen niets aan je verplicht zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_KUPE_ANY">
+			<Text>Hier zijn geschenken: pounamu, korowaimantels en huhularven. Kom op, ik wil je de huhularven zien eten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_KUPE_ANY">
+			<Text>Je slechte gedrag heeft onze geschiedenis bepaald, dus ik ben eigenlijk blij dat ik dit aan de wereld kan verklaren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_KUPE_ANY">
+			<Text>De wereld ziet je daden en gelooft wat wij al lang weten: dat jij de kwaadaardigste van alle leiders bent. (Veroordeelt je.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_KUPE_ANY">
+			<Text>Tena koe!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_KUPE_ANY">
+			<Text>Je valt best mee. Wat zou je zeggen van een bondgenootschap?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_KUPE_ANY">
+			<Text>Nu blijkt dus dat allebei onze volkeren dapper en taai zijn. Laten we vrede proberen en kijken hoe dat gaat.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_KUPE_ANY">
+			<Text>Dat gaat niet gebeuren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_KUPE_ANY">
+			<Text>Je hebt de moed voor oorlog, dat is waar. Heb je ook moed voor vrede?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_KUPE_ANY">
+			<Text>Dat is goed. Aan de andere kant van je landen is er nog genoeg wereld voor ons om te verkennen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_KUPE_ANY">
+			<Text>Grenzen bestaan met een reden. Blijf alsjeblieft aan jouw kant.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_KUPE_ANY">
+			<Text>Ik bied je open grenzen met de Maori, in ruil voor het recht om ongestoord door je land te trekken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_KUPE_ANY">
+			<Text>Misschien wil je al die legers bij het land van de Maori weghalen? Voordat er iets vreselijks gebeurt? Zomaar een idee.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_KUPE_ANY">
+			<Text>Ik heb mijn uiterste best gedaan, maar jouw kracht was groter. Mijn hart zal in elk geval onoverwonnen kloppen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_KUPE_ANY">
+			<Text>Dit is een waardeloze deal.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_KUPE_ANY">
+			<Text>Ja, dat werkt wel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_LAURIER_ANY">
+			<Text>Samen met het volk van Canada aanvaard ik graag je vriendschap. Laten we het aan de wereld verklaren!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_LAURIER_ANY">
+			<Text>Je hebt mijn respect en dat van het Canadese volk, maar het is nog geen tijd om een blijvende vriendschap te verklaren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_LAURIER_ANY">
+			<Text>Je hebt je een standvastige en trouwe vriend van Canada getoond. Mogen we onze goede verstandhouding aan de wereld verklaren?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_LAURIER_ANY">
+			<Text>Ja, zeker!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_LAURIER_ANY">
+			<Text>Het spijt me, nee.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_LAURIER_ANY">
+			<Text>Het spijt me, nee.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_LAURIER_ANY">
+			<Text>Bedankt voor de vriendelijkheid van je delegatie. We ontvangen haar met genoegen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_LAURIER_ANY">
+			<Text>Canada heeft geen behoefte aan onbeduidende geschenken. Trek je delegatie alsjeblieft terug.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_LAURIER_ANY">
+			<Text>Het volk van Canada biedt je geschenken aan: ahornsiroop, wollen dekens en ons geëerde, traditionele hoofddeksel, de toque.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_LAURIER_ANY">
+			<Text>Onderhandelen met jou stelt het menselijk geduld op de proef, en ik zal je gedrag niet langer door de vingers zien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_LAURIER_ANY">
+			<Text>Ik had gehoopt dat je een wijzere, vriendelijkere heerser zou zijn, maar je daden laten me weinig hoop op een vreedzame toekomst. (Veroordeelt je.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_LAURIER_ANY">
+			<Text>We hebben veel gemeenschappelijke belangen. Zouden die niet gebaat zijn bij een bondgenootschap?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_LAURIER_ANY">
+			<Text>Waarom moeten we het lijden laten voortduren en haat aanwakkeren? Laten we deze oorlog beëindigen en vrede sluiten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_LAURIER_ANY">
+			<Text>Er valt meer te winnen door hart en ziel aan te spreken dan met wapengeweld. Laten we vrede sluiten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_LAURIER_ANY">
+			<Text>Ik ga graag akkoord en heet je eenheden welkom op Canadees grondgebied.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_LAURIER_ANY">
+			<Text>Ik kan dit voorstel niet aanvaarden, want het is niet in het belang van Canada om je eenheden in ons land toe te laten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_LAURIER_ANY">
+			<Text>Ik wil graag een wederzijdse overeenkomst voor open grenzen tussen onze volkeren voorstellen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_LAURIER_ANY">
+			<Text>De coureurs de bois brengen me verontrustend nieuws over vele troepen langs onze grenzen. Kun je ze misschien terugtrekken?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_LAURIER_ANY">
+			<Text>Zo eindigt onze droom van een Canada dat had kunnen zijn. Ons volk is goedhartig. Heers met genade en leer van hen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_LAURIER_ANY">
+			<Text>Van dit voorstel zouden we niet profiteren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_LAURIER_ANY">
+			<Text>Ik aanvaard je voorstel, met dank.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_MANSA_MUSA_ANY">
+			<Text>Het doet me genoegen dat je me "vriend" noemt, want ik beschouw jou als een vriend van mij.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_MANSA_MUSA_ANY">
+			<Text>Je enthousiasme loopt vooruit op de werkelijkheid. Ik kan je nog geen vriend van Mali noemen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_MANSA_MUSA_ANY">
+			<Text>Winnen we niet allebei veel bij onze band? Zullen we de wereld vertellen dat we vrienden zijn?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_MANSA_MUSA_ANY">
+			<Text>Ja! God zij geprezen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_MANSA_MUSA_ANY">
+			<Text>Het kan niet zo zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_MANSA_MUSA_ANY">
+			<Text>Hoewel het mij aan niets ontbreekt, is de oprechtheid van je geschenk op zich een zegen. Ik aanvaard je delegatie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_MANSA_MUSA_ANY">
+			<Text>Salomo wees in al zijn pracht geschenken van de koningin van Sjeba af, en dus hoor ik de jouwe niet aan te nemen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_MANSA_MUSA_ANY">
+			<Text>Aanvaard deze eenvoudige geschenken: indigostof, kinkélibathee en honderd dragers met zakken stofgoud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_MANSA_MUSA_ANY">
+			<Text>Slang! Verleider! Ellendeling! Zie uit naar het uur van je kastijding, want het komt spoedig!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_MANSA_MUSA_ANY">
+			<Text>O God, waarom staat u toe dat iemand met zo'n duister hart de macht van koningen heeft? Laat uw toorn neerdalen, o hemel! (Veroordeelt je.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_MANSA_MUSA_ANY">
+			<Text>Spreek, alsjeblieft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_MANSA_MUSA_ANY">
+			<Text>Zullen we bondgenoten worden? Als God het wil, zeg je ja, en dan verkondigen we het aan de wereld!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_MANSA_MUSA_ANY">
+			<Text>De tijd is gekomen om deze dwaze, verkwistende oorlog te beëindigen en vrede tussen onze volkeren te sluiten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_MANSA_MUSA_ANY">
+			<Text>Nee, dit is niet aanvaardbaar.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_MANSA_MUSA_ANY">
+			<Text>Deze oorlog is verspillend en vruchteloos. Zou vrede tussen ons God niet meer behagen?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_MANSA_MUSA_ANY">
+			<Text>Ja, vrij reizen kan ons allebei alleen maar zegen brengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_MANSA_MUSA_ANY">
+			<Text>Ach, uit vrijgevigheid zou ik dit toestaan, maar de wijsheid gebiedt me het voorlopig te verbieden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_MANSA_MUSA_ANY">
+			<Text>Het is mijn grote wens dat mijn eenheden ongehinderd je grenzen over mogen. Sta dit alsjeblieft toe.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_MANSA_MUSA_ANY">
+			<Text>Ik zie geen noodzaak om met je grote legers aan de grenzen van Mali te pronken. Haal ze alsjeblieft nu weg.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_MANSA_MUSA_ANY">
+			<Text>Rijkdom is vluchtig; geleerdheid is ijdelheid. Alles wat ik heb gedaan, o God, deed ik in uw naam.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_MANSA_MUSA_ANY">
+			<Text>Dit is een onwaardig aanbod.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_MANSA_MUSA_ANY">
+			<Text>God zij geprezen, dit aanvaard ik.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Ja! Weinig heersers begrijpen de last van het koningschap zo goed als jij. Ik noem je graag mijn vriend.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Een koning moet zijn vrienden met grote zorg kiezen. Het is nog geen tijd om jou zo te noemen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Regeren we niet allebei met de bijval van ons volk en de wil van God? Zou dat ons niet voor het oog van de wereld als ware vrienden moeten verbinden?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Ja, God zij dank.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Dit is niet mogelijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Dank voor de geschenken van je delegatie. Moge je gulheid gezegend zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>We hebben geen behoefte aan geschenken, noch aan de verplichtingen die eraan vastzitten. Hongarije is rijk genoeg.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Ik stuur je geschenken een vorst waardig: fijn kant, een kruisboog met jouw wapen erop en paprikash naar familierecept.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Je bent een wetteloze slang, een hebzuchtige gier, die de wereld voor zich wil zien kruipen. Weet dat ik je nooit zal vrezen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Je jaagt macht na, altijd en alleen maar macht, maar Hongarije zal zich tot het bittere einde tegen je verzetten. (Veroordeelt je.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Je terugkeer eert mij.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Je respecteert de rechten en het gezag van Hongarije en hebt je een waardige vriend getoond. Laten we onze band bezegelen met een bondgenootschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Goed, ik denk dat we allebei ons punt hebben gemaakt. Laten we nu overgaan tot genade en vrede.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Nooit, nooit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Er is geen genade in het voortzetten van deze oorlog en geen gerechtigheid in de redenen ervoor. Laten we vrede sluiten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Ja, zo zij het. Dank voor het recht op vrije doorgang.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Dit zou een last zijn, en een onaanvaardbare bovendien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Verleen ons het recht om je grenzen over te steken, en ik verleen jou hetzelfde.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>De verkenners van mijn legers volgen al dagen de bewegingen van je legers bij de grens. Haal ze weg bij Hongarije.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Vandaag draag je de lauweren van de overwinnaar, maar kun je behouden wat je hebt genomen?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Het zou beneden de waardigheid van een vorst zijn om dit aanbod te aanvaarden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Een gul aanbod! Ik aanvaard het met een dankbaar hart.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_PACHACUTI_ANY">
+			<Text>Ja, we zijn zo hecht als broers en zussen, en de wereld moet dit horen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_PACHACUTI_ANY">
+			<Text>Ik weet dat je glorieus wilt lijken in de ogen van de wereld, maar je mag niet beweren dat je mijn vriend bent.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_PACHACUTI_ANY">
+			<Text>We zijn als de zon en de maan en geven de wereld licht. Zullen we onze vriendschap verklaren?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_PACHACUTI_ANY">
+			<Text>Dit is heel goed.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_PACHACUTI_ANY">
+			<Text>Ik aanvaard dit niet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_PACHACUTI_ANY">
+			<Text>Je delegatie en haar geschenken zijn welkom. Je eert me met je welwillendheid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_PACHACUTI_ANY">
+			<Text>Neem je delegatie mee en waag het niet mij een aalmoes te geven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_PACHACUTI_ANY">
+			<Text>Ontvang deze geschenken van alpacawol en turkoois. Ik stuur je ook wat cuy. Eet het op zolang het warm is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_PACHACUTI_ANY">
+			<Text>Grijnzende dwaas met het hart van een cavia! Vraag je af welke vrienden je kunnen beschermen, want je mist de kracht om jezelf te beschermen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_PACHACUTI_ANY">
+			<Text>Je gezag is leeg, je landen zijn verachtelijk, je volk is losbandig. De dag van je ondergang komt spoedig. (Veroordeelt je.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_PACHACUTI_ANY">
+			<Text>Welkom. Je mag me naderen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_PACHACUTI_ANY">
+			<Text>Je hebt je eervol getoond en je woord gehouden. Laten we onze verplichtingen aan elkaar verdiepen en een bondgenootschap zweren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_PACHACUTI_ANY">
+			<Text>Onze onderdanen hebben zwaar geleden onder deze oorlog. Laten we nu vrede sluiten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_PACHACUTI_ANY">
+			<Text>Dit zal niet gebeuren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_PACHACUTI_ANY">
+			<Text>Je hebt blijkbaar enige aanleg voor oorlog. Heb je ook een hart voor vrede?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_PACHACUTI_ANY">
+			<Text>Ik geef je eenheden toestemming om het land van de Inca's te betreden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_PACHACUTI_ANY">
+			<Text>Je hebt geen toestemming om onze grenzen over te steken. Dring niet verder aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_PACHACUTI_ANY">
+			<Text>Ik moet eenheden over je grenzen sturen. Verleen me daarvoor toestemming.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_PACHACUTI_ANY">
+			<Text>Je legers cirkelen als honden rond onze grenzen. Wat heeft dit te betekenen? Haal ze onmiddellijk weg.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_PACHACUTI_ANY">
+			<Text>Hoe heb je de zon verduisterd? Ik regeerde met ijver en genade. Zorg dat jij dat ook doet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_PACHACUTI_ANY">
+			<Text>Ik ben gul, maar niet in die mate.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SULEIMAN_ANY">
+			<Text>God heeft je de wijsheid gegeven om te zien dat onze belangen samenvallen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SULEIMAN_ANY">
+			<Text>Wie ben jij om op vriendschap met mij aanspraak te maken? Je bent niet mijn gelijke, slechts een vurig bewonderaar.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_SULEIMAN_ANY">
+			<Text>Omdat je je tegenover mij altijd gepast gedraagt, sta ik je toe je openlijk mijn vriend te noemen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_SULEIMAN_ANY">
+			<Text>Dit sta ik je toe.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_SULEIMAN_ANY">
+			<Text>Wat? Nee, zeer zeker niet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_SULEIMAN_ANY">
+			<Text>Ik heb je delegatie ontvangen. Hun geschenken zijn bij die van de anderen in de schatkamer geplaatst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_SULEIMAN_ANY">
+			<Text>Als je een delegatie stuurt, wordt die bij de poort weggestuurd. Bespaar haar, en jezelf, deze schande.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_SULEIMAN_ANY">
+			<Text>Ik stuur je robijnen, smaragden, goudsmeedwerk en vele lekkernijen, en ook een chesnidjibashi die ze voor jou op gif zal voorproeven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_SULEIMAN_ANY">
+			<Text>Je bent de heer van de adder, de jakhals, de gier, de hyena en de rat. Alles wat hatelijk en boosaardig is, noemt jou zijn heerser.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_SULEIMAN_ANY">
+			<Text>Je onbeschaamdheid en brutaliteit worden alleen geduld omdat ze de wereld leren hoe men mij niet moet behandelen. (Veroordeelt je.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_SULEIMAN_ANY">
+			<Text>Je mag nu spreken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_SULEIMAN_ANY">
+			<Text>Je aanzien in de wereld zou sterk stijgen als je een bondgenootschap met mij zou aanvaarden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_SULEIMAN_ANY">
+			<Text>Je moet deze oorlog tussen ons beëindigen, want wie hem laat voortduren, roept verderf en het misnoegen van God over zich af.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_SULEIMAN_ANY">
+			<Text>Ik krijg genoeg van dit spelletje.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_SULEIMAN_ANY">
+			<Text>Het mededogen eist dat de oorlogstoestand tussen ons onmiddellijk wordt beëindigd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_SULEIMAN_ANY">
+			<Text>Ik aanvaard je erkenning van mijn recht om door je landen te trekken. En ik geef je toestemming om door de Ottomaanse landen te trekken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_SULEIMAN_ANY">
+			<Text>Ik ben de enige vorst met aanspraak op mijn land, en je mag mijn grenzen niet overschrijden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_SULEIMAN_ANY">
+			<Text>Je moet je grenzen voor mij openstellen, en als je dat doet, verleen ik jou een soortgelijk voorrecht in mijn eigen landen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_SULEIMAN_ANY">
+			<Text>Houd geen militair vertoon aan mijn grens, want je loopt het risico mij te vertoornen. Velen in mijn rijk zijn namens mij al beledigd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_SULEIMAN_ANY">
+			<Text>Verderf! Verderf! Istanbul wordt als Iram met de zuilen, alleen herinnerd door zwaarmoedige dichters.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_SULEIMAN_ANY">
+			<Text>Onmogelijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_SULEIMAN_ANY">
+			<Text>Ik kan dit wel doen, bij wijze van aalmoes.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

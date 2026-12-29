@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_DEFORESTATION_LIGHT_NAME">
+			<Text>Licht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DEFORESTATION_HEAVY_NAME">
+			<Text>Zwaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_FLOOD_MODERATE_NAME">
+			<Text>Matige overstroming</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_FLOOD_MODERATE_DESCRIPTION">
+			<Text>Het stijgende water treedt buiten de oevers van de rivier en stroomt het land in.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_FLOOD_MAJOR_NAME">
+			<Text>Grote overstroming</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_FLOOD_MAJOR_DESCRIPTION">
+			<Text>Kolkend, troebel water raast tijdens een hevige overstroming over het land rond de rivier.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_FLOOD_1000_YEAR_NAME">
+			<Text>Duizendjarige overstroming</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_FLOOD_1000_YEAR_DESCRIPTION">
+			<Text>De rivier treedt buiten zijn oevers en het stijgende water bedekt het land tot in de verre omtrek. In geen duizend jaar is de rivier zo ver overstroomd!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_KILIMANJARO_GENTLE_NAME">
+			<Text>Lichte uitbarsting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_VOLCANO_GENTLE_NAME">
+			<Text>Lichte uitbarsting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_KILIMANJARO_GENTLE_DESCRIPTION">
+			<Text>Mensen en dieren zien van kilometers ver de aswolk boven de Kilimanjaro opstijgen en verbazen zich over de woede van de aarde.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_KILIMANJARO_CATASTROPHIC_NAME">
+			<Text>Catastrofale uitbarsting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_EYJAFJALLAJOKULL_CATASTROPHIC_NAME">
+			<Text>Catastrofale uitbarsting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_VOLCANO_CATASTROPHIC_NAME">
+			<Text>Catastrofale uitbarsting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_KILIMANJARO_CATASTROPHIC_DESCRIPTION">
+			<Text>De Kilimanjaro brult en een pluim van rook en as spuit de lucht in, terwijl mensen en dieren in paniek vluchten!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_EYJAFJALLAJOKULL_CATASTROPHIC_DESCRIPTION">
+			<Text>Mensen moeten ver omreizen om de enorme aswolk van de Eyjafjallajökull te vermijden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_EYJAFJALLAJOKULL_MEGACOLOSSAL_NAME">
+			<Text>Megakolossale uitbarsting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_VESUVIUS_MEGACOLOSSAL_NAME">
+			<Text>Megakolossale uitbarsting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_VOLCANO_MEGACOLOSSAL_NAME">
+			<Text>Megakolossale uitbarsting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_EYJAFJALLAJOKULL_MEGACOLOSSAL_DESCRIPTION">
+			<Text>De Eyjafjallajökull scheurt de aarde open, alsof de godin Hel zelf uit de onderwereld ontsnapt!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_VESUVIUS_MEGACOLOSSAL_DESCRIPTION">
+			<Text>Burgers gillen van angst en vluchten naar veiligheid terwijl de pyroclastische golf langs de flanken van de Vesuvius naar beneden raast!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_VOLCANO_GENTLE_DESCRIPTION">
+			<Text>Mensen kijken bezorgd omhoog naar de rook die opstijgt uit een vulkaan die ooit rustig was.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_VOLCANO_CATASTROPHIC_DESCRIPTION">
+			<Text>Mensen die bij de vulkaan wonen, vluchten terwijl lava en as het omringende land bedekken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_VOLCANO_MEGACOLOSSAL_DESCRIPTION">
+			<Text>Mensen vluchten in paniek terwijl pyroclastische stromen langs de hellingen van de vulkaan razen en rook de lucht in spuit!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COASTAL_LOWLAND_1M_NAME">
+			<Text>Laaggelegen kustgebied: 1 meter</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COASTAL_LOWLAND_1M_DESCRIPTION">
+			<Text>Dit is het eerste land dat overstroomt als de zeespiegel stijgt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COASTAL_LOWLAND_2M_NAME">
+			<Text>Laaggelegen kustgebied: 2 meter</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COASTAL_LOWLAND_2M_DESCRIPTION">
+			<Text>Dit land overstroomt als de zeespiegel voor de tweede keer stijgt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COASTAL_LOWLAND_3M_NAME">
+			<Text>Laaggelegen kustgebied: 3 meter</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COASTAL_LOWLAND_3M_DESCRIPTION">
+			<Text>Dit is het laatste land dat door de stijgende zeespiegel wordt getroffen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COASTAL_LOWLAND_FLOODED">
+			<Text>(Overstroomd)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COASTAL_LOWLAND_SUBMERGED">
+			<Text>(Onder water verdwenen)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE1_NAME">
+			<Text>Klimaatverandering fase I</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE2_NAME">
+			<Text>Klimaatverandering fase II</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE3_NAME">
+			<Text>Klimaatverandering fase III</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE4_NAME">
+			<Text>Klimaatverandering fase IV</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE5_NAME">
+			<Text>Klimaatverandering fase V</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE6_NAME">
+			<Text>Klimaatverandering fase VI</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE7_NAME">
+			<Text>Klimaatverandering fase VII</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE1_DESCRIPTION">
+			<Text>0.5</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE2_DESCRIPTION">
+			<Text>1.0</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE3_DESCRIPTION">
+			<Text>1.5</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE4_DESCRIPTION">
+			<Text>2.0</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE5_DESCRIPTION">
+			<Text>2.5</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE6_DESCRIPTION">
+			<Text>3.0</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE7_DESCRIPTION">
+			<Text>3.5</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE4_LONG_DESCRIPTION">
+			<Text>Stormen en overstromingen verhogen de vruchtbaarheid niet langer.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE5_LONG_DESCRIPTION">
+			<Text>Stormen en droogtes die over een gebiedsdeel trekken, beginnen eerder gewonnen vruchtbaarheid weg te nemen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE6_LONG_DESCRIPTION">
+			<Text>Stormen en droogtes die over een gebiedsdeel trekken, nemen regelmatig eerder gewonnen vruchtbaarheid weg.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SEA_LEVEL_RISE7_LONG_DESCRIPTION">
+			<Text>Stormen en droogtes die over een gebiedsdeel trekken, nemen heel vaak eerder gewonnen vruchtbaarheid weg.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_BLIZZARD_SIGNIFICANT_NAME">
+			<Text>Zware sneeuwstorm</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_BLIZZARD_SIGNIFICANT_DESCRIPTION">
+			<Text>Een ijzige wind legt een deken van sneeuw over het landschap, terwijl alles wat leeft in zijn hol wegkruipt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_BLIZZARD_CRIPPLING_NAME">
+			<Text>Verlammende sneeuwstorm</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_BLIZZARD_CRIPPLING_DESCRIPTION">
+			<Text>De huilende wind en striemende sneeuw kleuren hemel en land wit. Vertrouwde vormen verdwijnen onder bevroren heuvels.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_DUST_STORM_GRADIENT_NAME">
+			<Text>Stofstorm</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_DUST_STORM_GRADIENT_DESCRIPTION">
+			<Text>De zon is een woeste oranje schijf in een wazige lucht, terwijl mensen zich voorthaasten met een doek voor neus en mond.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_DUST_STORM_HABOOB_NAME">
+			<Text>Haboob-stofstorm</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_DUST_STORM_HABOOB_DESCRIPTION">
+			<Text>In de verte zien mensen een muur van opgejaagd zand naderen. Ze stuiven uiteen om te schuilen voor de schurende wind!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_TORNADO_FAMILY_NAME">
+			<Text>Tornadofamilie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_TORNADO_FAMILY_DESCRIPTION">
+			<Text>Een tornado daalt langzaam neer uit een zomerstorm en mensen zoeken een schuilplaats.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_TORNADO_OUTBREAK_NAME">
+			<Text>Tornado-uitbraak</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_TORNADO_OUTBREAK_DESCRIPTION">
+			<Text>Een snelle linie van stormen galoppeert langs de donker wordende zomerhemel, met onheilspellende tornado's eronder.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_HURRICANE_CAT_4_NAME">
+			<Text>Orkaan van categorie 4</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_HURRICANE_CAT_4_DESCRIPTION">
+			<Text>Striemende regen en een huilende storm kondigen de komst van een machtige orkaan aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_HURRICANE_CAT_5_NAME">
+			<Text>Orkaan van categorie 5</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_HURRICANE_CAT_5_DESCRIPTION">
+			<Text>De wind giert, de regen valt met bakken uit de hemel en de golven beuken onstuitbaar op de kust. Waar deze orkaan langstrekt, blijft weinig overeind!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_DROUGHT_MAJOR_NAME">
+			<Text>Grote droogte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_DROUGHT_MAJOR_DESCRIPTION">
+			<Text>Sprinkhanen snorren en stof dwarrelt op in de hete wind. Het land is uitgedroogd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_DROUGHT_EXTREME_NAME">
+			<Text>Verzengende droogte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_DROUGHT_EXTREME_DESCRIPTION">
+			<Text>Een genadeloze zon brandt op de verdorde, uitgedroogde aarde. Er is geen regen gevallen en de hemel belooft geen verlichting.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_PROP_DAMAGE_FERTILITY">
+			<Text>+ Kan gebiedsdelen waar hij overheen trekt vruchtbaarder maken[NEWLINE]- Kan landverbeteringen of wijken beschadigen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_ALL_DAMAGE_FERTILITY">
+			<Text>+ Kan gebiedsdelen waar hij overheen trekt vruchtbaarder maken[NEWLINE]- Kan landverbeteringen of wijken beschadigen[NEWLINE]- Kan eenheden beschadigen of de bevolking van steden verkleinen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_PROP_DAMAGE_NO_FERTILITY">
+			<Text>- Kan landverbeteringen of wijken beschadigen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_ALL_DAMAGE_NO_FERTILITY">
+			<Text>- Kan landverbeteringen of wijken beschadigen[NEWLINE]- Kan eenheden beschadigen of de bevolking van steden verkleinen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_PROP_NAVAL_DAMAGE_FERTILITY">
+			<Text>+ Kan gebiedsdelen waar hij overheen trekt vruchtbaarder maken[NEWLINE]- Kan landverbeteringen of wijken beschadigen[NEWLINE]- Kan zeevarende eenheden beschadigen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_DROUGHT_DAMAGE">
+			<Text>- Verlaagt [ICON_Food] voedsel met 1 per gebiedsdeel als de stad geen aquaduct, dam of trapput heeft.[NEWLINE]- Kan boerderijen, kampen, weiden en plantages verwoesten of plunderen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DEFORESTATION_EXPECTED_NAME">
+			<Text>Zoals verwacht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DEFORESTATION_EXTREME_NAME">
+			<Text>Extreem</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DEFORESTATION_LIGHT_DESCRIPTION">
+			<Text>Tot nu toe zijn er op de planeet nauwelijks moerassen, bossen en regenwouden verdwenen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DEFORESTATION_EXPECTED_DESCRIPTION">
+			<Text>Moerassen, bossen en regenwouden verdwijnen op de planeet in het verwachte tempo.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DEFORESTATION_HEAVY_DESCRIPTION">
+			<Text>Tot nu toe zijn er op de planeet aanzienlijk veel moerassen, bossen en regenwouden verdwenen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DEFORESTATION_EXTREME_DESCRIPTION">
+			<Text>Op de planeet zijn op grote schaal moerassen, bossen en regenwouden verdwenen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_NUCLEAR_ACCIDENT_MINOR_NAME">
+			<Text>Ontsnapping van radioactieve stoom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_NUCLEAR_ACCIDENT_MAJOR_NAME">
+			<Text>Groot stralingslek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_NUCLEAR_ACCIDENT_CATASTROPHIC_NAME">
+			<Text>Kernsmelting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_NUCLEAR_ACCIDENT_MINOR_DESCRIPTION">
+			<Text>Ingenieurs in de controlekamer van de kerncentrale werken koortsachtig om een groeiend lek in te dammen. Ze hebben erger al voorkomen, maar de situatie is nog steeds ernstig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_NUCLEAR_ACCIDENT_MAJOR_DESCRIPTION">
+			<Text>Er klinkt alarm in de kerncentrale! Stoom spuit uit scheuren in de reactor en dosimeters tikken en zoemen terwijl straling het gebied bedekt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_NUCLEAR_ACCIDENT_CATASTROPHIC_DESCRIPTION">
+			<Text>Er dreunt een onheilspellende explosie en boven de kerncentrale stijgt een donkere pluim op. Een voor een zwellen de loeiende sirenes aan tot een krijsend koor, terwijl helse brokken brandende splijtstof beginnen neer te regenen.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

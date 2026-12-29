@@ -131,10 +131,10 @@
 			<Text>Ik verzeker je dat dit gevolgen zal hebben - zo niet nu, dan later.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_CHOICE_NEGATIVE">
-			<Text>Mijn volk vestigt zich waar het wil!</Text>
+			<Text>Mijn volk vestigt zich waar het wil![NEWLINE][SIZE_12]Veroorzaakt [COLOR_Civ6DarkRed]25[ENDCOLOR] [ICON_STAT_GRIEVANCE] grieven[SIZE_18]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_CHOICE_POSITIVE">
-			<Text>Mijn excuses, ik zal voortaan ergens anders zoeken.</Text>
+			<Text>Mijn excuses, ik zal voortaan ergens anders zoeken.[NEWLINE][SIZE_12]Je krijgt 30 [ICON_Favor] diplomatieke gunst[SIZE_18]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_CHOICE_NEGATIVE">
 			<Text>Je maakte je terecht zorgen (verklaar de oorlog)!</Text>
@@ -143,22 +143,22 @@
 			<Text>Mijn troepen zijn alleen maar op doortocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_CHOICE_NEGATIVE">
-			<Text>Dat kan ik niet beloven.</Text>
+			<Text>Dat kan ik niet beloven.[NEWLINE][SIZE_12]Veroorzaakt [COLOR_Civ6DarkRed]25[ENDCOLOR] [ICON_STAT_GRIEVANCE] grieven[SIZE_18]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_CHOICE_POSITIVE">
-			<Text>Mijn excuses, ik zal deze operaties meteen staken.</Text>
+			<Text>Mijn excuses, ik zal deze operaties meteen staken.[NEWLINE][SIZE_12]Je krijgt 30 [ICON_Favor] diplomatieke gunst[SIZE_18]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_CHOICE_NEGATIVE">
-			<Text>Je kunt de geschiedenis niet opeisen. Ik graaf waar ik wil.</Text>
+			<Text>Je kunt de geschiedenis niet opeisen. Ik graaf waar ik wil.[NEWLINE][SIZE_12]Veroorzaakt [COLOR_Civ6DarkRed]25[ENDCOLOR] [ICON_STAT_GRIEVANCE] grieven[SIZE_18]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_CHOICE_POSITIVE">
-			<Text>Mijn excuses, ik stuur mijn archeologen wel ergens anders heen.</Text>
+			<Text>Mijn excuses, ik stuur mijn archeologen wel ergens anders heen.[NEWLINE][SIZE_12]Je krijgt 30 [ICON_Favor] diplomatieke gunst[SIZE_18]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_CHOICE_NEGATIVE">
-			<Text>Als het Gods wil is dat je volk ons geloof aanneemt, wie ben ik dan om dat tegen te houden?</Text>
+			<Text>Als het Gods wil is dat je volk ons geloof aanneemt, wie ben ik dan om dat tegen te houden?[NEWLINE][SIZE_12]Veroorzaakt [COLOR_Civ6DarkRed]25[ENDCOLOR] [ICON_STAT_GRIEVANCE] grieven[SIZE_18]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_CHOICE_POSITIVE">
-			<Text>Het spijt me, ik dacht dat mijn mensen welkom waren. Ik heb me vergist.</Text>
+			<Text>Het spijt me, ik dacht dat mijn mensen welkom waren. Ik heb me vergist.[NEWLINE][SIZE_12]Je krijgt 30 [ICON_Favor] diplomatieke gunst[SIZE_18]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_DECLARE_WAR_FROM_UNIT_ATTACK_INFO">
 			<Text>Met deze zet begin je een oorlog met {1_CivName}!</Text>

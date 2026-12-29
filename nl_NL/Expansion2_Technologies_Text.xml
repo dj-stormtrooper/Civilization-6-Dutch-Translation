@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_TECH_SEASTEADS_DESCRIPTION">
+			<Text>Levert 1 diplomatiek overwinningspunt op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_BUTTRESS_NAME">
+			<Text>Steunbeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_REFINING_NAME">
+			<Text>Raffinage</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_SEASTEADS_NAME">
+			<Text>Drijvende nederzettingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_ADVANCED_AI_NAME">
+			<Text>Geavanceerde AI</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_ADVANCED_AI_DESCRIPTION">
+			<Text>Ontsluit verbetering voor de Gigantische Doodsrobot: Drone-luchtverdediging[NEWLINE]+100 [ICON_AntiAir_Large] luchtafweerkracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_ADVANCED_POWER_CELLS_NAME">
+			<Text>Geavanceerde energiecellen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_ADVANCED_POWER_CELLS_DESCRIPTION">
+			<Text>CO2-uitstoot van eenheden wordt 50% lager. Ontsluit verbetering voor de Gigantische Doodsrobot: Deeltjeskanon[NEWLINE]Afstandsaanvallen op steden en kampementen zijn 100% effectief en krijgen +30 [ICON_Ranged] afstandskracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_CYBERNETICS_NAME">
+			<Text>Cybernetica</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_CYBERNETICS_DESCRIPTION">
+			<Text>Ontsluit verbetering voor de Gigantische Doodsrobot: Verbeterde mobiliteit[NEWLINE]+3 [ICON_Movement] verplaatsing. Kan springen om bergen over te steken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_SMART_MATERIALS_NAME">
+			<Text>Slimme materialen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_SMART_MATERIALS_DESCRIPTION">
+			<Text>Ontsluit verbetering voor de Gigantische Doodsrobot: Versterkte bepantsering[NEWLINE]+10 [ICON_Strength] gevechtskracht bij verdediging tegen land- en zeevarende eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_PREDICTIVE_SYSTEMS_NAME">
+			<Text>Voorspellende systemen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_PREDICTIVE_SYSTEMS_DESCRIPTION">
+			<Text>+1 [ICON_Production] productie voor groeves, oliebronnen en booreilanden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_OFFWORLD_MISSION_NAME">
+			<Text>Missie buiten de aarde</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_FUTURE_TECH_XP2_DESCRIPTION">
+			<Text>Kan meerdere keren worden voltooid en levert telkens extra punten op voor de scoreoverwinning. Geeft bij elke voltooiing ook al je steden +5% [ICON_Production] productie voor stadsprojecten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_BUTTRESS">
+			<Text>bouw een wonder uit de klassieke oudheid of later.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_BUTTRESS">
+			<Text>Je hebt een wonder uit de klassieke wereld voltooid. Wat zullen je architecten nu bouwen?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_REFINING">
+			<Text>bouw 2 kolencentrales.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_REFINING">
+			<Text>Je land heeft nu stroom. Maar je wetenschappers werken al hard aan alternatieve energiebronnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_MUST_STEAL_NO_GREAT_SCIENTIST">
+			<Text>boost via een spion.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_GUNPOWDER_DESCRIPTION">
+			<Text>Groeves krijgen +1 [ICON_Production] productie.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

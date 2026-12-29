@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_ROUTE_RAILROAD_NAME">
+			<Text>Spoorweg</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROUTE_RAILROAD_DESCRIPTION">
+			<Text>Kan alleen worden aangelegd door militair ingenieurs. Kost geen bouwactie, maar wel 1 [ICON_RESOURCE_IRON] ijzer en 1 [ICON_RESOURCE_COAL] steenkool. Verhoogt de [ICON_Movement] verplaatsingssnelheid sterk van elke eenheid die van spoorweg naar spoorweg gaat. [ICON_TradeRoute] Handelsroutes over spoorwegen kunnen het [ICON_Gold] goud vermenigvuldigen dat ze van wijken op hun bestemming krijgen.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

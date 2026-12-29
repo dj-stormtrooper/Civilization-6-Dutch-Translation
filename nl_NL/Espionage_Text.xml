@@ -185,7 +185,7 @@
 			<Text>{1_TravelTime} {1_TravelTime : plural 1?beurt; other?beurten;} om naar de stad te reizen[NEWLINE]{2_EstablishTime} {2_EstablishTime : plural 1?beurt; other?beurten;} om je in de stad te vestigen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_LISTENING_POST">
-			<Text>Vergroot [ICON_VisLimited] diplomatieke zichtbaarheid met 1 niveau.</Text>
+			<Text>Vergroot [ICON_VisLimited] diplomatieke zichtbaarheid met 1 niveau (2 bij Geheim agent of hoger).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_GAIN_SOURCES">
 			<Text>Spionnen zullen {1_Levels} {1_Levels : plural 1?niveau; other?niveaus;} hoger opereren gedurende {2_Turns} {2_Turns : plural 1?beurt; other?beurten;}.</Text>

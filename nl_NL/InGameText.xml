@@ -3206,7 +3206,7 @@
 			<Text>[COLOR_Grey]{1} Verborgen {2_Agendas : plural 2?agenda; other?agenda's;}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_HIDDEN_AGENDAS_TT">
-			<Text>Bereik toegangsniveau [ICON_VisSecret] OPEN om verborgen agenda's te kunnen zien.</Text>
+			<Text>Bereik toegangsniveau [ICON_VisOpen] OPEN om de eerste verborgen agenda te kunnen zien.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DECLARE_WAR">
 			<Text>Je moeder was een hamster en je vader rook naar vlierbessen.[NEWLINE] We zijn nu in oorlog.</Text>
@@ -4049,7 +4049,7 @@
 			<Text>Unieke bonus van {1_CityStateName}:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_STATES_SUZERAIN_DIPLOMATIC_BONUS">
-			<Text>Diplomatieke bonus suzerein:[NEWLINE][ICON_Bolt]De stadstaat volgt je in oorlog en vrede met andere spelers.[NEWLINE][ICON_Bolt]Je eenheden mogen het gebied van de stadstaat betreden.[NEWLINE][ICON_Bolt]Je bouwers mogen gebiedsdelen van de stadstaat verbeteren.[NEWLINE][ICON_Bolt]Je ziet 3 gebiedsdelen rondom de stadstaat.[NEWLINE][ICON_Bolt]Je kunt [ICON_Gold] goud betalen om tijdelijk het bevel over de krijgsmacht van de stadstaat over te nemen.[NEWLINE][ICON_Bolt]Je krijgt het eigendom van alle hulpbronnen van de stadstaat:</Text>
+			<Text>Diplomatieke bonus suzerein:[NEWLINE][ICON_Bolt]Je krijgt elke beurt +1 [ICON_FAVOR] diplomatieke gunst als basis.[NEWLINE][ICON_Bolt]De stadstaat volgt je in oorlog en vrede met andere spelers.[NEWLINE][ICON_Bolt]Het gebied van de stadstaat wordt bevriend gebied. Je eenheden kunnen zich daar verplaatsen, genezen en worden verbeterd.[NEWLINE][ICON_Bolt]Je bouwers mogen gebiedsdelen van de stadstaat verbeteren.[NEWLINE][ICON_Bolt]Je ziet 3 gebiedsdelen rondom de stadstaat.[NEWLINE][ICON_Bolt]Je kunt [ICON_Gold] goud betalen om tijdelijk het bevel over de krijgsmacht van de stadstaat over te nemen.[NEWLINE][ICON_Bolt]Je krijgt het eigendom van alle hulpbronnen van de stadstaat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_STATES_SUZERAIN_NO_RESOURCES_AVAILABLE">
 			<Text>(Momenteel geen beschikbaar)</Text>
@@ -4154,7 +4154,7 @@
 			<Text>Je hebt genoeg [ICON_GreatPerson] punten voor Belangrijke Personen van dit type verzameld en kunt nu {1_RecruitCost} punten besteden om deze [ICON_GreatPerson] Belangrijke Persoon te rekruteren. Die verschijnt onmiddellijk in je [ICON_Capital] hoofdstad, of, bij een Grote Admiraal, in je dichtstbijzijnde kuststad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_POINT_DETAILS">
-			<Text>{1_PointsPerTurn} {2_IconString} {3_GreatPersonClassName} {1_PointsPerTurn : plural 1?punt; other?punten;} per [ICON_Turn] beurt.[NEWLINE][NEWLINE]Punten komen in de eerste plaats van wijken en gebouwen, maar ook van wereldwonderen en beleidskeuzes.</Text>
+			<Text>{1_PointsPerTurn} {2_IconString} {3_GreatPersonClassName} {1_PointsPerTurn : plural 1?punt; other?punten;} deze beurt gekregen.[NEWLINE][NEWLINE]Punten komen vooral van wijken en gebouwen, maar ook van wereldwonderen, beleidskeuzes en stadsprojecten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_CANNOT_EARN_PERSON">
 			<Text>Rekruteren niet mogelijk</Text>
