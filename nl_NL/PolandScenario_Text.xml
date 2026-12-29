@@ -83,7 +83,7 @@
       <Text>Kozakkenhetmanaat</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BARBARIAN_KNIGHTS_1">
-      <Text>Duitse ridders</Text>
+      <Text>Teutoonse ridders</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BARBARIAN_KNIGHTS_2">
       <Text>Duitse Orde</Text>
@@ -122,10 +122,10 @@
       <Text>Zweedse Rijk</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_POLAND_SCENARIO_EARLY_WARNING">
-      <Text>Ons gemenebest is opnieuw in gevaar. Een leger van {1_InvaderName} is op weg naar ons land en komt aan over {2_Turns : plural 1?{2_Turns} beurt; other?{2_Turns} beurten;}. Het lijkt op weg te zijn naar {3_CityName}.</Text>
+      <Text>Ons gemenebest is opnieuw in gevaar. Een vijandelijk leger ({1_InvaderName}) is op weg naar ons land en komt aan over {2_Turns : plural 1?{2_Turns} beurt; other?{2_Turns} beurten;}. Het lijkt op weg te zijn naar {3_CityName}.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_POLAND_SCENARIO_INVASION_HERE">
-      <Text>Het leger van {1_InvaderName} is aangekomen. Versla deze vreemdelingen. Nog is Polen niet verloren!</Text>
+      <Text>Het vijandelijke leger ({1_InvaderName}) is aangekomen. Versla deze vreemdelingen. Nog is Polen niet verloren!</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BELIEF_GOD_OF_THE_THUDERCLAP_NAME">
       <Text>God van de donderslag</Text>

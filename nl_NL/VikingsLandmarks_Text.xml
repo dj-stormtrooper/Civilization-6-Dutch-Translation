@@ -92,10 +92,10 @@
       <Text>Suzereinbonus Mitla</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_AUCKLAND_DESCRIPTION">
-      <Text>Ondiepe watergebiedsdelen in je bezit geven +1 [ICON_Production] productie. Nog eens +1 als je het industriële tijdperk bereikt.</Text>
+      <Text>Gebiedsdelen met ondiep water in je bezit geven +1 [ICON_Production] productie. Nog eens +1 als je het industriële tijdperk bereikt.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_ANTANANARIVO_DESCRIPTION">
-      <Text>Je beschaving krijgt +2% [ICON_Culture] cultuur voor elk Belangrijk Persoon dat ze ooit heeft verdiend, tot een totaal van +30%.</Text>
+      <Text>Je beschaving krijgt +2% [ICON_Culture] cultuur voor elke Belangrijke Persoon die ze ooit heeft verdiend, tot een totaal van +30%.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_ARMAGH_DESCRIPTION">
       <Text>Je bouwers kunnen nu kloosters bouwen.[NEWLINE][NEWLINE]Kloosters geven +2 [ICON_Faith] geloof. +15 HP genezing voor een bevriende religieuze eenheid op dit gebiedsdeel die deze beurt niet heeft aangevallen. Kan niet naast een ander klooster worden gebouwd</Text>

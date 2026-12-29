@@ -29,7 +29,7 @@
       <Text>Pretoriaanse garde</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_POLICY_PRAETORIAN_GUARD_DESCRIPTION">
-      <Text>Gewonde eenheden kunnen +10 HP per beurt genezen. +2 [ICON_PRODUCTION] productie voor kampementen en gebouwen daarin.</Text>
+      <Text>Gewonde eenheden kunnen +10 HP per beurt genezen. +2 [ICON_PRODUCTION] productie van kampementen en van de gebouwen daarin.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_POLICY_EXODUS_OF_THE_EVANGELISTS_NAME">
       <Text>Uittocht van de evangelisten</Text>

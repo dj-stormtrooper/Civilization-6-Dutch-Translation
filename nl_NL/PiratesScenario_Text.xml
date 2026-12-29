@@ -113,13 +113,13 @@
       <Text>[COLOR:Red]Niet naast land.[ENDCOLOR]</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_SHORE_PARTY_EMBARK_TOOLTIP">
-      <Text>Inschepen[NEWLINE][NEWLINE]Laat de landingsploeg terugkeren naar de bemanning van een aangrenzend marineschip.</Text>
+      <Text>Inschepen[NEWLINE][NEWLINE]Laat de landingsploeg terugkeren naar de bemanning van een aangrenzend schip.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_SHORE_PARTY_EMBARK_WORLDTEXT">
       <Text>Klaar om te vertrekken, kapitein!</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_SHORE_PARTY_EMBARK_NO_SHIP_TOOLTIP">
-      <Text>[COLOR:Red]Niet naast een marineschip.[ENDCOLOR]</Text>
+      <Text>[COLOR:Red]Niet naast een schip.[ENDCOLOR]</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BURY_TREASURE_TOOLTIP">
       <Text>Schat begraven[NEWLINE][NEWLINE]Begraaf 600 goud voor 30 [ICON_TreasureScore] schatpunten.</Text>
@@ -170,7 +170,7 @@
       <Text>[COLOR:Red]Over de plank laadt op. Resterende beurten: {1_turnsRemaining}[ENDCOLOR]</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PRIVATEER_UNIT_ACTIVE_TOOLTIP">
-      <Text>Breng haar thuis[NEWLINE][NEWLINE]Maak een vijandelijk schip buit en draag het over aan je beschermheer voor +5 [ICON_PirateScore] punten voor beruchte piraat en +100 [ICON_Gold] goud.</Text>
+      <Text>Breng haar thuis[NEWLINE][NEWLINE]Maak een vijandelijk schip buit en draag het over aan je beschermheer voor +5 [ICON_PirateScore] punten voor Beruchte piraten en +100 [ICON_Gold] goud.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PRIVATEER_ACTIVE_ACTIVATED_WORLDTEXT">
       <Text>Weer een voor de Kroon!</Text>
@@ -413,7 +413,7 @@
       <Text>Bestek van l'Olonnais</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_LOLONNAIS_CUTLERY_DESCRIPTION">
-      <Text>Een fraai eetservies dat de gevreesde piraat bij zijn feestmalen gebruikte. Rond het heft van het mes zit een roestige vlek die er niet uit gaat.</Text>
+      <Text>Een fraai tafelbestek dat de gevreesde piraat bij zijn feestmalen gebruikte. Rond het heft van het mes zit een roestige vlek die er niet uit gaat.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_LOLONNAIS_CUTLERY_NAME">
       <Text>Bestek van l'Olonnais</Text>
@@ -479,19 +479,19 @@
       <Text>Krijsende schedelvuurkogel</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_SKULL_FIRESHOT_DESCRIPTION">
-      <Text>+3 [ICON_Strength] gevechtskracht voor marineschepen.</Text>
+      <Text>+3 [ICON_Strength] gevechtskracht voor zeevarende eenheden.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_FISHING_FLOATS_NAME">
-      <Text>Windvisdrijvers van de Noordzee</Text>
+      <Text>Visdrijvers met Noordzeewind</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_FISHING_FLOATS_DESCRIPTION">
       <Text>Een snoer van kleurige glazen visdrijvers, bijeengehouden met netwerk. Deze "heksenbollen" worden al zo lang op de handelsroutes van de Noordzee gebruikt dat ze de winden van die zee bevatten en erdoor betoverd zijn. Hang ze aan de ra's van een schip en ze gloeien, en vullen de zeilen zelfs op de windstilste dagen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_FISHING_FLOATS_NAME">
-      <Text>Windvisdrijvers van de Noordzee</Text>
+      <Text>Visdrijvers met Noordzeewind</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_FISHING_FLOATS_DESCRIPTION">
-      <Text>+2 [ICON_Movement] verplaatsing voor marineschepen.</Text>
+      <Text>+2 [ICON_Movement] verplaatsing voor zeevarende eenheden.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_ENGLISH_POINTER_NAME">
       <Text>Boegbeeld Engelse pointer</Text>
@@ -560,7 +560,7 @@
       <Text>+3 [ICON_Strength] gevechtskracht</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_FISHING_FLOATS_NAME">
-      <Text>Windvisdrijvers van de Noordzee</Text>
+      <Text>Visdrijvers met Noordzeewind</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_FISHING_FLOATS_DESCRIPTION">
       <Text>+2 [ICON_Movement] verplaatsing</Text>
@@ -587,7 +587,7 @@
       <Text>Relikwie gevonden</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_RELIC_POPUP_CHANGE_RELIC">
-      <Text>Relikwie uitrusten</Text>
+      <Text>Relikwie activeren</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_RELIC_POPUP_UNLOCKED_BY_RELIC">
       <Text>Ontgrendeld door dit relikwie:</Text>

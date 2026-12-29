@@ -56,7 +56,7 @@
       <Text>Pauselijk leiderschap</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_FRANCE_ABILITY_DESCRIPTION">
-      <Text>De regering van Frankrijk krijgt een speciale vrijekeuzeplaats voor ‘Pauselijk beleid’. Deze plaats is optioneel, maar kost bij gebruik elke beurt [ICON_Faith] geloof.</Text>
+      <Text>De regering van Frankrijk krijgt een speciale plaats voor vrije keuze: ‘Pauselijk beleid’. Deze plaats is optioneel, maar kost bij gebruik elke beurt [ICON_Faith] geloof.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LEADER_BLACKDEATH_SCENARIO_ENGLAND_NAME">
       <Text>Koning Eduard III</Text>
@@ -86,7 +86,7 @@
       <Text>Het Heilige Roomse Rijk</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_HOLY_ROMAN_EMPIRE_ADJECTIVE">
-      <Text>Imperial</Text>
+      <Text>Keizerlijke</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_HOLY_ROMAN_EMPIRE_ABILITY_NAME">
       <Text>Duitse Orde</Text>

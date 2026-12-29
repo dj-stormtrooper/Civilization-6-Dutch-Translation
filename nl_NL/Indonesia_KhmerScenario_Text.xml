@@ -221,7 +221,7 @@
       <Text>Je [ICON_TradingPost] handelsposten in buitenlandse steden geven +1 [ICON_CULTURE] cultuur aan je [ICON_TradeRoute] handelsroutes die door of naar die stad gaan.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_LAMPHUN_TRAIT_DESCRIPTION">
-      <Text>Je bonus-hulpbronnen gedragen zich als luxegoederenbronnen en leveren 1 [ICON_Amenities] voorziening per type op.</Text>
+      <Text>Je bonushulpbronnen gedragen zich als luxe hulpbronnen en leveren 1 [ICON_Amenities] voorziening per type op.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_LAMURI_TRAIT_DESCRIPTION">
       <Text>Je [ICON_TradeRoute] handelsroutes naar stadstaten geven +2 [ICON_FAITH] geloof voor elke gespecialiseerde wijk in de stad van herkomst.</Text>
@@ -245,7 +245,7 @@
       <Text>Je wijken op of naast kustgebiedsdelen geven +2 [ICON_FAITH] geloof.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_TEMASEK_TRAIT_DESCRIPTION">
-      <Text>Je bonus-hulpbronnen gedragen zich als luxegoederenbronnen en leveren 1 [ICON_Amenities] voorziening per type op.</Text>
+      <Text>Je bonushulpbronnen gedragen zich als luxe hulpbronnen en leveren 1 [ICON_Amenities] voorziening per type op.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_TONDO_TRAIT_DESCRIPTION">
       <Text>Je wijken op of naast kustgebiedsdelen geven +2 [ICON_FAITH] geloof.</Text>
@@ -254,13 +254,13 @@
       <Text>Je [ICON_TradeRoute] handelsroutes naar stadstaten geven +2 [ICON_FAITH] geloof voor elke gespecialiseerde wijk in de stad van herkomst.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_UJJAIN_TRAIT_DESCRIPTION">
-      <Text>Je bonus-hulpbronnen gedragen zich als luxegoederenbronnen en leveren 1 [ICON_Amenities] voorziening per type op.</Text>
+      <Text>Je bonushulpbronnen gedragen zich als luxe hulpbronnen en leveren 1 [ICON_Amenities] voorziening per type op.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_VIJAYA_TRAIT_DESCRIPTION">
       <Text>Je [ICON_TradeRoute] handelsroutes naar stadstaten geven +2 [ICON_FAITH] geloof voor elke gespecialiseerde wijk in de stad van herkomst.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_XINGQING_TRAIT_DESCRIPTION">
-      <Text>Je bonus-hulpbronnen gedragen zich als luxegoederenbronnen en leveren 1 [ICON_Amenities] voorziening per type op.</Text>
+      <Text>Je bonushulpbronnen gedragen zich als luxe hulpbronnen en leveren 1 [ICON_Amenities] voorziening per type op.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_ZHONGJING_TRAIT_DESCRIPTION">
       <Text>Je [ICON_TradingPost] handelsposten in buitenlandse steden geven +1 [ICON_CULTURE] cultuur aan je [ICON_TradeRoute] handelsroutes die door of naar die stad gaan.</Text>
@@ -353,7 +353,7 @@
       <Text>+1 [ICON_FAITH] geloof voor elke vissersboot.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_SCENARIO_THEOCRACY_DESCRIPTION">
-      <Text>Alle religieuze eenheden krijgen het vermogen Martelaar, dat een [ICON_GreatWork_Relic] relikwie oplevert als de eenheid in theologische strijd sterft.</Text>
+      <Text>Alle religieuze eenheden krijgen de vaardigheid Martelaar, die een [ICON_GreatWork_Relic] relikwie oplevert als de eenheid in theologische strijd sterft.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_CAMP_DESCRIPTION">
       <Text>Geeft de bouwer de mogelijkheid kampen te bouwen.[NEWLINE][NEWLINE]+1 [ICON_FOOD] voedsel. Kan alleen op geschikte hulpbronnen worden gebouwd.[NEWLINE][NEWLINE]Als het kamp op een luxe hulpbron wordt gebouwd, kan de stad die hulpbron gebruiken.</Text>
@@ -494,7 +494,7 @@
       <Text>Burgereenheden kunnen met [ICON_Faith] geloof worden gekocht.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_SCENARIO_CATEGORY_SCENARIO_FOLLOWERS_NAME">
-      <Text>Volgelingen van de religie</Text>
+      <Text>Aanhangers van de religie</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_SCENARIO_CATEGORY_SCENARIO_FOREIGN_CITIES_NAME">
       <Text>Buitenlandse steden die de religie volgen</Text>
@@ -521,13 +521,13 @@
       <Text>Punten krijg je voor:</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_WORLD_RANKING_7">
-      <Text>Volgelingen van je religie: {1_Followers} {1_Followers: plural 1?punt; other?punten;} voor elke aanhanger van deze religie.</Text>
+      <Text>Aanhangers van je religie: {1_Followers} {1_Followers: plural 1?punt; other?punten;} voor elke aanhanger van deze religie.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_WORLD_RANKING_8">
       <Text>Buitenlandse steden: {2_Cities} {2_Cities : plural 1?punt; other?punten;} voor alle buitenlandse steden die deze religie volgen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_WORLD_RANKING_9">
-      <Text>Geloof: {1_Faith} {2_Faith : plural 1?punt; other?punten;} voor elke [ICON_FAITH] geloof per [ICON_TURN] beurt.</Text>
+      <Text>Geloof: {1_Faith} {2_Faith : plural 1?punt; other?punten;} voor elk punt [ICON_FAITH] geloof per [ICON_TURN] beurt.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_WORLD_RANKING_10">
       <Text>Als je een [ICON_ENVOY] gezant naar een stadstaat stuurt, krijgt die stadstaat er 300 religieuze druk bij.</Text>

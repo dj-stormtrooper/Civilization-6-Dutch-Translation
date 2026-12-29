@@ -92,7 +92,7 @@
       <Text>Kom de Hal van de Opperste Harmonie bekijken en laat je gedachten tot rust komen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_YONGLE_ANY">
-      <Text>De hemel is ervoor.</Text>
+      <Text>De hemel stemt ermee in.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_YONGLE_ANY">
       <Text>Wij zoeken kennis van de wereld. Jij wordt aangetrokken door het middelpunt van de wereld.</Text>
@@ -236,7 +236,7 @@
       <Text>Sihai</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_AGENDA_SIHAI_DESCRIPTION">
-      <Text>Wil dat alle barbaren zijn kant volgen. Houdt niet van beschavingen die barbaarse buitenposten vernietigen.</Text>
+      <Text>Wil dat alle barbaren aan zijn kant staan. Houdt niet van beschavingen die barbaarse buitenposten vernietigen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_ABILITY_QIN_MELEE_UNITS_DESCRIPTION">
       <Text>Deze eenheid kan een actie gebruiken om aangrenzende barbaren naar jouw kant te halen, maar verdwijnt daarbij. (Qin (Vereniger))</Text>

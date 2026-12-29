@@ -80,7 +80,7 @@
       <Text>+1 [ICON_Food] voedsel en +1 [ICON_Production] productie op alle overstromingsvlaktes. Kan alleen worden gebouwd in een stad naast een gebiedsdeel van de Nijl.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BUILDING_NUBIA_SCENARIO_WALLS_DESCRIPTION">
-      <Text>Plaatst muren rond het stadscentrum en het Kampement. Muren maken [ICON_Ranged] afstandsaanvallen vanuit het stadscentrum en het Kampement mogelijk en moeten worden verslagen voordat een stad kan worden bestormd.</Text>
+      <Text>Plaatst muren rond het stadscentrum en het Kampement. Muren maken [ICON_Ranged] afstandsaanvallen vanuit het stadscentrum en het Kampement mogelijk en moeten worden vernietigd voordat een stad kan worden bestormd.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BUILDING_NUBIA_SCENARIO_GREAT_LIBRARY_DESCRIPTION">
       <Text>Ontvang boosts voor alle technologieën uit de oudheid en het klassieke tijdperk. Moet op vlak land worden gebouwd.</Text>
@@ -236,7 +236,7 @@
       <Text>Ontvang bij voltooiing een gratis kolonist in je [ICON_Capital] hoofdstad.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVIC_BOARDGAMES_ATHLETICS_DESCRIPTION">
-      <Text>Ontvang bij voltooiing een gratis [ICON_GreatGeneral] Grote Generaal in je [ICON_Capital] hoofdstad. Geeft alle gevechtseenheden flank- en steunbonussen.</Text>
+      <Text>Ontvang bij voltooiing een gratis [ICON_GreatGeneral] Grote Generaal in je [ICON_Capital] hoofdstad. Geeft alle gevechtseenheden flankeer- en ondersteuningsbonussen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVIC_AMUN_LORD_OF_ALL_GODS_DESCRIPTION">
       <Text>Voeg een geloofsovertuiging aan je religie toe.</Text>
@@ -464,7 +464,7 @@
       <Text>Bouw 2 Kampementen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_BOARDGAMES_ATHLETICS">
-      <Text>Laat je beschaving groeien tot minstens 24 bevolking.</Text>
+      <Text>Laat je beschaving groeien tot een bevolking van minstens 24.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_AMUN_LORD_OF_ALL_GODS">
       <Text>Bouw 3 heiligdommen.</Text>
@@ -494,7 +494,7 @@
       <Text>Ons volk erkent nu de ene oppergod, Amon. Laten we grote tempels bouwen ter ere van deze schepper van alle leven.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_SAILING">
-      <Text>Verbeter twee zee-hulpbronnen.</Text>
+      <Text>Verbeter 2 hulpbronnen op zee.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_IRRIGATION">
       <Text>Bouw 4 boerderijen.</Text>

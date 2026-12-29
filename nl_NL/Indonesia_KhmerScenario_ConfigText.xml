@@ -56,13 +56,13 @@
       <Text>Begint met de ontplooiing Astronavigatie.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_GHAZNAVID_NAME">
-      <Text>Ghaznavidische</Text>
+      <Text>Ghaznaviden</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_GHAZNAVID_DESCRIPTION">
-      <Text>Ghaznavidische rijk</Text>
+      <Text>Ghaznavidische Rijk</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_GHAZNAVID_ADJECTIVE">
-      <Text>Ghaznavidische rijk</Text>
+      <Text>Ghaznavidische</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_SCENARIO_GHAZNAVID_NAME">
       <Text>Islam</Text>
@@ -113,7 +113,7 @@
       <Text>Mahayanaboeddhisme</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_SCENARIO_PALA_DESCRIPTION">
-      <Text>Begint met de religie mahayanaboeddhisme gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]Godin van de Aarde: +1 geloof [ICON_Faith] van gebiedsdelen met bekoorlijke of hogere aantrekkingskracht.[NEWLINE][ICON_Bullet]Work Ethic: +1% [ICON_Production] productie voor elke aanhanger.[NEWLINE][ICON_Bullet]Mahayana Stupa: maakt de bouw van stoepa's mogelijk (+3 [ICON_Faith] geloof, +1 [ICON_Amenities] voorziening). Ontgrendeld met Boekdrukkunst.[NEWLINE][ICON_Bullet]Holy Order: missionarissen en monniken zijn 30% goedkoper.</Text>
+      <Text>Begint met de religie mahayanaboeddhisme gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]Godin van de Aarde: +1 geloof [ICON_Faith] van gebiedsdelen met charmante of hogere aantrekkingskracht.[NEWLINE][ICON_Bullet]Work Ethic: +1% [ICON_Production] productie voor elke aanhanger.[NEWLINE][ICON_Bullet]Mahayana Stupa: maakt de bouw van stoepa's mogelijk (+3 [ICON_Faith] geloof, +1 [ICON_Amenities] voorziening). Ontgrendeld met Boekdrukkunst.[NEWLINE][ICON_Bullet]Holy Order: missionarissen en monniken zijn 30% goedkoper.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_PALA_NAME">
       <Text>Ontplooiing</Text>

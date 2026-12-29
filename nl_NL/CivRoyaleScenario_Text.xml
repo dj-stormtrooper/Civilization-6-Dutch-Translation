@@ -11,7 +11,7 @@
       <Text>[COLOR_FLOAT_MILITARY]Een infanterie-eenheid heeft zich bij je factie aangesloten.[ENDCOLOR]</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_GRANT_ARCHER_DESCRIPTION">
-      <Text>[COLOR_FLOAT_MILITARY]Een mitrailleureenheid heeft zich bij je factie aangesloten.[ENDCOLOR]</Text>
+      <Text>[COLOR_FLOAT_MILITARY]Een machinegeweereenheid heeft zich bij je factie aangesloten.[ENDCOLOR]</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_GRANT_AT_TEAM_DESCRIPTION">
       <Text>[COLOR_FLOAT_MILITARY]Een antitankeenheid heeft zich bij je factie aangesloten.[ENDCOLOR]</Text>
@@ -161,7 +161,7 @@
       <Text>+5 [ICON_Strength] gevechtskracht tegen antitankeenheden.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVROYALE_PROMOTION_COURSERS_DESCRIPTION">
-      <Text>+5 [ICON_Strength] gevechtskracht bij een aanval op mitrailleurs.</Text>
+      <Text>+5 [ICON_Strength] gevechtskracht bij een aanval op machinegeweren.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVROYALE_PROMOTION_ARMOR_PIERCING_DESCRIPTION">
       <Text>+7 [ICON_Strength] gevechtskracht tegen andere tanks.</Text>
@@ -176,7 +176,7 @@
       <Text>Aangrenzende eenheden van een andere klasse krijgen +10 [ICON_Strength] gevechtskracht tegen tanks en helikopters.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVROYALE_PROMOTION_CHOKE_POINTS_DESCRIPTION">
-      <Text>+7 [ICON_Strength] gevechtskracht indien verdedigend in bos, regenwoud, heuvels of moeras.</Text>
+      <Text>+7 [ICON_Strength] gevechtskracht bij verdediging in bos, regenwoud, heuvels of moeras.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_ATTACK_RANGE_NAME">
       <Text>Lanceerbuizen vervangen</Text>
@@ -500,7 +500,7 @@
       <Text>Deze Gigantische Doodsrobot heeft betere tijden gekend. Hij wordt nooit meer de oude, maar is nog steeds een macht om rekening mee te houden.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_UNIT_UNDYING_EYE_NAME">
-      <Text>Onsterfelijke Oog</Text>
+      <Text>Onsterfelijk Oog</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_UNIT_PIRATE_TREASURE_TANK_NAME">
       <Text>Schattank</Text>

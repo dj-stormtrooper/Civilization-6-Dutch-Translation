@@ -65,7 +65,7 @@
       <Text>Menelik is boos dat je met hem om de heuvels strijdt</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_ETHIOPIAN_HIGHLANDS">
-      <Text>Houdt van leiders die zich ver van de heuvels vestigt</Text>
+      <Text>Houdt van leiders die zich ver van de heuvels vestigen</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_AGENDA_ETHIOPIAN_HIGHLANDS_NAME">
       <Text>Ethiopisch Hoogland</Text>

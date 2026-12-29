@@ -56,16 +56,16 @@
       <Text>Land Down Under</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_QUEENSLAND_ABILITY_DESCRIPTION">
-      <Text>+3 [ICON_Housing] huisvesting voor elke stad aan de kust. Weilanden veroorzaken een cultuurbom. De opbrengst van Campussen, Commerciële centra en Theaterpleinen is +2 op gebiedsdelen met bekoorlijke aantrekkingskracht en +4 bij adembenemende.</Text>
+      <Text>+3 [ICON_Housing] huisvesting voor elke stad aan de kust. Weiden veroorzaken een cultuurbom. De opbrengst van Campussen, Commerciële centra en Theaterpleinen is +2 op gebiedsdelen met charmante aantrekkingskracht en +4 bij adembenemende.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_WESTERN_AUSTRALIA_ABILITY_DESCRIPTION">
-      <Text>+3 [ICON_Housing] huisvesting voor elke stad aan de kust. Weilanden veroorzaken een cultuurbom. De opbrengst van Campussen, Commerciële centra en Theaterpleinen is +2 op gebiedsdelen met bekoorlijke aantrekkingskracht en +4 bij adembenemende.</Text>
+      <Text>+3 [ICON_Housing] huisvesting voor elke stad aan de kust. Weiden veroorzaken een cultuurbom. De opbrengst van Campussen, Commerciële centra en Theaterpleinen is +2 op gebiedsdelen met charmante aantrekkingskracht en +4 bij adembenemende.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_VICTORIA_ABILITY_DESCRIPTION">
-      <Text>+3 [ICON_Housing] huisvesting voor elke stad aan de kust. Weilanden veroorzaken een cultuurbom. De opbrengst van Campussen, Commerciële centra en Theaterpleinen is +2 op gebiedsdelen met bekoorlijke aantrekkingskracht en +4 bij adembenemende.</Text>
+      <Text>+3 [ICON_Housing] huisvesting voor elke stad aan de kust. Weiden veroorzaken een cultuurbom. De opbrengst van Campussen, Commerciële centra en Theaterpleinen is +2 op gebiedsdelen met charmante aantrekkingskracht en +4 bij adembenemende.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_SOUTH_AUSTRALIA_ABILITY_DESCRIPTION">
-      <Text>+3 [ICON_Housing] huisvesting voor elke stad aan de kust. Weilanden veroorzaken een cultuurbom. De opbrengst van Campussen, Commerciële centra en Theaterpleinen is +2 op gebiedsdelen met bekoorlijke aantrekkingskracht en +4 bij adembenemende.</Text>
+      <Text>+3 [ICON_Housing] huisvesting voor elke stad aan de kust. Weiden veroorzaken een cultuurbom. De opbrengst van Campussen, Commerciële centra en Theaterpleinen is +2 op gebiedsdelen met charmante aantrekkingskracht en +4 bij adembenemende.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LEADER_AUSTRALIA_SCENARIO_QUEENSLAND_NAME">
       <Text>Premier van Queensland</Text>

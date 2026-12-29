@@ -5,7 +5,7 @@
       <Text>Mahavihara</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MAHAVIHARA_DESCRIPTION">
-      <Text>Geeft de bouwer de mogelijkheid een mahavihara te bouwen.[NEWLINE][NEWLINE]+2 [ICON_SCIENCE] wetenschap en +1 [Icon_Housing] huisvesting. +1 [ICON_Faith] geloof voor elke aangrenzende Heilige Plaats en +1 [ICON_Science] wetenschap voor elke aangrenzende campus. Na onderzoek naar Geleerde theorie nog eens +1 [Icon_Science] wetenschap voor elke aangrenzende campus. Als een speler de eerste mahavihara bouwt, levert dat een willekeurige technologie op. Moet op vlak terrein worden gebouwd dat niet aan een andere mahavihara grenst.</Text>
+      <Text>Geeft de bouwer de mogelijkheid een mahavihara te bouwen.[NEWLINE][NEWLINE]+2 [ICON_SCIENCE] wetenschap en +1 [Icon_Housing] huisvesting. +1 [ICON_Faith] geloof voor elke aangrenzende Heilige Plaats en +1 [ICON_Science] wetenschap voor elke aangrenzende campus. Na onderzoek naar Wetenschappelijke theorie nog eens +1 [Icon_Science] wetenschap voor elke aangrenzende campus. Als een speler zijn eerste mahavihara bouwt, levert dat een willekeurige technologie op. Moet op vlak terrein worden gebouwd dat niet aan een andere mahavihara grenst.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_TRADING_DOME_NAME">
       <Text>Handelskoepel</Text>

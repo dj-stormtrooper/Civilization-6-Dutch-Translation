@@ -74,7 +74,7 @@
       <Text>Je volk mag erdoor, maar het wordt in de gaten gehouden.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_LADY_TRIEU_ANY">
-      <Text>Vietnam bestaat niet al zo lang om buitenlandse troepen over onze grond te laten marcheren! Nee!</Text>
+      <Text>Vietnam heeft niet zo lang standgehouden om nu buitenlandse troepen over onze grond te laten marcheren! Nee!</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_LADY_TRIEU_ANY">
       <Text>Mag mijn volk erdoor?</Text>
@@ -113,7 +113,7 @@
       <Text>Je hebt het vriendschapsaanbod van de Khan afgewezen. Laat dat even tot je doordringen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_KUBLAI_KHAN_CHINA_ANY">
-      <Text>Ik heb soldaten uit alle hoeken van mijn rijk verzameld. Het is een eer dat ik zoveel moeite doe om oorlog met je te voeren.</Text>
+      <Text>Ik heb soldaten uit alle hoeken van mijn rijk verzameld. Voel je vereerd dat ik zoveel moeite doe om oorlog met je te voeren.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_KUBLAI_KHAN_CHINA_ANY">
       <Text>De stofwolken aan de horizon zijn duizenden ruiters die de oorlog brengen. Bereid je voor!</Text>
@@ -137,7 +137,7 @@
       <Text>Ik ben Kublai. Straks kent de hele wereld me als keizer en grote khan.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_KUBLAI_KHAN_CHINA_ANY">
-      <Text>In mijn hoofdstad heb ik een worstelwedstrijd tussen onze twee sterkste krijgers geregeld. Kom met me meedrinken: gefermenteerde merriemelk!</Text>
+      <Text>In mijn hoofdstad heb ik een worstelwedstrijd tussen onze twee sterkste krijgers geregeld. Kom gefermenteerde merriemelk met me drinken!</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_KUBLAI_KHAN_CHINA_ANY">
       <Text>Ja.</Text>
@@ -209,7 +209,7 @@
       <Text>Je hebt het vriendschapsaanbod van de Khan afgewezen. Laat dat even tot je doordringen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
-      <Text>Ik heb soldaten uit alle hoeken van mijn rijk verzameld. Het is een eer dat ik zoveel moeite doe om oorlog met je te voeren.</Text>
+      <Text>Ik heb soldaten uit alle hoeken van mijn rijk verzameld. Voel je vereerd dat ik zoveel moeite doe om oorlog met je te voeren.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
       <Text>De stofwolken aan de horizon zijn duizenden ruiters die de oorlog brengen. Bereid je voor!</Text>
@@ -233,7 +233,7 @@
       <Text>Ik ben Kublai. Straks kent de hele wereld me als keizer en grote khan.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
-      <Text>In mijn hoofdstad heb ik een worstelwedstrijd tussen onze twee sterkste krijgers geregeld. Kom met me meedrinken: gefermenteerde merriemelk!</Text>
+      <Text>In mijn hoofdstad heb ik een worstelwedstrijd tussen onze twee sterkste krijgers geregeld. Kom gefermenteerde merriemelk met me drinken!</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
       <Text>Ja.</Text>

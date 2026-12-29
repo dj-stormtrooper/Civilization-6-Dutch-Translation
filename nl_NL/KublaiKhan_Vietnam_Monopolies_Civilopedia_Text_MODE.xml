@@ -8,7 +8,7 @@
       <Text>Industrieën</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TERM_CORPORATION">
-      <Text>Corporation</Text>
+      <Text>Corporatie</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TERM_CORPORATIONS">
       <Text>Corporaties</Text>

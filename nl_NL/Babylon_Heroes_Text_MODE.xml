@@ -110,7 +110,7 @@
       <Text>Mulan krijgt elke beurt {1_Amount} [ICON_Strength] gevechtskracht.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_ABILITY_MULAN_FORTIFY_NAME">
-      <Text>Mulans trots</Text>
+      <Text>Mulans onverzettelijkheid</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_MODIFIER_MULAN_FORTIFY">
       <Text>Mulan verschanst zich aan het einde van elke beurt automatisch volledig.</Text>
@@ -578,7 +578,7 @@
       <Text>Held verloren</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_LOST_LIFESPAN_EXPIRED_SUMMARY">
-      <Text>De [ICON_Lifespan] levensduur van onze {1_HeroClassName: plural 1?held; other?helden;} {1_HeroClassName} is voorbij. {1_HeroClassName: plural 1?De held behoort; other?De helden behoren;} tot de geschiedenis totdat we genoeg [ICON_Faith] geloof hebben om ze terug te roepen.</Text>
+      <Text>De [ICON_Lifespan] levensduur van onze {1_HeroClassName: plural 1?held; other?helden;} {1_HeroClassName} is voorbij. {1_HeroClassName: plural 1?De held behoort; other?De helden behoren;} tot de geschiedenis totdat we genoeg [ICON_Faith] geloof hebben om terugroepen mogelijk te maken.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_CAN_PURCHASE_WITH_FAITH_MESSAGE">
       <Text>Kan held terugroepen</Text>
@@ -614,7 +614,7 @@
       <Text>{1_CivName} heeft de {2_HeroName: plural 1?held; other?helden;} {2_HeroName} teruggeroepen!</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_CLAIM_FAILED_MESSAGE">
-      <Text>Productie geborgen</Text>
+      <Text>Productie gered</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_CLAIM_FAILED_SUMMARY">
       <Text>Je kon de {1_HeroName: plural 1?held; other?helden;} {1_HeroName} niet op tijd opeisen. Wel is {2_Production} [ICON_Production] productie van de poging gered en aan de stad {3_CityName} toegekend.</Text>

@@ -11,7 +11,7 @@
       <Text>Biosphère</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BUILDING_BIOSPHERE_DESCRIPTION">
-      <Text>Bij voltooiing krijg je 100 [ICON_SCIENCE] wetenschap voor elk gebiedsdeel met moeras, regenwoud en bossen in deze stad. +1 aantrekkingskracht voor gebiedsdelen naast regenwoud en moeras in je rijk. Moet aan een rivier en naast een woonwijk worden gebouwd.</Text>
+      <Text>Bij voltooiing krijg je 100 [ICON_SCIENCE] wetenschap voor elk gebiedsdeel met moeras, regenwoud of bos in deze stad. +1 aantrekkingskracht voor gebiedsdelen naast regenwoud en moeras in je rijk. Moet aan een rivier en naast een woonwijk worden gebouwd.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BUILDING_BIOSPHERE_EXPANSION2_DESCRIPTION">
       <Text>+200% [ICON_POWER] stroom voor alle offshorewindparken, zonneparken, windparken, geothermische centrales en waterkrachtdammen. Dit gebouw en deze verbeteringen leveren [ICON_TOURISM] toerisme op ter waarde van hun [ICON_POWER] stroom. +1 aantrekkingskracht voor gebiedsdelen naast regenwoud en moeras in je rijk. Moet aan een rivier en naast een woonwijk worden gebouwd.</Text>
