@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_PALGUM_NAME">
+      <Text>Palgum</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_PALGUM_DESCRIPTION">
+      <Text>Een gebouw dat uniek is voor Babylon. +1 [ICON_HOUSING] huisvesting en +2 [ICON_PRODUCTION] productie. Gebiedsdelen met zoet water krijgen +1 [ICON_FOOD] voedsel. De stad moet aan een rivier liggen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BABYLON_STK_NAME">
+      <Text>Babylon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BABYLON_STK_DESCRIPTION">
+      <Text>Babylonische Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BABYLON_STK_ADJECTIVE">
+      <Text>Babylonische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_HAMMURABI_NAME">
+      <Text>Hammurabi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_BABYLONIAN_SABUM_KIBITTUM_NAME">
+      <Text>Sabum Kibittum</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_BABYLONIAN_SABUM_KIBITTUM_DESCRIPTION">
+      <Text>Unieke Babylonische melee-eenheid uit de oudheid. +17 [ICON_Strength] gevechtskracht tegen eenheden uit de promotieklassen zware en lichte cavalerie. Deze eenheid heeft 3 [ICON_Movement] verplaatsing en zicht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SABUM_KIBITTUM_ANTI_CAVALRY_NAME">
+      <Text>Sabum Kibittum</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SABUM_KIBITTUM_ANTI_CAVALRY_DESCRIPTION">
+      <Text>+17 [ICON_Strength] gevechtskracht tegen eenheden uit de promotieklassen zware en lichte cavalerie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABUM_KIBITTUM_ANTI_CAVALRY_MODIFIER_DESCRIPTION">
+      <Text>+{1_Amount} gevechtskracht tegen eenheden uit de promotieklassen zware en lichte cavalerie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GAMEMODE_HEROES_NAME">
+      <Text>Modus Helden en legenden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GAMEMODE_HEROES_DESCRIPTION">
+      <Text>Deze spelmodus voegt twaalf machtige helden uit de mythen en legenden van de wereld toe.[NEWLINE][NEWLINE]Ontdek helden door de wereld te verkennen en stadstaten te beïnvloeden, en roep ze op in je steden. Elke held is uniek in de wereld en kan door maar één beschaving worden opgeëist.[NEWLINE][NEWLINE]Helden zijn erg krachtig en hebben unieke vaardigheden, maar leven maar kort. Als een held verschijnt, blijft die een vast aantal beurten voordat zijn tijd erop zit en hij vanzelf verdwijnt. Daarna kan de beschaving die de held heeft opgeëist hem met geloof terugroepen.[NEWLINE][NEWLINE]Elk van de twaalf helden heeft eigen bijzondere krachten en een eigen rol. In handen van een wijze speler kan de juiste held het hele spel veranderen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_RELIQUARIES_HEROES_DESCRIPTION">
+      <Text>[ICON_GreatWork_Relic] Relikwieën en [ICON_GreatWork_HeroRelic] heldenrelikwieën leveren driemaal zoveel [ICON_Faith] geloof en [ICON_Tourism] toerisme op.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_PRASAT_HEROES_DESCRIPTION">
+      <Text>Een gebouw dat uniek is voor de Khmer. Vervangt de tempel. Vereist om apostelen en inquisiteurs te kopen met [ICON_Faith] geloof. Missionarissen die in deze stad worden gekocht, krijgen de vaardigheid Martelaar: je krijgt een [ICON_GreatWork_Relic] relikwie als deze missionaris sterft in theologische strijd. Helden terugroepen in deze stad kost 15% minder [ICON_Faith] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_PRASAT_HEROES_XP1_DESCRIPTION">
+      <Text>+6 [ICON_FAITH] geloof. Een gebouw dat uniek is voor de Khmer. Vervangt de tempel. Vereist om apostelen en inquisiteurs te kopen met [ICON_Faith] geloof. +0,5 [ICON_Culture] cultuur voor elke [ICON_CITIZEN] bevolking in deze stad. Zodra Luchtvaart is onderzocht: +10 [ICON_Tourism] toerisme als de [ICON_CITIZEN] bevolking van de stad 10 of hoger is en +20 [ICON_Tourism] toerisme als de [ICON_CITIZEN] bevolking van de stad 20 of hoger is. Helden terugroepen in deze stad kost 15% minder [ICON_Faith] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_PRASAT_HEROES_XP2_DESCRIPTION">
+      <Text>+6 [ICON_FAITH] geloof. Een gebouw dat uniek is voor de Khmer. Vervangt de tempel. Vereist om apostelen en inquisiteurs te kopen met [ICON_Faith] geloof. +0,5 [ICON_Culture] cultuur voor elke [ICON_CITIZEN] bevolking in deze stad. Zodra Luchtvaart is onderzocht: +10 [ICON_Tourism] toerisme als de [ICON_CITIZEN] bevolking van de stad 10 of hoger is en +20 [ICON_Tourism] toerisme als de [ICON_CITIZEN] bevolking van de stad 20 of hoger is. Helden terugroepen in deze stad kost 15% minder [ICON_Faith] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_STAVE_CHURCH_HEROES_DESCRIPTION">
+      <Text>Een gebouw dat uniek is voor Noorwegen. Vereist om apostelen en inquisiteurs te kopen met [ICON_Faith] geloof. Heilige Plaatsen krijgen een extra standaardnabijheidsbonus van bossen. +1 [ICON_PRODUCTION] productie voor elk gebiedsdeel met een kusthulpbron in deze stad. Helden terugroepen in deze stad kost 15% minder [ICON_Faith] geloof.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

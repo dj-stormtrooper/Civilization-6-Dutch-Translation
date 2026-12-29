@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_GAMEMODE_APOCALYPSE_NAME">
+      <Text>Apocalypsmodus</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GAMEMODE_APOCALYPSE_DESCRIPTION">
+      <Text>Deze spelmodus voegt nieuwe natuurrampen toe, plus grotere en ingrijpendere versies van bestaande rampen, en vergroot de kans op alle natuurrampen. De Apocalypsmodus voegt ook de eenheid waarzegger toe. Als het klimaat het laatste niveau van verandering bereikt, bestoken kometen de aarde en vernietigen ze de mensheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GRAN_COLOMBIA_NAME">
+      <Text>Groot-Colombia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GRAN_COLOMBIA_DESCRIPTION">
+      <Text>Groot-Colombiaanse Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GRAN_COLOMBIA_ADJECTIVE">
+      <Text>Groot-Colombiaanse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_EJERCITO_PATRIOTA_EXTRA_MOVEMENT_NAME">
+      <Text>Ejército Patriota</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_EJERCITO_PATRIOTA_EXTRA_MOVEMENT_DESCRIPTION">
+      <Text>+1 [ICON_Movement] verplaatsing voor alle eenheden (Ejército Patriota)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_BERMUDA_TRIANGLE_NAME">
+      <Text>Bermudadriehoek</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_BERMUDA_TRIANGLE_DESCRIPTION">
+      <Text>Natuurlijk wonder van drie gebiedsdelen. Geeft +5 [ICON_Science] wetenschap aan aangrenzende gebiedsdelen. Eenheden die het betreden, worden naar een verre oceaan geteleporteerd, maar zeevarende eenheden krijgen daarbij de vaardigheid 'Mysterieuze stromingen' (+1 [ICON_Movement] verplaatsing).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_FOUNTAIN_OF_YOUTH_NAME">
+      <Text>Fontein van de eeuwige jeugd</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_FOUNTAIN_OF_YOUTH_DESCRIPTION">
+      <Text>Natuurlijk wonder van één gebiedsdeel. Geeft +4 [ICON_Science] wetenschap, +4 [ICON_Faith] geloof en zoet water. Gevechtseenheden op het land die het betreden, krijgen de vaardigheid 'Levenswater' (+10 HP genezing in elk gebied).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_PAITITI_NAME">
+      <Text>Païtiti</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_PAITITI_DESCRIPTION">
+      <Text>Ondoordringbaar natuurlijk wonder van drie gebiedsdelen. Geeft +3 [ICON_Gold] goud en +2 [ICON_Culture] cultuur aan aangrenzende gebiedsdelen. De stad die het gebiedsdeel bezit, krijgt +4 [ICON_Gold] goud voor uitgaande internationale [ICON_TradeRoute] handelsroutes.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_HACIENDA_NAME">
+      <Text>Hacienda</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_HACIENDA_DESCRIPTION">
+      <Text>Geeft de bouwer de mogelijkheid een hacienda te bouwen, uniek voor Groot-Colombia.[NEWLINE][NEWLINE]+2 [ICON_GOLD] goud, +1 [ICON_PRODUCTION] productie en +0,5 [Icon_Housing] huisvesting. +1 [ICON_Food] voedsel voor elke twee aangrenzende plantages (met Vervangbare delen voor elke plantage). Plantages en hacienda's krijgen +1 [ICON_Production] productie voor elke twee aangrenzende hacienda's (met Snelle ontplooiing voor elke hacienda). Kan alleen op vlakte, vlakteheuvels, grasland en graslandheuvels worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SIMON_BOLIVAR_NAME">
+      <Text>Simón Bolívar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_SIMON_BOLIVAR">
+      <Text>Je had je kunnen laten leiden door de grillen van je collega's, Simón Bolívar, maar je koos ervoor de Bevrijder te worden. Tegenslagen hebben je nooit weerhouden, dus houd vast aan je idealen en leid je republiek naar een nieuw tijdperk van welvaart.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_COMANDANTE_GENERAL_NAME">
+      <Text>Comandante General</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_COMANDANTE_GENERAL_DESCRIPTION">
+      <Text>Een bijzonder soort Belangrijk Persoon dat alleen beschikbaar is voor Simón Bolívar. Elk heeft unieke vaardigheden, waaronder een passief effect en een effect bij terugtrekken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_COLOMBIAN_LLANERO_NAME">
+      <Text>Llanero</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_COLOMBIAN_LLANERO_DESCRIPTION">
+      <Text>Unieke Groot-Colombiaanse eenheid uit het industriële tijdperk die de cavalerie vervangt. Lage onderhoudskosten. +2 [ICON_Strength] gevechtskracht voor elke aangrenzende llanero. Geneest volledig binnen bereik van een comandante general die zijn terugtrekvaardigheid activeert.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MAYA_NAME">
+      <Text>Maya's</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MAYA_DESCRIPTION">
+      <Text>Mayarijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MAYA_ADJECTIVE">
+      <Text>Maya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_OBSERVATORY_NAME">
+      <Text>Observatorium</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_OBSERVATORY_DESCRIPTION">
+      <Text>Een wijk die uniek is voor de Maya's en gericht is op wetenschap. Vervangt de campus en is goedkoper om te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Science] wetenschap als bonus voor aangrenzende plantages. +1 [ICON_Science] wetenschap als bonus voor elke twee aangrenzende boerderijen of wijkgebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_OBSERVATORY_DESCRIPTION_ADJACENCY">
+      <Text>Nabijheid: grote [ICON_Science] wetenschapsbonus voor elke aangrenzende plantage. Kleine [ICON_Science] wetenschapsbonus voor aangrenzende boerderijen of wijkgebiedsdelen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_PLANTATION_SCIENCE">
+      <Text>+{1_num} [ICON_Science] wetenschap van {1_Num : plural 1?het aangrenzende plantagegebiedsdeel; other?de aangrenzende plantagegebiedsdelen;}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_FARM_SCIENCE">
+      <Text>+{1_num} [ICON_Science] wetenschap van {1_Num : plural 1?het aangrenzende boerderijgebiedsdeel; other?de aangrenzende boerderijgebiedsdelen;}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_LADY_SIX_SKY_NAME">
+      <Text>Vrouwe Zes Hemel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_LADY_SIX_SKY">
+      <Text>Vrouwe Zes Hemel, grote strijdende moeder van Dos Pilas en Wak Kab'nal, leid je volk naar een nieuwe dynastie. Laat je invloed ver reiken, zodat je je vijanden dichtbij en ver weg kunt veroveren. De goden zullen je leiden, en jij leidt op jouw beurt je trouwe burgers naar de overwinning.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MUTAL_COMBAT_STRENGTH_NEAR_CAPITAL_NAME">
+      <Text>Mutal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MUTAL_COMBAT_STRENGTH_NEAR_CAPITAL_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht voor eenheden binnen 6 gebiedsdelen van de [ICON_Capital] hoofdstad (Ix Mutal Ajaw)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MUTAL_NEAR_CAPITAL_COMBAT_DESCRIPTION">
+      <Text>+{1_Amount} gevechtskracht door de eigenschap Mutal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_MAYAN_HULCHE_NAME">
+      <Text>Hul'che</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_MAYAN_HULCHE_DESCRIPTION">
+      <Text>Unieke Maya-afstandseenheid uit de oudheid die de boogschutter vervangt. Sterke afstandsaanval. +5 [ICON_Strength] gevechtskracht tegen een gewonde tegenstander.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_HULCHE_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht tegen een gewonde tegenstander.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_LAHORE_NIHANG_NAME">
+      <Text>Nihang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_LAHORE_NIHANG_DESCRIPTION">
+      <Text>Unieke eenheid van de stadstaat Lahore met een unieke promotieboom. Te koop met [ICON_Faith] geloof. De [ICON_Strength] gevechtskracht neemt toe als je voor het eerst een kazerne, wapenzaal en militaire academie bouwt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SOOTHSAYER_NAME">
+      <Text>Waarzegger</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SOOTHSAYER_DESCRIPTION">
+      <Text>Een ondersteuningseenheid die alleen in de Apocalypsmodus voorkomt. Kan met de actie Ramp veroorzaken een willekeurige ramp laten beginnen op de gebiedsdelen rond de eenheid. De waarzegger wordt daarbij vernietigd als hij geen ladingen meer heeft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CLIMATE_FOREST_FIRE">
+      <Text>Bosbranden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CLIMATE_FOREST_FIRE_EVENT_DESCRIPTION_TOOLTIP">
+      <Text>BOSBRAND[NEWLINE][NEWLINE]Als de gebeurtenis plaatsvindt:[NEWLINE]- Begint op een willekeurig gebiedsdeel met bossen of regenwoud.[NEWLINE]- Verspreidt zich naar aangrenzende bossen of aangrenzend regenwoud.[NEWLINE][NEWLINE]Brandende gebiedsdelen beschadigen eenheden en plunderen verbeteringen.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

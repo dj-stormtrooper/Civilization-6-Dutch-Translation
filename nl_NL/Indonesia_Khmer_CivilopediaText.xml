@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_INDONESIA_LOCATION">
+      <Text>Zuidoost-Azië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_INDONESIA_SIZE">
+      <Text>1.904.569 vierkante km</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_INDONESIA_POPULATION">
+      <Text>263,51 miljoen, schatting uit 2017</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_INDONESIA_CAPITAL">
+      <Text>Jakarta</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_KHMER_LOCATION">
+      <Text>Zuidoost-Azië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_KHMER_SIZE">
+      <Text>1.190.000 vierkante km</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_KHMER_POPULATION">
+      <Text>2.000.000, schatting voor 1150</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_KHMER_CAPITAL">
+      <Text>Diverse, waaronder Mahendraparvata, Hariharalaya, Koh Ker en Yasodharapura</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_ANGKOR_WAT_QUOTE">
+      <Text>“De tempel is omgeven door een gracht en alleen bereikbaar via één brug, bewaakt door twee stenen tijgers, zo groots en angstaanjagend dat ze de bezoeker met schrik vervullen.”[NEWLINE]– Diogo do Couto</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_HA_LONG_BAY_QUOTE">
+      <Text>“Aanschouw de wonderen van hemel en aarde. Het heldere aquablauw dient als spiegel, duizenden turquoise kraaien met een zweem van zwart.”[NEWLINE]– Nguyễn Trãi</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_MENELIK_ANY">
+      <Text>Samen zullen onze volken sterk worden onder het licht van God.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_MENELIK_ANY">
+      <Text>Vergeef me. Ethiopië is niet zo lang vrij gebleven door overhaaste afspraken met vreemdelingen te maken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_MENELIK_ANY">
+      <Text>Ik bied je de vriendschap aan van het huis van Salomo en de Leeuw van Juda!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_MENELIK_ANY">
+      <Text>Je staat aan de goede kant van de geschiedenis.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_MENELIK_ANY">
+      <Text>Je staat aan de verkeerde kant van de geschiedenis.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_MENELIK_ANY">
+      <Text>Weet je niet dat de Leeuw van Juda altijd heeft overwonnen? Je zult het snel genoeg leren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_MENELIK_ANY">
+      <Text>Je daden beledigen het volk van Ethiopië, en daarvoor zul je een hoge prijs betalen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_MENELIK_ANY">
+      <Text>Praat met je delegatie als ze terug is. Ze zal je vertellen over de schoonheid van het Dak van Afrika.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_MENELIK_ANY">
+      <Text>We hebben er geen nodig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_MENELIK_ANY">
+      <Text>Ethiopië stuurt je koffie, injera en onze hartelijke groeten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_MENELIK_ANY">
+      <Text>Je bewind is een schande, je woorden zijn leugens, en ik zal de wereld je verraderlijke hart laten zien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_MENELIK_ANY">
+      <Text>Zijn al je woorden goddeloos? Zijn al je daden bedrieglijk? Ik zie niets goeds in je bewind. (Veroordeelt je).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_MENELIK_ANY">
+      <Text>Ik ben Menelik, Leeuw van Juda, uit het huis en geslacht van Salomo, keizer van Ethiopië. Gegroet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_MENELIK_ANY">
+      <Text>We hebben een grote tafel gedekt met injera en daarop tibs en kitfo gelegd. Eet je met ons mee?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_MENELIK_ANY">
+      <Text>Ja.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_MENELIK_ANY">
+      <Text>In de geest van vriendschap zal ik je over mijn thuis vertellen, als jij hetzelfde doet</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_MENELIK_ANY">
+      <Text>Ik ben blij je weer te zien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_MENELIK_ANY">
+      <Text>Ik ben blij dat je je thuis voelt in het vlakke land, want de heuvels zijn van mij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_MENELIK_ANY">
+      <Text>De hoge heuvels zijn van mij, naar recht en gewoonte. Je kunt je beter ergens anders vestigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_MENELIK_ANY">
+      <Text>Wil je me niet helpen deze liederen van vrijheid te zingen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_MENELIK_ANY">
+      <Text>Bij de gratie Gods, laten we vrede sluiten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_MENELIK_ANY">
+      <Text>Ethiopië blijft onoverwonnen en zijn soldaten verlangen nog steeds naar de strijd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_MENELIK_ANY">
+      <Text>Deze oorlog schaadt onze beide volken. Laten we hem beëindigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_MENELIK_ANY">
+      <Text>Reis vrij door het land van Ethiopië. Maar pas op voor de leeuwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_MENELIK_ANY">
+      <Text>We zijn onafhankelijk en vrij. En we kunnen nee tegen je zeggen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_MENELIK_ANY">
+      <Text>Onze troepen hebben zaken te doen aan de andere kant van je land. Mogen ze erdoor?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_MENELIK_ANY">
+      <Text>Denk je dat je me bang kunt maken? Haal je troepen onmiddellijk weg!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_MENELIK_ANY">
+      <Text>Mijn troepen staan daar om een goede reden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_MENELIK_ANY">
+      <Text>Vrienden hebben geen gewapende troepen aan elkaars grenzen nodig. Ik trek me terug.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_MENELIK_ANY">
+      <Text>Denk je dat God Ethiopië heeft verlaten? Denk je dat zijn gunst op jou rust? Verkneukel je vandaag niet over je overwinning.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_MENELIK_ANY">
+      <Text>Haal dit armzalige aanbod uit mijn ogen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_MENELIK_ANY">
+      <Text>Een eerlijke ruil is goed voor ons allebei.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

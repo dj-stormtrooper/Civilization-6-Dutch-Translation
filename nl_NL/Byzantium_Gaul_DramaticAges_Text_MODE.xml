@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_GOLDEN_AGE_EFFECT_PARAM">
+      <Text>{LOC_ERA_TT_HAVE_GOLDEN_AGE_EFFECT_PARAM}[NEWLINE][NEWLINE][ICON_BULLET]Je mag beleid voor een Gouden Eeuw instellen, dat tijdens deze eeuw een krachtige spelbonus geeft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ERA_TT_HAVE_GOLDEN_AGE_EFFECT_PARAM">
+      <Text>Je bent dit speltijdperk in een [ICON_GLORY_GOLDEN_AGE] Gouden Eeuw![NEWLINE][NEWLINE][ICON_BULLET]Elk van je [ICON_Citizen] burgers oefent {Amount} loyaliteitsdruk uit in de eigen stad. Deze druk werkt ook op andere steden binnen 9 gebiedsdelen, maar is per gebiedsdeel 10% minder effectief.[NEWLINE][NEWLINE][ICON_BULLET]Je krijgt 1 tijdperkscore voor elke technologie of ontplooiing die je voltooit.[NEWLINE][NEWLINE][ICON_BULLET]Je krijgt 1 tijdperkscore voor elke promotie van een militaire eenheid, na haar eerste.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_DARK_AGE_EFFECT_PARAM">
+      <Text>{LOC_ERA_TT_HAVE_DARK_AGE_EFFECT_PARAM}[NEWLINE][NEWLINE][ICON_BULLET]Je mag beleid voor een Donkere Eeuw instellen, dat tijdens deze eeuw een krachtige spelbonus geeft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ERA_TT_HAVE_DARK_AGE_EFFECT_PARAM">
+      <Text>Je bent dit speltijdperk in een [ICON_GLORY_DARK_AGE] Donkere Eeuw.[NEWLINE][NEWLINE][ICON_BULLET]Elk van je [ICON_Citizen] burgers oefent {Amount} loyaliteitsdruk uit in de eigen stad. Deze druk werkt ook op andere steden binnen 9 gebiedsdelen, maar is per gebiedsdeel 10% minder effectief.[NEWLINE][NEWLINE][ICON_BULLET]Sommige van je steden zijn misschien in opstand gekomen en Vrije Steden met extra loyaliteitsdruk geworden. Pas op: als je er niets aan doet, kun je ook andere steden in de buurt verliezen.[NEWLINE][NEWLINE][ICON_BULLET]Je krijgt 1 tijdperkscore voor elke technologie of ontplooiing die je voltooit.[NEWLINE][NEWLINE][ICON_BULLET]Je krijgt 1 tijdperkscore voor elke promotie van een militaire eenheid, na haar eerste.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_COMMERATION_REPLACEMENT_MESSAGE">
+      <Text>Een nieuw tijdperk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_COMMERATION_REPLACEMENT_SUMMARY">
+      <Text>Het spel is een nieuw tijdperk ingegaan. Je loyaliteitsdruk is daardoor veranderd en je mag beleid voor een Donkere of Gouden Eeuw instellen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_FREE_ENQUIRY_NAME">
+      <Text>Vrij onderzoek</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_FREE_ENQUIRY_DESCRIPTION">
+      <Text>[ICON_GOLD] Goud van commerciële centra en havens levert ook [ICON_Science] wetenschap op. Campussen leveren [ICON_GOLD] goud op ter waarde van hun [ICON_SCIENCE] wetenschapsbonus.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_PRAETORIAN_GUARD_NAME">
+      <Text>Pretoriaanse garde</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_PRAETORIAN_GUARD_DESCRIPTION">
+      <Text>Gewonde eenheden kunnen +10 HP per beurt genezen. +2 [ICON_PRODUCTION] productie voor kampementen en gebouwen daarin.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_EXODUS_OF_THE_EVANGELISTS_NAME">
+      <Text>Uittocht van de evangelisten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_EXODUS_OF_THE_EVANGELISTS_DESCRIPTION">
+      <Text>+2 [ICON_Movement] verplaatsing voor alle religieuze eenheden. Nieuw opgeleide eenheden krijgen ook +2 ladingen. +4 [ICON_GreatProphet] Grote Profeet-punten per beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MONUMENTALITY_NAME">
+      <Text>Monumentaliteit</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MONUMENTALITY_DESCRIPTION">
+      <Text>+2 [ICON_Movement] verplaatsing voor alle bouwers en kolonisten. Je kunt civiele eenheden kopen met [ICON_Faith] geloof. Bouwers zijn 30% goedkoper met [ICON_FAITH] geloof en [ICON_GOLD] goud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_REFORM_THE_COINAGE_NAME">
+      <Text>Munthervorming</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_REFORM_THE_COINAGE_DESCRIPTION">
+      <Text>Je handelaren kunnen niet worden geplunderd. Internationale [ICON_TradeRoute] handelsroutes geven +3 [ICON_Gold] goud per gespecialiseerde wijk in de buitenlandse stad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_CULTURE_INDUSTRY_NAME">
+      <Text>Cultuurindustrie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_CULTURE_INDUSTRY_DESCRIPTION">
+      <Text>Steden krijgen +1 [ICON_CULTURE] cultuur voor elke gespecialiseerde wijk. +25% [ICON_PRODUCTION] productie voor niet-gespecialiseerde wijken. Gebouwen in uitgaanscentra en waterparken zijn te koop met [ICON_Faith] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_HEARTBEAT_OF_STEAM_NAME">
+      <Text>Hartslag van stoom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_HEARTBEAT_OF_STEAM_DESCRIPTION">
+      <Text>+10% [ICON_Production] productie voor wonderen uit het industriële tijdperk en later. De [ICON_SCIENCE] nabijheidsbonus voor wetenschap van campussen levert ook [ICON_PRODUCTION] productie op.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_TO_ARMS_NAME">
+      <Text>Te wapen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_TO_ARMS_DESCRIPTION">
+      <Text>+50% ervaring voor alle eenheden en +15% [ICON_Production] productie voor militaire eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_WISH_YOU_WERE_HERE_NAME">
+      <Text>Was je maar hier</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_WISH_YOU_WERE_HERE_DESCRIPTION">
+      <Text>+100% [ICON_TOURISM] toerisme voor alle nationale parken en +50% [ICON_TOURISM] toerisme van wereldwonderen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SKY_AND_STARS_NAME">
+      <Text>Lucht en sterren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SKY_AND_STARS_DESCRIPTION">
+      <Text>+30% [ICON_PRODUCTION] productie voor ruimtehavens en vliegvelden. +15% [ICON_SCIENCE] wetenschap en [ICON_PRODUCTION] productie voor steden met een ruimtehaven of vliegveld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MILITARY_INDUSTRIAL_COMPLEX_NAME">
+      <Text>Militair-industrieel complex</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MILITARY_INDUSTRIAL_COMPLEX_DESCRIPTION">
+      <Text>Alle verbeterde aluminium-, olie- en uraniumbronnen leveren 2 extra hulpbronnen per beurt op. Alle gevechtseenheden krijgen +5 [ICON_Strength] gevechtskracht, en eenheden met een afstandsaanval +1 bereik.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MANDALA_STATE_NAME">
+      <Text>Mandalastaat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MANDALA_STATE_DESCRIPTION">
+      <Text>+4 [ICON_CULTURE] cultuur voor elk wonder. Door elk wonder in je steden verliezen buitenlandse steden binnen 9 gebiedsdelen 2 loyaliteit per beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SAKDINA_NAME">
+      <Text>Sakdina</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SAKDINA_DESCRIPTION">
+      <Text>Zolang je projecten lopen, oefent elk van je burgers +0,5 loyaliteitsdruk uit op de eigen stad. Als een project wordt voltooid, krijg je +10% extra punten voor [ICON_GreatPerson] Belangrijke Personen voor elk gebouw in de wijk van dat project.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SOLIDARITY_NAME">
+      <Text>Solidariteit</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SOLIDARITY_DESCRIPTION">
+      <Text>Alle [ICON_Governor] gouverneurs oefenen 2 extra loyaliteitsdruk uit op het buitenland. Al je steden met een gouverneur krijgen +25% [ICON_GOLD] goud en +25% [ICON_FAITH] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_POPULAR_FRONT_NAME">
+      <Text>Volksfront</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_POPULAR_FRONT_DESCRIPTION">
+      <Text>+100% gunst voor suzereiniteit over stadstaten en bondgenootschapsniveau. Je handelsroutes naar stadstaten geven +4 op alle opbrengsten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MILITARY_INDUSTRIAL_COMPLEX_COMBAT_STRENGTH_NAME">
+      <Text>Militair-industrieel complex</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MILITARY_INDUSTRIAL_COMPLEX_COMBAT_STRENGTH_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht door het beleid Militair-industrieel complex.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MILITARY_INDUSTRIAL_COMPLEX_COMBAT_STRENGTH_PREVIEW_DESCRIPTION">
+      <Text>+{1_Amount} gevechtskracht door het beleid Militair-industrieel complex.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MILITARY_INDUSTRIAL_COMPLEX_RANGE_NAME">
+      <Text>Militair-industrieel complex</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MILITARY_INDUSTRIAL_COMPLEX_RANGE_DESCRIPTION">
+      <Text>+1 bereik door het beleid Militair-industrieel complex.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MONASTICISM_DA_DESCRIPTION">
+      <Text>+75% [ICON_Science] wetenschap in steden met een Heilige Plaats.[NEWLINE]MAAR: -25% [ICON_Culture] cultuur in steden zonder Heilige Plaats.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_ELITE_FORCES_DA_DESCRIPTION">
+      <Text>+100% gevechtservaring voor alle eenheden.[NEWLINE]MAAR: +1 [ICON_Gold] goud onderhoud voor elke gevechtseenheid en spion.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_INQUISITION_DA_DESCRIPTION">
+      <Text>Je kunt een inquisitie starten met 1 apostellading. Alle religieuze eenheden +15 [ICON_Religion] religieuze gevechtskracht in bevriend gebied.[NEWLINE]MAAR: -15% [ICON_Science] wetenschap in alle steden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_ISOLATIONISM_DA_DESCRIPTION">
+      <Text>Binnenlandse routes geven +3 [ICON_Food] voedsel, +3 [ICON_Production] productie en +3 [ICON_Gold] goud.[NEWLINE]MAAR: je kunt geen kolonisten opleiden of kopen en geen nieuwe steden stichten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_ROBBER_BARONS_DA_DESCRIPTION">
+      <Text>+50% [ICON_Gold] goud en +25% [ICON_Production] productie in steden met een bank of scheepswerf.[NEWLINE]MAAR: -2 [ICON_Amenities] voorzieningen in alle steden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_COLLECTIVISM_DA_DESCRIPTION">
+      <Text>Boerderijen geven +1 [ICON_Production] productie. Alle steden +2 [ICON_Housing] huisvesting. Industriegebieden geven [ICON_FOOD] voedsel ter waarde van hun nabijheidsbonus.[NEWLINE]MAAR: je verdient punten voor [ICON_GreatPerson] Belangrijke Personen 50% langzamer.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_DECENTRALIZATION_NAME">
+      <Text>Decentralisatie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_DECENTRALIZATION_DESCRIPTION">
+      <Text>Steden met een [ICON_CITIZEN] bevolking van 6 of minder krijgen +4 loyaliteit per beurt. MAAR: steden met een [ICON_CITIZEN] bevolking van meer dan 6 krijgen -15% [ICON_Gold] goud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SOFT_TARGETS_NAME">
+      <Text>Zachte doelwitten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SOFT_TARGETS_DESCRIPTION">
+      <Text>+10 [ICON_Strength] gevechtskracht tegen stadsaanvallen en wijkverdediging. MAAR: -3 [ICON_Strength] gevechtskracht tegen eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SOFT_TARGETS_DEFENDING_CITY_RANGE_NAME">
+      <Text>Zachte doelwitten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SOFT_TARGETS_DEFENDING_CITY_RANGE_DESCRIPTION">
+      <Text>+10 [ICON_Strength] gevechtskracht tegen stadsaanvallen door het beleid Zachte doelwitten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SOFT_TARGETS_ATTACKING_DISTRICTS_NAME">
+      <Text>Zachte doelwitten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SOFT_TARGETS_ATTACKING_DISTRICTS_DESCRIPTION">
+      <Text>+10 [ICON_Strength] gevechtskracht tegen wijkverdediging door het beleid Zachte doelwitten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SOFT_TARGETS_ATTACKING_UNITS_NAME">
+      <Text>Zachte doelwitten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SOFT_TARGETS_ATTACKING_UNITS_DESCRIPTION">
+      <Text>-3 [ICON_Strength] gevechtskracht tegen eenheden door het beleid Zachte doelwitten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ABILITY_SOFT_TARGETS_DEFENDING_CITY_RANGE_COMPLEX_COMBAT_STRENGTH_PREVIEW_DESCRIPTION">
+      <Text>+{1_Amount} [ICON_Strength] gevechtskracht door het beleid Zachte doelwitten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SOFT_TARGETS_ATTACKING_DISTRICTS_COMBAT_STRENGTH_PREVIEW_DESCRIPTION">
+      <Text>+{1_Amount} [ICON_Strength] gevechtskracht door het beleid Zachte doelwitten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SOFT_TARGETS_ATTACKING_UNITS_COMBAT_STRENGTH_PREVIEW_DESCRIPTION">
+      <Text>[COLOR_RED]{1_Amount}[ENDCOLOR][ICON_Strength] gevechtskracht door het beleid Zachte doelwitten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_DESPOTIC_PATERNALISM_NAME">
+      <Text>Despotisch paternalisme</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_DESPOTIC_PATERNALISM_DESCRIPTION">
+      <Text>+4 loyaliteit per beurt in steden met een [ICON_Governor] gouverneur. MAAR: -15% [ICON_Science] wetenschap en -15% [ICON_Culture] cultuur in alle steden zonder gevestigde [ICON_Governor] gouverneur.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SAMODERZHAVIYE_NAME">
+      <Text>Samoderzhaviye</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SAMODERZHAVIYE_DESCRIPTION">
+      <Text>+50% [ICON_PRODUCTION] productie in je [ICON_CAPITAL] hoofdstad. MAAR: alle [ICON_Governor] gouverneurs worden geneutraliseerd en kunnen niet opnieuw worden gevestigd.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

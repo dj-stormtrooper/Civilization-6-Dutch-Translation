@@ -13,6 +13,20 @@ Not changed: the tutorial and the base-game Civilopedia still are largely machin
 translation (only names and clear errors were corrected there). Leader names are still
 partly English. Most promotion and belief names and many quotes are still English.
 
+Added, in new files named after the DLC (6,911 entries): all game-screen text that was
+still missing from every DLC other than Gathering Storm. New text by one translator, not
+yet read by a second one.
+- Civilizations and leaders: Australia, Persia and Macedon, Nubia, Khmer and Indonesia,
+  the Catherine de Medici and Teddy Roosevelt persona packs, Maya and Gran Colombia,
+  Ethiopia, Byzantium and Gaul, Babylon, Vietnam and Kublai Khan, Portugal, Julius Caesar,
+  Great Negotiators, Great Warlords, Rulers of China, Rulers of the Sahara, Great Builders
+  and Rulers of England.
+- Game modes: Apocalypse, Secret Societies, Dramatic Ages, Heroes and Legends, Monopolies
+  and Corporations, Zombie Defense, Barbarian Clans, Tech and Civic Shuffle.
+- Scenarios: Conquests of Alexander, Outback Tycoon, The Black Death, Red Death, Path to
+  Nirvana, Gifts of the Nile, Pirates, Jadwiga's Legacy, the Vikings scenario, War Machine.
+English text used for comparison: a copy from August 2024.
+
 CHANGES IN TEST VERSION 4 (text of 2026-12-29)
 Not tested in the game yet.
 Added, in new files (3,592 entries):

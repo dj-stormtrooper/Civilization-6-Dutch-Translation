@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_AUSTRALIA_SCENARIO_NAME">
+      <Text>Outbackmagnaat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AUSTRALIA_SCENARIO_TOOLTIP">
+      <Text>Welke kolonie haalt het meeste uit de natuurlijke rijkdommen van Australië? Duurt 60 beurten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AUSTRALIA_SCENARIO_DESCRIPTION">
+      <Text>In dit scenario van 60 beurten verken je om het hardst Australië, vind je er natuurlijke hulpbronnen en gebruik je die om je kolonie te verrijken. Dit competitieve economische scenario kent geen gevechten. De nadruk ligt op verkenning en gebiedsuitbreiding om je netto-inkomen aan [ICON_Gold] goud per beurt te verhogen. Dat inkomen is je score.[NEWLINE][NEWLINE]Eén speler: elke moeilijkheidsgraad heeft een drempel voor [ICON_Gold] goud per beurt. Overschrijd die voor het einde van het spel om te winnen.[NEWLINE][NEWLINE]Meerdere spelers: de speler met het meeste [ICON_Gold] goud per beurt aan het einde van het spel wint.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_AUSTRALIA_SCENARIO">
+      <Text>Je prille Australische kolonie wil het succes van Nieuw-Zuid-Wales niet herhalen, maar overtreffen. Kun jij roem vergaren in dit verlaten land, waar zoveel anderen hebben gefaald? Vind je je fortuin in goudvelden waar al lang geruchten over gaan, met enorme kudden vee, of door de natuurlijke schoonheid van het land voor latere generaties te bewaren?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AUSTRALIA_SCENARIO_MAP_NAME">
+      <Text>Kaart van Australië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AUSTRALIA_SCENARIO_MAP_DESCRIPTION">
+      <Text>Een willekeurig gegenereerd Australisch continent met de omtrek uit de echte wereld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AUSTRALIA_SCENARIO_QUEENSLAND_NAME">
+      <Text>Queensland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AUSTRALIA_SCENARIO_WESTERN_AUSTRALIA_NAME">
+      <Text>West-Australië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AUSTRALIA_SCENARIO_VICTORIA_NAME">
+      <Text>Victoria</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AUSTRALIA_SCENARIO_SOUTH_AUSTRALIA_NAME">
+      <Text>Zuid-Australië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AUSTRALIA_SCENARIO_QUEENSLAND_DESCRIPTION">
+      <Text>Staat Queensland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AUSTRALIA_SCENARIO_WESTERN_AUSTRALIA_DESCRIPTION">
+      <Text>Staat West-Australië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AUSTRALIA_SCENARIO_VICTORIA_DESCRIPTION">
+      <Text>Staat Victoria</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AUSTRALIA_SCENARIO_SOUTH_AUSTRALIA_DESCRIPTION">
+      <Text>Staat Zuid-Australië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_QUEENSLAND_ABILITY_NAME">
+      <Text>Land Down Under</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_WESTERN_AUSTRALIA_ABILITY_NAME">
+      <Text>Land Down Under</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_VICTORIA_ABILITY_NAME">
+      <Text>Land Down Under</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_SOUTH_AUSTRALIA_ABILITY_NAME">
+      <Text>Land Down Under</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_QUEENSLAND_ABILITY_DESCRIPTION">
+      <Text>+3 [ICON_Housing] huisvesting voor elke stad aan de kust. Weilanden veroorzaken een cultuurbom. De opbrengst van Campussen, Commerciële centra en Theaterpleinen is +2 op gebiedsdelen met bekoorlijke aantrekkingskracht en +4 bij adembenemende.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_WESTERN_AUSTRALIA_ABILITY_DESCRIPTION">
+      <Text>+3 [ICON_Housing] huisvesting voor elke stad aan de kust. Weilanden veroorzaken een cultuurbom. De opbrengst van Campussen, Commerciële centra en Theaterpleinen is +2 op gebiedsdelen met bekoorlijke aantrekkingskracht en +4 bij adembenemende.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_VICTORIA_ABILITY_DESCRIPTION">
+      <Text>+3 [ICON_Housing] huisvesting voor elke stad aan de kust. Weilanden veroorzaken een cultuurbom. De opbrengst van Campussen, Commerciële centra en Theaterpleinen is +2 op gebiedsdelen met bekoorlijke aantrekkingskracht en +4 bij adembenemende.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_SOUTH_AUSTRALIA_ABILITY_DESCRIPTION">
+      <Text>+3 [ICON_Housing] huisvesting voor elke stad aan de kust. Weilanden veroorzaken een cultuurbom. De opbrengst van Campussen, Commerciële centra en Theaterpleinen is +2 op gebiedsdelen met bekoorlijke aantrekkingskracht en +4 bij adembenemende.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_AUSTRALIA_SCENARIO_QUEENSLAND_NAME">
+      <Text>Premier van Queensland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_AUSTRALIA_SCENARIO_WESTERN_AUSTRALIA_NAME">
+      <Text>Premier van West-Australië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_AUSTRALIA_SCENARIO_VICTORIA_NAME">
+      <Text>Premier van Victoria</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_AUSTRALIA_SCENARIO_SOUTH_AUSTRALIA_NAME">
+      <Text>Premier van Zuid-Australië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_QUEENSLAND_ABILITY_NAME">
+      <Text>Zonneschijnstaat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_WESTERN_AUSTRALIA_ABILITY_NAME">
+      <Text>Gouden outback</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_VICTORIA_ABILITY_NAME">
+      <Text>Goudkoorts in Victoria</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_SOUTH_AUSTRALIA_ABILITY_NAME">
+      <Text>Vrije kolonie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_QUEENSLAND_ABILITY_DESCRIPTION">
+      <Text>Alle gebiedsdelen krijgen +1 aantrekkingskracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_WESTERN_AUSTRALIA_ABILITY_DESCRIPTION">
+      <Text>Krijg extra gebiedsdelen bij het stichten van steden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_VICTORIA_ABILITY_DESCRIPTION">
+      <Text>Begin het spel met een goudzoeker. Alle goudzoekers die in een van hun steden worden getraind, krijgen 1 extra bouwactie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_SOUTH_AUSTRALIA_ABILITY_DESCRIPTION">
+      <Text>Begin het spel met een veehouder. Alle veehouders die in een van hun steden worden getraind, krijgen 1 extra bouwactie.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

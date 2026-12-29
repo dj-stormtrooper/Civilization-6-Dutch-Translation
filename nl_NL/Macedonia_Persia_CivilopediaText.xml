@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_HALICARNASSUS_MAUSOLEUM_QUOTE">
+      <Text>“In Halicarnassus rust op mij een enorm grafmonument, zo groot en zo verfijnd van schoonheid dat geen andere schim zich op zoiets kan beroemen.”[NEWLINE]– Lucianus van Samosata</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_APADANA_QUOTE">
+      <Text>“Mijn voorvader Darius bouwde deze apadana, maar die brandde af. Bij de gratie van Ahuramazda, Anahita en Mithra heb ik deze apadana herbouwd.”[NEWLINE]– Artaxerxes II</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

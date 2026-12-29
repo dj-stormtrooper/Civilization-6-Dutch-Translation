@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_VIETNAM_LOCATION">
+      <Text>Zuidoost-Azië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_VIETNAM_SIZE">
+      <Text>331.210 vierkante km</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_VIETNAM_POPULATION">
+      <Text>98.721.275 (in 2020)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_VIETNAM_CAPITAL">
+      <Text>Hanoi (Hà Nội)</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AYUTTHAYA_NAME">
+      <Text>Ayutthaya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AYUTTHAYA_DESCRIPTION">
+      <Text>stadstaat Ayutthaya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AYUTTHAYA_ADJECTIVE">
+      <Text>Ayutthaya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_AYUTTHAYA_NAME">
+      <Text>Suzereinbonus Ayutthaya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_AYUTTHAYA_DESCRIPTION">
+      <Text>Krijg bij het voltooien van gebouwen [ICON_CULTURE] cultuur ter waarde van 10% van de bouwkosten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CHINGUETTI_NAME">
+      <Text>Chinguetti</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CHINGUETTI_DESCRIPTION">
+      <Text>stadstaat Chinguetti</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CHINGUETTI_ADJECTIVE">
+      <Text>Chinguetti</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_CHINGUETTI_NAME">
+      <Text>Suzereinbonus Chinguetti</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_CHINGUETTI_DESCRIPTION">
+      <Text>Internationale en binnenlandse [ICON_TradeRoute] handelsroutes krijgen +1 [ICON_FAITH] geloof voor elke volger in deze stad van de religie die je hebt gesticht of van je meerderheidsreligie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_JOHANNESBURG_NAME">
+      <Text>Johannesburg</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_JOHANNESBURG_DESCRIPTION">
+      <Text>stadstaat Johannesburg</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_JOHANNESBURG_ADJECTIVE">
+      <Text>Johannesburg</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_JOHANNESBURG_NAME">
+      <Text>Suzereinbonus Johannesburg</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_JOHANNESBURG_DESCRIPTION">
+      <Text>Steden krijgen +1 [ICON_Production] productie voor elk type verbeterde hulpbron. Na onderzoek naar Industrialisatie wordt dat +2 [ICON_PRODUCTION] productie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NALANDA_NAME">
+      <Text>Nalanda</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NALANDA_DESCRIPTION">
+      <Text>stadstaat Nalanda</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NALANDA_ADJECTIVE">
+      <Text>Nalanda</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_NALANDA_NAME">
+      <Text>Suzereinbonus Nalanda</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_NALANDA_DESCRIPTION">
+      <Text>Je bouwers kunnen nu mahavihara's bouwen.[NEWLINE][NEWLINE]+2 [ICON_SCIENCE] wetenschap en +1 [Icon_Housing] huisvesting. +1 [ICON_Faith] geloof voor elke aangrenzende Heilige Plaats en +1 [ICON_Science] wetenschap voor elke aangrenzende campus. Na onderzoek naar Geleerde theorie nog eens +1 [Icon_Science] wetenschap voor elke aangrenzende campus. Als een speler de eerste mahavihara bouwt, levert dat een willekeurige technologie op. Moet op vlak terrein worden gebouwd dat niet aan een andere mahavihara grenst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SAMARKAND_NAME">
+      <Text>Samarkand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SAMARKAND_DESCRIPTION">
+      <Text>stadstaat Samarkand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SAMARKAND_ADJECTIVE">
+      <Text>Samarkand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_SAMARKAND_NAME">
+      <Text>Suzereinbonus Samarkand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_SAMARKAND_DESCRIPTION">
+      <Text>Je bouwers kunnen nu handelskoepels bouwen.[NEWLINE][NEWLINE]+2 [ICON_GOLD] goud. +1 [ICON_Gold] goud voor elke aangrenzende luxe hulpbron. Je uitgaande internationale [ICON_TradeRoute] handelsroutes geven +1 [ICON_GOLD] goud per handelskoepel in de stad van herkomst. Kan niet naast een andere handelskoepel worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WOLIN_NAME">
+      <Text>Wolin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WOLIN_DESCRIPTION">
+      <Text>stadstaat Wolin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WOLIN_ADJECTIVE">
+      <Text>Wolin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_WOLIN_NAME">
+      <Text>Suzereinbonus Wolin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_WOLIN_DESCRIPTION">
+      <Text>Krijg [ICON_GreatGeneral] Grote Generaal-punten als een landeenheid een eenheid van een grote of kleine beschaving verslaat, en [ICON_GreatAdmiral] Grote Admiraal-punten als een zeevarende eenheid dat doet, ter waarde van 25% van de kracht van de tegenstander (op standaardsnelheid).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_WOLIN_LAND_UNITS_NAME">
+      <Text>Grote Generaal-punten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_WOLIN_LAND_UNITS_DESCRIPTION">
+      <Text>Krijg [ICON_GreatGeneral] Grote Generaal-punten als een landeenheid een eenheid van een grote of kleine beschaving verslaat, ter waarde van 25% van de kracht van de tegenstander (op standaardsnelheid). (stadstaat Wolin)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_WOLIN_NAVAL_UNITS_NAME">
+      <Text>Grote Admiraal-punten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_WOLIN_NAVAL_UNITS_DESCRIPTION">
+      <Text>Krijg [ICON_GreatAdmiral] Grote Admiraal-punten als een zeevarende eenheid een eenheid van een grote of kleine beschaving verslaat, ter waarde van 25% van de kracht van de tegenstander (op standaardsnelheid). (stadstaat Wolin)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_HAMMURABI">
+      <Text>Grote Hammurabi, jouw woord is wet. Je leeft en regeert volgens je wetboek en zorgt ervoor dat je rijk dat ook doet. Je ziet de wereld als een ingewikkeld web van bondgenootschappen, mogelijkheden en risico's. Weeg de kansen zorgvuldig af terwijl je je rijk opbouwt en Mesopotamië verenigt.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

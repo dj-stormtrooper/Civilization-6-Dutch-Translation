@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_JOAO_III_ANY">
+      <Text>Het zal me vreugde doen je zeilen aan de horizon te zien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_JOAO_III_ANY">
+      <Text>Het doet me pijn je vriendschap af te wijzen, maar het moet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_JOAO_III_ANY">
+      <Text>De zee is uitgestrekt en leeg. Zullen we vrienden zijn?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_JOAO_III_ANY">
+      <Text>Uitstekend!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_JOAO_III_ANY">
+      <Text>Je maakt me verdrietig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_JOAO_III_ANY">
+      <Text>Wat heb ik gedaan om je zo te beledigen? Ach, het is te laat om deze fout te herstellen. Wat spijtig dat we oorlog moeten voeren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_JOAO_III_ANY">
+      <Text>Ik heb je de oorlog verklaard. Ik wilde het niet, maar ik wil jou hier ook niet meer hebben.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_JOAO_III_ANY">
+      <Text>Je delegatie is goed ontvangen. We dronken vinho verde en luisterden naar de weemoedige fadistas die over de zee zongen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_JOAO_III_ANY">
+      <Text>Je stuurt geschenken naar een oververzadigde markt. We hoeven niets.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_JOAO_III_ANY">
+      <Text>Het rijk van de zeeën brengt je specerijen uit Indië, zijde uit China en goud uit Afrika. En een beetje bacalhau van thuis.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_JOAO_III_ANY">
+      <Text>Heeft de duivel je gestuurd om me te kwellen? Waarom zaai je overal waar je komt zoveel tweedracht?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_JOAO_III_ANY">
+      <Text>Waarom moet je zo'n plaag voor de wereld zijn? Je woorden zijn leugens, je daden beledigend en je eisen, eerlijk gezegd, buitensporig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_JOAO_III_ANY">
+      <Text>Bij de gratie Gods ben ik João, koning van Portugal. Ik heet je welkom.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_JOAO_III_ANY">
+      <Text>We hebben een feestmaal van olijfolie en kabeljauw, gegrilde sardines en castella! Kom je met mij naar de fado luisteren?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_JOAO_III_ANY">
+      <Text>Ja.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_JOAO_III_ANY">
+      <Text>Laten we verhalen uitwisselen over onze reizen en over ons thuis.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_JOAO_III_ANY">
+      <Text>Je bent teruggekeerd, zie ik.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_JOAO_III_ANY">
+      <Text>Ach ja. Jij en ik kennen allebei de zoete melancholie van de zee.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_JOAO_III_ANY">
+      <Text>Hoe hou je het vol om op je eigen kust te zitten en niet verder te kijken?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_JOAO_III_ANY">
+      <Text>Zullen we samen uitvaren?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_JOAO_III_ANY">
+      <Text>We verwelkomen de vrede. Jammer dat die niet eerder kon komen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_JOAO_III_ANY">
+      <Text>Oorlog is betreurenswaardig. Maar we kunnen nog geen vrede hebben.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_JOAO_III_ANY">
+      <Text>Laten we van slagvelden marktplaatsen maken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_JOAO_III_ANY">
+      <Text>We wensen je volk een goede reis.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_JOAO_III_ANY">
+      <Text>Het spijt me, maar we verdragen het niet dat je troepen door ons land trekken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_JOAO_III_ANY">
+      <Text>Mogen we in je wateren varen en over je wegen gaan?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_JOAO_III_ANY">
+      <Text>Verplaats je troepen alsjeblieft, voordat er iets rampzaligs gebeurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_JOAO_III_ANY">
+      <Text>Het spijt me, maar voor onze plannen moeten onze troepen blijven waar ze zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_JOAO_III_ANY">
+      <Text>Akkoord. Mijn troepen varen ergens anders heen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_JOAO_III_ANY">
+      <Text>Ik heb gehoord dat jij de veroveraar van Portugal bent. Dat mag dan de werkelijkheid zijn, maar ik zal je overwinning nooit erkennen. Verdwijn!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_JOAO_III_ANY">
+      <Text>Hier kan ik niet mee instemmen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_JOAO_III_ANY">
+      <Text>Afgesproken! Met zulke deals kunnen we allebei floreren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_JOAO_EXPLORER_NAME">
+      <Text>Erfenis van de Zeevaarder</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_JOAO_EXPLORER_DESCRIPTION">
+      <Text>Waardeert beschavingen die de wereld verkennen en houdt niet van beschavingen die dicht bij hun grenzen blijven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_JOAO_AGENDA_HIGH_EXPLORATION">
+      <Text>João houdt van beschavingen die de wereld verkennen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_JOAO_AGENDA_LOW_EXPLORATION">
+      <Text>João houdt niet van beschavingen die niet verkennen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_JOAO_AGENDA_JOAO_HIGH_EXPLORATION">
+      <Text>João houdt van beschavingen die de wereld verkennen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_JOAO_AGENDA_JOAO_LOW_EXPLORATION">
+      <Text>João houdt niet van beschavingen die niet verkennen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_KUDO_EXIT_JOAO_III_ANY">
+      <Text>Verkennen en ontdekken zijn een beloning op zich, maar laat me mijn gelukwensen eraan toevoegen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_WARNING_EXIT_JOAO_III_ANY">
+      <Text>Wie zijn eigen land nooit verlaat, valt ten prooi aan wie zich naar buiten waagt.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

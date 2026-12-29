@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_LADY_TRIEU_ANY">
+      <Text>Zo! Ik heb je van de wraaklijst gehaald.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_LADY_TRIEU_ANY">
+      <Text>Vietnam staat alleen. We hebben je niet nodig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_LADY_TRIEU_ANY">
+      <Text>Laten onze volken elkaars lasten delen, dan wordt de strijd makkelijker.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_LADY_TRIEU_ANY">
+      <Text>Onze speren verenigen zich tegen onze vijanden!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_LADY_TRIEU_ANY">
+      <Text>Je weet wat er met mijn vijanden gebeurt, toch?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_LADY_TRIEU_ANY">
+      <Text>Ik heb lang op deze dag gewacht. Vandaag begint de oorlog die met jouw vernietiging eindigt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_LADY_TRIEU_ANY">
+      <Text>Nu ben je in oorlog met Vietnam. Hoor je onze trompetten? Het gedreun van onze olifanten? Ze komen je halen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_LADY_TRIEU_ANY">
+      <Text>Je delegatie heeft de schoonheid van Vietnam gezien, en de felheid van zijn volk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_LADY_TRIEU_ANY">
+      <Text>Je zegt dat ze in vrede komen, maar ik kan geen buitenlandse infiltranten toestaan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_LADY_TRIEU_ANY">
+      <Text>De delegatie van Vietnam nadert, met vogelnestjessoep, abalone, hertenpees en water uit de Hàm Long-bron.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_LADY_TRIEU_ANY">
+      <Text>Is het niet genoeg over je eigen volk te heersen? Moet je je ook met het mijne bemoeien? Ik zal de hele wereld over je misdaden vertellen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_LADY_TRIEU_ANY">
+      <Text>Luister eens, slang. Op een dag volgt er een grote afrekening tussen onze volken, en dan krijg je je verdiende loon.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_LADY_TRIEU_ANY">
+      <Text>Ik ben Bà Triệu, de generaal in het gouden gewaad. Welkom in Vietnam.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_LADY_TRIEU_ANY">
+      <Text>Welkom in Vietnam! Kom vogelnestjessoep eten in onze hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_LADY_TRIEU_ANY">
+      <Text>Ja.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_LADY_TRIEU_ANY">
+      <Text>Laat me je vertellen over de citadellen van Hanoi, en over de ochtendnevel die boven het Meer van het Teruggegeven Zwaard hangt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_LADY_TRIEU_ANY">
+      <Text>Welkom, gast.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_LADY_TRIEU_ANY">
+      <Text>Je hebt mijn ondergang niet beraamd, dus ik zal de jouwe niet beramen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_LADY_TRIEU_ANY">
+      <Text>Vietnam houdt je in de gaten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_LADY_TRIEU_ANY">
+      <Text>Zet je olifant naast die van Vietnam! Wat zeg je ervan?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_LADY_TRIEU_ANY">
+      <Text>Genoeg bloedvergieten. Laat onze krijgers hun huizen herbouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_LADY_TRIEU_ANY">
+      <Text>Nooit! Ik buig niet voor jou.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_LADY_TRIEU_ANY">
+      <Text>Zullen we onze zwaarden neerleggen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_LADY_TRIEU_ANY">
+      <Text>Je volk mag erdoor, maar het wordt in de gaten gehouden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_LADY_TRIEU_ANY">
+      <Text>Vietnam bestaat niet al zo lang om buitenlandse troepen over onze grond te laten marcheren! Nee!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_LADY_TRIEU_ANY">
+      <Text>Mag mijn volk erdoor?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_LADY_TRIEU_ANY">
+      <Text>Vietnam laat zich niet bedreigen. Verplaats je troepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_LADY_TRIEU_ANY">
+      <Text>Ik hoef niet naar je te luisteren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_LADY_TRIEU_ANY">
+      <Text>Onze troepen zijn machtig en hun kreten verschrikkelijk. Het was niet de bedoeling je bang te maken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_LADY_TRIEU_ANY">
+      <Text>Denk je dat je me hebt verslagen? Ik zal ten hemel stijgen en de onsterfelijke geest van ons verzet worden!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_LADY_TRIEU_ANY">
+      <Text>De behoeften van mijn volk gaan voor. Dit kan ik niet accepteren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_LADY_TRIEU_ANY">
+      <Text>Je aanbod is goed voor mijn volk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>O, prins onder de vrienden! De graslanden bezingen je.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Ik heb genoeg vrienden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Kom, geniet van goede wijn en zacht gezongen liederen. Laten we drinken en de zon en maan laten komen en gaan!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>O, prins onder de vrienden! De graslanden bezingen je.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Je hebt het vriendschapsaanbod van de Khan afgewezen. Laat dat even tot je doordringen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Ik heb soldaten uit alle hoeken van mijn rijk verzameld. Het is een eer dat ik zoveel moeite doe om oorlog met je te voeren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>De stofwolken aan de horizon zijn duizenden ruiters die de oorlog brengen. Bereid je voor!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Ik heb je afgevaardigden uitgedaagd voor een worstelwedstrijd. Misschien hebben ze vandaag wat blauwe plekken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>We hebben poëzie, composietbogen en paardenmelk. We hebben jouw restjes niet nodig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Een kamelenkaravaan nadert je grenzen, met zijde en specerijen, paardenmelk en schapenvlees, en verhalen over de grote Khan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Of je nu uit onwetendheid of met opzet handelde, het resultaat is hetzelfde. Je hebt me te lang geërgerd en ik pik je brutaliteit niet langer.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Er komt een dag dat je koninkrijk wordt verteerd als gras in een steppebrand. Op die dag zal ik juichen. (Veroordeelt je).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Ik ben Kublai. Straks kent de hele wereld me als keizer en grote khan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>In mijn hoofdstad heb ik een worstelwedstrijd tussen onze twee sterkste krijgers geregeld. Kom met me meedrinken: gefermenteerde merriemelk!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Ja.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Mag ik je vertellen over de parel van de Zijderoute? En vertel jij me dan over je land?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Gegroet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Bij jou gaan wijsheid en macht hand in hand, als goed gelegeerd staal.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Als je niet goed kunt regeren, komt er een betere heerser die je omverwerpt. Dat leert de hele geschiedenis ons.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Laten we samen rijden! Jij gaat voorop.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>De boog van de oorlog is gebroken. Laat onze paarden vet worden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Mijn khans hongeren nog steeds naar oorlog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Onze paarden worden mager en hun ruiters zingen over thuis.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Je paarden mogen gerust over de steppen van het Mongoolse Rijk rijden, en over de wegen van de landen die het Mongoolse Rijk heeft veroverd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Grenzen zijn er niet voor niets. Deze zijn er om jou buiten te houden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Gekooid zijn is vergaan. Als we grenzen krijgen, sterven we. Mogen we erdoor?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Je troepen belemmeren het uitzicht over de steppen. Verplaats ze.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Je geeft een khan geen bevelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Je bent bang voor ons. Dat begrijp ik. We rijden wel ergens anders heen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Ga nu; laat me alleen met mijn verdriet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>De Gouden Horde is niet goud geworden met dit soort deals.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Ja. Moge de winst van alle kanten binnenstromen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>O, prins onder de vrienden! De graslanden bezingen je.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Ik heb genoeg vrienden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Kom, geniet van goede wijn en zacht gezongen liederen. Laten we drinken en de zon en maan laten komen en gaan!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>O, prins onder de vrienden! De graslanden bezingen je.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Je hebt het vriendschapsaanbod van de Khan afgewezen. Laat dat even tot je doordringen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Ik heb soldaten uit alle hoeken van mijn rijk verzameld. Het is een eer dat ik zoveel moeite doe om oorlog met je te voeren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>De stofwolken aan de horizon zijn duizenden ruiters die de oorlog brengen. Bereid je voor!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Ik heb je afgevaardigden uitgedaagd voor een worstelwedstrijd. Misschien hebben ze vandaag wat blauwe plekken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>We hebben poëzie, composietbogen en paardenmelk. We hebben jouw restjes niet nodig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Een kamelenkaravaan nadert je grenzen, met zijde en specerijen, paardenmelk en schapenvlees, en verhalen over de grote Khan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Of je nu uit onwetendheid of met opzet handelde, het resultaat is hetzelfde. Je hebt me te lang geërgerd en ik pik je brutaliteit niet langer.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Er komt een dag dat je koninkrijk wordt verteerd als gras in een steppebrand. Op die dag zal ik juichen. (Veroordeelt je).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Ik ben Kublai. Straks kent de hele wereld me als keizer en grote khan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>In mijn hoofdstad heb ik een worstelwedstrijd tussen onze twee sterkste krijgers geregeld. Kom met me meedrinken: gefermenteerde merriemelk!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Ja.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Mag ik je vertellen over de parel van de Zijderoute? En vertel jij me dan over je land?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Gegroet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Bij jou gaan wijsheid en macht hand in hand, als goed gelegeerd staal.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Als je niet goed kunt regeren, komt er een betere heerser die je omverwerpt. Dat leert de hele geschiedenis ons.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Laten we samen rijden! Jij gaat voorop.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>De boog van de oorlog is gebroken. Laat onze paarden vet worden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Mijn khans hongeren nog steeds naar oorlog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Onze paarden worden mager en hun ruiters zingen over thuis.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Je paarden mogen gerust over de steppen van het Mongoolse Rijk rijden, en over de wegen van de landen die het Mongoolse Rijk heeft veroverd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Grenzen zijn er niet voor niets. Deze zijn er om jou buiten te houden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Gekooid zijn is vergaan. Als we grenzen krijgen, sterven we. Mogen we erdoor?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Je troepen belemmeren het uitzicht over de steppen. Verplaats ze.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Je geeft een khan geen bevelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Je bent bang voor ons. Dat begrijp ik. We rijden wel ergens anders heen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Ga nu; laat me alleen met mijn verdriet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>De Gouden Horde is niet goud geworden met dit soort deals.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Ja. Moge de winst van alle kanten binnenstromen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_TRIEU_DEFENDER_NAME">
+      <Text>Verdediger van het vaderland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_TRIEU_DEFENDER_DESCRIPTION">
+      <Text>Houdt van beschavingen die haar niet de oorlog hebben verklaard. Houdt niet van beschavingen die dat wel hebben gedaan. Haar mening over hen daalt elke beurt dat de oorlog duurt en herstelt nooit meer.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_TRIEU_DEFENDER_POSITIVE">
+      <Text>Trieu mag wie lange tijd in vrede met haar heeft geleefd</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_TRIEU_DEFENDER_NEGATIVE">
+      <Text>Trieu houdt niet van wie tegen haar heeft gevochten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_TRIEU_DEFENDER">
+      <Text>Trieu houdt van beschavingen die niet tegen haar vechten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_KUDO_EXIT_LADY_TRIEU_ANY">
+      <Text>We zijn bevriend met wie niet tegen ons vecht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_WARNING_EXIT_LADY_TRIEU_ANY">
+      <Text>Tegen ons vechten is een fout die we nooit vergeven</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_KUBLAI_PAX_NAME">
+      <Text>Pax Mongolica</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_KUBLAI_PAX_DESCRIPTION">
+      <Text>Houdt van beschavingen met een sterk leger en een hoge opbrengst aan goud per beurt. Houdt niet van beschavingen met een zwak leger of lage inkomsten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_KUBLAI_PAX_POSITIVE">
+      <Text>Kublai Khan respecteert je kracht en inkomsten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_KUBLAI_PAX_NEGATIVE">
+      <Text>Kublai Khan overlaadt de zwakken en armen met minachting</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_KUBLAI_PAX">
+      <Text>Kublai Khan mag rijke en sterke beschavingen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_KUDO_EXIT_KUBLAI_KHAN_CHINA_ANY">
+      <Text>Je kracht en rijkdom strekken je tot eer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_WARNING_EXIT_KUBLAI_KHAN_CHINA_ANY">
+      <Text>De armen en zwakken zijn er om onder de voet te worden gelopen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_KUDO_EXIT_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>Je kracht en rijkdom strekken je tot eer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_WARNING_EXIT_KUBLAI_KHAN_MONGOLIA_ANY">
+      <Text>De armen en zwakken zijn er om onder de voet te worden gelopen</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

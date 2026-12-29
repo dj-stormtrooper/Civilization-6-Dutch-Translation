@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_NAME">
+      <Text>De Zwarte Dood</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_BLACKDEATH_SCENARIO">
+      <Text>De Zwarte Dood teisterde Europa en West-Azië halverwege de 14e eeuw en doodde een groter deel van de bevolking dan welke andere gebeurtenis in de wereldgeschiedenis ook. De pandemie doodde miljoenen mensen, ruïneerde economieën, bracht vorstenhuizen ten val en veranderde het gezicht van de westerse wereld.[NEWLINE][NEWLINE]Aan jou de taak je natie door deze ramp te leiden: hou je bevolking in leven, je economie sterk en je geloof onwankelbaar in een wereld van angst en wanhoop.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_HOF_PLAGUE_DEATHS">
+      <Text>Pestdoden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_HOF_CITY_PLAGUE_DEATHS">
+      <Text>Pestdoden in de stad</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_HOF_CITY_MOST_PLAGUE_DEATHS">
+      <Text>Hoogste sterfte in een stad</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_HOF_CITY_MOST_PLAGUE_DEATHS_ANNOTATION">
+      <Text>{Amount: plural 1?{Amount} dode;other?{Amount} doden;}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VICTORY_BLACKDEATH_SCENARIO_NAME">
+      <Text>Zwarte Dood-overwinning</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VICTORY_BLACKDEATH_SCENARIO_TEXT">
+      <Text>Je hebt de donkere dagen van de pest overleefd en bent er sterker en verlichter uitgekomen. De technologische en maatschappelijke vooruitgang die je hebt geboekt, zal de Europese voorspoed nog eeuwenlang de weg wijzen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VICTORY_BLACKDEATH_SCENARIO_TT">
+      <Text>Je behaalt deze overwinning als je de technologie Uitvinding of de ontplooiing De middenklasse ontgrendelt voordat het scenario eindigt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAPSIZE_BLACKDEATH_SCENARIO_NAME">
+      <Text>Middeleeuws Europa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAPSIZE_BLACKDEATH_SCENARIO_DESCRIPTION">
+      <Text>Een kleine kaart van West-Europa, zoals het er halverwege de 14e eeuw uit kan hebben gezien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_TEUTONIC_KNIGHT_NAME">
+      <Text>Duitse ridder</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_TEUTONIC_KNIGHT_DESCRIPTION">
+      <Text>Unieke eenheid van het Heilige Roomse Rijk die de zwaardvechter vervangt. Geen onderhoud in [ICON_Gold] goud. +8 [ICON_Strength] gevechtskracht bij gevechten in vijandelijk gebied.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_BLACKDEATH_SCENARIO_FRANCE_NAME">
+      <Text>Koning Filips VI</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_FRANCE_NAME">
+      <Text>Frankrijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_FRANCE_DESCRIPTION">
+      <Text>Het koninkrijk Frankrijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_FRANCE_ADJECTIVE">
+      <Text>Franse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_FRANCE_ABILITY_NAME">
+      <Text>Pauselijk leiderschap</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_FRANCE_ABILITY_DESCRIPTION">
+      <Text>De regering van Frankrijk krijgt een speciale vrijekeuzeplaats voor ‘Pauselijk beleid’. Deze plaats is optioneel, maar kost bij gebruik elke beurt [ICON_Faith] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_BLACKDEATH_SCENARIO_ENGLAND_NAME">
+      <Text>Koning Eduard III</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_ENGLAND_NAME">
+      <Text>Engeland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_ENGLAND_DESCRIPTION">
+      <Text>Het koninkrijk Engeland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_ENGLAND_ADJECTIVE">
+      <Text>Engelse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_ENGLAND_ABILITY_NAME">
+      <Text>Gedwongen arbeid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_ENGLAND_ABILITY_DESCRIPTION">
+      <Text>Alle Engelse steden krijgen de opdracht ‘Dwingen’: geef [ICON_Gold] goud uit om een door de pest getroffen gebiedsdeel 10 beurten lang te laten bewerken, verbeteren of bebouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_BLACKDEATH_SCENARIO_HOLY_ROMAN_EMPIRE_NAME">
+      <Text>Keizer Lodewijk IV</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_HOLY_ROMAN_EMPIRE_NAME">
+      <Text>Heilige Roomse Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_HOLY_ROMAN_EMPIRE_DESCRIPTION">
+      <Text>Het Heilige Roomse Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_HOLY_ROMAN_EMPIRE_ADJECTIVE">
+      <Text>Imperial</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_HOLY_ROMAN_EMPIRE_ABILITY_NAME">
+      <Text>Duitse Orde</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_HOLY_ROMAN_EMPIRE_ABILITY_DESCRIPTION">
+      <Text>De unieke Duitse ridder vervangt de zwaardvechter. Duitse ridders hebben geen onderhoud in [ICON_Gold] goud en krijgen +8 [ICON_Strength] gevechtskracht bij gevechten in vijandelijk gebied.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_BLACKDEATH_SCENARIO_CASTILE_NAME">
+      <Text>Alfons XI</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_CASTILE_NAME">
+      <Text>Castilië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_CASTILE_DESCRIPTION">
+      <Text>Het koninkrijk Castilië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_CASTILE_ADJECTIVE">
+      <Text>Castiliaanse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_CASTILE_ABILITY_NAME">
+      <Text>Zwaard des Geloofs</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_CASTILE_ABILITY_DESCRIPTION">
+      <Text>Alle Castiliaanse eenheden krijgen de opdracht ‘Heilige ijver’: één keer per beurt kan de eenheid [ICON_Faith] geloof uitgeven om haar verplaatsing en aanvallen terug te krijgen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_BRAGA_NAME">
+      <Text>Braga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_BRAGA_DESCRIPTION">
+      <Text>Stad Braga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_LISBON_NAME">
+      <Text>Lissabon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_LISBON_DESCRIPTION">
+      <Text>Stad Lissabon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_FARO_NAME">
+      <Text>Faro</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_FARO_DESCRIPTION">
+      <Text>Stad Faro</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_PAMPLONA_NAME">
+      <Text>Pamplona</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_PAMPLONA_DESCRIPTION">
+      <Text>Stad Pamplona</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_VALENCIA_NAME">
+      <Text>Valencia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_VALENCIA_DESCRIPTION">
+      <Text>Stad Valencia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_BARCELONA_NAME">
+      <Text>Barcelona</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_BARCELONA_DESCRIPTION">
+      <Text>Stad Barcelona</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_GRENADA_NAME">
+      <Text>Granada</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_GRENADA_DESCRIPTION">
+      <Text>Stad Granada</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_PALMA_NAME">
+      <Text>Palma</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_CORK_NAME">
+      <Text>Cork</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_ABERDEEN_NAME">
+      <Text>Aberdeen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_EDINBURGH_NAME">
+      <Text>Edinburgh</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_MARSEILLES_NAME">
+      <Text>Marseille</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_GENEVA_NAME">
+      <Text>Genève</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_MILAN_NAME">
+      <Text>Milaan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_GENOA_NAME">
+      <Text>Genua</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_VENICE_NAME">
+      <Text>Venetië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_PISA_NAME">
+      <Text>Pisa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_ROME_NAME">
+      <Text>Rome</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_NAPLES_NAME">
+      <Text>Napels</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_COPENHAGEN_NAME">
+      <Text>Kopenhagen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_ALBORG_NAME">
+      <Text>Alborg</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_STOCKHOLM_NAME">
+      <Text>Stockholm</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_KALMAR_NAME">
+      <Text>Kalmar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_OSLO_NAME">
+      <Text>Oslo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_STAVANGER_NAME">
+      <Text>Stavanger</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_SPLIT_NAME">
+      <Text>Split</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_DUBROVNIK_NAME">
+      <Text>Dubrovnik</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_ZAGREB_NAME">
+      <Text>Zagreb</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_PRAGUE_NAME">
+      <Text>Praag</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_VIENNA_NAME">
+      <Text>Wenen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_SZCZECIN_NAME">
+      <Text>Szczecin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_GDANSK_NAME">
+      <Text>Gdansk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_PALMA_DESCRIPTION">
+      <Text>Stad Palma</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_CORK_DESCRIPTION">
+      <Text>Stad Cork</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_ABERDEEN_DESCRIPTION">
+      <Text>Stad Aberdeen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_EDINBURGH_DESCRIPTION">
+      <Text>Stad Edinburgh</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_MARSEILLES_DESCRIPTION">
+      <Text>Stad Marseille</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_GENEVA_DESCRIPTION">
+      <Text>Stad Genève</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_MILAN_DESCRIPTION">
+      <Text>Stad Milaan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_GENOA_DESCRIPTION">
+      <Text>Stad Genua</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_VENICE_DESCRIPTION">
+      <Text>Stad Venetië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_PISA_DESCRIPTION">
+      <Text>Stad Pisa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_ROME_DESCRIPTION">
+      <Text>Stad Rome</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_NAPLES_DESCRIPTION">
+      <Text>Stad Napels</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_COPENHAGEN_DESCRIPTION">
+      <Text>Stad Kopenhagen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_ALBORG_DESCRIPTION">
+      <Text>Stad Alborg</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_STOCKHOLM_DESCRIPTION">
+      <Text>Stad Stockholm</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_KALMAR_DESCRIPTION">
+      <Text>Stad Kalmar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_OSLO_DESCRIPTION">
+      <Text>Stad Oslo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_STAVANGER_DESCRIPTION">
+      <Text>Stad Stavanger</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_SPLIT_DESCRIPTION">
+      <Text>Stad Split</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_DUBROVNIK_DESCRIPTION">
+      <Text>Stad Dubrovnik</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_ZAGREB_DESCRIPTION">
+      <Text>Stad Zagreb</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_PRAGUE_DESCRIPTION">
+      <Text>Stad Praag</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_VIENNA_DESCRIPTION">
+      <Text>Stad Wenen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_SZCZECIN_DESCRIPTION">
+      <Text>Stad Szczecin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_GDANSK_DESCRIPTION">
+      <Text>Stad Gdansk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BLACKDEATH_SCENARIO_CITY_STATE_NAME">
+      <Text>Stadstaatleider</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_LENSES_PLAGUE">
+      <Text>Pest</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_LENSES_PLAGUE_HELP">
+      <Text>Zet de pestlens aan of uit.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

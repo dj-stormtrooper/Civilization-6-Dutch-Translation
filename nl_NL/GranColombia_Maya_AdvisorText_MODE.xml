@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_TUTORIAL_FIRST_TIME_MEGADISASTERS">
+      <Text>Onze wereld heeft zich tegen ons gekeerd! In de Apocalypsmodus komen droogtes, stormen, overstromingen en vulkaanuitbarstingen vaker voor en zijn ze gevaarlijker. Gelukkig kun je een waarzegger opleiden die deze rampen misschien op je vijanden kan afsturen. Houd het klimaat in de gaten: na een laatste temperatuurstijging breekt de Apocalyps aan en slaat elke beurt een ramp toe!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TUTORIAL_FOREST_FIRES">
+      <Text>Bliksem of een menselijke fout heeft een bosbrand veroorzaakt! De vlammen zullen zich naar aangrenzend bos of oerwoud verspreiden. De rook zal ons wat last bezorgen, maar de as is een goede meststof. Als de vlammen gedoofd zijn, natuurlijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TUTORIAL_METEOR_SHOWERS">
+      <Text>Er zijn meteoren uit de hemel gevallen! Laten we kijken wat ze hebben meegebracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TUTORIAL_COMET_IMPACT">
+      <Text>Een komeet heeft de aarde geraakt! Komeetinslagen vernietigen alles wat ze raken.[NEWLINE]‘Vanaf het allereerste begin heeft niets ooit standgehouden.’</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TUTORIAL_SOLAR_FLARES">
+      <Text>De wereld wordt getroffen door een zonnevlam die al onze elektrische apparatuur beschadigt. Onze gebouwen en verbeteringen die stroom opwekken, en zelfs onze eenheden die elektriciteit gebruiken, zijn beschadigd!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TUTORIAL_SOOTHSAYERS">
+      <Text>We kunnen nu waarzeggers krijgen met geloof. Waarzeggers kunnen rampen over je vijanden afroepen. Door met andere beschavingen te wedijveren kun je hun kracht vergroten: offer je gevechtseenheden aan vulkanen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TUTORIAL_APOCALYPSE">
+      <Text>De wereld vergaat! Er beginnen rampen op een schaal die we nog nooit hebben gezien! Haast je naar de overwinning voordat je wordt vernietigd!</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

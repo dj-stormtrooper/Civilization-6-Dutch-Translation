@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_STATUE_OF_ZEUS_NAME">
+      <Text>Zeusbeeld</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_STATUE_OF_ZEUS_DESCRIPTION">
+      <Text>Geeft 3 boogschutters, 3 speerdragers en een stormram. +50% [ICON_PRODUCTION] productie voor anticavalerie-eenheden. Moet op vlak land worden gebouwd, naast een kampement met een kazerne.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_BIOSPHERE_NAME">
+      <Text>Biosphère</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_BIOSPHERE_DESCRIPTION">
+      <Text>Bij voltooiing krijg je 100 [ICON_SCIENCE] wetenschap voor elk gebiedsdeel met moeras, regenwoud en bossen in deze stad. +1 aantrekkingskracht voor gebiedsdelen naast regenwoud en moeras in je rijk. Moet aan een rivier en naast een woonwijk worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_BIOSPHERE_EXPANSION2_DESCRIPTION">
+      <Text>+200% [ICON_POWER] stroom voor alle offshorewindparken, zonneparken, windparken, geothermische centrales en waterkrachtdammen. Dit gebouw en deze verbeteringen leveren [ICON_TOURISM] toerisme op ter waarde van hun [ICON_POWER] stroom. +1 aantrekkingskracht voor gebiedsdelen naast regenwoud en moeras in je rijk. Moet aan een rivier en naast een woonwijk worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOURISM_LENS_GREEN_ENERGY_TOOLTIP">
+      <Text>Bezoekers staan versteld van je groene stroombronnen.[NEWLINE]Levert +{1_CurrentTourists} [ICON_Tourism] toerisme op[NEWLINE]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_STATUE_OF_ZEUS_QUOTE">
+      <Text>“Op het hoofd van de god lag een olijfkrans; in zijn rechterhand droeg hij een gevleugelde gestalte van de Overwinning”[NEWLINE]- Samuel Augustus Mitchell</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_BIOSHPERE_QUOTE">
+      <Text>"De hemel is onder onze voeten, net zo goed als boven ons hoofd"[NEWLINE]- Henry David Thoreau</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

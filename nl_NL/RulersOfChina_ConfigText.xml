@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_YONGLE_NAME">
+      <Text>Yongle</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_QIN_ORIGINAL_NAME">
+      <Text>Qin (Hemels Mandaat)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_QIN_ALT_NAME">
+      <Text>Qin (Vereniger)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_WU_ZETIAN_NAME">
+      <Text>Wu Zetian</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_YONGLE">
+      <Text>De wereld wacht op je, grote Yongle-keizer van Ming-China. Strek je hand uit en grijp haar rijkdommen en haar kennis. Plaats je natie in het middelpunt van alle dingen en laat iedereen als smekeling tot je komen. Laat niemand kwaad van je spreken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_WU_ZETIAN">
+      <Text>Van nederige komaf klom je op tot het middelpunt van de wereld, Wu Zetian, keizerin van China. Laat je niet tegenhouden door de intriges van je hof, want je bent ze allemaal te slim af. Met het penseel van de schilder, je vaardigheid met woorden of het vergiftigde mes zul je boven je vijanden uitstijgen en de wereld voor je laten buigen, uit liefde of uit angst, dat maakt weinig verschil.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

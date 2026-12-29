@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_SAKOKU_NAME">
+      <Text>Sakoku</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_SAKOKU_DESCRIPTION">
+      <Text>Wil veilig zijn voor verovering. Houdt niet van wie de oorspronkelijke hoofdstad van een andere speler heeft veroverd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_TOKUGAWA_ANY">
+      <Text>Ik ben Tokugawa Ieyasu, shōgun van Japan. Hier gebeurt niets zonder mijn toestemming.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_TOKUGAWA_ANY">
+      <Text>Wees voorzichtig en kom maar op! Ik wacht tot je je dekking laat zakken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_TOKUGAWA_ANY">
+      <Text>Het scherpe zwaard klieft de leegte, en in het razende vuur waait een koele wind.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_TOKUGAWA_ANY">
+      <Text>Sterke grenzen maken goede buren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_TOKUGAWA_ANY">
+      <Text>We kunnen onze eigen zaken regelen. Zonder jou.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_TOKUGAWA_ANY">
+      <Text>Zomergras is al wat rest van de dromen van krijgers.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_TOKUGAWA_ANY">
+      <Text>We gaan voort in de geest van vriendschap.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_TOKUGAWA_ANY">
+      <Text>Bemoei je met je eigen zaken en blijf uit de mijne.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_TOKUGAWA_ANY">
+      <Text>Ik begrijp de waarde van vrede. Jij ook?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_TOKUGAWA_ANY">
+      <Text>Laten we samen een kop thee drinken voordat je vertrekt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_TOKUGAWA_ANY">
+      <Text>We regelen onze eigen zaken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_TOKUGAWA_ANY">
+      <Text>Je delegatie heeft de vlietende wereld bezocht en keert terug met een hoofd vol dromen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_TOKUGAWA_ANY">
+      <Text>Verraad draagt altijd het gezicht van vriendschap.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_TOKUGAWA_ANY">
+      <Text>We sturen je een keur aan goederen uit Edo: zilver, staal, houtsneden van onze kunstenaars. En wat mochi, voor later.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_TOKUGAWA_ANY">
+      <Text>Wrok past niet tegenover anderen, en ook niet tegenover jezelf.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_TOKUGAWA_ANY">
+      <Text>Je bent een bedreiging voor ons geworden. (Veroordeelt je)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_TOKUGAWA_ANY">
+      <Text>We staan je toe onze stad te bekijken, heel even.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_TOKUGAWA_ANY">
+      <Text>Ik ben niet onwelwillend.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_TOKUGAWA_ANY">
+      <Text>Ik laat je zien hoe ver mijn gebied reikt en waar de grenzen liggen, zodat je weet wat van mij is en niet van jou.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_TOKUGAWA_ANY">
+      <Text>Mijn tijd is kort.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_TOKUGAWA_ANY">
+      <Text>Ik kan een standvastige bondgenoot zijn. Vraag het Oda, vraag het Hideyoshi.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_TOKUGAWA_ANY">
+      <Text>De helden trekken zich terug en gaan naar huis. De nacht valt, en de dag breekt aan in mist.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_TOKUGAWA_ANY">
+      <Text>Het spijt me. Deze oorlog moeten we nog voeren. Hij zal pijnlijk voor je zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_TOKUGAWA_ANY">
+      <Text>De wapenrusting van onze krijgers zal roesten nu ze naar hun akkers terugkeren. Zo hoort het.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_TOKUGAWA_ANY">
+      <Text>We laten je in ons land toe, maar houden je scherp in het oog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_TOKUGAWA_ANY">
+      <Text>Ik stort mijn natie niet in een oorlog door vreemdelingen erin te laten rondbanjeren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_TOKUGAWA_ANY">
+      <Text>We verzoeken om doorgang door je land, op weg naar andere doelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_TOKUGAWA_ANY">
+      <Text>Ik heb al te veel legers gezien die vriendschap beweerden, maar oorlog bedoelden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_TOKUGAWA_ANY">
+      <Text>We moeten hier goed over nadenken en kunnen nu niet instemmen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_TOKUGAWA_ANY">
+      <Text>Ik zie hier het voordeel van in.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_NADER_SHAH_COMBAT_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht bij een aanval op eenheden met volle gezondheid. (Nader Shah)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_PREFER_LANDPOWER_NAME">
+      <Text>Jazayerchi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_PREFER_LANDPOWER_DESCRIPTION">
+      <Text>Houdt van beschavingen met veel landeenheden. Houdt niet van beschavingen met weinig landeenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_NADER_SHAH_REASON_ANY">
+      <Text>(Waardeert je omvangrijke landmacht.)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_NADER_SHAH_REASON_ANY">
+      <Text>(Je leger heeft te weinig landeenheden.)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_LANDPOWER_LEADING">
+      <Text>Nader Shah is blij met je grote staande leger</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_LANDPOWER_LAGGING">
+      <Text>Nader Shah is ontevreden dat je geen groot staand leger hebt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_NADER_SHAH_ANY">
+      <Text>Opnieuw doet hoefgetrappel de vlakte beven, en de wereld houdt haar adem in bij de naam Nader Shah.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_NADER_SHAH_ANY">
+      <Text>Ik verlang naar deze oorlog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_NADER_SHAH_ANY">
+      <Text>Het gefluister van je edelen en hovelingen zal verdwijnen in het gebrul van mijn troepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_NADER_SHAH_ANY">
+      <Text>Ik zou je graag vertellen over de schoonheid van paarden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_NADER_SHAH_ANY">
+      <Text>Begin nooit een landoorlog op mijn continent.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_NADER_SHAH_ANY">
+      <Text>Hoe kan een mens ontsnappen aan wat geschreven staat? Hoe kan ik mijn lot ontvluchten?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_NADER_SHAH_ANY">
+      <Text>Moge je adem warm zijn!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_NADER_SHAH_ANY">
+      <Text>Ik verdraag geen streber die zich omhoog slijmt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_NADER_SHAH_ANY">
+      <Text>We moeten ons in vriendschap verenigen, anders gaan we aan verdeeldheid ten onder.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_NADER_SHAH_ANY">
+      <Text>In een wereld vol vijanden is een vriend vinden het grootste goed.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_NADER_SHAH_ANY">
+      <Text>Ik doorzie je plannen en intriges en wil er niets mee te maken hebben.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_NADER_SHAH_ANY">
+      <Text>Je delegatie is teruggekeerd, verblind door juwelen en verdoofd door het gebrul van onze militaire formaties.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_NADER_SHAH_ANY">
+      <Text>Mij rijkdommen sturen is water naar de oceaan dragen. Verwacht je dat de oceaan onder de indruk is?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_NADER_SHAH_ANY">
+      <Text>De wonderen van het Perzische Rijk: lavash en koresh, kabab en kufte, met noedels met rozenwater na.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_NADER_SHAH_ANY">
+      <Text>Slim. Laten we eens zien wat je antwoord is op vuur en staal.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_NADER_SHAH_ANY">
+      <Text>Een waardige vijand is me een genoegen. Ik zal het met jou moeten doen. (Veroordeelt je)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_NADER_SHAH_ANY">
+      <Text>Alle rijkdommen van de wereld stromen mijn steden binnen. Kom ze bekijken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_NADER_SHAH_ANY">
+      <Text>Alle rijkdommen van de wereld stromen mijn steden binnen. Kom ze bekijken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_NADER_SHAH_ANY">
+      <Text>Kom de uitgestrektheid van ons rijk bekijken en vertel ons over het jouwe.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_NADER_SHAH_ANY">
+      <Text>Je staat voor mij. Spreek.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_NADER_SHAH_ANY">
+      <Text>Laten we in vriendschap om elkaar heen draaien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_NADER_SHAH_ANY">
+      <Text>We hebben alles meegenomen wat we konden dragen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_NADER_SHAH_ANY">
+      <Text>De vuren woeden nog, in jouw land en in ons hart.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_NADER_SHAH_ANY">
+      <Text>Onze zwaarden zijn bot geworden en ons hart is bekoeld. Laten we vrede sluiten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_NADER_SHAH_ANY">
+      <Text>We begrijpen dat Perzië op een kruispunt van wegen ligt. Je mag er vrij over reizen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_NADER_SHAH_ANY">
+      <Text>Jou binnenlaten, zodat je onze verdediging kunt verkennen en je volgende aanval kunt beramen? Nee, nooit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_NADER_SHAH_ANY">
+      <Text>We rijden uit voor een roemrijke verovering. Mogen we in vrede door je land?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_NADER_SHAH_ANY">
+      <Text>Honger je net zo naar oorlog als ik? Zeg het me ronduit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_NADER_SHAH_ANY">
+      <Text>Het is mijn recht dit te weigeren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_NADER_SHAH_ANY">
+      <Text>Het is niet meer dan logisch dat je mij zo'n deal voorstelt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_GOLDEN_AGE_NAME">
+      <Text>Gouden Eeuw van Suleiman</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_GOLDEN_AGE_DESCRIPTION">
+      <Text>Is onder de indruk van elke beschaving die een Gouden Eeuw bereikt. Houdt niet van beschavingen in een Donkere Eeuw.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SULEIMAN_COMBAT_DESCRIPTION">
+      <Text>+4 [ICON_Strength] gevechtskracht als je niet in een [ICON_GLORY_GOLDEN_AGE] Gouden Eeuw zit, tegen eenheden die ook niet in een [ICON_GLORY_GOLDEN_AGE] Gouden Eeuw zitten. (Suleiman)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_KUDO_EXIT_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_WARNING_EXIT_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_DELEGATION_FROM_AI_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_GREETING_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_DEFEAT_FROM_AI_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_SULEIMAN_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_SULEIMAN_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MASHHAD">
+      <Text>Mashhad</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

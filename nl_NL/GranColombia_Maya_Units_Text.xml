@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_NIHANG_BARRACKS_STRENGTH_DESCRIPTION">
+      <Text>+15 [ICON_Strength] gevechtskracht door kazerne.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_NIHANG_ARMORY_STRENGTH_DESCRIPTION">
+      <Text>+15 [ICON_Strength] gevechtskracht door wapenzaal.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_NIHANG_ACADEMY_STRENGTH_DESCRIPTION">
+      <Text>+15 [ICON_Strength] gevechtskracht door militaire academie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_NIHANG_NAME">
+      <Text>Nihang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_NIHANG_FLANKED_BONUS_NAME">
+      <Text>Tegh</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_NIHANG_FLANKED_BONUS_DESCRIPTION">
+      <Text>+7 [ICON_Strength] gevechtskracht als de eenheid wordt geflankeerd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_NIHANG_FAITH_FOR_VICTORIES_NAME">
+      <Text>Trehsool Mukh</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_NIHANG_FAITH_FOR_VICTORIES_DESCRIPTION">
+      <Text>Krijg bij het verslaan van een vijandelijke eenheid [ICON_Faith] geloof ter waarde van 50% van de [ICON_Strength] basisgevechtskracht van die eenheid. (op standaardsnelheid)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_NIHANG_MOVEMENT_BONUS_NAME">
+      <Text>Jangi Mojeh</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_NIHANG_MOVEMENT_BONUS_DESCRIPTION">
+      <Text>+1 [ICON_Movement] verplaatsing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_NIHANG_NO_WOUNDED_PENALTY_NAME">
+      <Text>Sanjo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_NIHANG_NO_WOUNDED_PENALTY_DESCRIPTION">
+      <Text>Geen gevechtsstraf bij schade.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_NIHANG_SUZERAIN_COMBAT_BONUS_NAME">
+      <Text>Jangi Kara</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_NIHANG_SUZERAIN_COMBAT_BONUS_DESCRIPTION">
+      <Text>+10 [ICON_Strength] gevechtskracht zolang je suzerein van Lahore bent.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_LLANERO_ADJACENCY_STRENGTH_DESCRIPTION">
+      <Text>+2 [ICON_Strength] gevechtskracht van elke aangrenzende llanero.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LLANERO_ADJACENCY_STRENGTH_DESCRIPTION">
+      <Text>+{CalculatedAmount} [ICON_Strength] gevechtskracht van aangrenzende llanero's.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MYSTERIOUS_CURRENTS_NAME">
+      <Text>Mysterieuze stromingen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MYSTERIOUS_CURRENTS_DESCRIPTION">
+      <Text>Mysterieuze stromingen: +1 [ICON_Movement] verplaatsing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_WATER_OF_LIFE_NAME">
+      <Text>Levenswater</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_WATER_OF_LIFE_DESCRIPTION">
+      <Text>Levenswater: +10 HP bij genezing in elk gebied.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_CLASS_COMANDANTE_GENERAL_NAME">
+      <Text>Comandante General</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_COMMANDANTE_JOSE_DE_SUCRE_NAME">
+      <Text>Antonio José de Sucre</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_COMMANDANTE_PAULA_SANTANDER_NAME">
+      <Text>Francisco de Paula Santander</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_COMMANDANTE_ANTONIO_PAEZ_NAME">
+      <Text>José Antonio Páez</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_COMMANDANTE_URDANETA_NAME">
+      <Text>Rafael Urdaneta</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_COMMANDANTE_MARINO_NAME">
+      <Text>Santiago Mariño</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_COMMANDANTE_MACGREGOR_NAME">
+      <Text>Gregor MacGregor</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_COMMANDANTE_PIAR_NAME">
+      <Text>Manuel Piar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_COMMANDANTE_NARINO_NAME">
+      <Text>Antonio Nariño</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_COMMANDANTE_MONTILLA_NAME">
+      <Text>Mariano Montilla</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_COMMANDANTE_RIBAS_NAME">
+      <Text>José Félix Ribas</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_COMANDANTE_AOE_MOVEMENT_NAME">
+      <Text>Logistiek van de comandante general</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_COMANDANTE_AOE_MOVEMENT_DESCRIPTION">
+      <Text>+1 [ICON_Movement] verplaatsing van comandante general.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_COMANDANTE_AOE_STRENGTH_NAME">
+      <Text>Leiderschap van de comandante general</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_COMANDANTE_AOE_STRENGTH_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtsbonus van comandante general.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATPERSON_COMANDANTE_STRENGTH_AOE_LAND">
+      <Text>+5 [ICON_Strength] gevechtskracht voor landeenheden binnen 2 gebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_JOSE_DE_SUCRE_SPAWN_UNIT">
+      <Text>Maakt direct de sterkste landgevechtseenheid die je kunt bouwen, met 1 promotieniveau.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_JOSE_DE_SUCRE_SPAWN_UNIT_XP2">
+      <Text>Maakt direct de sterkste landgevechtseenheid die je kunt bouwen, met 1 promotieniveau. De eenheid kost geen hulpbronnen als onderhoud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_COMMANDANTE_RANDOM_CIVIC">
+      <Text>Geeft 1 willekeurige ontplooiing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_COMMANDANTE_GOVERNOR_TITLE">
+      <Text>Geeft 1 [ICON_Governor] gouverneurstitel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_COMMANDANTE_CAVALRY_BUFF">
+      <Text>Geeft +4 [ICON_Strength] gevechtskracht aan cavalerie-eenheden binnen 2 gebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_COMMANDANTE_CAVALRY_BUFF_DESCRIPTION">
+      <Text>+4 [ICON_Strength] gevechtskracht (José Antonio Páez)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_COMMANDANTE_RESET_UNIT_MOVES">
+      <Text>Alle landgevechtseenheden binnen 2 gebiedsdelen krijgen hun volledige [ICON_Movement] verplaatsing en aanvalsmogelijkheid terug.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_COMMANDANTE_MELEE_ANTICAV_BUFF">
+      <Text>Geeft +4 [ICON_Strength] gevechtskracht aan melee- en anticavalerie-eenheden binnen 2 gebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_COMMANDANTE_MELEE_ANTICAV_BUFF_DESCRIPTION">
+      <Text>+4 [ICON_Strength] gevechtskracht (Santiago Mariño)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_MACGREGOR_PROMOTION_PLUS_GOLD">
+      <Text>Geeft een militaire landeenheid 1 promotieniveau en levert [ICON_Gold] goud op ter waarde van 50% van de aankoopprijs van de eenheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_COMMANDANTE_UNIT_STRENGTH">
+      <Text>Geeft een landeenheid +7 [ICON_Strength] gevechtskracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_COMMANDANTE_UNIT_STRENGTH_BUFF_DESCRIPTION">
+      <Text>+7 [ICON_Strength] gevechtskracht (Manuel Piar)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_NARINO_TRADE">
+      <Text>Verhoogt de capaciteit voor [ICON_TradeRoute] handelsroutes met 1. Geeft een handelaar in de dichtstbijzijnde stad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_MONTILLA_UNIT_STR_VS_DISTRICTS">
+      <Text>Landeenheden binnen 2 gebiedsdelen krijgen +4 [ICON_Strength] gevechtskracht bij het aanvallen van wijken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_COMMANDANTE_UNIT_STR_VS_DISTRICTS_DESCRIPTION">
+      <Text>+4 [ICON_Strength] gevechtskracht bij het aanvallen van wijken (Mariano Montilla)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_RIBAS_DAMAGE_NEARBY_UNITS">
+      <Text>Vijandelijke eenheden binnen 2 gebiedsdelen verliezen 30 HP.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

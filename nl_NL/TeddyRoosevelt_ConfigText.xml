@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_T_ROOSEVELT_ROUGHRIDER_NAME">
+      <Text>Teddy Roosevelt (Rough Rider)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_T_ROOSEVELT_ORIGINAL_NAME">
+      <Text>Teddy Roosevelt (Bull Moose)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_BULL_MOOSE_POSITIVE_APPEAL">
+      <Text>Bewondert de vele aantrekkelijke gebieden in je rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_BULL_MOOSE_NEGATIVE_APPEAL">
+      <Text>Is teleurgesteld dat je rijk geen aantrekkelijke gebieden heeft</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

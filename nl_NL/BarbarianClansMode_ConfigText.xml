@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_GAMEMODE_BARBARIAN_CLANS_NAME">
+      <Text>Modus Barbaarse clans</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GAMEMODE_BARBARIAN_CLANS_DESCRIPTION">
+      <Text>Deze spelmodus vervangt de gewone barbarenstammen door uiteenlopende clans, elk met een eigen voorkeur voor terrein en strijdwijze. Je krijgt ook nieuwe acties om vreedzaam met barbaren om te gaan, wat meer strategische mogelijkheden geeft.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

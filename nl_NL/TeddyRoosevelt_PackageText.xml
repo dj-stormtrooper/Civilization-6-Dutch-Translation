@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_TEDDY_ROOSEVELT_MOD_TITLE">
+      <Text>Personapakket Teddy Roosevelt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TEDDY_ROOSEVELT_MOD_TEASER">
+      <Text>Persona's Teddy Roosevelt (Bull Moose) en Teddy Roosevelt (Rough Rider)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TEDDY_ROOSEVELT_MOD_DESCRIPTION">
+      <Text>Bevat de persona's Teddy Roosevelt (Bull Moose) en Teddy Roosevelt (Rough Rider), elk met een eigen uiterlijk, vaardigheid en speelstijl.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ELIZABETH_PLUNDER_BONUS_DESCRIPTION">
+      <Text>+100% beloning voor het plunderen van handelsroutes. (Elizabeth I)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_TRADE_AGREEMENT_NAME">
+      <Text>Handelsovereenkomst</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_TRADE_AGREEMENT_DESCRIPTION">
+      <Text>Probeert zoveel mogelijk [ICON_TradeRoute] handelsroutes te hebben. Houdt van beschavingen die met haar handelen en houdt niet van beschavingen die dat niet doen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_ELIZABETH_ANY">
+      <Text>Ik ben Elizabeth, koningin van Brittannië, en ik zoek alleen de edelste en trouwste bondgenoten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_ELIZABETH_ANY">
+      <Text>Wie de scepter van een vorst wil aanraken, verdient geen medelijden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_ELIZABETH_ANY">
+      <Text>Laat tirannen maar vrezen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_ELIZABETH_ANY">
+      <Text>Dank je voor je interesse in een handelsovereenkomst met Engeland.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_ELIZABETH_ANY">
+      <Text>Voor de onwetende glanst messing net zo mooi als goud voor de goudsmid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_ELIZABETH_ANY">
+      <Text>De rest is stilte.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_ELIZABETH_ANY">
+      <Text>We strijden voor dezelfde zaak.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_ELIZABETH_ANY">
+      <Text>Ik ben al getrouwd, zie je, met Engeland.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_ELIZABETH_ANY">
+      <Text>Ik neem misschien geen echtgenoot, maar een vriend stel ik op prijs.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_ELIZABETH_ANY">
+      <Text>Vrienden, en handel, worden alleen maar rijker naarmate ze in aantal toenemen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_ELIZABETH_ANY">
+      <Text>Je woorden zijn schoon, maar we weten dat schoon lelijk kan zijn, en lelijk schoon.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_ELIZABETH_ANY">
+      <Text>Je delegatie is getrakteerd op de wonderen van het Engelse eten en het Engelse weer.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_ELIZABETH_ANY">
+      <Text>Verleidelijk, maar ik sla het af.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_ELIZABETH_ANY">
+      <Text>Hier is iets heel, heel nieuws voor de wereld: een heet aftreksel van opwekkende bladeren, een soort soep. We noemen het ‘een bakkie’.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_ELIZABETH_ANY">
+      <Text>Mijn verstand waarschuwt me voor de valstrikken en leugens die nu zo rijkelijk vloeien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_ELIZABETH_ANY">
+      <Text>God kan je misschien vergeven, maar ik nooit. (Veroordeelt je)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_REASON_FROM_AI_LEADER_ANY_REASON_AGENDA_TRADE_AGREEMENT">
+      <Text>(Je handelt niet met deze leider.)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_ELIZABETH_ANY">
+      <Text>Wil je zien hoe de lichten van Londen de mist in goud veranderen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_ELIZABETH_ANY">
+      <Text>Goed dan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_ELIZABETH_ANY">
+      <Text>We willen onze blik op de wereld verruimen. Jij ook?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_ELIZABETH_ANY">
+      <Text>Als deze troonzaal een toneel is, dan is het stuk nu bezig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_ELIZABETH_ANY">
+      <Text>Een schip vaart toch sneller met twee masten, nietwaar?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_ELIZABETH_ANY">
+      <Text>Het was nooit onze bedoeling eindeloze oorlogen te voeren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_ELIZABETH_ANY">
+      <Text>Krenking op krenking. Belediging op belediging. En nu smeek je om vrede. Nee.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_ELIZABETH_ANY">
+      <Text>Er is in deze wereld voorspoed genoeg voor iedereen, zonder die aan soldaten en wapens te verspillen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_ELIZABETH_ANY">
+      <Text>Vrije handel door vreedzame mensen heeft nog nooit een natie geschaad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_ELIZABETH_ANY">
+      <Text>Ik ben voor vrede, en ik ben voor handel. Ik betwijfel of jouw prioriteiten daar liggen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_ELIZABETH_ANY">
+      <Text>Laat onze volkeren gaan waar ze willen. De Engelsen zijn altijd verre zwervers geweest.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_ELIZABETH_ANY">
+      <Text>Ik vertrouw je natuurlijk. Maar ik zou je veel meer vertrouwen als je soldaten niet gewapend langs mijn grens rondliepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_ELIZABETH_ANY">
+      <Text>Zie je me aan voor een ordinair viswijf?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_ELIZABETH_ANY">
+      <Text>Ik herken een goede deal als ik er een zie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_LEVIED_HARALD_DESCRIPTION">
+      <Text>Ontvang [ICON_CULTURE] cultuur, [ICON_FAITH] geloof en [ICON_SCIENCE] wetenschap voor gedode eenheden, gelijk aan 50% van de [ICON_STRENGTH] gevechtskracht van de tegenstander. (Harald Hardrada (Varjaag))</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_SAGA_NAME">
+      <Text>Haralds saga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_SAGA_DESCRIPTION">
+      <Text>Legt de nadruk op protectoraatsoorlogen. Bewondert beschavingen die protectoraatsoorlogen beginnen. Houdt niet van beschavingen die stadstaten aanvallen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_DEFEAT_FROM_AI_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_DELEGATION_FROM_AI_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_GREETING_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_HARALD_ALT_ANY">
+      <Text>De eer eist dat we standvastig zijn als onze horigen worden bedreigd, en jij en ik zijn allebei mensen van eer.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_HARALD_ALT_REASON_ANY">
+      <Text>{LOC_DIPLO_KUDO_LEADER_HARDRADA_REASON_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_HARALD_ALT_ANY">
+      <Text>Een goede koning zorgt voor wie zijn jarls willen zijn. Jij bent geen goede koning.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_HARALD_ALT_REASON_ANY">
+      <Text>{LOC_DIPLO_WARNING_LEADER_HARDRADA_REASON_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_HARALD_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_HARDRADA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_INDUSTRIAL_REVOLUTION_NAME">
+      <Text>Industriële Revolutie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_INDUSTRIAL_REVOLUTION_DESCRIPTION">
+      <Text>Probeert een industrie op te bouwen en houdt van beschavingen die zich ook op [ICON_Production] productie richten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_DEFEAT_FROM_AI_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_HUMAN_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_DEFEAT_FROM_HUMAN_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_DELEGATION_FROM_AI_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_GREETING_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_VICTORIA_ALT_ANY">
+      <Text>Industrie is, zoals jij goed laat zien, onze enige weg vooruit. En je hebt grote stappen gezet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_VICTORIA_ALT_REASON_ANY">
+      <Text>{LOC_DIPLO_KUDO_LEADER_VICTORIA_REASON_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_VICTORIA_ALT_ANY">
+      <Text>Een goede raad: vooruitgang is geen werktuig. Het is een golf, en wie die niet voor kan blijven, verdrinkt erin.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_VICTORIA_ALT_REASON_ANY">
+      <Text>{LOC_DIPLO_WARNING_LEADER_VICTORIA_REASON_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_VICTORIA_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_VICTORIA_ANY}</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

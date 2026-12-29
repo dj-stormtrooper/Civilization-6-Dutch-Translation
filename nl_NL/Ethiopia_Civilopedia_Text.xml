@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_ETHIOPIA_LOCATION">
+      <Text>Oost-Afrika</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_ETHIOPIA_SIZE">
+      <Text>Naar schatting 1,1 miljoen vierkante km</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_ETHIOPIA_POPULATION">
+      <Text>Naar schatting 108 miljoen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_ETHIOPIA_CAPITAL">
+      <Text>Addis Abeba</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

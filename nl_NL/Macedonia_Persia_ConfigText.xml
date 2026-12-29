@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MACEDON_NAME">
+      <Text>Macedonië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PERSIA_NAME">
+      <Text>Perzië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_ALEXANDER_NAME">
+      <Text>Alexander</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_CYRUS_NAME">
+      <Text>Cyrus</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_BASILIKOI_PAIDES_NAME">
+      <Text>Basilikoi Paides</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_BASILIKOI_PAIDES_DESCRIPTION">
+      <Text>Een gebouw dat uniek is voor Macedonië. +25% gevechtservaring voor alle melee- en afstandseenheden op het land en hetairoi die in deze stad worden opgeleid. Krijg [ICON_SCIENCE] wetenschap ter waarde van 25% van de kosten van de eenheid als in deze stad een niet-civiele eenheid wordt gemaakt.[NEWLINE][NEWLINE]Kan niet worden gebouwd in een kampement dat al een stal heeft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_PAIRIDAEZA_NAME">
+      <Text>Pairidaeza</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_PAIRIDAEZA_DESCRIPTION">
+      <Text>Geeft de bouwer de mogelijkheid een pairidaeza te bouwen, uniek voor Perzië.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] cultuur en +2 [ICON_GOLD] goud. +1 aantrekkingskracht. +1 [ICON_CULTURE] cultuur voor elke aangrenzende Heilige Plaats en elk aangrenzend theaterplein. +1 [ICON_GOLD] goud voor elk aangrenzend commercieel centrum en stadscentrum. Extra [ICON_Culture] cultuur en [ICON_Tourism] toerisme naarmate je vordert in de technologie- en ontplooiingenboom. Kan niet worden gebouwd op sneeuw, toendra, sneeuwheuvels of toendraheuvels, of naast een andere pairidaeza.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_MACEDONIAN_HYPASPIST_NAME">
+      <Text>Hypaspist</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_MACEDONIAN_HETAIROI_NAME">
+      <Text>Hetairoi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_PERSIAN_IMMORTAL_NAME">
+      <Text>Onsterfelijke</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_MACEDONIAN_HYPASPIST_DESCRIPTION">
+      <Text>Unieke Macedonische melee-eenheid die de zwaardvechter vervangt. +5 [ICON_Strength] gevechtskracht bij het belegeren van wijken. 50% extra ondersteuningsbonus.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_MACEDONIAN_HETAIROI_DESCRIPTION">
+      <Text>Unieke Macedonische zware cavalerie-eenheid die de ruiter vervangt. +5 [ICON_Strength] extra gevechtskracht naast een Grote Generaal. +5 Grote Generaal-punten bij het doden van een vijandelijke eenheid. Begint met 1 gratis promotie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_PERSIAN_IMMORTAL_DESCRIPTION">
+      <Text>Unieke Perzische melee-eenheid die de zwaardvechter vervangt. Eenheid uit de meleeklasse met een afstandsaanval, [ICON_Range] bereik 2. Sterke verdediging.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_HYPASPIST_SIEGE_BONUS_DESCRIPTION">
+      <Text>+5 bij het belegeren van een wijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HETAIROI_GREAT_GENERAL_COMBAT_BONUS_DESCRIPTION">
+      <Text>+5 gevechtsbonus van aangrenzende Grote Generaal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_HYPASPIST_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht bij het belegeren van wijken.[NEWLINE][ICON_Bullet] +50% ondersteuningsbonus.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_HETAIROI_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht naast een Grote Generaal.[NEWLINE][ICON_Bullet] +5 Grote Generaal-punten bij het doden van een vijandelijke eenheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_BASILIKOI_TRAINED_UNIT_XP_DESCRIPTION">
+      <Text>+25% gevechtservaring van basilikoi paides.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_BASILIKOI_PAIDES_EXPANSION2_DESCRIPTION">
+      <Text>Een gebouw dat uniek is voor Macedonië. +25% gevechtservaring voor alle melee- en afstandseenheden op het land en hetairoi die in deze stad worden opgeleid. Krijg [ICON_SCIENCE] wetenschap ter waarde van 25% van de kosten van de eenheid als in deze stad een niet-civiele eenheid wordt gemaakt.[NEWLINE][NEWLINE]Voorraad strategische hulpbronnen +10 (op standaardsnelheid).[NEWLINE][NEWLINE]Kan niet worden gebouwd in een kampement dat al een stal heeft.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

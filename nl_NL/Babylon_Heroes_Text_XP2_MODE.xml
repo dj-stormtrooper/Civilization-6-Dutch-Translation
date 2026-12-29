@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GRIEVANCE_LOG_HERO_ACTION_TERRITORY">
+      <Text>Heeft de {1_HeroName: plural 1?held; other?helden;} {1_HeroName} tegen gebied ingezet</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

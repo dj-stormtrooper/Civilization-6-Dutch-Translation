@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PORTUGAL_MOD_TITLE">
+      <Text>Pakket Portugal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PORTUGAL_MOD_TEASER">
+      <Text>Nieuwe beschaving en leider: João III van Portugal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PORTUGAL_MOD_DESCRIPTION">
+      <Text>Bevat een nieuwe beschaving en leider, twee nieuwe wereldwonderen en de spelmodus Zombieverdediging.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

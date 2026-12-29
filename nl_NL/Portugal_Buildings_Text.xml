@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_TORRE_DE_BELEM_NAME">
+      <Text>Torre de Belém</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_TORRE_DE_BELEM_DESCRIPTION">
+      <Text>Internationale [ICON_TradeRoute] handelsroutes vanuit deze stad krijgen +2 [ICON_GOLD] goud voor elke luxe hulpbron op de bestemming. Als de Torre de Belém is gebouwd, krijgen steden buiten je thuiscontinent het stadscentrumgebouw met de laagste [ICON_PRODUCTION] productiekosten dat ze op dat moment kunnen bouwen.[NEWLINE][NEWLINE]Moet op een kustgebiedsdeel naast een haven worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_ETEMENANKI_NAME">
+      <Text>Etemenanki</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_ETEMENANKI_DESCRIPTION">
+      <Text>+2 [ICON_SCIENCE] wetenschap en +1 [ICON_PRODUCTION] productie voor alle moerasgebiedsdelen in je rijk. +1 [ICON_SCIENCE] wetenschap en +1 [ICON_PRODUCTION] productie op alle overstromingsvlaktes van deze stad.[NEWLINE][NEWLINE]Moet op overstromingsvlakte of moeras worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_TORRE_DE_BELEM_QUOTE">
+      <Text>“Geen schip kon deze kanonnen passeren zonder zwaar te worden bestookt.”[NEWLINE]- Laure Junot Abrantes</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_ETEMENANKI_QUOTE">
+      <Text>"Kom, laten we een stad bouwen, met een toren die tot in de hemel reikt, zodat we naam voor onszelf maken"[NEWLINE]- Genesis 11:4</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

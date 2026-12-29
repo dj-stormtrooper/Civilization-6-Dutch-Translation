@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_BABYLON_STK_LOCATION">
+      <Text>Mesopotamië, het huidige Irak</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_BABYLON_STK_SIZE">
+      <Text>Ongeveer 80.000 vierkante km</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_BABYLON_STK_POPULATION">
+      <Text>In Babylon zelf woonden ongeveer 200.000 mensen. Het was in zijn tijd waarschijnlijk de grootste stad ter wereld. De bevolking van het rijk schommelde sterk, afhankelijk van welke steden erbij hoorden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_BABYLON_STK_CAPITAL">
+      <Text>Babylon</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

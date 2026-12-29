@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_BERMUDA_TRIANGLE_QUOTE">
+      <Text>"Er is, men weet niet welk, zoet mysterie aan deze zee, waarvan de zacht ontzagwekkende bewegingen lijken te spreken van een verborgen ziel eronder … want hier liggen miljoenen vermengde schimmen en schaduwen, verdronken dromen, slaapwandelingen, mijmeringen, alles wat wij levens en zielen noemen, nog altijd te dromen, te dromen."[NEWLINE]– Herman Melville</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_FOUNTAIN_OF_YOUTH_QUOTE">
+      <Text>"Chyavana, die naar schoonheid verlangde, ging snel het water in. Ook de tweeling Aswins, o koning, zonk in de plas. En het volgende ogenblik kwamen zij er allen uit … in weergaloos mooie gedaanten, en jong."[NEWLINE]- Anoniem</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_PAITITI_QUOTE">
+      <Text>"Verborgen in de glorieuze wildernis als ongedolven goud."[NEWLINE]- John Muir</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_PAITITI_CULTURE">
+      <Text>+{1_num} [ICON_CULTURE] cultuur van het aangrenzende natuurlijke wonder Païtiti.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_PAITITI_GOLD">
+      <Text>+{1_num} [ICON_GOLD] goud van het aangrenzende natuurlijke wonder Païtiti.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_BURNING_FOREST_NAME">
+      <Text>Brandende bossen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_BURNING_FOREST_DESCRIPTION">
+      <Text>Bossen die in lichterlaaie staan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_BURNT_FOREST_NAME">
+      <Text>Verbrande bossen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_BURNT_FOREST_DESCRIPTION">
+      <Text>Bossen die na een brand weer aangroeien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_BURNING_JUNGLE_NAME">
+      <Text>Brandend regenwoud</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_BURNING_JUNGLE_DESCRIPTION">
+      <Text>Een regenwoud dat in lichterlaaie staat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_BURNT_JUNGLE_NAME">
+      <Text>Verbrand regenwoud</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_BURNT_JUNGLE_DESCRIPTION">
+      <Text>Een regenwoud dat na een brand weer aangroeit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_COMET_LAKE_NAME">
+      <Text>Inslagzone</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_COMET_LAKE_DESCRIPTION">
+      <Text>Een komeet heeft verpletterd wat hier eerst was.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RESOURCE_MAIZE_NAME">
+      <Text>Maïs</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RESOURCE_HONEY_NAME">
+      <Text>Honing</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

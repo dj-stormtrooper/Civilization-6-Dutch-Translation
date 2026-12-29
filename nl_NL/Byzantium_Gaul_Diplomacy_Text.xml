@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_AMBIORIX_ANY">
+      <Text>Goed gedaan! We staan zij aan zij als verwanten!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_AMBIORIX_ANY">
+      <Text>Ik kan geen Gallische levens in jouw handen leggen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_AMBIORIX_ANY">
+      <Text>Sla de handen met mij ineen, en samen zullen onze volken onze rivalen verpletteren!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_AMBIORIX_ANY">
+      <Text>Welkom in mijn kamp! Ik beloof dat er niemand met een zwaard in de kast verstopt zit. Op dit moment.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_AMBIORIX_ANY">
+      <Text>Ik begrijp het. Je moet voorzichtig zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_AMBIORIX_ANY">
+      <Text>Vrede is verstikkend. Alleen in de oorlog zien we wie het grootste stamhoofd is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_AMBIORIX_ANY">
+      <Text>Ik heb al vele vijanden in de oorlog verslagen, en eindelijk meet ik mijn kracht met de jouwe!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_AMBIORIX_ANY">
+      <Text>Ik heb je delegatie persoonlijk meegenomen op jacht! Ze deden het redelijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_AMBIORIX_ANY">
+      <Text>Nee, ik open mijn poorten niet voor je mannen, hoeveel geschenken ze ook meebrengen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_AMBIORIX_ANY">
+      <Text>Onze gezanten hebben gezouten hammen, wild en vaten en nog eens vaten wijn bij zich! Kom, laten we feesten!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_AMBIORIX_ANY">
+      <Text>Alle Galliërs spugen bij het horen van je naam, je duistere daden, je vele misdaden. Ik zal de hele wereld vertellen dat je onze doodsvijand bent!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_AMBIORIX_ANY">
+      <Text>Jij denkt dat bedrog en lafheid deugden zijn, maar ik, Ambiorix, zie je zoals je bent. En straks doet de rest van de wereld dat ook! (Veroordeelt je)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_AMBIORIX_ANY">
+      <Text>Alles wat je ziet is het land van de Galliërs, en ik ben Ambiorix, hun stamhoofd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_AMBIORIX_ANY">
+      <Text>Kom je naar mijn stad? We hebben een vat wijn geopend die, dat beloof ik, volkomen veilig is om te drinken en absoluut niet vergiftigd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_AMBIORIX_ANY">
+      <Text>Ja.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_AMBIORIX_ANY">
+      <Text>Kom, ik vertel je over de steden van Gallië als jij me vertelt over die in jouw land.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_AMBIORIX_ANY">
+      <Text>Goed je te treffen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_AMBIORIX_ANY">
+      <Text>Zoveel troepen! Ha ha! Moet je ze eens zien!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_AMBIORIX_ANY">
+      <Text>Je land is rustig en vredig. En zwak.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_AMBIORIX_ANY">
+      <Text>Laten we een bindende overeenkomst tekenen waarin niemand de ander kan verraden. Deze keer meen ik het.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_AMBIORIX_ANY">
+      <Text>Ja, laten we de wapens neerleggen. Je hebt niets te vrezen van Gallië. Beloofd!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_AMBIORIX_ANY">
+      <Text>Zwakkeling! We jagen je troepen het land uit!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_AMBIORIX_ANY">
+      <Text>Het slagveld begint me te vervelen. Laten we voorlopig uitrusten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_AMBIORIX_ANY">
+      <Text>Je volk mag gerust door Gallië trekken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_AMBIORIX_ANY">
+      <Text>De veiligheid van Gallië ligt in zijn muren en zijn grenzen. Nee.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_AMBIORIX_ANY">
+      <Text>Mijn troepen willen erdoor. We beloven dat de gaesatae een broek zullen aantrekken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_AMBIORIX_ANY">
+      <Text>Je troepen loeren in de buurt met de wapens in de hand. Stuur ze weg voordat ik ze wegstuur.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_AMBIORIX_ANY">
+      <Text>De Galliërs gaan waar ze willen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_AMBIORIX_ANY">
+      <Text>Gallië wil je geen kwaad doen … vandaag. We trekken ons terug.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_AMBIORIX_ANY">
+      <Text>Wat een kracht! Misschien heb ik je onderschat. Nu, in mijn nederlaag, geef ik je het respect dat je toekomt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_AMBIORIX_ANY">
+      <Text>Ik trap niet in je goedkope trucjes.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_AMBIORIX_ANY">
+      <Text>Voorlopig gaan we akkoord.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_BASIL_ANY">
+      <Text>Onze volken staan als één! Nou ja, het mijne staat net iets hoger, maar je snapt wat ik bedoel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_BASIL_ANY">
+      <Text>Je bent het nog niet waard jezelf een vriend van het Rijk te noemen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_BASIL_ANY">
+      <Text>Kom! Word een vriend van de glorie van Rome! Word een vriend van God!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_BASIL_ANY">
+      <Text>Je hebt gekozen voor de kant van Rome, en van God, en van mij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_BASIL_ANY">
+      <Text>Vrienden? Met jou? Nee.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_BASIL_ANY">
+      <Text>Ik zal mijn geschiedschrijvers je rijk laten optekenen voor de toekomst, nadat ik je steden tot stof heb vermalen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_BASIL_ANY">
+      <Text>Je verdient niets minder dan oorlog, maar in mijn grenzeloze genade maak ik hem kort en beslissend.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_BASIL_ANY">
+      <Text>Je delegatie heeft de wonderen van het Rijk gezien. Ik hoop dat ze zich erbij kan neerleggen dat ze terug moet naar jouw land.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_BASIL_ANY">
+      <Text>Daar hebben we er al een paar van. Bedankt, maar nee.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_BASIL_ANY">
+      <Text>We sturen je alle heerlijkheden van Anatolië: gefermenteerde murri, olijfolie, wijn, kefalotyri. Ik hoop dat je de goede smaak hebt om ze te waarderen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_BASIL_ANY">
+      <Text>Antichrist! Barbaar! Ketter! Je verderfelijke werken zijn de bron van al het lijden in de wereld!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_BASIL_ANY">
+      <Text>Verdorvenheid en slechtheid sijpelen uit je land en besmeuren de wereld! Weldra komt de dag dat ik je rotheid zal uitroeien. (Veroordeelt je)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_BASIL_ANY">
+      <Text>Je staat voor Basileios, alleenheerser en keizer van de Romeinen, gesel van mijn vijanden. Aanschouw Rome!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_BASIL_ANY">
+      <Text>We hebben in het hippodroom een wedstrijd geregeld tussen de Groenen en de Blauwen. Zin om te komen gokken?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_BASIL_ANY">
+      <Text>Ja.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_BASIL_ANY">
+      <Text>Laat me je de glorie van het nieuwe Rome tonen, dan kun jij me vertellen over waar je ook vandaan mag komen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_BASIL_ANY">
+      <Text>Je mag me naderen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_BASIL_ANY">
+      <Text>Je daadkracht en je grote overwinningen zijn allemaal een geschenk van God. Vergeet niet Hem te danken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_BASIL_ANY">
+      <Text>Je mist waardigheid, eer, vroomheid en alles wat een heerser rechtvaardig maakt. Misschien moet je een voorbeeld aan mij nemen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_BASIL_ANY">
+      <Text>Laten we samen floreren met Gods genade.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_BASIL_ANY">
+      <Text>Gods zegen rust op ons. Laten we vrede sluiten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_BASIL_ANY">
+      <Text>God kan je slechtheid nog steeds niet verdragen! Nee!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_BASIL_ANY">
+      <Text>Het Rijk is klaar voor vrede. En jij?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_BASIL_ANY">
+      <Text>Ik wens je soldaten Gods genade op hun tocht door ons land.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_BASIL_ANY">
+      <Text>We laten geen barbaren toe in het Rijk. Dat geldt ook voor jou.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_BASIL_ANY">
+      <Text>Mogen keizerlijke legioenen door je land marcheren?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_BASIL_ANY">
+      <Text>Gewapende mannen met jouw banieren verzamelen zich aan mijn grenzen. Ze moeten weg.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_BASIL_ANY">
+      <Text>Ik geef de legioenen bevelen, niet jij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_BASIL_ANY">
+      <Text>De legioenen gaan ergens anders heen, in naam van de vrede.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_BASIL_ANY">
+      <Text>Heeft God zijn gunst van mij afgewend, dat Rome moet vallen? O, wat een ramp!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_BASIL_ANY">
+      <Text>Je aanbod is Rome onwaardig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_BASIL_ANY">
+      <Text>Dit is een goede deal voor het Rijk, en voor jou.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_BABYLON_MOD_TITLE">
+      <Text>Pakket Babylon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BABYLON_MOD_TEASER">
+      <Text>Nieuwe beschaving en leider: Hammurabi van Babylon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BABYLON_MOD_DESCRIPTION">
+      <Text>Bevat een nieuwe beschaving en leider, 6 nieuwe stadstaten, 24 nieuwe Belangrijke Personen en de spelmodus Helden en legenden.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LISBON_STK">
+      <Text>Lissabon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PORTO">
+      <Text>Porto</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BRAGA">
+      <Text>Braga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_COIMBRA">
+      <Text>Coimbra</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_VISEU">
+      <Text>Viseu</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_EVORA">
+      <Text>Évora</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_FUNCHAL">
+      <Text>Funchal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_FARO">
+      <Text>Faro</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_GUARDA">
+      <Text>Guarda</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BEJA">
+      <Text>Beja</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PONTA_DELGADA">
+      <Text>Ponta Delgada</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LEIRIA">
+      <Text>Leiria</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_GUIMARAES">
+      <Text>Guimarães</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BRAGANCA">
+      <Text>Bragança</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_CIDADE_VELHA">
+      <Text>Cidade Velha</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_TOMAR">
+      <Text>Tomar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PORTALEGRE">
+      <Text>Portalegre</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_GOA">
+      <Text>Goa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ELVAS">
+      <Text>Elvas</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SILVES">
+      <Text>Silves</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_TAVIRA">
+      <Text>Tavira</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SAO_VICENTE">
+      <Text>São Vicente</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LAMEGO">
+      <Text>Lamego</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MIRANDA_DO_DOURO">
+      <Text>Miranda do Douro</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ANGRA">
+      <Text>Angra</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ALMADA">
+      <Text>Almada</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ALCOBACA">
+      <Text>Alcobaça</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_DIU">
+      <Text>Diu</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_OURIQUE">
+      <Text>Ourique</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SINTRA">
+      <Text>Sintra</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_CHAVES">
+      <Text>Chaves</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LAGOS">
+      <Text>Lagos</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ALANDROAL">
+      <Text>Alandroal</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

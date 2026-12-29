@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_HEROES_LOYALTY_FLYOVER_POS">
+      <Text>[COLOR:Happiness]+{1_Num} loyaliteit[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HEROES_LOYALTY_FLYOVER">
+      <Text>[COLOR:Happiness]{1_Num} loyaliteit[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_CREATED_FIRST_TITLE">
+      <Text>Eerste held opgeëist</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_CREATED_FIRST_DESCRIPTION">
+      <Text>Voor het eerst heeft een held zich bij onze beschaving aangesloten!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_CREATED_FIRST_INSTANCE_DESCRIPTION">
+      <Text>{HeroClassName: plural 1?Er is een held; other?Er zijn helden;} onder ons! De toewijding van het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} heeft de eerste {HeroClassName: plural 1?held; other?helden;}, {HeroClassName}, voor de goede zaak gewonnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_EXPIRED_FIRST_TITLE">
+      <Text>Eerste held vertrokken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_EXPIRED_FIRST_DESCRIPTION">
+      <Text>De dienst van onze eerste held aan onze beschaving zit erop.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_EXPIRED_FIRST_INSTANCE_DESCRIPTION">
+      <Text>De tijd dat {HeroClassName} onder het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} verbleef, is voorbij. Met geloof zullen we elkaar ooit weerzien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_RECALLED_FIRST_TITLE">
+      <Text>Eerste held teruggeroepen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_RECALLED_FIRST_DESCRIPTION">
+      <Text>Voor het eerst hebben we een held naar onze beschaving teruggeroepen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_RECALLED_FIRST_INSTANCE_DESCRIPTION">
+      <Text>Door de eeuwen heen {HeroClassName: plural 1?heeft de legendarische held; other?hebben de legendarische helden;} {HeroClassName} de roep van het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} gehoord en {HeroClassName: plural 1?is; other?zijn;} opnieuw in dienst getreden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_CREATED_TITLE">
+      <Text>Held opgeëist</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_CREATED_DESCRIPTION">
+      <Text>Een held heeft zich bij onze beschaving aangesloten!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_CREATED_INSTANCE_DESCRIPTION">
+      <Text>De toewijding van het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} heeft de {HeroClassName: plural 1?legendarische; other?legendarische;} {HeroClassName} voor de goede zaak gewonnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_EXPIRED_TITLE">
+      <Text>Held vertrokken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_EXPIRED_DESCRIPTION">
+      <Text>De dienst van een held aan onze beschaving zit erop.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_EXPIRED_INSTANCE_DESCRIPTION">
+      <Text>De tijd van {HeroClassName}, {HeroClassName: plural 1?held; other?helden;} van het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}}, is voorbij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_RECALLED_TITLE">
+      <Text>Held teruggeroepen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_RECALLED_DESCRIPTION">
+      <Text>Een held is teruggekeerd om onze beschaving te dienen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_RECALLED_INSTANCE_DESCRIPTION">
+      <Text>De held {HeroClassName} {HeroClassName: plural 1?heeft; other?hebben;} gehoor gegeven aan de roep van het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} en dient het opnieuw.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

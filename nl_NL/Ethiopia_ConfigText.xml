@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_GAMEMODE_SECRETSOCIETIES_NAME">
+      <Text>Modus Geheime genootschappen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GAMEMODE_SECRETSOCIETIES_DESCRIPTION">
+      <Text>Deze spelmodus voegt tot vier machtige, mysterieuze en vaak kwaadaardige geheime genootschappen aan de wereld toe, elk gebaseerd op fictieve of mythische organisaties uit het verleden. Je vindt hun sporen in barbaarse buitenposten en stamdorpen, door gezanten naar stadstaten te sturen en door natuurlijke wonderen te vinden. Als andere leiders een genootschap hebben ontdekt, kun je er ook over horen door je diplomatieke zichtbaarheid bij hen te verhogen.[NEWLINE][NEWLINE]Als je een genootschap ontdekt, word je niet automatisch lid. Wel komt er een nieuwe gouverneur vrij die niet aan een stad hoeft te worden toegewezen. Door een gouverneurstitel aan deze gouverneur te besteden word je lid en krijg je krachtige bonussen. Maar kies verstandig: zodra je die gouverneur benoemt, ben je de rest van het spel lid, en andere leiders zullen op je keuze reageren. Besteed extra gouverneurstitels om je toewijding aan het genootschap te bewijzen en diepere mysteries te ontsluiten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ETHIOPIA_NAME">
+      <Text>Ethiopië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ETHIOPIA_DESCRIPTION">
+      <Text>Ethiopische Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ETHIOPIA_ADJECTIVE">
+      <Text>Ethiopische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_YIELD_FROM_RESOURCES_TOOLTIP">
+      <Text>{Value : number +#.#;-#.#} van hulpbronnen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_NAME">
+      <Text>Rotskerk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_DESCRIPTION">
+      <Text>Geeft de bouwer de mogelijkheid een rotskerk te bouwen, uniek voor Ethiopië.[NEWLINE][NEWLINE]+1 [ICON_Faith] geloof. +1 [ICON_Faith] geloof voor elk aangrenzend berg- en heuvelgebiedsdeel. Geeft [ICON_TOURISM] toerisme op basis van [ICON_FAITH] geloof na onderzoek naar Luchtvaart. +1 aantrekkingskracht. Kan alleen op heuvels worden gebouwd die niet aan een andere rotskerk grenzen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_EXPANSION2_DESCRIPTION">
+      <Text>Geeft de bouwer de mogelijkheid een rotskerk te bouwen, uniek voor Ethiopië.[NEWLINE][NEWLINE]+1 [ICON_Faith] geloof. +1 [ICON_Faith] geloof voor elk aangrenzend berg- en heuvelgebiedsdeel. Geeft [ICON_TOURISM] toerisme op basis van [ICON_FAITH] geloof na onderzoek naar Luchtvaart. +1 aantrekkingskracht. Kan door natuurrampen alleen worden geplunderd, nooit vernietigd. Kan alleen op heuvels of vulkanische grond worden gebouwd die niet aan een andere rotskerk grenzen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_MENELIK_NAME">
+      <Text>Menelik II</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MENELIK_HILLS_COMBAT_NAME">
+      <Text>Ethiopisch Hoogland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MENELIK_HILLS_COMBAT_DESCRIPTION">
+      <Text>+4 [ICON_Strength] gevechtskracht op heuvels (Ministerraad)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MENELIK_HILLS_COMBAT_STRENGTH_DESCRIPTION">
+      <Text>+{1_Amount} [ICON_Strength] gevechtskracht (Ministerraad)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_ETHIOPIAN_OROMO_CAVALRY_NAME">
+      <Text>Oromo-cavalerie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_ETHIOPIAN_OROMO_CAVALRY_DESCRIPTION">
+      <Text>Unieke Ethiopische middeleeuwse lichte cavalerie-eenheid. Heeft extra zicht en krijgt geen straf op [ICON_Movement] verplaatsing in heuvels.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_ETHIOPIAN_OROMO_CAVALRY_EXPANSION2_DESCRIPTION">
+      <Text>Unieke Ethiopische middeleeuwse lichte cavalerie-eenheid. Sterker en met meer zicht dan de renruiter die ze vervangt. Krijgt geen straf op [ICON_Movement] verplaatsing in heuvels.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ETHIOPIAN_OROMO_CAVALRY_NAME">
+      <Text>Oromo-cavalerie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ETHIOPIAN_OROMO_CAVALRY_DESCRIPTION">
+      <Text>Krijgt geen verplaatsingsstraf in heuvels.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_ETHIOPIAN_HIGHLANDS">
+      <Text>Menelik wil dat je je steden ver van heuvels sticht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_ETHIOPIAN_HIGHLANDS_POSITIVE">
+      <Text>Menelik is blij dat je het hoogland aan hem overlaat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_ETHIOPIAN_HIGHLANDS_NEGATIVE">
+      <Text>Menelik is boos dat je met hem om de heuvels strijdt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_ETHIOPIAN_HIGHLANDS">
+      <Text>Houdt van leiders die zich ver van de heuvels vestigt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_ETHIOPIAN_HIGHLANDS_NAME">
+      <Text>Ethiopisch Hoogland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_ETHIOPIAN_HIGHLANDS_DESCRIPTION">
+      <Text>Bouwt graag op en rond heuvels als dat kan, en mag andere beschavingen die de gebieden bij heuvels aan hem overlaten. Houdt niet van wie zich ook op en rond heuvels vestigt en daar bouwt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_MENELIK">
+      <Text>Menelik II, grote koning en keizer, je hebt een visie voor je volk. Je zult vriendschappen én fabrieken bouwen, bondgenootschappen én spoorwegen, en met je scherpzinnigheid en wijsheid Ethiopië naar een stralende en vrije toekomst leiden.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

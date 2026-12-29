@@ -1,0 +1,809 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_APUOLE_DESCRIPTION">
+      <Text>stadstaat Apuolė</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_ARLES_DESCRIPTION">
+      <Text>Royaume d’Arles</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_ASILAH_DESCRIPTION">
+      <Text>stadstaat Asilah</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_BALARM_DESCRIPTION">
+      <Text>Emiraat Sicilië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_DUMBARTON_DESCRIPTION">
+      <Text>Alt Clut</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_GIJON_DESCRIPTION">
+      <Text>Regnum Asturorum</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_KAIROUAN_DESCRIPTION">
+      <Text>Ziriden-dynastie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_PAMPLONA_DESCRIPTION">
+      <Text>Nafarroako Erresuma</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_PISA_DESCRIPTION">
+      <Text>Repubblica di Pisa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_PRESLAV_DESCRIPTION">
+      <Text>Bulgaarse khanaat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_ROME_DESCRIPTION">
+      <Text>Status Pontificius</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_TAMWORTH_DESCRIPTION">
+      <Text>Miercna rīce</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_THETFORD_DESCRIPTION">
+      <Text>Ēast Engla Rīce</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_TMUTARAKAN_DESCRIPTION">
+      <Text>stadstaat Tmoetarakan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_VENICE_DESCRIPTION">
+      <Text>Repùblica Vèneta</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_WINCHESTER_DESCRIPTION">
+      <Text>Westseaxna rīce</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_WOLIN_DESCRIPTION">
+      <Text>stadstaat Wòlin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_YORK_DESCRIPTION">
+      <Text>Norþhymbra rīce</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_IMPROVEMENT_ALCAZAR_NAME">
+      <Text>Unieke verbetering van Andalusië: alcázar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="TRAIT_CIVILIZATION_UNIT_MOORISH_FARFANES_NAME">
+      <Text>Unieke eenheid van Andalusië: farfanes</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="TRAIT_CIVILIZATION_IMPROVEMENT_MONASTERY_NAME">
+      <Text>Unieke verbetering: klooster</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="TRAIT_CIVILIZATION_UNIT_QUADRIREME_NAME">
+      <Text>Unieke Byzantijnse eenheid: quadrireem</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="TRAIT_CIVILIZATION_UNIT_FRANKISH_CABALLARII_NAME">
+      <Text>Unieke Frankische eenheid: caballarii</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_APUOLE_NAME">
+      <Text>Apuolė</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_ARLES_NAME">
+      <Text>Arles</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_ASILAH_NAME">
+      <Text>Asilah</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_BALARM_NAME">
+      <Text>Sicilië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_DUMBARTON_NAME">
+      <Text>Dùn Breatann</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_GIJON_NAME">
+      <Text>Asturië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_KAIROUAN_NAME">
+      <Text>Ziriden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_PAMPLONA_NAME">
+      <Text>Nafarroako</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_PISA_NAME">
+      <Text>Pisa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_PRESLAV_NAME">
+      <Text>Bulgarije</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_ROME_NAME">
+      <Text>Roma</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_TAMWORTH_NAME">
+      <Text>Mercia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_THETFORD_NAME">
+      <Text>East Anglia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_TMUTARAKAN_NAME">
+      <Text>Tmoetarakan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_VENICE_NAME">
+      <Text>Venèxia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_WINCHESTER_NAME">
+      <Text>Wessex</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_WOLIN_NAME">
+      <Text>Wòlin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_YORK_NAME">
+      <Text>Northumbria</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_DENMARK_ADJECTIVE">
+      <Text>Deense</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_SWEDEN_ADJECTIVE">
+      <Text>Zweedse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_AL_ANDALUS_ADJECTIVE">
+      <Text>Andalusische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_BYZANTIUM_ADJECTIVE">
+      <Text>Byzantijnse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_FRANCIA_ADJECTIVE">
+      <Text>Frankische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_APUOLE_ADJECTIVE">
+      <Text>Koerlandse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_ARLES_ADJECTIVE">
+      <Text>Arles</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_ASILAH_ADJECTIVE">
+      <Text>Asilah</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_BALARM_ADJECTIVE">
+      <Text>Siciliaanse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_DUMBARTON_ADJECTIVE">
+      <Text>Dùn Breatann</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_GIJON_ADJECTIVE">
+      <Text>Asturische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_KAIROUAN_ADJECTIVE">
+      <Text>Ziriden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_PAMPLONA_ADJECTIVE">
+      <Text>Pamplonese</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_PISA_ADJECTIVE">
+      <Text>Pisaanse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_ROME_ADJECTIVE">
+      <Text>Romeinse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_PRESLAV_ADJECTIVE">
+      <Text>Bulgaarse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_TAMWORTH_ADJECTIVE">
+      <Text>Mercische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_THETFORD_ADJECTIVE">
+      <Text>Oost-Anglische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_TMUTARAKAN_ADJECTIVE">
+      <Text>Tmoetarakan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_VENICE_ADJECTIVE">
+      <Text>Venetiaanse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_WINCHESTER_ADJECTIVE">
+      <Text>Wessexse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_WOLIN_ADJECTIVE">
+      <Text>Wòlin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_YORK_ADJECTIVE">
+      <Text>Northumbrische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_SCENARIO_BJARNI_NAME">
+      <Text>Bjarni Herjolfsson</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_SCENARIO_ERIK_NAME">
+      <Text>Erik de Rode</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_SCENARIO_INGVAR_NAME">
+      <Text>Yngvarr víðförli</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_SCENARIO_FREYDIS_NAME">
+      <Text>Freydís Eiríksdóttir</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_SCENARIO_HALFDAN_NAME">
+      <Text>Hálfdan Ragnarsson</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_SCENARIO_RORIK_NAME">
+      <Text>Rorik van Dorestad</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_SCENARIO_SVIATOSLAV_NAME">
+      <Text>Svjatoslav de Dappere</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_SCENARIO_OLAF_NAME">
+      <Text>Olaf Tryggvason</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_SCENARIO_WILLIAM_NAME">
+      <Text>Willem de Veroveraar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_SCENARIO_THORFIN_NAME">
+      <Text>Thorfinn de Machtige</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_SCENARIO_ROGER_NAME">
+      <Text>Rogier I van Sicilië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATPERSON_ADJACENT_PIOPIOTAHI_GOLD">
+      <Text>Naast Vinland levert dit +500 [ICON_Gold] goud en overwinningspunten op, afhankelijk van de volgorde van activering.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATPERSON_HALFDAN_ACTIVE">
+      <Text>Geeft 1 berserker.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATPERSON_OLAF_ACTIVE">
+      <Text>Geeft 1 missionaris.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATPERSON_WILLIAM_ACTIVE">
+      <Text>+1 capaciteit voor [ICON_TradeRoute] handelsroutes. Geeft een handelaar.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATPERSON_ROGER_ACTIVE">
+      <Text>Geeft 1 katapult met 1 promotieniveau.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_LONGSHIPS_NAME">
+      <Text>Langschepen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_MEAD_HALLS_NAME">
+      <Text>Medehallen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_PORTAGE_NAME">
+      <Text>Overdracht over land</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_SHIELDWALL_NAME">
+      <Text>Schildmuur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_KNARRS_NAME">
+      <Text>Knarren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_LANCES_NAME">
+      <Text>Lansen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_GREAT_HEATHEN_ARMY_NAME">
+      <Text>Grote heidense leger</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_HACKSILVER_NAME">
+      <Text>Hakzilver</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_SAILING_DESCRIPTION">
+      <Text>+1 verplaatsing voor alle zeevarende eenheden, en alle landeenheden kunnen inschepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_PORTAGE_DESCRIPTION">
+      <Text>Rivieren oversteken kost geen extra verplaatsing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_KNARRS_DESCRIPTION">
+      <Text>Alle eenheden kunnen oceaan op.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_HACKSILVER_DESCRIPTION">
+      <Text>Commerciële centra en havens krijgen +1 handelsroute.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_PORTAGE">
+      <Text>Heb 2 boogschutters.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_STIRRIPS">
+      <Text>Plunder een gebiedsdeel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_SHIELDWALL">
+      <Text>Heb een kolonist.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_KNARRS">
+      <Text>Bezit de ontplooiing Marinerijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_LANCES">
+      <Text>Dood een ridder.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_GREAT_HEATHEN_ARMY">
+      <Text>Heb 3 langschepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_HACKSILVER">
+      <Text>Zet 4 handelsroutes op.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_MILITARY_TACTICS">
+      <Text>Heb 2 ridders.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_SHIPBUILDING">
+      <Text>Verdien een Grote Admiraal.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_MEDIEVAL_FAIRES">
+      <Text>Heb een stad met 12 bevolking.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_MILITARY_ENGINEERING">
+      <Text>Verover een stad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_CASTLES">
+      <Text>Heb 2 kruisboogschutters.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_PORTAGE">
+      <Text>Nu er boogschutters zijn, hoopt je grotere leger te zien wat er aan de overkant van de rivieren ligt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_STIRRIPS">
+      <Text>Misschien kan cavalerie je helpen meer gebiedsdelen te plunderen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_SHIELDWALL">
+      <Text>De nieuwe steden vormen een nieuwe eenheid om zich te verdedigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_KNARRS">
+      <Text>Kunnen ze met een grotere vloot ook de oceaan op?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_LANCES">
+      <Text>Nu je een ridder hebt gedood, kunnen je Vikingen er misschien zelf een inzetten voor hun veroveringen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_GREAT_HEATHEN_ARMY">
+      <Text>Met 3 langschepen kan je leger elke plaats binnenvallen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_HACKSILVER">
+      <Text>Nu je vier handelsroutes hebt opgezet, hoe breidt je handelsrijk zich verder uit?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_MILITARY_TACTICS">
+      <Text>Je leger heeft nu meer cavalerie. Misschien moet je er infanterie aan toevoegen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_SHIPBUILDING">
+      <Text>Een Grote Admiraal heeft je volk geïnspireerd om nieuwe manieren van scheepsbouw te bedenken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_MEDIEVAL_FAIRES">
+      <Text>Nu er meer burgers zijn, willen ze misschien wel vermaak?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_MILITARY_ENGINEERING">
+      <Text>Na de inspirerende inname van een stad bedenkt je volk nog doeltreffender ideeën voor belegeringen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_NAVAL_EMPIRE_NAME">
+      <Text>Marinerijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_MONOTHEISM_NAME">
+      <Text>Monotheïsme</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_VIKING_NAME">
+      <Text>Viking</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_VIKING_DESCRIPTION">
+      <Text>Geeft alle melee-eenheden flank- en steunbonussen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_NAVAL_TRADITION">
+      <Text>Bouw 3 havens.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_MILITARY_TRADITION">
+      <Text>Dood een eenheid met een berserker.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_NAVAL_EMPIRE">
+      <Text>Win een gevecht met een Vikinglangschip.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_MILITARY_TRAINING">
+      <Text>Heb 6 landeenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_MONOTHEISM">
+      <Text>Heb een meerderheidsreligie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_VIKING">
+      <Text>Heb 2 huskarls.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_MERCENARIES">
+      <Text>Heb 10 landeenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_RECORDED_HISTORY">
+      <Text>Onderzoek Machinerie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_GUILDS">
+      <Text>Bouw 4 markten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_EXPLORATION">
+      <Text>Vind het natuurlijke wonder.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_REFORMED_CHURCH">
+      <Text>Heb 2 missionarissen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_MILITARY_TRADITION">
+      <Text>Nu je met een berserker hebt gedood, kun je je leger laten groeien?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_NAVAL_TRADITION">
+      <Text>Door de bouw van havens is je marine uitgebreid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_MILITARY_TRAINING">
+      <Text>Nu je leger groot is, wil het meer verscheidenheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_MONOTHEISM">
+      <Text>Je volk begint zijn heidense ideeën los te laten. Het bouwt nu houten kerken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_VIKING">
+      <Text>Nu je leger groter is, is het tijd om op viking te gaan!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_THEOLOGY">
+      <Text>Met meer Heilige Plaatsen beginnen je theologen zich te verspreiden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_RECORDED_HISTORY">
+      <Text>Je ontdekking van Machinerie is misschien in strijd met verloren kerkelijke documenten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_EXPLORATION">
+      <Text>Hoe zal je regering veranderen nu je Vinland hebt gevonden?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_REFORMED_CHURCH">
+      <Text>Nu er theologen zijn geworven, ontwikkelt je volk nieuwe religieuze gebruiken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CATEGORY_SCENARIO_VINLAND_NAME">
+      <Text>Vinland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LINE_ITEM_PLUNDER_NAME">
+      <Text>Plundering</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LINE_ITEM_TRADE_NAME">
+      <Text>Handel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LINE_ITEM_VINLAND_NAME">
+      <Text>Vinland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_RELIGION_DESCRIPTION">
+      <Text>In het scenario krijg je [ICON_Faith] geloof, vooral door Heilige Plaatsen, alcázars, kloosters en plantages te plunderen. Telkens als je [ICON_Faith] geloof verdient, neemt in je steden de druk toe om het katholicisme aan te nemen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_SCORING_DESCRIPTION1">
+      <Text>Steden kunnen niet met de grond gelijk worden gemaakt. Handelaren en admiraals kunnen niet tussen steden worden verplaatst. Overwinningspunten (OP) verdien je als volgt:[NEWLINE][ICON_Bullet]Rijk: {1_CityVP} OP per stad. {2_PopVP} OP per bevolking.[NEWLINE][ICON_Bullet]Aanzien: {3_GPVP} OP voor elk verdiend [ICON_GreatPerson] Belangrijk Persoon.[NEWLINE][ICON_Bullet]Handel: {4_TradeVP} OP per capaciteit voor [ICON_TradeRoute] handelsroutes.[NEWLINE][ICON_Bullet]Plundering: {5_PillageVP} OP per geplunderd gebiedsdeel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_SCORING_DESCRIPTION2">
+      <Text>[NEWLINE][ICON_Bullet]Vinland: {1_VinlandA} OP als je als eerste een [ICON_GreatAdmiral] Grote Admiraal naast Vinland activeert, {2_VinlandB} als tweede, {3_VinlandC} als derde, {4_VinlandD} daarna.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_SCORING_DESCRIPTION3">
+      <Text>[NEWLINE][ICON_Bullet]Religie: {1_PillageEarly} OP per [ICON_Faith] geloof dat je met plunderen verdient zolang minder dan de helft van je steden dezelfde religie heeft. {2_PopLate} OP per toegevoegde bevolking zodra minstens de helft van je steden dezelfde religie heeft.[NEWLINE][ICON_Bullet]Bonus: in de laatste beurt {3_GoldEnd} OP voor elke {4_GoldPer} [ICON_Gold] goud in de schatkist van een vikingspeler en {5_FaithEnd} OP voor elke {6_FaithPer} [ICON_Faith] geloof die een vikingspeler dan bezit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_SCENARIO_VINLAND_NAME">
+      <Text>Vinland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_SCENARIO_VINLAND_DESCRIPTION">
+      <Text>OP: 1000 voor de eerste, 500 voor de tweede, 300 voor de derde, 100 voor de vierde en 100 voor de vijfde.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_LEIDANGR_NAME">
+      <Text>Leiðangr</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_VOLLEY_NAME">
+      <Text>Salvo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_THING_NAME">
+      <Text>Ding</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_TRAVELING_MONKS_NAME">
+      <Text>Rondreizende monniken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_CARAVANSERIES_DESCRIPTION">
+      <Text>+2 [ICON_Gold] goud van internationale [ICON_TradeRoute] handelsroutes.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_CHIVALRY_DESCRIPTION">
+      <Text>+100% [ICON_Production] productie voor bereden eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_FEUDAL_CONTRACT_DESCRIPTION">
+      <Text>+50% [ICON_Production] productie voor melee-eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_MARITIME_INDUSTRIES_DESCRIPTION">
+      <Text>+100% [ICON_Production] productie voor zeevarende eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_NATURAL_PHILOSOPHY_DESCRIPTION">
+      <Text>+100% [ICON_Science] wetenschap van Kampementen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_SIEGE_TACTICS_DESCRIPTION">
+      <Text>+100% [ICON_Production] productie voor belegerings- en ondersteuningseenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_TRAVELING_MONKS_DESCRIPTION">
+      <Text>Binnenlandse [ICON_TradeRoute] handelsroutes +2 [ICON_Faith] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_VOLLEY_DESCRIPTION">
+      <Text>+100% [ICON_Production] productie voor afstandseenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_HUSCARL_NAME">
+      <Text>Huskarl</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_HUSCARL_DESCRIPTION">
+      <Text>Melee-eenheid die sterk is tegen afstandsaanvallen. Lage [ICON_Production] productiekosten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_MISSIONARY_DESCRIPTION">
+      <Text>Unieke eenheid van de Vikingen die [ICON_Citizen] burgers tot hun religie kan bekeren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_GREAT_ADMIRAL_POINTS_DESCRIPTION">
+      <Text>+10 Grote Admiraal-punten voor elke gedode eenheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_RANGED_DEFENSE_DESCRIPTION">
+      <Text>+10 [ICON_Strength] gevechtskracht bij verdedigen tegen aanvallen van afstand.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CONTINENT_SCENARIO_BRITAIN_DESCRIPTION">
+      <Text>Groot-Brittannië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CONTINENT_SCENARIO_FAROE_DESCRIPTION">
+      <Text>Faeröer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CONTINENT_SCENARIO_GREENLAND_DESCRIPTION">
+      <Text>Groenland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CONTINENT_SCENARIO_HEBRIDES_DESCRIPTION">
+      <Text>Hebriden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CONTINENT_SCENARIO_ICELAND_DESCRIPTION">
+      <Text>IJsland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CONTINENT_SCENARIO_IRELAND_DESCRIPTION">
+      <Text>Ierland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CONTINENT_SCENARIO_NORTHERN_ISLES_DESCRIPTION">
+      <Text>Noordelijke Eilanden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CONTINENT_SCENARIO_SCANDINAVIA_DESCRIPTION">
+      <Text>Scandinavië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CONTINENT_SCENARIO_VINLAND_DESCRIPTION">
+      <Text>Vinland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_ODIN_NAME">
+      <Text>Odin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_ODIN_DESCRIPTION">
+      <Text>+100 [ICON_Gold] goud als je een gebiedsdeel plundert en geen dominante religie hebt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_POPULATION_GROWTH_NAME">
+      <Text>Bevolkingsgroei</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_POPULATION_GROWTH_DESCRIPTION">
+      <Text>Dubbele overwinningspunten voor bevolking als deze religie de dominante religie is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_SCENARIO_HAGIA_SOPHIA_DESCRIPTION">
+      <Text>Uniek wonder voor Byzantium.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_SCENARIO_ALHAMBRA_DESCRIPTION">
+      <Text>Uniek wonder voor Al-Andalus.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_SCENARIO_MONT_ST_MICHEL_DESCRIPTION">
+      <Text>Uniek wonder voor Francië.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PILLAGE_GOLD_DESCRIPTION">
+      <Text>+100 [COLOR_FLOAT_GOLD]goud[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VINLAND_GOLD_DESCRIPTION">
+      <Text>+500 [COLOR_FLOAT_GOLD]goud[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WORLD_POINTS_FLOATER">
+      <Text>[COLOR_GREEN]+{1_Num} punten[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_SCENARIO_ENCAMPMENT_DESCRIPTION">
+      <Text>Een wijk in je stad voor militaire voorzieningen. Geeft ook wetenschap.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_SCENARIO_HOLY_SITE_DESCRIPTION">
+      <Text>Een wijk in je stad voor religieuze eredienst. Geeft ook cultuur.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_ODENSE">
+      <Text>Odense</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_RIBE">
+      <Text>Ribe</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_ROSKILDE">
+      <Text>Roskilde</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_CAEN">
+      <Text>Caen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_LUND">
+      <Text>Lund</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_KOPINGSVIK">
+      <Text>Köpingsvik</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_BIRKA">
+      <Text>Birka</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_LADOGA">
+      <Text>Ladoga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_KIEV">
+      <Text>Kiev</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_GNEZDOVO">
+      <Text>Gnezdovo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_CONSTANTINOPLE">
+      <Text>Constantinopel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_ATTALEIA">
+      <Text>Attalea</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_DYRRACHIUM">
+      <Text>Dyrrhachium</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_PHILIPPOPOLIS">
+      <Text>Philippopolis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_TREBIZOND">
+      <Text>Trebizonde</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_SEVILLE">
+      <Text>Išbiliya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_AACHEN">
+      <Text>Aken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_NARBONNE">
+      <Text>Narbonne</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_POITIERS">
+      <Text>Poitiers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_RUSTRINGEN">
+      <Text>Rüstringen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_UTRECHT">
+      <Text>Utrecht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_APUOLE">
+      <Text>Apuolė</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_ARLES">
+      <Text>Arles</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_ASILAH">
+      <Text>Asilah</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_BALARM">
+      <Text>Balarm</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_DUMBARTON">
+      <Text>Dùn Breatann</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_GIJON">
+      <Text>Xixón</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_KAIROUAN">
+      <Text>Al-Qayrawan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_PAMPLONA">
+      <Text>Iruñea</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_PISA">
+      <Text>Pisa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_ROME">
+      <Text>Roma</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_TAMWORTH">
+      <Text>Tamworth</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_THETFORD">
+      <Text>Thetford</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_TMUTARAKAN">
+      <Text>Tmutarakan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_VENICE">
+      <Text>Venèxia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_WINCHESTER">
+      <Text>Wintanceaster</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_WOLIN">
+      <Text>Wòlin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_YORK">
+      <Text>Eoforwic</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_DENMARK_SCENARIO_MALE_1">
+      <Text>Magnus</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_DENMARK_SCENARIO_MALE_2">
+      <Text>Bjørk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_DENMARK_SCENARIO_MALE_3">
+      <Text>Hrólfr</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_DENMARK_SCENARIO_MALE_4">
+      <Text>Gorm</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_DENMARK_SCENARIO_MALE_5">
+      <Text>Fróði</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_DENMARK_SCENARIO_FEMALE_1">
+      <Text>Helga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_DENMARK_SCENARIO_FEMALE_2">
+      <Text>Tófa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_DENMARK_SCENARIO_FEMALE_3">
+      <Text>Wealhþeow</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_DENMARK_SCENARIO_FEMALE_4">
+      <Text>Aslaug</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_DENMARK_SCENARIO_FEMALE_5">
+      <Text>Thyra</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SWEDEN_MALE_1">
+      <Text>Eric</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SWEDEN_SCENARIO_MALE_2">
+      <Text>Håkan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SWEDEN_SCENARIO_MALE_3">
+      <Text>Anund</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SWEDEN_SCENARIO_MALE_4">
+      <Text>Sven</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SWEDEN_SCENARIO_MALE_5">
+      <Text>Alf</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SWEDEN_SCENARIO_FEMALE_1">
+      <Text>Astrid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SWEDEN_SCENARIO_FEMALE_2">
+      <Text>Gunnhildr</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SWEDEN_SCENARIO_FEMALE_3">
+      <Text>Ingeborg</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SWEDEN_SCENARIO_FEMALE_4">
+      <Text>Þóra</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SWEDEN_SCENARIO_FEMALE_5">
+      <Text>Christina</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_TORSHAVN">
+      <Text>Tórshavn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_FUNNINGUR">
+      <Text>Funningur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_LEIRVIK">
+      <Text>Leirvik</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_BRATTAHLID">
+      <Text>Brattahlíð</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_HVALSEY">
+      <Text>Hvalsey</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_SANDNAES">
+      <Text>Sandnæs</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_GARDAR">
+      <Text>Garðar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_HERJOLFSNES">
+      <Text>Herjolfsnes</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_SKID">
+      <Text>Skíð</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_MYL">
+      <Text>Myl</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_BARR_OY">
+      <Text>Bjarnar-øy</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_REYKJAVIK">
+      <Text>Reykjavík</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_HUSAVIK">
+      <Text>Húsavík</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_AKRANES">
+      <Text>Akranes</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_SKALHOLT">
+      <Text>Skálaholt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_DYFLIN">
+      <Text>Dyflin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_INIS_SIBHTONN">
+      <Text>Inis Sibhtonn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_VEDRAFJORDR">
+      <Text>Veðrafjǫrðr,</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_VEISAFJORDR">
+      <Text>Veisafjǫrðr</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_KIRKJUVAGR">
+      <Text>Kirkjuvagr</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_SKALAVAGR">
+      <Text>Skálavágr</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_BIRGISHERD">
+      <Text>Birgisherað</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_EID">
+      <Text>Eið</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

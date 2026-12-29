@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_DIPLOMATIC_QUARTER_NAME">
+      <Text>Diplomatieke wijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_DIPLOMATIC_QUARTER_DESCRIPTION">
+      <Text>Je beschaving krijgt +1 [ICON_CULTURE] cultuur voor elke delegatie of ambassade van een buitenlandse beschaving via diplomatie. +1 [ICON_ENVOY] gezant als deze wijk naast het stadscentrum wordt gebouwd. Vijandelijke spionnen werken 2 niveaus lager dan normaal in deze en aangrenzende wijken. Er kan er maar 1 tegelijk in je rijk staan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_DIPLOMATIC_QUARTER_EXPANSION2_DESCRIPTION">
+      <Text>Je beschaving krijgt +1 [ICON_FAVOR] diplomatieke gunst voor elke delegatie of ambassade van een buitenlandse beschaving via diplomatie. +1 [ICON_ENVOY] gezant als deze wijk naast het stadscentrum wordt gebouwd. Vijandelijke spionnen werken 2 niveaus lager dan normaal in deze en aangrenzende wijken. Er kan er maar 1 tegelijk in je rijk staan.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

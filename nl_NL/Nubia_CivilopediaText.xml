@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_JEBEL_BARKAL_QUOTE">
+      <Text>“In de zuidwestelijke hoek is een grote, loodrechte massa zandsteen door een diepe kloof van de rest van de berg gescheiden … Het lijkt sprekend op een reusachtig standbeeld.”[NEWLINE]– E.A. Wallis Budge</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

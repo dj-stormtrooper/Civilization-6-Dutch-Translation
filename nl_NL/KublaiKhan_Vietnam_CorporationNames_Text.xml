@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_BASE_TEMPLATE">
+      <Text>{1_Prefix} {2_Suffix}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_ACME">
+      <Text>Acme</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_NO_1">
+      <Text>No. 1</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_BEST_LUCKY">
+      <Text>Best Lucky</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_UNCLE_DENNIS">
+      <Text>Uncle Dennis's</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_PARAGON_NEXT">
+      <Text>Paragon Next</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_HUNAHPU_AND_XBALANQUE">
+      <Text>Hunahpu and Xbalanque</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_CONSOLIDATED_TRUST">
+      <Text>Consolidated Trust</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_UNITY_NEXT">
+      <Text>Unity Next</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_MAMAS_FAVORITE">
+      <Text>Mama's Favorite</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_ATLAS">
+      <Text>Atlas</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_GOLDEN_MILL">
+      <Text>Golden Mill</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_WORLDWIDE">
+      <Text>Worldwide</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_PRINCE_FELDGES">
+      <Text>Prince Feldges</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_STRENGERS_OWN">
+      <Text>Strenger's Own</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_SIDS_CHOICE">
+      <Text>Sid's Choice</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_NEW_WORLD">
+      <Text>New World</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_CLASSIC">
+      <Text>Classic</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_GRAYHEAD">
+      <Text>Grayhead</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_EDS_DISCOUNT">
+      <Text>Ed's Discount</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_MADAME_LUXORS_SELECT">
+      <Text>Madame Luxor's Select</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_KING">
+      <Text>King</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_ELEPHANT">
+      <Text>Elephant</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_ROYAL_SELECT">
+      <Text>Royal Select</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_KAPITAL">
+      <Text>Kapital</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_MCM">
+      <Text>MCM</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_IMPERIAL">
+      <Text>Imperial</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_MONOCORP">
+      <Text>Monocorp</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_DYNASIM">
+      <Text>Dynasim</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_SYNTHETIC">
+      <Text>Synthetic</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_COLLOIDAL">
+      <Text>Colloidal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_CONGRUENT">
+      <Text>Congruent</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_RETICULATED">
+      <Text>Reticulated</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_CROWN_PRODUCTS">
+      <Text>Crown Products</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_NEW_LAND">
+      <Text>New Land</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_DIVINE">
+      <Text>Divine</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_CIVTECH">
+      <Text>CivTech</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_AZIMUTH">
+      <Text>Asimuth</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_ICHIBAN">
+      <Text>Ichiban</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_KAEONA">
+      <Text>Kaeona</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_NEW_DAWN">
+      <Text>New Dawn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_RED_SUN">
+      <Text>Red Sun</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_TOMORROW_TECH">
+      <Text>Tomorrow-Tech</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_MINERVA">
+      <Text>Minerva</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_HERMES">
+      <Text>Hermes</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_SANGUINE">
+      <Text>Sanguine</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_VOIDTECH">
+      <Text>VoidTech</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_RORSARCH">
+      <Text>Rorsarch</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_KARATANI">
+      <Text>Karatani</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_PURE_LAND">
+      <Text>Pure Land</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_ARCADIA">
+      <Text>Arcadia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_SAVANNAPHUMI">
+      <Text>Savannaphumi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_PREFIX_TRUTRUST">
+      <Text>TruTrust</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_INCORPORATED">
+      <Text>Incorporated</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_CONGLOMERATED">
+      <Text>Conglomerated</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_UNITED">
+      <Text>United</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_DIVISION">
+      <Text>Division</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_SYNDICATE">
+      <Text>Syndicate</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_LIMITED">
+      <Text>Limited</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_UNLIMITED">
+      <Text>Unlimited</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_FAMILY">
+      <Text>Family</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_HYPERCORPORATION">
+      <Text>Hypercorporation</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_CORPORATION">
+      <Text>Corporation</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_MEGACORP">
+      <Text>Megacorp</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_TRADING_COMPANY">
+      <Text>Trading Company</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_COMPANY">
+      <Text>Company</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_MERCHANTILE">
+      <Text>Mercantile</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_MERCHANT_CORPORATION">
+      <Text>Corporation</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_ASSIMILATED">
+      <Text>Assimilated</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_COMBINE">
+      <Text>Combine</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_ZAIBATSU">
+      <Text>Zaibatsu</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_TONG">
+      <Text>Tong</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_CHAEBOL">
+      <Text>Chaebol</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_PRODUCTIONS">
+      <Text>Productions</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_QUALITY_GOODS">
+      <Text>Quality Goods</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_HEAVY_INDUSTRIES">
+      <Text>Heavy Industries</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_LIMITED_LIABILITY_COMPANY">
+      <Text>Limited Liability Company</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CORPORATIONNAME_SUFFIX_KOMBINAT">
+      <Text>Kombinat</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

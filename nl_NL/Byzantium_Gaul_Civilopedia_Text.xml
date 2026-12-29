@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_BYZANTIUM_LOCATION">
+      <Text>Oostelijke Middellandse Zee (het huidige Turkije en Griekenland)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_BYZANTIUM_SIZE">
+      <Text>Ongeveer 4 miljoen vierkante km</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_BYZANTIUM_POPULATION">
+      <Text>26 miljoen (op het hoogtepunt, rond 540 n.Chr.).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_BYZANTIUM_CAPITAL">
+      <Text>Constantinopel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_GAUL_LOCATION">
+      <Text>West-Europa (rond het huidige Frankrijk)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_GAUL_SIZE">
+      <Text>Ongeveer 500.000 vierkante km</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_GAUL_POPULATION">
+      <Text>Geen duidelijke cijfers; geschat op 6 tot 8 miljoen in de tijd van Ambiorix.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_GAUL_CAPITAL">
+      <Text>Geen centrale hoofdstad; de stam van Ambiorix had een fort in Atuatuca</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_MINE_1_FAITH">
+      <Text>+{1_num} [ICON_Faith] geloof van aangrenzende mijnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_MINE_1_SCIENCE">
+      <Text>+{1_num} [ICON_Science] wetenschap van aangrenzende mijnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_MINE_1_GOLD">
+      <Text>+{1_num} [ICON_Gold] goud van aangrenzende mijnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_MINE_1_CULTURE">
+      <Text>+{1_num} [ICON_Culture] cultuur van aangrenzende mijnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_MINE_1_PRODUCTION">
+      <Text>+{1_num} [ICON_Production] productie van aangrenzende mijnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_STRATEGIC2_PRODUCTION">
+      <Text>+{1_num} [ICON_PRODUCTION] productie van aangrenzende strategische {1_Num : plural 1?hulpbron; other?hulpbronnen;}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_OPPIDUM_DESCRIPTION_ADJACENCY">
+      <Text>Nabijheid: grote [ICON_Production] productiebonus naast een groeve of strategische hulpbron.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_AMBIORIX_ARMY_NAME">
+      <Text>Gesel van Rome</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_AMBIORIX_ARMY_DESCRIPTION">
+      <Text>Houdt van grote aantallen gevechtseenheden. Houdt niet van beschavingen met kleine legers.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_BASIL_ZEALOT_NAME">
+      <Text>Goddelijke beschermer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_BASIL_ZEALOT_DESCRIPTION">
+      <Text>Houdt van beschavingen met dezelfde religie. Houdt niet van beschavingen die niet overwegend zijn religie volgen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_AMBIORIX_ARMY">
+      <Text>Ambiorix houdt van beschavingen met meer militaire eenheden dan hij en houdt niet van beschavingen met minder</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_AMBIORIX_ARMY_POSITIVE">
+      <Text>Ambiorix houdt van beschavingen met meer militaire eenheden dan hij</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_AMBIORIX_ARMY_NEGATIVE">
+      <Text>Ambiorix houdt niet van beschavingen met minder militaire eenheden dan hij</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVT_FILTER_GOLDEN">
+      <Text>Gouden</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_NAME">
+      <Text>Geschenken van de Nijl</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_TOOLTIP">
+      <Text>Strijd tussen twee spelers langs de Nijl, Egypte tegen Nubië. Duurt maximaal 125 beurten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_DESCRIPTION">
+      <Text>Het volk van de Nijl beschouwt het getal 7 als een groot geluksgetal.[NEWLINE][NEWLINE]Het is zowel een symbool van perfectie …[NEWLINE][NEWLINE]… als een teken van voltooiing.[NEWLINE][NEWLINE]Zo zal het zijn: de speler die 7 tempels voor Amon voltooit voordat de tijd om is (125 beurten), verdient de gunst van die god en zegeviert in deze strijd tussen de rivalen van de Nijl.[NEWLINE][NEWLINE][NEWLINE]SPECIALE REGELS:[NEWLINE]— Egypte en Nubië mogen elkaar pas vanaf beurt 20 de oorlog verklaren.[NEWLINE]— Een eenmaal verklaarde oorlog kan niet worden beëindigd.[NEWLINE]— Gebouwen in de Heilige Plaats kunnen alleen met [ICON_Faith] geloof worden gekocht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_MAP_NAME">
+      <Text>Kaart van Nubië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_MAP_DESCRIPTION">
+      <Text>Een historische kaart van het stroomgebied van de Nijl.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VICTORY_NUBIA_SCENARIO_NAME">
+      <Text>Overwinning Geschenken van de Nijl</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VICTORY_NUBIA_SCENARIO_TT">
+      <Text>Je behaalt deze overwinning als je als eerste 7 tempels bouwt ter ere van de grote god Amon.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NUBIA_SCENARIO_HYKSOS_NAME">
+      <Text>Hyksos</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NUBIA_SCENARIO_LIBYANS_NAME">
+      <Text>Libië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NUBIA_SCENARIO_ASSYRIA_NAME">
+      <Text>Assyrië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NUBIA_SCENARIO_PERSIA_NAME">
+      <Text>Perzië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NUBIA_SCENARIO_MACEDON_NAME">
+      <Text>Macedonië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_NUBIA_SCENARIO_CIVILIZATION_ITERU_DESCRIPTION">
+      <Text>+15% [ICON_Production] productie voor wijken en wonderen als de stad aan een watergebiedsdeel grenst. Overstromingsvlaktes verhinderen de bouw van wijken en wonderen niet. Begin met de technologieën Visserij en Zeilkunst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_NUBIA_SCENARIO_CIVILIZATION_TA_SETI_DESCRIPTION">
+      <Text>+50% [ICON_Production] productie voor afstandseenheden. Alle afstandseenheden krijgen +50% gevechtservaring. Begin met de technologie Mijnbouw. Mijnen op strategische hulpbronnen geven +1 [ICON_Production] productie. Mijnen op bonushulpbronnen en luxe hulpbronnen geven +2 [ICON_Gold] goud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_NUBIA_SCENARIO_HYKSOS_NAME">
+      <Text>Sakir-Har</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_NUBIA_SCENARIO_LIBYANS_NAME">
+      <Text>Osorkon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_NUBIA_SCENARIO_ASSYRIA_NAME">
+      <Text>Assurbanipal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_NUBIA_SCENARIO_PERSIA_NAME">
+      <Text>Cambyses II</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_NUBIA_SCENARIO_MACEDON_NAME">
+      <Text>Alexander</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_NUBIA_SCENARIO_ROME_NAME">
+      <Text>Caesar Augustus</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>
