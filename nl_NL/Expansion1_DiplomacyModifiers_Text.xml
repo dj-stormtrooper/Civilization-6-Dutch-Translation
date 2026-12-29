@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_GOSSIP_POSITIVE">
+			<Text>Ze vinden het geweldig dat je zoveel informatie deelt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_GOSSIP_NEGATIVE">
+			<Text>Ze zijn ontevreden dat ze geen geruchten van je krijgen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_SYCOPHANT_GOLDEN_AGE">
+			<Text>Ze zijn blij je in een Gouden Eeuw te zien</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_SYCOPHANT_DARK_AGE">
+			<Text>Ze zijn teleurgesteld dat je in een Donkere Eeuw bent</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_SYMPATHIZER_DARK_AGE">
+			<Text>Ze steunen je terwijl je een Donkere Eeuw doorstaat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_SYMPATHIZER_GOLDEN_AGE">
+			<Text>Ze zijn jaloers op je Gouden Eeuw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_BROKEN_PLEDGE">
+			<Text>We braken onze belofte om onze troepen van hun grenzen weg te halen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_KEPT_PLEDGE">
+			<Text>We kwamen onze belofte na om onze troepen van hun grenzen weg te halen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_NO_PLEDGE">
+			<Text>We besloten niet te beloven onze troepen van hun grenzen weg te halen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_SHARED_EMERGENCY">
+			<Text>We namen deel aan een noodsituatie tegen dezelfde persoon</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

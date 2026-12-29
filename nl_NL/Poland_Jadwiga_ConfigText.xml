@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_LITHUANIAN_UNION_HEROES_DESCRIPTION">
+			<Text>De religie die Polen heeft gesticht, wordt de meerderheidsreligie in een aangrenzende stad die een gebiedsdeel verliest door een Poolse cultuurbom. Heilige Plaatsen krijgen de standaard nabijheidsbonus voor geloof van aangrenzende wijken. [ICON_GreatWork_Relic] Relikwieën en [ICON_GreatWork_HeroRelic] heroïsche relikwieën geven +2 [ICON_Faith] geloof, +2 [ICON_Culture] cultuur en +4 [ICON_Gold] goud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_POLAND_NAME">
+			<Text>Polen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_JADWIGA_NAME">
+			<Text>Jadwiga</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_GOLDEN_LIBERTY_NAME">
+			<Text>Gouden Vrijheid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_GOLDEN_LIBERTY_DESCRIPTION">
+			<Text>Cultuurbom op aangrenzende gebiedsdelen bij het voltooien van een Kampement of fort binnen eigen gebied. Eén militaire beleidsplaats in de huidige regering wordt omgezet in een plaats voor vrije keuze.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_LITHUANIAN_UNION_NAME">
+			<Text>Litouwse Unie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_LITHUANIAN_UNION_DESCRIPTION">
+			<Text>De meerderheidsreligie van Polen wordt de dominante religie in steden die een gebiedsdeel verliezen door een Poolse cultuurbom. Heilige Plaatsen krijgen een nabijheidsbonus voor geloof van aangrenzende wijken. Alle relikwieën geven extra geloof (+2), cultuur (+2) en goud (+4).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_LITHUANIAN_UNION_ALT_DESCRIPTION">
+			<Text>De meerderheidsreligie van Polen wordt de dominante religie in steden die een gebiedsdeel verliezen door een Poolse cultuurbom. Heilige Plaatsen krijgen een nabijheidsbonus voor geloof van aangrenzende wijken. Alle relikwieën geven extra geloof (+2), cultuur (+2) en goud (+4).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_SUKIENNICE_NAME">
+			<Text>Sukiennice</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_SUKIENNICE_DESCRIPTION">
+			<Text>Een uniek gebouw van Polen. Internationale [ICON_TradeRoute] handelsroutes vanuit deze stad krijgen +2 [ICON_Production] productie; binnenlandse [ICON_TradeRoute] handelsroutes krijgen +4 [ICON_Gold] goud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_POLISH_HUSSAR_NAME">
+			<Text>Gevleugelde huzaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_POLISH_HUSSAR_DESCRIPTION">
+			<Text>Unieke Poolse eenheid uit de renaissance. Duwt verdedigende vijandelijke eenheden terug van hun gebiedsdeel in elk gevecht waarin de huzaar meer schade toebrengt. Verdedigers die zich niet kunnen terugtrekken, lopen extra schade op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_POLISH_HUSSAR_EXPANSION2_DESCRIPTION">
+			<Text>Unieke Poolse eenheid uit de renaissance die de kurassier vervangt. Duwt verdedigende vijandelijke eenheden terug van hun gebiedsdeel in elk gevecht waarin de huzaar meer schade toebrengt. Verdedigers die zich niet kunnen terugtrekken, lopen extra schade op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_SUKIENNICE_EXPANSION1_DESCRIPTION">
+			<Text>Een uniek gebouw van Polen. Internationale [ICON_TradeRoute] handelsroutes vanuit deze stad krijgen +2 [ICON_Production] productie; binnenlandse [ICON_TradeRoute] handelsroutes krijgen +4 [ICON_Gold] goud. +1 capaciteit voor [ICON_TradeRoute] handelsroutes als deze stad nog geen vuurtoren heeft.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_BILLIONAIRE_NAME">
+			<Text>Miljardair</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_CHEOMSEONGDAE_NAME">
+			<Text>Cheomseongdae</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_FLOWER_OF_SCOTLAND_NAME">
+			<Text>Bloem van Schotland</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_HORSE_LORD_NAME">
+			<Text>Heer der paarden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_HORN_CHEST_LOINS_NAME">
+			<Text>Hoorns, borst, lendenen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_IRON_CONFEDERACY_NAME">
+			<Text>IJzeren Confederatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_MAURYA_EMPIRE_NAME">
+			<Text>Mauryarijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_NARIKALA_FORTRESS_NAME">
+			<Text>Fort Narikala</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_SPIRIT_OF_TUCAPEL_NAME">
+			<Text>Geest van Tucapel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_BILLIONAIRE_DESCRIPTION">
+			<Text>Probeert zo veel mogelijk [ICON_TradeRoute] handelsroutes te hebben. Is gesteld op beschavingen die met haar handelen, maar niet op beschavingen die dat niet doen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_CHEOMSEONGDAE_DESCRIPTION">
+			<Text>Probeert [ICON_Science] wetenschap op te bouwen en is gesteld op beschavingen die zich ook op [ICON_Science] wetenschap richten. Houdt niet van beschavingen met weinig [ICON_SCIENCE] wetenschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_FLOWER_OF_SCOTLAND_DESCRIPTION">
+			<Text>Valt buren niet aan, tenzij ze een belofte aan hem breken. Is gesteld op wie geen oorlog met buren voert, maar niet op wie dat wel doet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_HORSE_LORD_DESCRIPTION">
+			<Text>Wil de machtigste cavalerie ter wereld opbouwen. Is gesteld op wie niet met hem wedijvert in cavalerie. Houdt niet van wie zijn cavalerie evenaart.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_HORN_CHEST_LOINS_DESCRIPTION">
+			<Text>Probeert zo veel mogelijk korpsen en legers te gebruiken en respecteert beschavingen die zijn voorbeeld volgen. Houdt niet van beschavingen die geen korpsen kunnen vormen of ze niet gebruiken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_IRON_CONFEDERACY_DESCRIPTION">
+			<Text>Probeert meerdere bondgenootschappen te sluiten en respecteert wie hetzelfde doet. Houdt niet van beschavingen met weinig bondgenootschappen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_MAURYA_EMPIRE_DESCRIPTION">
+			<Text>Probeert naburige beschavingen te veroveren en is gesteld op beschavingen die (nog) geen buren zijn. Houdt niet van zijn buren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_NARIKALA_FORTRESS_DESCRIPTION">
+			<Text>Probeert sterke muren rond haar steden te bouwen en respecteert beschavingen die haar voorbeeld volgen. Houdt niet van beschavingen die hun steden niet versterken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_SPIRIT_OF_TUCAPEL_DESCRIPTION">
+			<Text>Probeert een hoge mate van culturele loyaliteit op te bouwen en te behouden. Houdt niet van beschavingen die steden verliezen doordat hun volk niet loyaal blijft, maar is gesteld op wie steden wint door loyaliteit.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

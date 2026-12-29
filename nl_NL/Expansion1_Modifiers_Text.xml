@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_MODIFIER_OBJECT_EMERGENCY">
+			<Text>Noodbondgenootschap|Noodbondgenootschappen</Text>
+			<Plurality>1|2</Plurality>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MODIFIER_OBJECT_GOVERNOR">
+			<Text>Gouverneur|Gouverneurs</Text>
+			<Plurality>1|2</Plurality>
+		</Replace>
+	</LocalizedText>
+</GameData>

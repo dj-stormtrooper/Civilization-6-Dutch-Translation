@@ -98,7 +98,7 @@
 			<Text>+2 [ICON_Culture] cultuur naar alle regenwoudgebiedsdelen voor deze stad. +1 [ICON_Production] productie naar alle regenwoudgebiedsdelen voor deze stad. Moet worden gebouwd in regenwoud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_COLOSSEUM_DESCRIPTION">
-			<Text>De [ICON_Culture] cultuur en [ICON_Amenities] voorzieningen van het Colosseum worden uitgebreid naar elk stadscentrum binnen 6 gebiedsdelen. Moet worden gebouwd op vlak land naast een uitgaanscentrum.</Text>
+			<Text>Het Colosseum geeft 2 van elk van het volgende aan elk stadscentrum binnen 6 gebiedsdelen: [ICON_Culture] cultuur, loyaliteit per beurt en [ICON_Amenities] voorzieningen. Moet worden gebouwd op vlak land naast een uitgaanscentrum met een arena.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_COLOSSUS_DESCRIPTION">
 			<Text>+1 [ICON_TradeRoute] handelsroutecapaciteit. Gunt je een handelseenheid. Moet worden gebouwd aan de kust, naast land en een havenwijk.</Text>
@@ -116,7 +116,7 @@
 			<Text>+1 plaats voor vrije keuze beleidsoptie[NEWLINE][NEWLINE]Moet worden gebouwd op vlak land naast het stadscentrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_GREAT_LIBRARY_DESCRIPTION">
-			<Text>Ontvang voortgang bonussen voor alle technologieën uit het oude en klassieke tijdperk. Moet worden gebouwd op vlak land naast een campuswijk met een bibliotheek.</Text>
+			<Text>Ontvang voortgangsbonussen voor alle technologieën uit de oudheid en het klassieke tijdperk. Ontvang een willekeurige voortgangsbonus voor een technologie nadat een andere speler een [ICON_GreatScientist] Grote Wetenschapper heeft gerekruteerd. Moet worden gebouwd op vlak land naast een campuswijk met een bibliotheek.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_GREAT_LIGHTHOUSE_DESCRIPTION">
 			<Text>+1 [ICON_Movement] verplaatsing voor alle zeevarende eenheden[NEWLINE][NEWLINE]Moet aan de kust worden gebouwd op land naast een havenwijk met een vuurtoren.</Text>

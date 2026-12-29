@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_ERAS_TURNS_TILL_NEXT_ERA">
+			<Text>BEURTEN TOT VOLGEND TIJDPERK:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERAS_CURRENT_SCORE">
+			<Text>HUIDIGE SCORE:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERAS_CURRENT_AGE">
+			<Text>HUIDIGE EEUW:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERAS_HEROIC">
+			<Text>HEROÏSCH</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERAS_GOLDEN">
+			<Text>GOUDEN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERAS_NORMAL">
+			<Text>NORMAAL</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERAS_DARK">
+			<Text>DONKER</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERAS_CURRENT_AGE_BY_CIV">
+			<Text>HUIDIGE EEUW PER BESCHAVING:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERAS_TO_EARN_AGE_NEXT_ERA">
+			<Text>OM IN HET VOLGENDE TIJDPERK EEN NIEUWE EEUW TE VERDIENEN:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERAS_ERA_REQUIREMENTS_REDUCED">
+			<Text>De vereiste tijdperkscore is verlaagd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERAS_ERA_REQUIREMENTS_INCREASED">
+			<Text>De vereiste tijdperkscore is verhoogd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_NEW_ERA_THRESHOLD">
+			<Text>DREMPELS VOOR VOLGEND TIJDPERK</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_ERA_TYPE_EFFECTS">
+			<Text>Effecten van {1_EraName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_THE_ERA">
+			<Text>{1_EraName : upper}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_TIME_TO_NEXT_ERA">
+			<Text>Tijd tot volgend tijdperk:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_TIME_TO_NEXT_ERA_VALUE">
+			<Text>{1_MinTurns} - {2_MaxTurns} beurten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_SPECIFIC_TURNS_TO_NEXT_ERA">
+			<Text>{1_Turns} {1_Turns : plural 1?beurt; other?beurten;}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_CHANGE_TITLE">
+			<Text>DE WERELD BETREEDT:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_HEROIC_AGE">
+			<Text>Heroïsche Eeuw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_ACTIVE_BONUSES">
+			<Text>Actieve bonussen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_GOLDEN_THRESHOLD">
+			<Text>Drempel voor Gouden Eeuw:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_DARK_THRESHOLD">
+			<Text>Drempel voor Donkere Eeuw:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_COMMEMORATION_POPUP_TITLE">
+			<Text>Tijdperk voltooid: {1_EraName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_COMMEMORATION_POPUP_DESCRIPTION">
+			<Text>Je hebt veel bereikt, grote leider! Welke van je triomfen zullen onze schrijvers voor de geschiedenis vastleggen?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_COMMEMORATION_POPUP_DEDICATION">
+			<Text>Toewijding</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_COMMEMORATION_POPUP_DEDICATION_SUBHEADER">
+			<Text>Kies je toewijding voor {1_EraName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_COMMEMORATION_POPUP_CONFIRM">
+			<Text>Bevestig {1_NumSelected}/{2_NeededSelected}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_TITLE">
+			<Text>DE WERELD HEEFT[NEWLINE]{1_EraName} BETREDEN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_HEROIC_AGE">
+			<Text>Je bent in een Heroïsche Eeuw!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_GOLDEN_AGE">
+			<Text>Je bent in een Gouden Eeuw!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_DARK_AGE">
+			<Text>Je bent in een Donkere Eeuw!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_NORMAL_AGE">
+			<Text>Je bent in een Normale Tijd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_HEROIC_AGE_LABEL">
+			<Text>[ICON_GLORY_SUPER_GOLDEN_AGE] HEROÏSCHE EEUW</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_GOLDEN_AGE_LABEL">
+			<Text>[ICON_GLORY_GOLDEN_AGE] GOUDEN EEUW</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_DARK_AGE_LABEL">
+			<Text>[ICON_GLORY_DARK_AGE] DONKERE EEUW</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_NORMAL_AGE_LABEL">
+			<Text>[ICON_GLORY_NORMAL_AGE] NORMALE TIJD</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_HEROIC_AGE_EFFECT">
+			<Text>{LOC_ERA_TT_HAVE_HEROIC_AGE_EFFECT}[NEWLINE][NEWLINE][ICON_BULLET]Je mag 3 toewijdingen kiezen, die elk gedurende deze eeuw een krachtige spelbonus geven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_GOLDEN_AGE_EFFECT">
+			<Text>{LOC_ERA_TT_HAVE_GOLDEN_AGE_EFFECT}[NEWLINE][NEWLINE][ICON_BULLET]Je mag een toewijding kiezen, die gedurende deze eeuw een krachtige spelbonus geeft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_DARK_AGE_EFFECT">
+			<Text>{LOC_ERA_TT_HAVE_DARK_AGE_EFFECT}[NEWLINE][NEWLINE][ICON_BULLET]Je mag een toewijding kiezen, die gedurende deze eeuw een extra bron van tijdperkscore is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_NORMAL_AGE_EFFECT">
+			<Text>{LOC_ERA_TT_HAVE_NORMAL_AGE_EFFECT}[NEWLINE][NEWLINE][ICON_BULLET]Je mag een toewijding kiezen, die gedurende deze tijd een extra bron van tijdperkscore is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_TT_HAVE_HEROIC_AGE_EFFECT">
+			<Text>Je bent gedurende dit tijdperk in een [ICON_GLORY_SUPER_GOLDEN_AGE] Heroïsche Eeuw![NEWLINE][NEWLINE][ICON_BULLET]Elk van je [ICON_Citizen] burgers oefent 1,5 loyaliteitsdruk uit in de eigen stad. Deze druk werkt ook op andere steden binnen 9 gebiedsdelen, maar is 10% minder effectief per gebiedsdeel. Het wordt makkelijker om de loyaliteit in je steden te behouden en die van nabije buitenlandse steden te ondermijnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_TT_HAVE_GOLDEN_AGE_EFFECT">
+			<Text>Je bent gedurende dit tijdperk in een [ICON_GLORY_GOLDEN_AGE] Gouden Eeuw![NEWLINE][NEWLINE][ICON_BULLET]Elk van je [ICON_Citizen] burgers oefent 1,5 loyaliteitsdruk uit in de eigen stad. Deze druk werkt ook op andere steden binnen 9 gebiedsdelen, maar is 10% minder effectief per gebiedsdeel. Het wordt makkelijker om de loyaliteit in je steden te behouden en die van nabije buitenlandse steden te ondermijnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_TT_HAVE_DARK_AGE_EFFECT">
+			<Text>Je bent gedurende dit tijdperk in een [ICON_GLORY_DARK_AGE] Donkere Eeuw.[NEWLINE][NEWLINE][ICON_BULLET]Elk van je [ICON_Citizen] burgers oefent 0,5 loyaliteitsdruk uit in de eigen stad. Deze druk werkt ook op andere steden binnen 9 gebiedsdelen, maar is 10% minder effectief per gebiedsdeel. Het wordt moeilijker om de loyaliteit in je steden te behouden en die van nabije buitenlandse steden te beïnvloeden.[NEWLINE][NEWLINE][ICON_BULLET]Je mag krachtig beleid voor een Donkere Eeuw invoeren in je regering, maar daar kan een hoge prijs aan verbonden zijn.[NEWLINE][NEWLINE][ICON_BULLET]Als je niet in het laatste tijdperk bent en in het volgende tijdperk genoeg tijdperkscore verdient voor een Gouden Eeuw, krijg je in plaats daarvan een Heroïsche Eeuw, waarin je meerdere toewijdingen met krachtige bonussen kunt kiezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_TT_HAVE_NORMAL_AGE_EFFECT">
+			<Text>Je bent gedurende dit tijdperk in een [ICON_GLORY_NORMAL_AGE] Normale Tijd.[NEWLINE][NEWLINE][ICON_BULLET]Elk van je [ICON_Citizen] burgers oefent de normale 1 loyaliteitsdruk uit in de eigen stad. Deze druk werkt ook op andere steden binnen 9 gebiedsdelen, maar is 10% minder effectief per gebiedsdeel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_PRIDE_MOMENTS">
+			<Text>Historische momenten (elk +1 tot +6)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_NEW_ERA_THRESHOLDS">
+			<Text>DREMPELS NIEUW TIJDPERK</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GLORY_HUD_ERA_ENDS_IN">
+			<Text>Beurten tot einde tijdperk: {1_Turns}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_AGE_EFFECTS">
+			<Text>EFFECTEN VAN DE EEUW</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_TECH_BOOSTS">
+			<Text>Toewijdingsbonus: Eureka's behaald (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_CIVIC_BOOSTS">
+			<Text>Toewijdingsbonus: inspiraties behaald (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_CITY_RELIGION_CONVERSIONS">
+			<Text>Toewijdingsbonus: steden bekeerd tot je religie (+{1_ScoreIncrement} per bekering)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_DISTRICT_CONSTRUCTIONS">
+			<Text>Toewijdingsbonus: wijken gebouwd (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_CORPS_KILLS">
+			<Text>Toewijdingsbonus: korpsen gedood (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_ARMY_KILLS">
+			<Text>Toewijdingsbonus: legers gedood (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_TRADE_ROUTE_COMPLETIONS">
+			<Text>Toewijdingsbonus: handelsroutes voltooid (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_MAP_DISCOVERIES">
+			<Text>Toewijdingsbonus: nieuwe oriëntatiepunten ontdekt (+{1_ContinentScoreIncrement} voor continenten, +{2_NaturalWonderScoreIncrement} voor natuurwonderen)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_NON_BARBARIAN_UNIT_SEA_KILLS">
+			<Text>Toewijdingsbonus: niet-barbaarse zeevarende eenheden gedood (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_SCIENCE_BUILDING_CONSTRUCTIONS">
+			<Text>Toewijdingsbonus: gebouwen gebouwd die wetenschap als basisopbrengst leveren (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_CULTURE_BUILDING_CONSTRUCTIONS">
+			<Text>Toewijdingsbonus: gebouwen gebouwd met een plaats voor een Groots Werk (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_AERODROME_BUILDING_CONSTRUCTIONS">
+			<Text>Toewijdingsbonus: gebouwen gebouwd op het vliegveld (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_INDUSTRIAL_BUILDING_CONSTRUCTIONS">
+			<Text>Toewijdingsbonus: gebouwen gebouwd uit het industriële tijdperk of later (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_SPY_MISSIONS">
+			<Text>Toewijdingsbonus: geslaagde offensieve spionageoperaties (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_ARTIFACT_EXTRACTIONS">
+			<Text>Toewijdingsbonus: opgegraven artefacten (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_GREAT_PEOPLE_EARNED">
+			<Text>Toewijdingsbonus: verdiende Belangrijke Personen (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_UNKNOWN_SOURCE">
+			<Text>Andere bronnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_THRESHOLD_SHIFT_UNKNOWN_SOURCE">
+			<Text>Andere bronnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_THRESHOLD_BASELINE">
+			<Text>Score bij begin van tijdperk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_THRESHOLD_SHIFT_BASE_GOLDEN_AGE">
+			<Text>Basisdrempel Gouden Eeuw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_THRESHOLD_SHIFT_BASE_DARK_AGE">
+			<Text>Basisdrempel Donkere Eeuw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_THRESHOLD_SHIFT_CITIES">
+			<Text>Steden bij begin van tijdperk ({1_ScoreIncrement} per stad)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_THRESHOLD_SHIFT_UNHAPPY_CITIES">
+			<Text>Ontevreden steden ({1_ScoreIncrement} per ontbrekende [ICON_Amenities] voorziening)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_THRESHOLD_SHIFT_GOVERNMENT">
+			<Text>Regering (INACTIEF)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_THRESHOLD_SHIFT_INCOMPLETE_TECH">
+			<Text>Onvoltooide technologieën uit dit tijdperk (INACTIEF)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_THRESHOLD_SHIFT_INCOMPLETE_CIVIC">
+			<Text>Onvoltooide ontplooiingen uit dit tijdperk (INACTIEF)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_THRESHOLD_SHIFT_INCOMPLETE_OLD_TECH">
+			<Text>Onvoltooide technologieën uit eerdere tijdperken (INACTIEF)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_THRESHOLD_SHIFT_INCOMPLETE_OLD_CIVIC">
+			<Text>Onvoltooide ontplooiingen uit eerdere tijdperken (INACTIEF)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_THRESHOLD_SHIFT_INCOMPLETE_PAST_GOLDEN_AGES">
+			<Text>Ooit verdiende Gouden Eeuwen ({1_ScoreIncrement} per eeuw)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_THRESHOLD_SHIFT_INCOMPLETE_PAST_DARK_AGES">
+			<Text>Ooit verdiende Donkere Eeuwen ({1_ScoreIncrement} per eeuw)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_THRESHOLD_SHIFT_INCOMPLETE_ANARCHY">
+			<Text>Anarchie in dit tijdperk ({1_ScoreIncrement} per anarchie)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_SCORE_SOURCE">
+			<Text>{1_EraScoreNumber} van {2_EraScoreSourceType}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOLDEN_AGE_THRESHOLD_TEXT">
+			<Text>[NEWLINE]Drempel voor een [ICON_GLORY_GOLDEN_AGE] Gouden Eeuw in het volgende tijdperk: {1_thresh} of hoger</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DARK_AGE_THRESHOLD_TEXT">
+			<Text>[NEWLINE]Drempel om een [ICON_GLORY_DARK_AGE] Donkere Eeuw in het volgende tijdperk te vermijden: {1_thresh} of hoger</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_STABILITY_HEADER">
+			<Text>Je stabiliteitsscore:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_STABILITY_LEADERBOARD_TITLE">
+			<Text>Stabiliteitsscore</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NEW_TURN_PANEL_NEXT_ERA_COUNTDOWN">
+			<Text>{2_EraName} eindigt over {1_TurnsRemaining} {1_TurnsRemaining : plural 1?beurt; other?beurten;}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_ERA_POPUP_ENTERED_NEW_ERA">
+			<Text>De wereld betreedt een nieuw tijdperk: {1_EraName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_ERA_POPUP_YOU_ENTERED_GOLDEN_AGE">
+			<Text>Je beschaving bloeide in het vorige tijdperk en beleeft daarom in dit tijdperk een Gouden Eeuw!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_ERA_POPUP_YOU_ENTERED_DARK_AGE">
+			<Text>Je beschaving haperde in het vorige tijdperk en beleeft daarom in dit tijdperk een Donkere Eeuw.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_ERA_POPUP_GOLDEN_AGE_DESCRIPTION">
+			<Text>Gouden Eeuwen verdien je met historische momenten en geven krachtige bonussen.[NEWLINE]Deze spelers hebben voor dit tijdperk een Gouden Eeuw verdiend:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_ERA_POPUP_DARK_AGE_DESCRIPTION">
+			<Text>Donkere Eeuwen zijn mogelijk vanaf de middeleeuwen en vormen een uitdaging voor grote of onderontwikkelde beschavingen. -1 [ICON_Amenities] voorziening en -50% groei in alle steden. Als een speler in het volgende tijdperk opnieuw een Donkere Eeuw krijgt, vervalt de helft van zijn steden tot ruïnes en worden dat barbarenkampen.[NEWLINE]Deze spelers zijn in dit tijdperk in een Donkere Eeuw beland:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_ERA_POPUP_NO_MET_PLAYERS">
+			<Text>(Geen spelers die je hebt ontmoet)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DEDICATION_POPUP_HEROIC_AGE_ACHIEVED">
+			<Text>Omdat je een Heroïsche Eeuw hebt verdiend, mag je drie toewijdingen kiezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DEDICATION_POPUP_GOLDEN_AGE_ACHIEVED">
+			<Text>Omdat je een Gouden Eeuw hebt verdiend, mag je één toewijding kiezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DEDICATION_POPUP_DARK_AGE_ACHIEVED">
+			<Text>Omdat je in een Donkere Eeuw bent beland, mag je één toewijding kiezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DEDICATION_POPUP_NORMAL_AGE_ACHIEVED">
+			<Text>Omdat je een Normale Tijd hebt verdiend, mag je één toewijding kiezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERAS_PREVIOUS_ERA_TOTAL_SCORE">
+			<Text>Totale score uit eerdere tijdperken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERAS_EFFECTS_ACTIVE_THIS_AGE">
+			<Text>ACTIEVE EFFECTEN IN DEZE EEUW:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERAS_YOU_WILL_EARN_BLANK_AGE_NEXT_ERA">
+			<Text>In het volgende tijdperk krijg je: {1_AgeName}</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

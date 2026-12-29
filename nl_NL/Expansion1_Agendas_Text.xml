@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_GOSSIP_NAME">
+			<Text>Roddelaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_SYCOPHANT_NAME">
+			<Text>Vleier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_SYMPATHIZER_NAME">
+			<Text>Medelevend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_UNKNOWN_NAME">
+			<Text>Onbekend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_GOSSIP_DESCRIPTION">
+			<Text>Wil alles over iedereen weten via vriendschap, open grenzen, delegaties en ambassades. Houdt niet van beschavingen die geen informatie delen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_SYCOPHANT_DESCRIPTION">
+			<Text>Is onder de indruk van elke beschaving die een Gouden Eeuw verdient. Houdt niet van beschavingen in een Donkere Eeuw.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_SYMPATHIZER_DESCRIPTION">
+			<Text>Leeft mee met beschavingen die een Donkere Eeuw doormaken. Houdt niet van beschavingen in een Gouden Eeuw.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AGENDA_UNKNOWN_DESCRIPTION">
+			<Text>Onbekende agenda.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

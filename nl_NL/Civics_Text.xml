@@ -65,7 +65,7 @@
 			<Text>Beloont je met 3 [ICON_Envoy] gezanten. Maakt het aanleggen van nationale parken en de koop van naturalisten met [ICON_Faith] geloof mogelijk. Maakt planten van bos met bouwers mogelijk (tweede-groei). Bos op je gebied dat nog nooit is gekapt (oude-groei) verdient +1 aanlokking.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_MOBILIZATION_DESCRIPTION">
-			<Text>Maakt een defensief pact mogelijk. Maakt het mogelijk om drie identieke eenheden om te vormen tot een leger of armada. Geeft je een nieuwe casus belli die als rechtvaardiging voor een oorlog kan gelden: oorlog van territoriale expansie.</Text>
+			<Text>Maakt het mogelijk om drie identieke eenheden om te vormen tot een leger of armada. Geeft je een nieuwe casus belli die als rechtvaardiging voor een oorlog kan gelden: oorlog van territoriale expansie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_IDEOLOGY_DESCRIPTION">
 			<Text>Geeft je de mogelijkheid om een extra spion op te leiden.</Text>
@@ -530,7 +530,7 @@
 			<Text>+50% [ICON_Production] productie richting gevechtseenheden uit het oude en klassieke tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_ARSENAL_OF_DEMOCRACY_DESCRIPTION">
-			<Text>Je [ICON_TradeRoute] handelsroutes naar een geallieerde stad voorzien in +2 [ICON_Food] voedsel en +2 [ICON_Production] productie voor beide steden.</Text>
+			<Text>Je [ICON_TradeRoute] handelsroutes naar een stad van een bondgenoot leveren beide steden +4 [ICON_Food] voedsel en +4 [ICON_Production] productie op. Bondgenootschapspunten met alle bondgenoten stijgen met nog eens 0,25 per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_BASTIONS_DESCRIPTION">
 			<Text>+6 [ICON_Strength] stadsverdedigingskracht. +5 [ICON_Ranged] stadsgevechtskracht op afstand.</Text>
@@ -551,10 +551,10 @@
 			<Text>+4 [ICON_Food] voedsel van binnenlandse [ICON_TradeRoute] handelsroutes.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_COLONIAL_OFFICES_DESCRIPTION">
-			<Text>+15% snellere groei voor steden op een ander continent dan dat van je oorspronkelijke [ICON_Capital] hoofdstad.</Text>
+			<Text>+15% snellere groei en 3 loyaliteit per beurt voor steden op een ander continent dan dat van je oorspronkelijke [ICON_Capital] hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_COLONIAL_TAXES_DESCRIPTION">
-			<Text>+25% [ICON_Gold] goud in steden op een ander continent dan dat van je oorspronkelijke [ICON_Capital] hoofdstad.</Text>
+			<Text>+25% [ICON_Gold] goud en +10% [ICON_PRODUCTION] productie in steden op een ander continent dan dat van je oorspronkelijke [ICON_Capital] hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_COLONIZATION_DESCRIPTION">
 			<Text>+50% [ICON_Production] productie richting kolonisten.</Text>
@@ -602,7 +602,7 @@
 			<Text>+100% bonus voor nabijheid voor industriële en campuswijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_FREE_MARKET_DESCRIPTION">
-			<Text>+100% [ICON_Gold] goudopbrengst van gebouwen in commercieel centrum.</Text>
+			<Text>Extra [ICON_Gold] goud van gebouwen in commerciële centra: +50% als de stad 10 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +4 heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_FRESCOES_DESCRIPTION">
 			<Text>+2 [ICON_GreatArtist] Grote Kunstenaar-punten per beurt.</Text>
@@ -617,7 +617,7 @@
 			<Text>+50% [ICON_Production] productie richting gevechtseenheden uit industriële en moderne tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_GRAND_OPERA_DESCRIPTION">
-			<Text>+100% [ICON_Culture] cultuuropbrengst van gebouwen in theaterplein.</Text>
+			<Text>Extra [ICON_Culture] cultuur van gebouwen op theaterpleinen: +50% als de stad 10 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +3 heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_GUNBOAT_DIPLOMACY_DESCRIPTION">
 			<Text>Open grenzen met alle stadstaten en +4 invloedspunten per beurt richting het verdienen van [ICON_Envoy] gezanten.</Text>
@@ -683,7 +683,7 @@
 			<Text>+1 [ICON_Gold] goud van je internationale [ICON_TradeRoute] handelsroutes per verbeterde luxe- en strategische hulpbron in de aankomstplaats; +2 [ICON_Culture] cultuur en +2 [ICON_Science] wetenschap.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_MARTIAL_LAW_DESCRIPTION">
-			<Text>Bouw 25% minder oorlogsmoeheid op dan gewoonlijk.</Text>
+			<Text>Bouw 25% minder oorlogsmoeheid op dan gewoonlijk. +2 loyaliteit per beurt voor steden met een garnizoenseenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_MEDINA_QUARTER_DESCRIPTION">
 			<Text>+2 [ICON_Housing] huisvesting in alle steden met ten minste drie gespecialiseerde wijken.</Text>
@@ -734,7 +734,7 @@
 			<Text>+100% [ICON_Production] productie richting ondersteunende eenheden uit het moderne, nucleaire en informatietijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_POLICE_STATE_DESCRIPTION">
-			<Text>Niveau vijandelijke spionnen met 2 verminderd in je land. Maar alle steden lijden een verlies van -1 [ICON_Amenities] voorzieningen.</Text>
+			<Text>Het niveau van vijandelijke spionnen in je land is met 2 verlaagd. Maar alle steden krijgen -2 loyaliteit per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_PRESS_GANGS_DESCRIPTION">
 			<Text>100% [ICON_Production] productie richting zeevarende eenheden uit Renaissance en industriële tijdperk.</Text>
@@ -758,7 +758,7 @@
 			<Text>Oogsten verdiend door plundering worden verdubbeld voor het plunderen van verbeteringen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_RATIONALISM_DESCRIPTION">
-			<Text>+100% [ICON_Science] wetenschap van gebouwen in campuswijk.</Text>
+			<Text>Extra [ICON_Science] wetenschap van gebouwen in campussen: +50% als de stad 10 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +3 heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_RELIGIOUS_ORDERS_DESCRIPTION">
 			<Text>Alle religieuze eenheden krijgen +5 [ICON_Religion] religieuze kracht in theologische strijd.</Text>
@@ -785,7 +785,7 @@
 			<Text>Nieuw opgeleide bouwers verdienen twee extra bouwacties.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_SIMULTANEUM_DESCRIPTION">
-			<Text>Verdubbelt [ICON_Faith] geloof van gebouwen in Heilige Plaats-wijk.</Text>
+			<Text>Extra [ICON_Faith] geloof van gebouwen in Heilige Plaatsen: +50% als de stad 10 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +3 heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_SKYSCRAPERS_DESCRIPTION">
 			<Text>+15% [ICON_Production] productie richting wonderen uit industriële en latere tijdperken.</Text>

@@ -1,0 +1,1454 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_ARTIFACT_EXTRACTED">
+			<Text>Artefact opgegraven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_ARTIFACT_EXTRACTED_DESCRIPTION">
+			<Text>Er is een artefact blootgelegd dat ons inzicht geeft in het verleden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_ARTIFACT_EXTRACTED_INSTANCE_DESCRIPTION">
+			<Text>Terwijl het zand wordt weggeborsteld, ziet {GreatWorkName} na eeuwen weer het daglicht. Het zal nog jarenlang de musea van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} sieren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_ARTIFACT_EXTRACTED_SHIPWRECK_FIRST">
+			<Text>Eerste scheepswrak opgegraven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_ARTIFACT_EXTRACTED_SHIPWRECK_FIRST_DESCRIPTION">
+			<Text>Je archeologen hebben hun eerste scheepswrak opgegraven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_ARTIFACT_EXTRACTED_SHIPWRECK_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Vol zeepokken, maar nog herkenbaar: {GreatWorkName} bewijst dat maritieme archeologie ons met het verleden kan verbinden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_ARTIFACT_EXTRACTED_SHIPWRECK_FIRST_IN_WORLD">
+			<Text>Eerste scheepswrak ter wereld opgegraven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_ARTIFACT_EXTRACTED_SHIPWRECK_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je archeologen hebben als eersten ter wereld een scheepswrak opgegraven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_ARTIFACT_EXTRACTED_SHIPWRECK_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De eerste expeditie in de maritieme archeologie levert {GreatWorkName} op en toont aan dat de zee de geheimen van de geschiedenis niet langer kan verbergen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BARBARIAN_CAMP_DESTROYED">
+			<Text>Barbarenkamp vernietigd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BARBARIAN_CAMP_DESTROYED_DESCRIPTION">
+			<Text>Een vijandig barbarenkamp werd door een eenheid met de grond gelijkgemaakt, waardoor de vrede in het gebied terugkeert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BARBARIAN_CAMP_DESTROYED_INSTANCE_DESCRIPTION">
+			<Text>Onze troepen ruimen een barbarenkamp op en overwinnen zo een bedreiging voor onze groeiende beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BARBARIAN_CAMP_DESTROYED_NEAR_YOUR_CITY">
+			<Text>Dreigend kamp vernietigd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BARBARIAN_CAMP_DESTROYED_NEAR_YOUR_CITY_DESCRIPTION">
+			<Text>Een vijandig barbarenkamp binnen 6 gebiedsdelen van een van je steden werd door een eenheid vernietigd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BARBARIAN_CAMP_DESTROYED_NEAR_YOUR_CITY_INSTANCE_DESCRIPTION">
+			<Text>Het gevaar op de drempel van {CityName} is verslagen! De barbaren zijn verdreven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BATTLE_FOUGHT">
+			<Text>Veldslag gestreden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BATTLE_FOUGHT_DESCRIPTION">
+			<Text>Er werd een veldslag tussen tegenstanders gestreden. Wordt door het archeologiesysteem gebruikt om mogelijk [ICON_RESOURCE_ANTIQUITY_SITE] archeologische vindplaatsen te genereren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BELIEF_ADDED_MAX_BELIEFS_REACHED">
+			<Text>Religie neemt alle geloofsovertuigingen aan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BELIEF_ADDED_MAX_BELIEFS_REACHED_DESCRIPTION">
+			<Text>Je religie heeft haar laatste geloofsovertuiging toegevoegd en is nu voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BELIEF_ADDED_MAX_BELIEFS_REACHED_INSTANCE_DESCRIPTION">
+			<Text>Theologen verduidelijken de leer van {ReligionName} en haar geloofsovertuigingen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BELIEF_ADDED_MAX_BELIEFS_REACHED_FIRST_IN_WORLD">
+			<Text>Eerste religie ter wereld met alle geloofsovertuigingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BELIEF_ADDED_MAX_BELIEFS_REACHED_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je religie is de eerste ter wereld die haar laatste geloofsovertuiging toevoegt en voltooid is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BELIEF_ADDED_MAX_BELIEFS_REACHED_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De argumenten van de theologen van {ReligionName} vullen dikke boeken, en het wordt de eerste religie die haar geloofsovertuigingen verduidelijkt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FIRST_UNIQUE">
+			<Text>Uniek gebouw gebouwd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FIRST_UNIQUE_DESCRIPTION">
+			<Text>Je hebt dit unieke gebouw voor het eerst voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FIRST_UNIQUE_INSTANCE_DESCRIPTION">
+			<Text>Ons volk is trots op dit gebouw: {BuildingType}. Het weerspiegelt onze waarden en prioriteiten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FULL_AERODROME_FIRST">
+			<Text>Eerste vliegveld volledig ontwikkeld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FULL_AERODROME_FIRST_DESCRIPTION">
+			<Text>Je hebt voor het eerst alle gebouwen op een vliegveld voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FULL_AERODROME_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Piloten beschouwen een landing op het vliegveld van {CityName} als een initiatierite. De oudsten weten nog dat het slechts een akker met een paar tijdelijke hangaars was.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FULL_ENCAMPMENT_FIRST">
+			<Text>Eerste kampement volledig ontwikkeld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FULL_ENCAMPMENT_FIRST_DESCRIPTION">
+			<Text>Je hebt voor het eerst alle gebouwen in een kampement voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FULL_ENCAMPMENT_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Soldaten marcheren in formatie voorbij en zingen in de maat: Ik weet niet, maar men heeft gezegd/In {CityName} lig je lang in bed.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FULL_ENTERTAINMENT_COMPLEX_FIRST">
+			<Text>Eerste uitgaanscentrum volledig ontwikkeld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FULL_ENTERTAINMENT_COMPLEX_FIRST_DESCRIPTION">
+			<Text>Je hebt voor het eerst alle gebouwen in een uitgaanscentrum voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FULL_ENTERTAINMENT_COMPLEX_FIRST_INSTANCE_DESCRIPTION">
+			<Text>In {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} betekent de uitdrukking “een middagje {CityName}” zoveel als “het geweldig naar je zin hebben”.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FULL_WATER_ENTERTAINMENT_COMPLEX_FIRST">
+			<Text>Eerste waterpark volledig ontwikkeld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FULL_WATER_ENTERTAINMENT_COMPLEX_FIRST_DESCRIPTION">
+			<Text>Je hebt voor het eerst alle gebouwen in een waterpark voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FULL_WATER_ENTERTAINMENT_COMPLEX_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Ze zeggen dat je {CityName} het best op een zomerdag kunt bezoeken, als de zon ondergaat, de lichten van het waterpark aangaan en je de menigte op de boulevard bekijkt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_GAME_ERA_WONDER">
+			<Text>Wereldwonder voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_GAME_ERA_WONDER_DESCRIPTION">
+			<Text>Er is een wereldwonder voltooid dat onze grootsheid boven andere beschavingen toont.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_GAME_ERA_WONDER_INSTANCE_DESCRIPTION">
+			<Text>Bij het zien van dit wonder ({BuildingType}) zijn de burgers van {CityName} vol ontzag.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_PAST_ERA_WONDER">
+			<Text>Oud wereldwonder voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_PAST_ERA_WONDER_DESCRIPTION">
+			<Text>Er is een wereldwonder voltooid. Al hoort het bij een vervlogen tijdperk, het toont nog altijd onze grootsheid boven andere beschavingen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_PAST_ERA_WONDER_INSTANCE_DESCRIPTION">
+			<Text>Bij het zien van dit wonder ({BuildingType}) denken de burgers van {CityName} terug aan hun roemrijke verleden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_BECAME_LARGEST_CIV_BY_MARGIN">
+			<Text>Grootste beschaving ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_BECAME_LARGEST_CIV_BY_MARGIN_DESCRIPTION">
+			<Text>Je beschaving is de grootste ter wereld geworden, met ten minste 3 steden meer dan de grootste rivaal.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_BECAME_LARGEST_CIV_BY_MARGIN_INSTANCE_DESCRIPTION">
+			<Text>{CityName} is de nieuwste stad in ons uitgestrekte rijk, en andere beschavingen kijken vol ontzag toe.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_NEAR_NATURAL_WONDER">
+			<Text>Stad vol ontzag</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_NEAR_NATURAL_WONDER_DESCRIPTION">
+			<Text>Er is een stad gesticht binnen 2 gebiedsdelen van een natuurwonder.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_NEAR_NATURAL_WONDER_INSTANCE_DESCRIPTION">
+			<Text>De inspirerende aanblik van {FeatureType} vervult de burgers van onze nieuwe stad {CityName} met vreugde.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_NEAR_OTHER_CIV_CITY">
+			<Text>Agressieve stadsvestiging</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_NEAR_OTHER_CIV_CITY_DESCRIPTION">
+			<Text>Er is een stad gesticht binnen 5 gebiedsdelen van een stad van een andere beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_NEAR_OTHER_CIV_CITY_INSTANCE_DESCRIPTION">
+			<Text>De bureaucraten van {TargetPlayerCivName} zijn gepikeerd door onze brutaliteit om {CityName} zo dicht bij hun eigen stad {OtherCityName} te stichten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_NEW_CONTINENT">
+			<Text>Stad op nieuw continent</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_NEW_CONTINENT_DESCRIPTION">
+			<Text>Er is een stad gesticht op een continent waar je je nog niet had gevestigd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_NEW_CONTINENT_INSTANCE_DESCRIPTION">
+			<Text>{CityName} wordt de eerste nederzetting op {ContinentName}!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_ON_DESERT">
+			<Text>Woestijnstad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_ON_DESERT_DESCRIPTION">
+			<Text>Er is een stad gesticht in lastig woestijnterrein, waardoor je bereik tot in de wildernis reikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_ON_DESERT_INSTANCE_DESCRIPTION">
+			<Text>Bezoekers klagen over de hitte in {CityName}, maar het is tenminste een droge hitte.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_ON_SNOW">
+			<Text>Sneeuwstad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_ON_SNOW_DESCRIPTION">
+			<Text>Er is een stad gesticht in lastig sneeuwterrein, waardoor je bereik tot in de wildernis reikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_ON_SNOW_INSTANCE_DESCRIPTION">
+			<Text>De burgers van {CityName} hebben honderd woorden voor "sneeuw".</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_ON_TUNDRA">
+			<Text>Toendrastad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_ON_TUNDRA_DESCRIPTION">
+			<Text>Er is een stad gesticht in lastig toendraterrein, waardoor je bereik tot in de wildernis reikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_ON_TUNDRA_INSTANCE_DESCRIPTION">
+			<Text>De burgers van {CityName} zijn trots op de ruige schoonheid van het land en hun eigen gehardheid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_CHANGED_RELIGION_ENEMY_CITY_DURING_WAR">
+			<Text>Vijandelijke stad neemt onze religie aan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_CHANGED_RELIGION_ENEMY_CITY_DURING_WAR_DESCRIPTION">
+			<Text>Een vijandelijke stad heeft ondanks de oorlog het licht gezien en onze religie aangenomen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_CHANGED_RELIGION_ENEMY_CITY_DURING_WAR_INSTANCE_DESCRIPTION">
+			<Text>De hemel opent de ogen van de bevolking van {CityName}, die zich bij de gelovigen van {ReligionName} aansluit, zelfs tijdens een oorlog met {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_CHANGED_RELIGION_OTHER_HOLY_CITY">
+			<Text>Rivaliserende Heilige Stad bekeerd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_CHANGED_RELIGION_OTHER_HOLY_CITY_DESCRIPTION">
+			<Text>De Heilige Stad van een andere religie is bekeerd tot onze religie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_CHANGED_RELIGION_OTHER_HOLY_CITY_INSTANCE_DESCRIPTION">
+			<Text>{CityName} was ooit de bakermat van {OldReligionName}, maar nu stromen de gelovigen naar de tempels van {ReligionName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_EXTRA_LARGE_FIRST">
+			<Text>Eerste gigantische stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_EXTRA_LARGE_FIRST_DESCRIPTION">
+			<Text>Een stad heeft voor het eerst in je beschaving 25 [ICON_Citizen] bevolking bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_EXTRA_LARGE_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Van de torens tot de huurkazernes: de burgers van {CityName} zijn verbonden door trots op de grootste stad van onze beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_EXTRA_LARGE_FIRST_IN_WORLD">
+			<Text>Eerste gigantische stad ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_EXTRA_LARGE_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Een stad heeft voor het eerst ter wereld 25 [ICON_Citizen] bevolking bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_EXTRA_LARGE_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Het bruisende en kosmopolitische {CityName} slaapt nooit, maar de verhalen van de burgers verweven zich tot één prachtige, gedeelde dagdroom.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_LARGE_FIRST">
+			<Text>Eerste enorme stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_LARGE_FIRST_DESCRIPTION">
+			<Text>Een stad heeft voor het eerst in je beschaving 20 [ICON_Citizen] bevolking bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_LARGE_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Vreemd genoeg zijn de burgers van {CityName} ongelooflijk trots op de omvang van hun stad en klagen ze tegelijk onophoudelijk over de drukte.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_LARGE_FIRST_IN_WORLD">
+			<Text>Eerste enorme stad ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_LARGE_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Een stad heeft voor het eerst ter wereld 20 [ICON_Citizen] bevolking bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_LARGE_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Ze zeggen dat je niet hebt geleefd als je de menigte op de boulevards en lanen van {CityName} niet hebt gezien en het schouwspel van de grootste stad van de mensheid niet hebt beleefd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_MEDIUM_FIRST">
+			<Text>Eerste grote stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_MEDIUM_FIRST_DESCRIPTION">
+			<Text>Een stad heeft voor het eerst in je beschaving 15 [ICON_Citizen] bevolking bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_MEDIUM_FIRST_INSTANCE_DESCRIPTION">
+			<Text>{CityName} breidt verder uit en wordt de grootste stad van ons volk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_MEDIUM_FIRST_IN_WORLD">
+			<Text>Eerste grote stad ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_MEDIUM_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Een stad heeft voor het eerst ter wereld 15 [ICON_Citizen] bevolking bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_MEDIUM_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De inwoners van {CityName} scheppen op dat ze in de grootste en meest verfijnde stad ter wereld wonen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_SMALL_FIRST">
+			<Text>Eerste bruisende stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_SMALL_FIRST_DESCRIPTION">
+			<Text>Een stad heeft voor het eerst in je beschaving 10 [ICON_Citizen] bevolking bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_SMALL_FIRST_INSTANCE_DESCRIPTION">
+			<Text>{CityName} groeit en de bevolking is trots op het bloeiende stadsleven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_SMALL_FIRST_IN_WORLD">
+			<Text>Eerste bruisende stad ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_SMALL_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Een stad heeft voor het eerst ter wereld 10 [ICON_Citizen] bevolking bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_SIZE_SMALL_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Bezoekers spreken vol ontzag over {CityName}, de grootste stad ter wereld. Hoe kunnen zoveel mensen vreedzaam samenleven?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_TRANSFERRED_DISLOYAL_FOREIGN_CITY">
+			<Text>Buitenlandse stad sluit zich aan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_TRANSFERRED_DISLOYAL_FOREIGN_CITY_DESCRIPTION">
+			<Text>Een buitenlandse stad heeft besloten voortaan loyaal te zijn aan ons en sluit zich bij ons rijk aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_TRANSFERRED_DISLOYAL_FOREIGN_CITY_INSTANCE_DESCRIPTION">
+			<Text>De bevolking van {CityName} voelt zich niet langer deel van {TargetPlayerCivName} en sluit zich bij onze beschaving aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_TRANSFERRED_DISLOYAL_FREE_CITY">
+			<Text>Vrije Stad sluit zich aan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_TRANSFERRED_DISLOYAL_FREE_CITY_DESCRIPTION">
+			<Text>Een Vrije Stad heeft besloten loyaal te zijn aan ons en sluit zich bij ons rijk aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_TRANSFERRED_DISLOYAL_FREE_CITY_INSTANCE_DESCRIPTION">
+			<Text>De burgers van {CityName} voelen zich met ons verwant en treden vrijwillig toe tot onze beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_TRANSFERRED_FOREIGN_CAPITAL">
+			<Text>Buitenlandse hoofdstad ingenomen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_TRANSFERRED_FOREIGN_CAPITAL_DESCRIPTION">
+			<Text>Je hebt de oorspronkelijke hoofdstad van een buitenlandse macht in handen gekregen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_TRANSFERRED_FOREIGN_CAPITAL_INSTANCE_DESCRIPTION">
+			<Text>{CityName}, de voormalige hoofdstad van {TargetPlayerCivName}, hoort nu bij onze beschaving!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_TRANSFERRED_PLAYER_DEFEATED">
+			<Text>Laatste buitenlandse stad ingenomen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_TRANSFERRED_PLAYER_DEFEATED_DESCRIPTION">
+			<Text>Je hebt de laatste overgebleven stad van een beschaving in handen gekregen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_TRANSFERRED_PLAYER_DEFEATED_INSTANCE_DESCRIPTION">
+			<Text>{TargetPlayerCivName} zal de tand des tijds niet doorstaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_TRANSFERRED_TO_ORIGINAL_OWNER">
+			<Text>Stad terug bij oorspronkelijke eigenaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_TRANSFERRED_TO_ORIGINAL_OWNER_DESCRIPTION">
+			<Text>Een stad is teruggekeerd naar de oorspronkelijke eigenaar.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_TRANSFERRED_TO_ORIGINAL_OWNER_INSTANCE_DESCRIPTION">
+			<Text>{CityName} keert terug naar {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}}!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CIVIC_CULTURVATED_IN_ERA_FIRST">
+			<Text>Eerste ontplooiing van nieuw tijdperk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CIVIC_CULTURVATED_IN_ERA_FIRST_DESCRIPTION">
+			<Text>Je hebt de eerste ontplooiing van je beschaving uit een nieuw tijdperk van ontdekking voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CIVIC_CULTURVATED_IN_ERA_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Laat anderen maar zeggen wat ze willen: de ware bloei van de cultuur ({PlayerEraType}) begon met de ontdekking van {CivicType} door {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CIVIC_CULTURVATED_IN_ERA_FIRST_IN_WORLD">
+			<Text>Eerste ontplooiing ter wereld van nieuw tijdperk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CIVIC_CULTURVATED_IN_ERA_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je hebt als eerste ter wereld een ontplooiing uit een nieuw tijdperk van ontdekking voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CIVIC_CULTURVATED_IN_ERA_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Onze uitwerking van {CivicType} zal de toekomst van de mensheid in dit tijdperk ({PlayerEraType}) bepalen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_FIRST_UNIQUE">
+			<Text>Unieke wijk voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_FIRST_UNIQUE_DESCRIPTION">
+			<Text>Je hebt deze unieke wijk voor het eerst voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_FIRST_UNIQUE_INSTANCE_DESCRIPTION">
+			<Text>Deze wijk ({DistrictType}) is geen toeval, maar het resultaat van het unieke genie van ons volk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_CAMPUS">
+			<Text>Schitterende campus voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_CAMPUS_DESCRIPTION">
+			<Text>Je hebt de eerste campus van je beschaving met een beginnende nabijheidsbonus van 3 [ICON_Science] wetenschap of hoger voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_CAMPUS_INSTANCE_DESCRIPTION">
+			<Text>Als je over de pleinen loopt en bij de collegezalen van de campus van {CityName} blijft staan, hoor je geleerden debatteren over de ideeën die de wereld zullen veranderen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_COMMERCIAL_HUB">
+			<Text>Schitterend commercieel centrum voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_COMMERCIAL_HUB_DESCRIPTION">
+			<Text>Je hebt het eerste commerciële centrum van je beschaving met een beginnende nabijheidsbonus van 4 [ICON_Gold] goud of hoger voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_COMMERCIAL_HUB_INSTANCE_DESCRIPTION">
+			<Text>Ze zeggen dat mensen alleen al voor de opwinding van het kopen en verkopen naar het commerciële centrum van {CityName} komen. Maar het geld is ook niet verkeerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_HARBOR">
+			<Text>Schitterende haven voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_HARBOR_DESCRIPTION">
+			<Text>Je hebt de eerste haven van je beschaving met een beginnende nabijheidsbonus van 4 [ICON_Gold] goud of hoger voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_HARBOR_INSTANCE_DESCRIPTION">
+			<Text>Zeelieden en havenarbeiders roepen en zingen shanty's langs de drukke kades in de haven van {CityName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_HOLY_SITE">
+			<Text>Schitterende Heilige Plaats voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_HOLY_SITE_DESCRIPTION">
+			<Text>Je hebt de eerste Heilige Plaats van je beschaving met een beginnende nabijheidsbonus van 3 [ICON_Faith] geloof of hoger voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_HOLY_SITE_INSTANCE_DESCRIPTION">
+			<Text>Klokgelui en gezang, wierook en iconen: de Heilige Plaats van {CityName} brengt gelovigen en pelgrims tot bezinning op hogere zaken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_INDUSTRIAL_ZONE">
+			<Text>Schitterend industriegebied voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_INDUSTRIAL_ZONE_DESCRIPTION">
+			<Text>Je hebt het eerste industriegebied van je beschaving met een beginnende nabijheidsbonus van 4 [ICON_Production] productie of hoger voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_INDUSTRIAL_ZONE_INSTANCE_DESCRIPTION">
+			<Text>Fluiten kondigen een nieuwe ploeg aan en arbeiders uit {CityName} stromen het industriegebied in, klaar voor een dag hard werken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_THEATER_SQUARE">
+			<Text>Schitterend theaterplein voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_THEATER_SQUARE_DESCRIPTION">
+			<Text>Je hebt het eerste theaterplein van je beschaving met een beginnende nabijheidsbonus van 3 [ICON_Culture] cultuur of hoger voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_HIGH_ADJACENCY_THEATER_SQUARE_INSTANCE_DESCRIPTION">
+			<Text>Heerlijke liederen, inspirerende woorden. De kunstenaars, dichters en toneelschrijvers van {CityName} slenteren allemaal door de straten van ons theaterplein.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_NEIGHBORHOOD_FIRST">
+			<Text>Eerste woonwijk voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_NEIGHBORHOOD_FIRST_DESCRIPTION">
+			<Text>Je hebt de eerste woonwijk van je beschaving voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_NEIGHBORHOOD_FIRST_INSTANCE_DESCRIPTION">
+			<Text>De burgers van {CityName} ontdekken als eersten dat er maar één ding beter is dan in {CityName} wonen: wonen op een iets schonere plek daarbuiten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_NEIGHBORHOOD_FIRST_IN_WORLD">
+			<Text>Eerste woonwijk ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_NEIGHBORHOOD_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je hebt de eerste woonwijk ter wereld voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_NEIGHBORHOOD_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De burgers van {CityName} ontdekken als eersten ter wereld dat er maar één ding beter is dan in {CityName} wonen: wonen op een iets schonere plek daarbuiten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_EMERGENCY_WON_AS_MEMBER">
+			<Text>Noodsituatie met succes voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_EMERGENCY_WON_AS_MEMBER_DESCRIPTION">
+			<Text>Je bent als lid geslaagd in een noodsituatie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_EMERGENCY_WON_AS_MEMBER_INSTANCE_DESCRIPTION">
+			<Text>{EmergencyType} met {TargetPlayerCivName} is voorbij en wij komen als overwinnaar uit de strijd. Maar wat brengt de toekomst?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_EMERGENCY_WON_AS_TARGET">
+			<Text>Noodsituatie met succes afgeslagen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_EMERGENCY_WON_AS_TARGET_DESCRIPTION">
+			<Text>Je hebt als doelwit een noodsituatie tegen jou met succes afgeslagen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_EMERGENCY_WON_AS_TARGET_INSTANCE_DESCRIPTION">
+			<Text>De legers van jaloerse beschavingen weten ons volk niet te stoppen! {EmergencyType} gaat ten onder aan verwijten en beschuldigingen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FIND_NATURAL_WONDER">
+			<Text>Ontdekking van een natuurwonder</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FIND_NATURAL_WONDER_DESCRIPTION">
+			<Text>Je beschaving ontdekt dit natuurwonder voor het eerst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FIND_NATURAL_WONDER_INSTANCE_DESCRIPTION">
+			<Text>Ontdekkingsreizigers van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} ontdekken de pracht van {FeatureType}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FIND_NATURAL_WONDER_FIRST_IN_WORLD">
+			<Text>Eerste ontdekking van een natuurwonder</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FIND_NATURAL_WONDER_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>De ontdekkingsreizigers van onze beschaving aanschouwen als eersten ter wereld dit natuurwonder.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FIND_NATURAL_WONDER_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Ontdekkingsreizigers van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} zien als eersten van een grote beschaving {FeatureType}!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FIND_NEW_CONTINENT_FIRST_IN_WORLD">
+			<Text>Eerste ontdekking van een nieuw continent</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FIND_NEW_CONTINENT_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>De ontdekkingsreizigers van onze beschaving vinden als eersten ter wereld dit continent.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FIND_NEW_CONTINENT_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Ontdekkingsreizigers van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} zetten als eersten van een grote beschaving voet op het continent {ContinentName}!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_ARMADA_FIRST">
+			<Text>Eerste armada</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_ARMADA_FIRST_DESCRIPTION">
+			<Text>De eerste armada van je beschaving is gevormd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_ARMADA_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Vanaf het dek ({UnitType}) zie je de schepen van onze eerste armada tot in de verte, elk met de vlag van onze beschaving in top.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_ARMADA_FIRST_IN_WORLD">
+			<Text>Eerste armada ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_ARMADA_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>De allereerste armada ter wereld is onder jouw bevel gevormd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_ARMADA_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De immense kracht van de eerste armada ter wereld ligt klaar om op ons bevel het ruime sop te kiezen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_ARMY_FIRST">
+			<Text>Eerste leger</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_ARMY_FIRST_DESCRIPTION">
+			<Text>Het eerste leger van je beschaving is gevormd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_ARMY_FIRST_INSTANCE_DESCRIPTION">
+			<Text>De troepen van ons eerste leger marcheren voorbij in een schijnbaar eindeloze stoet!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_ARMY_FIRST_IN_WORLD">
+			<Text>Eerste leger ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_ARMY_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Het allereerste leger ter wereld is onder jouw bevel gevormd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_ARMY_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De wereld heeft nog nooit zo'n leger gezien als het onze ({UnitType})! Onze macht is ongeëvenaard.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_CORPS_FIRST">
+			<Text>Eerste korps</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_CORPS_FIRST_DESCRIPTION">
+			<Text>Het eerste korps van je beschaving is gevormd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_CORPS_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Machtiger dan een enkele eenheid staat ons eerste korps klaar om de beschaving te beschermen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_CORPS_FIRST_IN_WORLD">
+			<Text>Eerste korps ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_CORPS_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Het allereerste korps ter wereld is onder jouw bevel gevormd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_CORPS_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Onze stafofficieren melden dat het eerste korps ter wereld klaar is voor actie!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_FLEET_FIRST">
+			<Text>Eerste vloot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_FLEET_FIRST_DESCRIPTION">
+			<Text>De eerste vloot van je beschaving is gevormd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_FLEET_FIRST_INSTANCE_DESCRIPTION">
+			<Text>De hele bemanning groet de vlag terwijl onze eerste vloot zich verzamelt!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_FLEET_FIRST_IN_WORLD">
+			<Text>Eerste vloot ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_FLEET_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>De allereerste vloot ter wereld is onder jouw bevel gevormd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_FORMATION_FLEET_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De verzamelde kapiteins melden dat hun schepen klaar zijn om het anker te lichten: de eerste vloot ter wereld is klaar voor actie!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GAME_ERA_STARTED_WITH_DARK_AGE">
+			<Text>Donkere Eeuw begint</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GAME_ERA_STARTED_WITH_DARK_AGE_DESCRIPTION">
+			<Text>Het spel gaat een nieuw tijdperk in en je beschaving moet de beproevingen van een Donkere Eeuw doorstaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GAME_ERA_STARTED_WITH_DARK_AGE_INSTANCE_DESCRIPTION">
+			<Text>Er breekt een nieuw tijdperk aan ({PlayerEraType}) en je beschaving moet de beproevingen van een Donkere Eeuw doorstaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GAME_ERA_STARTED_WITH_GOLDEN_AGE">
+			<Text>Gouden Eeuw begint</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GAME_ERA_STARTED_WITH_GOLDEN_AGE_DESCRIPTION">
+			<Text>Het spel gaat een nieuw tijdperk in en je beschaving heeft een Gouden Eeuw verdiend.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GAME_ERA_STARTED_WITH_GOLDEN_AGE_INSTANCE_DESCRIPTION">
+			<Text>Er breekt een nieuw tijdperk aan ({PlayerEraType}) en je beschaving heeft een Gouden Eeuw verdiend.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GAME_ERA_STARTED_WITH_HEROIC_AGE">
+			<Text>Heroïsche Eeuw begint</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GAME_ERA_STARTED_WITH_HEROIC_AGE_DESCRIPTION">
+			<Text>Het spel gaat een nieuw tijdperk in en je beschaving heeft na eerdere beproevingen een Heroïsche Eeuw verdiend.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GAME_ERA_STARTED_WITH_HEROIC_AGE_INSTANCE_DESCRIPTION">
+			<Text>Er breekt een nieuw tijdperk aan ({PlayerEraType}) en je beschaving heeft na eerdere beproevingen een Heroïsche Eeuw verdiend.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GAME_ERA_STARTED_WITH_NORMAL_AGE">
+			<Text>Normale Tijd begint</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GAME_ERA_STARTED_WITH_NORMAL_AGE_DESCRIPTION">
+			<Text>Het spel gaat een nieuw tijdperk in en je hebt een Donkere Eeuw vermeden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GAME_ERA_STARTED_WITH_NORMAL_AGE_INSTANCE_DESCRIPTION">
+			<Text>Er breekt een nieuw tijdperk aan ({PlayerEraType}) en je hebt een Donkere Eeuw vermeden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOODY_HUT_TRIGGERED">
+			<Text>Contact met stamdorp</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOODY_HUT_TRIGGERED_DESCRIPTION">
+			<Text>Er is contact gelegd met een stamdorp, wat onze ontluikende steden kracht geeft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOODY_HUT_TRIGGERED_INSTANCE_DESCRIPTION">
+			<Text>Dorpelingen brengen geschenken mee als ze zich bij onze beschaving aansluiten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_1_FIRST">
+			<Text>Eerste regeringsvorm van niveau 1</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_1_FIRST_DESCRIPTION">
+			<Text>Je beschaving neemt haar eerste regeringsvorm van niveau 1 aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_1_FIRST_INSTANCE_DESCRIPTION">
+			<Text>{LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} neemt een nieuwe regeringsvorm aan: {GovernmentType}. Voor de burgers begint een nieuw politiek tijdperk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_1_FIRST_IN_WORLD">
+			<Text>Eerste regeringsvorm van niveau 1 ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_1_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je beschaving neemt als eerste ter wereld een regeringsvorm van niveau 1 aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_1_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} neemt een nieuwe regeringsvorm aan: {GovernmentType}, de grote synthese van hun politieke filosofie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_2_FIRST">
+			<Text>Eerste regeringsvorm van niveau 2</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_2_FIRST_DESCRIPTION">
+			<Text>Je beschaving neemt haar eerste regeringsvorm van niveau 2 aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_2_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Oude bestuurstradities ontwikkelen zich en {ActingPlayerLeaderName} kiest een nieuwe manier van regeren: {GovernmentType}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_2_FIRST_IN_WORLD">
+			<Text>Eerste regeringsvorm van niveau 2 ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_2_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je beschaving neemt als eerste ter wereld een regeringsvorm van niveau 2 aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_2_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De oude manieren waren goed, maar de tijd heeft hun zwakte getoond. Het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} vindt nieuwe kracht in een nieuwe regeringsvorm: {GovernmentType}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_3_FIRST">
+			<Text>Eerste regeringsvorm van niveau 3</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_3_FIRST_DESCRIPTION">
+			<Text>Je beschaving neemt haar eerste regeringsvorm van niveau 3 aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_3_FIRST_INSTANCE_DESCRIPTION">
+			<Text>De eervolle tradities van het verleden blijven deel uitmaken van de nieuwe regeringsvorm ({GovernmentType}) die {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} heeft gekozen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_3_FIRST_IN_WORLD">
+			<Text>Eerste regeringsvorm van niveau 3 ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_3_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je beschaving neemt als eerste ter wereld een regeringsvorm van niveau 3 aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_3_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Eeuwen van politieke filosofie bereiken hun hoogtepunt nu {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} een nieuwe regeringsvorm voor de toekomst kiest: {GovernmentType}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_1_FIRST_CLASSICAL_REPUBLIC_INSTANCE_DESCRIPTION">
+			<Text>Op de pleinen debatteren de burgers volop nu {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} de klassieke republiek als regeringsvorm aanneemt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_1_FIRST_CLASSICAL_REPUBLIC_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De burgers van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} juichen: ze werpen het gezag van koningen af en besturen zichzelf met een klassieke republiek.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_1_FIRST_AUTOCRACY_INSTANCE_DESCRIPTION">
+			<Text>Hovelingen buigen voor {ActingPlayerLeaderName}, die als autocraat de troon van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} bestijgt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_1_FIRST_AUTOCRACY_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>{ActingPlayerLeaderName} verkondigt aan de wereld als enige namens {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} te spreken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_1_FIRST_OLIGARCHY_INSTANCE_DESCRIPTION">
+			<Text>Alleen de allerbeste mensen besturen {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}}, zoals het een oligarchie betaamt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_1_FIRST_OLIGARCHY_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Een filosoof verkondigt dat oligarchie de beste regeringsvorm is, en het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} is het daarmee eens.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_2_FIRST_THEOCRACY_INSTANCE_DESCRIPTION">
+			<Text>Het is de wil van de hemel dat {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} een theocratie wordt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_2_FIRST_THEOCRACY_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De theocratie van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} weerspiegelt hoe de hemel de aarde regeert, onder de goddelijke leiding van {ActingPlayerLeaderName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_2_FIRST_MONARCHY_INSTANCE_DESCRIPTION">
+			<Text>Klokken luiden en koren zingen terwijl de kroon van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} op het hoofd van {ActingPlayerLeaderName} wordt gezet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_2_FIRST_MONARCHY_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>{ActingPlayerLeaderName} is de vorst van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}}, de door de hemel geschonken bron van alle gezag.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_2_FIRST_MERCHANT_REPUBLIC_INSTANCE_DESCRIPTION">
+			<Text>De grote handelsfamilies van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} verenigen zich om hun rijkdom en invloed tot het einde van de wereld te verspreiden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_2_FIRST_MERCHANT_REPUBLIC_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Overal waar munten met de beeltenis van {ActingPlayerLeaderName} worden verhandeld, vind je de republiek van kooplui van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_3_FIRST_DEMOCRACY_INSTANCE_DESCRIPTION">
+			<Text>Elke verkiezingsdag is een feestdag in {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}}. Vlaggen wapperen, orkesten spelen en {ActingPlayerLeaderName} houdt dezelfde oude verkiezingstoespraak.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_3_FIRST_DEMOCRACY_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Vertrouwen in medeburgers en optimisme over de toekomst doen het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} voor de democratie kiezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_3_FIRST_COMMUNISM_INSTANCE_DESCRIPTION">
+			<Text>Kameraden! Laten we de geschiedenis en het communisme vooruithelpen onder leiding van Eerste Burger {ActingPlayerLeaderName}!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_3_FIRST_COMMUNISM_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Arbeiders van de wereld! Het proletariaat van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} heeft de oude orde omvergeworpen! Aanschouw de opkomst van het nieuwe communisme!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_3_FIRST_FASCISM_INSTANCE_DESCRIPTION">
+			<Text>Heil {ActingPlayerLeaderName}! Je volk zweert eeuwige trouw aan {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}}!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_3_FIRST_FASCISM_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De zalen stromen vol met het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} en weergalmen van hun leus: {ActingPlayerLeaderName}! {ActingPlayerLeaderName}!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNOR_ALL_APPOINTED_FIRST">
+			<Text>Alle gouverneurs benoemd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNOR_ALL_APPOINTED_FIRST_DESCRIPTION">
+			<Text>Je hebt alle beschikbare [ICON_Governor] gouverneurs benoemd en daarmee de voorspoed van veel steden verzekerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNOR_ALL_APPOINTED_FIRST_INSTANCE_DESCRIPTION">
+			<Text>{GovernorName} ({GovernorShortTitle}) treedt bij je in dienst en maakt je staf van bekwame adviseurs compleet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNOR_FULLY_PROMOTED_FIRST">
+			<Text>Gouverneur volledig bevorderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNOR_FULLY_PROMOTED_FIRST_DESCRIPTION">
+			<Text>Je hebt voor het eerst een [ICON_Governor] gouverneur volledig bevorderd en krachtige vaardigheden ontgrendeld om een stad te helpen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNOR_FULLY_PROMOTED_FIRST_INSTANCE_DESCRIPTION">
+			<Text>De kunst van het besturen vindt haar hoogste uitdrukking in het leiderschap van {GovernorName} ({GovernorShortTitle}).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GREAT_PERSON_CREATED_GAME_ERA">
+			<Text>Belangrijk Persoon geworven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GREAT_PERSON_CREATED_GAME_ERA_DESCRIPTION">
+			<Text>Een [ICON_GreatPerson] Belangrijk Persoon is naar ons land gereisd om unieke talenten te delen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GREAT_PERSON_CREATED_GAME_ERA_INSTANCE_DESCRIPTION">
+			<Text>Na rijp beraad kiest {GreatPersonIndividualName} ervoor zijn of haar talenten in dienst te stellen van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GREAT_PERSON_CREATED_PAST_ERA_INSTANCE_DESCRIPTION">
+			<Text>Na rijp beraad kiest {GreatPersonIndividualName} ervoor zijn of haar talenten in dienst te stellen van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GREAT_PERSON_CREATED_PAST_ERA">
+			<Text>Belangrijk Persoon uit het verleden geworven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GREAT_PERSON_CREATED_PAST_ERA_DESCRIPTION">
+			<Text>Een [ICON_GreatPerson] Belangrijk Persoon is naar ons land gereisd. Hoewel die beter bij een eerder tijdperk past, zal deze persoon nog altijd grote dingen voor onze beschaving doen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GREAT_PERSON_CREATED_PATRONAGE_FAITH_OVER_HALF">
+			<Text>Belangrijk Persoon aangetrokken met geloof</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GREAT_PERSON_CREATED_PATRONAGE_FAITH_OVER_HALF_DESCRIPTION">
+			<Text>Een [ICON_GreatPerson] Belangrijk Persoon is naar ons land gereisd om unieke talenten te delen, doordat we meer dan de helft van de wervingskosten met [ICON_Faith] geloof betaalden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GREAT_PERSON_CREATED_PATRONAGE_FAITH_OVER_HALF_INSTANCE_DESCRIPTION">
+			<Text>De gebeden van de gelovigen zijn verhoord! {GreatPersonIndividualName} verschijnt om de lotsbestemming van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} te veranderen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GREAT_PERSON_CREATED_PATRONAGE_GOLD_OVER_HALF">
+			<Text>Belangrijk Persoon aangetrokken met goud</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GREAT_PERSON_CREATED_PATRONAGE_GOLD_OVER_HALF_DESCRIPTION">
+			<Text>Een [ICON_GreatPerson] Belangrijk Persoon is naar ons land gereisd om unieke talenten te delen, dankzij onze royale toelage in [ICON_Gold] goud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GREAT_PERSON_CREATED_PATRONAGE_GOLD_OVER_HALF_INSTANCE_DESCRIPTION">
+			<Text>Kosten noch moeite zijn gespaard om {GreatPersonIndividualName} naar {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} te halen, waar het werk nu begint.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_FIRST_UNIQUE">
+			<Text>Unieke landverbetering gebouwd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_FIRST_UNIQUE_DESCRIPTION">
+			<Text>Je hebt deze unieke landverbetering voor het eerst voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_FIRST_UNIQUE_INSTANCE_DESCRIPTION">
+			<Text>Deze landverbetering ({ImprovementType}) belichaamt waarlijk de geest van onze beschaving en bepaalt het landschap van ons rijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_SEASIDE_RESORT_FIRST">
+			<Text>Eerste badplaats</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_SEASIDE_RESORT_FIRST_DESCRIPTION">
+			<Text>Je hebt je eerste badplaats voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_SEASIDE_RESORT_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Onze eerste badplaats opent in {CityName}, tot vreugde van heel ons volk, op één klein kind na wiens snack door een meeuw is weggegrist.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_SEASIDE_RESORT_FIRST_IN_WORLD">
+			<Text>Eerste badplaats ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_SEASIDE_RESORT_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je hebt de eerste badplaats ter wereld voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_SEASIDE_RESORT_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Het gelach van gezinnen en de zuchten van geliefden vullen de lucht nu de eerste badplaats ter wereld opent in {CityName}, in {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_INQUISITION_LAUNCHED">
+			<Text>Inquisitie begint</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_INQUISITION_LAUNCHED_DESCRIPTION">
+			<Text>Je religie begint een inquisitie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_INQUISITION_LAUNCHED_INSTANCE_DESCRIPTION">
+			<Text>De hemel verheugt zich nu een rechtvaardige inquisitie begint om wie niet in {ReligionName} gelooft terecht te wijzen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_INQUISITION_LAUNCHED_FIRST_IN_WORLD">
+			<Text>Eerste inquisitie ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_INQUISITION_LAUNCHED_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je religie begint de eerste inquisitie ter wereld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_INQUISITION_LAUNCHED_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>{ReligionName} is de eerste religie die een inquisitie begint om ketterij uit te roeien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_NATIONAL_PARK_CREATED">
+			<Text>Nationaal park gesticht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_NATIONAL_PARK_CREATED_DESCRIPTION">
+			<Text>Je hebt een nationaal park gesticht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_NATIONAL_PARK_CREATED_INSTANCE_DESCRIPTION">
+			<Text>De burgers van onze beschaving stromen naar het nieuwste nationale park en vinden er de natuur terug.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_NATIONAL_PARK_CREATED_FIRST_IN_WORLD">
+			<Text>Eerste nationaal park ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_NATIONAL_PARK_CREATED_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je hebt het eerste nationaal park ter wereld gesticht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_NATIONAL_PARK_CREATED_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Het eerste nationaal park ter wereld bewijst wat enkele vooruitziende natuurbeschermers al wisten: we moeten de natuurlijke schoonheid van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} beschermen voor toekomstige generaties.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PANTHEON_FOUNDED">
+			<Text>Pantheon gesticht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PANTHEON_FOUNDED_DESCRIPTION">
+			<Text>Je volk neemt het geloof in een pantheon aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PANTHEON_FOUNDED_INSTANCE_DESCRIPTION">
+			<Text>Zou dit goddelijke moment zijn waar die andere profeten het over hadden?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PANTHEON_FOUNDED_FIRST_IN_WORLD">
+			<Text>Eerste pantheon ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PANTHEON_FOUNDED_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je volk neemt als eerste ter wereld het geloof in een pantheon aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PANTHEON_FOUNDED_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De eerste profeet krijgt onder een sterrenhemel een ingeving en buigt dankbaar voor ongeziene goden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_GAVE_ENVOY_BECAME_SUZERAIN_FIRST_IN_WORLD">
+			<Text>Eerste suzerein van stadstaat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_GAVE_ENVOY_BECAME_SUZERAIN_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je bent de eerste suzerein van deze stadstaat geworden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_GAVE_ENVOY_BECAME_SUZERAIN_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De heersers van {CityStatePlayerCivName} buigen voor {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}}, hun allereerste suzerein.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_GAVE_ENVOY_CANCELED_LEVY">
+			<Text>Opgeroepen leger trekt zich terug</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_GAVE_ENVOY_CANCELED_LEVY_DESCRIPTION">
+			<Text>Je inzet van [ICON_Envoy] gezanten heeft het opgeroepen leger van deze stadstaat overtuigd zich terug te trekken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_GAVE_ENVOY_CANCELED_LEVY_INSTANCE_DESCRIPTION">
+			<Text>{TargetPlayerCivName} leert dat ook politiek een slagveld is, nu {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} een einde maakt aan de positie als suzerein van {CityStatePlayerCivName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_GAVE_ENVOY_CANCELED_SUZERAIN_DURING_WAR">
+			<Text>Vijandige stadstaat tot vrede gebracht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_GAVE_ENVOY_CANCELED_SUZERAIN_DURING_WAR_DESCRIPTION">
+			<Text>Je inzet van [ICON_Envoy] gezanten heeft de suzerein van een vijandige stadstaat ten val gebracht, waardoor die de vijandelijkheden met jou staakt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_GAVE_ENVOY_CANCELED_SUZERAIN_DURING_WAR_INSTANCE_DESCRIPTION">
+			<Text>Eerdere huurlingencontracten kunnen opnieuw worden onderhandeld nu {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} de oude suzerein van {CityStatePlayerCivName} ten val brengt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_LEVIED_MILITARY">
+			<Text>Leger van stadstaat opgeroepen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_LEVIED_MILITARY_DESCRIPTION">
+			<Text>Je hebt de strijdkrachten van een stadstaat opgeroepen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_LEVIED_MILITARY_INSTANCE_DESCRIPTION">
+			<Text>Het gezag over de legers van {CityStatePlayerCivName} gaat met een indrukwekkende militaire ceremonie over op {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_LEVIED_MILITARY_NEAR_ENEMY_CITY">
+			<Text>Leger van stadstaat nabij vijand opgeroepen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_LEVIED_MILITARY_NEAR_ENEMY_CITY_DESCRIPTION">
+			<Text>Je hebt de strijdkrachten van een stadstaat opgeroepen binnen aanvalsafstand van een vijandelijke beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_LEVIED_MILITARY_NEAR_ENEMY_CITY_INSTANCE_DESCRIPTION">
+			<Text>Er opent zich een nieuw front in de oorlog tussen {TargetPlayerCivName} en {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} nu het gezag over {CityStatePlayerCivName} aan de grens van eigenaar wisselt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_MET_ALL_MAJORS">
+			<Text>Alle beschavingen ontmoet</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_MET_ALL_MAJORS_DESCRIPTION">
+			<Text>Je hebt alle levende beschavingen ter wereld ontmoet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_MET_ALL_MAJORS_INSTANCE_DESCRIPTION">
+			<Text>Nu we eindelijk het volk van {TargetPlayerCivName} hebben ontmoet, hebben we zo'n gevoel dat er geen andere beschavingen meer over zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_MET_ALL_MAJORS_FIRST_IN_WORLD">
+			<Text>Als eerste ter wereld alle beschavingen ontmoet</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_MET_ALL_MAJORS_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je hebt als eerste alle levende beschavingen ter wereld ontmoet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_MET_ALL_MAJORS_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>We ontmoetten het volk van {TargetPlayerCivName} en hebben zo als eersten alle beschavingen ter wereld ontmoet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_MET_MAJOR">
+			<Text>Nieuwe beschaving ontmoet</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_MET_MAJOR_DESCRIPTION">
+			<Text>Je hebt contact gelegd met een nieuwe beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_MET_MAJOR_INSTANCE_DESCRIPTION">
+			<Text>Behoedzame begroetingen en nieuwsgierige blikken kenmerken het moment waarop we het volk van {TargetPlayerCivName} ontmoeten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_OVERCAME_DARK_AGE">
+			<Text>Donkere Eeuw overwonnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_OVERCAME_DARK_AGE_DESCRIPTION">
+			<Text>Je beschaving heeft genoeg tijdperkscore verdiend om haar Donkere Eeuw vroegtijdig te overwinnen en een Normale Tijd in te gaan! De volgende Gouden Eeuw die je verdient, wordt extra krachtig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_OVERCAME_DARK_AGE_INSTANCE_DESCRIPTION">
+			<Text>Zoals vuur goud zuivert, zo is onze beschaving gezuiverd door de beproevingen van onze Donkere Eeuw. Nu aanschouwt iedereen onze hernieuwde glorie!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MANHATTEN">
+			<Text>Manhattanproject voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MANHATTEN_DESCRIPTION">
+			<Text>Je wetenschappers hebben het Manhattanproject voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MANHATTEN_INSTANCE_DESCRIPTION">
+			<Text>We beheersen de verschrikkelijke kracht van het atoom nu we het Manhattanproject hebben voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MARS">
+			<Text>Marsonderdeel gelanceerd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MARS_DESCRIPTION">
+			<Text>Je hebt het eerste onderdeel van je beschaving voor het Marsruimteschip gelanceerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MARS_INSTANCE_DESCRIPTION">
+			<Text>Natuurlijk, iedereen kan dit bouwen: {ProjectShortName}. Maar niet iedereen kan het in een baan om de aarde brengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MARS_FIRST_IN_WORLD">
+			<Text>Eerste Marsonderdeel ter wereld gelanceerd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MARS_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je hebt als eerste ter wereld een onderdeel voor het Marsruimteschip gelanceerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MARS_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Een ingenieur ziet een raket van het lanceerplatform bulderen, met aan boord: {ProjectShortName}. "Het gebeurt echt," zegt ze. "We gaan naar Mars."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MOON_LANDING">
+			<Text>Op de maan geland</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MOON_LANDING_DESCRIPTION">
+			<Text>Je stuurt een geslaagde missie die op de maan landt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MOON_LANDING_INSTANCE_DESCRIPTION">
+			<Text>Je wetenschappers bevestigen wat anderen al meldden: de maan is erg stoffig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MOON_LANDING_FIRST_IN_WORLD">
+			<Text>Eerste maanlanding ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MOON_LANDING_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je bent als eerste ter wereld op de maan geland.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MOON_LANDING_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Dat is een kleine stap voor een mens, en een reuzensprong voor de mensheid, allemaal dankzij onze beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_OPERATION_IVY">
+			<Text>Operatie Ivy voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_OPERATION_IVY_DESCRIPTION">
+			<Text>Je wetenschappers hebben Operatie Ivy voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_OPERATION_IVY_INSTANCE_DESCRIPTION">
+			<Text>Een onopvallende map bevat het verslag van het succes van Operatie Ivy. Maar wat zal de kracht van onze nieuwe wapens bevatten?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_SATELLITE_LAUNCH">
+			<Text>Satelliet in een baan om de aarde gebracht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_SATELLITE_LAUNCH_DESCRIPTION">
+			<Text>Je hebt de eerste satelliet van je beschaving in een baan om de aarde gebracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_SATELLITE_LAUNCH_INSTANCE_DESCRIPTION">
+			<Text>'s Nachts wijzen onze burgers naar een nieuwe ster die langs de hemel trekt: onze eerste satelliet!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_SATELLITE_LAUNCH_FIRST_IN_WORLD">
+			<Text>Eerste satelliet ter wereld in een baan om de aarde</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_SATELLITE_LAUNCH_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je hebt de eerste satelliet ter wereld in een baan om de aarde gebracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_SATELLITE_LAUNCH_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Piep...piep...piep...piep...</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_RELIGION_FOUNDED">
+			<Text>Religie gesticht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_RELIGION_FOUNDED_DESCRIPTION">
+			<Text>Een Grote Profeet sticht een religie en brengt je volk licht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_RELIGION_FOUNDED_INSTANCE_DESCRIPTION">
+			<Text>{ReligionName} is het ware pad naar verlossing! Negeer al die andere alsjeblieft!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_RELIGION_FOUNDED_FIRST_IN_WORLD">
+			<Text>Eerste religie ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_RELIGION_FOUNDED_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je volk vormt als eerste een religie en brengt licht in de hele wereld!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_RELIGION_FOUNDED_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Men zegt dat de zon door de wolken brak en een zoete geur de lucht vulde toen {GreatPersonIndividualName} de eerste religie ter wereld stichtte: {ReligionName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_SHIP_SUNK">
+			<Text>Schip gezonken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_SHIP_SUNK_DESCRIPTION">
+			<Text>Een zeevarende eenheid is in een gevecht tot zinken gebracht. Wordt door het archeologiesysteem gebruikt om mogelijk [ICON_RESOURCE_SHIPWRECK] scheepswrakken te genereren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_SPY_MAX_LEVEL">
+			<Text>Meesterspion verdiend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_SPY_MAX_LEVEL_DESCRIPTION">
+			<Text>Een van je spionnen heeft het hoogste promotieniveau bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_SPY_MAX_LEVEL_INSTANCE_DESCRIPTION">
+			<Text>Ze zeggen dat {UnitCitizenName} contacten heeft in elke stad ter wereld, een onberispelijke kledingsmaak en een auto die in een motorboot verandert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_SPY_MAX_LEVEL_FIRST">
+			<Text>Eerste meesterspion verdiend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_SPY_MAX_LEVEL_FIRST_DESCRIPTION">
+			<Text>Voor het eerst heeft een van je spionnen het hoogste promotieniveau bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_SPY_MAX_LEVEL_FIRST_INSTANCE_DESCRIPTION">
+			<Text>In een geheime ondergrondse kamer bedank je {UnitCitizenName} voor een geslaagde loopbaan voordat de volgende missie begint.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_TECH_RESEARCHED_IN_ERA_FIRST">
+			<Text>Eerste technologie van nieuw tijdperk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_TECH_RESEARCHED_IN_ERA_FIRST_DESCRIPTION">
+			<Text>Je hebt de eerste technologie van je beschaving uit een nieuw tijdperk van ontdekking voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_TECH_RESEARCHED_IN_ERA_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Velen betwisten wanneer dit tijdperk ({PlayerEraType}) echt begon, maar jij weet dat het was toen {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} deze ontdekking deed: {TechnologyType}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_TECH_RESEARCHED_IN_ERA_FIRST_IN_WORLD">
+			<Text>Eerste technologie ter wereld van nieuw tijdperk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_TECH_RESEARCHED_IN_ERA_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je hebt als eerste ter wereld een technologie uit een nieuw tijdperk van ontdekking voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_TECH_RESEARCHED_IN_ERA_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De ontdekking van {TechnologyType} door {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} zet de toon voor toekomstige ontdekkingen in dit tijdperk ({PlayerEraType})!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_TRADING_POST_CONSTRUCTED_IN_OTHER_CIV">
+			<Text>Handelspost gevestigd in nieuwe beschaving</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_TRADING_POST_CONSTRUCTED_IN_OTHER_CIV_DESCRIPTION">
+			<Text>Je hebt je eerste [ICON_TradingPost] handelspost in deze beschaving gevestigd, wat toegang geeft tot nieuwe markten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_TRADING_POST_CONSTRUCTED_IN_OTHER_CIV_INSTANCE_DESCRIPTION">
+			<Text>Stoffig en moe, maar belust op afdingen, openen kooplui onze eerste handelspost in het land van {TargetPlayerCivName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_TRADING_POST_CONSTRUCTED_IN_EVERY_CIV">
+			<Text>Handelsposten in alle beschavingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_TRADING_POST_CONSTRUCTED_IN_EVERY_CIV_DESCRIPTION">
+			<Text>Je hebt in alle beschavingen een [ICON_TradingPost] handelspost gevestigd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_TRADING_POST_CONSTRUCTED_IN_EVERY_CIV_INSTANCE_DESCRIPTION">
+			<Text>Na de opening van de handelspost in {CityName} omspant ons handelsnetwerk de hele wereld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_TRADING_POST_CONSTRUCTED_IN_EVERY_CIV_FIRST_IN_WORLD">
+			<Text>Als eerste handelsposten in alle beschavingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_TRADING_POST_CONSTRUCTED_IN_EVERY_CIV_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je hebt als eerste ter wereld in alle beschavingen een [ICON_TradingPost] handelspost gevestigd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_TRADING_POST_CONSTRUCTED_IN_EVERY_CIV_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Kooplui en bankiers juichen nu we onze handelspost in {CityName} openen. Wij drijven als eersten handel in elke beschaving ter wereld!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_DOMAIN_AIR">
+			<Text>We kiezen het luchtruim</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_DOMAIN_AIR_DESCRIPTION">
+			<Text>Je hebt je eerste vliegende eenheid. De mensen verheugen zich op de nieuwe mogelijkheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_DOMAIN_AIR_INSTANCE_DESCRIPTION">
+			<Text>Het toestel van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} ({UnitType}) steeg op en kwam niet meteen weer naar beneden, tot grote vreugde van iedereen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_DOMAIN_AIR_IN_WORLD">
+			<Text>Eerste vlucht ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_DOMAIN_AIR_IN_WORLD_DESCRIPTION">
+			<Text>Je hebt de eerste vliegende eenheid ter wereld! De mensen verheugen zich op de nieuwe mogelijkheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_DOMAIN_AIR_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De mensheid verwezenlijkte voor het eerst haar droom om te vliegen toen het toestel van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} ({UnitType}) het luchtruim koos.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_DOMAIN_SEA">
+			<Text>Op de golven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_DOMAIN_SEA_DESCRIPTION">
+			<Text>Je hebt je eerste zeevarende eenheid. Aan de horizon wacht een wereld vol mogelijkheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_DOMAIN_SEA_INSTANCE_DESCRIPTION">
+			<Text>De bemanning van het schip van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} ({UnitType}) vindt na haar eerste zeereis het sterke zeemansverhaal uit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_DOMAIN_SEA_IN_WORLD">
+			<Text>Eerste zeevaart ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_DOMAIN_SEA_IN_WORLD_DESCRIPTION">
+			<Text>Je hebt de eerste zeevarende eenheid ter wereld! Aan de horizon wacht een wereld vol mogelijkheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_DOMAIN_SEA_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Verlangend naar nieuwe avonturen bevaart het schip van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} ({UnitType}) als eerste ter wereld de zeeën.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_REQUIRING_STRATEGIC">
+			<Text>Potentieel van strategische hulpbron ontketend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_REQUIRING_STRATEGIC_DESCRIPTION">
+			<Text>Je hebt je eerste eenheid die deze strategische hulpbron gebruikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_REQUIRING_STRATEGIC_INSTANCE_DESCRIPTION">
+			<Text>Sceptici vragen misschien: "Wat {ResourceType : plural 1?heb; other?heb;} je aan {ResourceType}?" Maar nu weten we: het {ResourceType : plural 1?is; other?is;} een geducht wapen voor onze eenheid ({UnitType}).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_REQUIRING_STRATEGIC_IN_WORLD">
+			<Text>Als eerste ter wereld potentieel van strategische hulpbron ontketend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_REQUIRING_STRATEGIC_IN_WORLD_DESCRIPTION">
+			<Text>Je bent de eerste beschaving ter wereld met een eenheid die deze strategische hulpbron gebruikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_REQUIRING_STRATEGIC_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Vroeger {ResourceType : plural 1?was; other?waren;} {ResourceType} slechts een curiositeit voor geleerden. Nu gebruikt onze eenheid ({UnitType}) {ResourceType : plural 1?dit; other?ze;} voor het eerst ter wereld als wapen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_UNIQUE">
+			<Text>Unieke eenheid marcheert</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_UNIQUE_DESCRIPTION">
+			<Text>Je hebt deze unieke eenheid voor het eerst opgeleid, wat je een voorsprong geeft op het slagveld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_CREATED_FIRST_UNIQUE_INSTANCE_DESCRIPTION">
+			<Text>Wie anders dan {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} kon deze eenheid ({UnitType}) voortbrengen? En wie kan er weerstand aan bieden?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_HIGH_LEVEL">
+			<Text>Eenheid met onderscheiding bevorderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_HIGH_LEVEL_DESCRIPTION">
+			<Text>Een van je eenheden bereikt het vierde promotieniveau.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_HIGH_LEVEL_INSTANCE_DESCRIPTION">
+			<Text>Burgers lopen massaal uit om de nieuwste triomf van onze eenheid ({UnitType}) te vieren!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_HIGH_LEVEL_FIRST">
+			<Text>Eerste eenheid met onderscheiding bevorderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_HIGH_LEVEL_FIRST_DESCRIPTION">
+			<Text>Voor het eerst bereikt een van je eenheden het vierde promotieniveau.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_HIGH_LEVEL_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Van al onze strijdkrachten is deze eenheid ({UnitType}) de beroemdste. Geen enkele andere heeft zoveel overwinningen behaald.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_KILLED_ASSISTED_BY_ADMIRAL">
+			<Text>Admiraal verslaat vijand</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_KILLED_ASSISTED_BY_ADMIRAL_DESCRIPTION">
+			<Text>Een van je [ICON_GreatAdmiral] Grote Admiraals heeft voor het eerst een geslaagd offensief tegen een vijandelijke eenheid geleid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_KILLED_ASSISTED_BY_ADMIRAL_INSTANCE_DESCRIPTION">
+			<Text>{GreatPersonIndividualName} staat aan dek met de verrekijker voor het oog terwijl de vijandelijke schepen naar de diepten van de oceaan zinken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_KILLED_ASSISTED_BY_GENERAL">
+			<Text>Generaal verslaat vijand</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_KILLED_ASSISTED_BY_GENERAL_DESCRIPTION">
+			<Text>Een van je [ICON_GreatGeneral] Grote Generaals heeft voor het eerst een geslaagd offensief tegen een vijandelijke eenheid geleid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_KILLED_ASSISTED_BY_GENERAL_INSTANCE_DESCRIPTION">
+			<Text>{GreatPersonIndividualName} leidt de troepen in een parade na een verbluffende overwinning.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_KILLED_UNDERDOG_MILITARY_FORMATION">
+			<Text>Vijandelijke formatie verslagen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_KILLED_UNDERDOG_MILITARY_FORMATION_DESCRIPTION">
+			<Text>Een van je eenheden heeft een vijandelijke eenheid met een sterkere militaire formatie verslagen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_KILLED_UNDERDOG_MILITARY_FORMATION_INSTANCE_DESCRIPTION">
+			<Text>Ondanks een grote minderheid heeft onze eenheid ({UnitType}) gewonnen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_KILLED_UNDERDOG_PROMOTIONS">
+			<Text>Vijandelijke veteraan verslagen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_KILLED_UNDERDOG_PROMOTIONS_DESCRIPTION">
+			<Text>Een van je eenheden heeft een vijandelijke eenheid met ten minste 2 promoties meer verslagen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_KILLED_UNDERDOG_PROMOTIONS_INSTANCE_DESCRIPTION">
+			<Text>Onze eenheid ({UnitType}) heeft de vaandels van een ervaren vijand buitgemaakt!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_WAR_DECLARED_USING_CASUS_BELLI">
+			<Text>Reden voor oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_WAR_DECLARED_USING_CASUS_BELLI_DESCRIPTION">
+			<Text>Je hebt een casus belli gebruikt om een andere beschaving de oorlog te verklaren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_WAR_DECLARED_USING_CASUS_BELLI_INSTANCE_DESCRIPTION">
+			<Text>De wereld is het erover eens dat onze strijd ({WarType}) tegen {TargetPlayerCivName} gerechtvaardigd is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_WORLD_CIRCUMNAVIGATED">
+			<Text>Rond de wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_WORLD_CIRCUMNAVIGATED_DESCRIPTION">
+			<Text>Je beschaving heeft in elke verticale lijn van de kaart een gebiedsdeel onthuld. Dit vormt een route rond de wereld, ook als die niet eindigt waar ze begon.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_WORLD_CIRCUMNAVIGATED_INSTANCE_DESCRIPTION">
+			<Text>{LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} gaat waar weinigen eerder gingen en reist rond de wereld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_WORLD_CIRCUMNAVIGATED_FIRST_IN_WORLD">
+			<Text>Eerste reis rond de wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_WORLD_CIRCUMNAVIGATED_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je beschaving heeft als eerste in elke verticale lijn van de kaart een gebiedsdeel onthuld. Dit vormt een route rond de wereld, ook als die niet eindigt waar ze begon.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_WORLD_CIRCUMNAVIGATED_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>{LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} voltooit de eerste reis rond de wereld!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_BELIEF">
+			<Text>Geloofsovertuiging</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_BUILDING">
+			<Text>Gebouw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_CITY_STATE_PLAYER">
+			<Text>Stadstaatspeler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_CIVIC">
+			<Text>Ontplooiing</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_CONTINENT">
+			<Text>Continent</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_DISTRICT">
+			<Text>Wijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_FEATURE">
+			<Text>Landschapskenmerk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_GOVERNMENT">
+			<Text>Regeringsvorm</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_GREAT_PERSON_INDIVIDUAL">
+			<Text>Belangrijk Persoon</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_GREAT_WORK">
+			<Text>Groots Werk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_IMPROVEMENT">
+			<Text>Landverbetering</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_OLD_RELIGION">
+			<Text>Oude religie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_PLAYER_ERA">
+			<Text>Tijdperk van speler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_PROJECT">
+			<Text>Project</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_RELIGION">
+			<Text>Religie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_RESOURCE">
+			<Text>Hulpbron</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_TARGET_PLAYER">
+			<Text>Doelspeler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_TARGET_PLAYER_ERA">
+			<Text>Tijdperk van doelspeler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_TECHNOLOGY">
+			<Text>Technologie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_UNIT">
+			<Text>Eenheid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR">
+			<Text>Oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR_SURPRISE_WAR">
+			<Text>Verrassingsoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR_FORMAL_WAR">
+			<Text>Formele oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR_HOLY_WAR">
+			<Text>Heilige oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR_RECONQUEST_WAR">
+			<Text>Heroveringsoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR_LIBERATION_WAR">
+			<Text>Bevrijdingsoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR_DEFENSIVE_PACT">
+			<Text>Defensief pact</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR_JOINT_WAR">
+			<Text>Gezamenlijke oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR_SUZERAIN_WAR">
+			<Text>Suzereinoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR_PROTECTORATE_WAR">
+			<Text>Beschermingsoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR_COLONIAL_WAR">
+			<Text>Koloniale oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR_TERRITORIAL_WAR">
+			<Text>Oorlog van territoriale expansie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_AERONAUTICAL">
+			<Text>Lucht en sterren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_AERONAUTICAL_BONUS_GOLDEN_AGE">
+			<Text>Gouden Eeuw Lucht en sterren:[NEWLINE]Ontgrendelt in het atoomtijdperk de [ICON_TechBoosted] Eureka's voor Moderne luchtvaart, Kernsplitsing en Rakettechniek. In het informatietijdperk worden de Eureka's voor Satellieten, Robottechniek, Kernfusie en Nanotechnologie ontgrendeld. +100% ervaring voor alle luchteenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_AERONAUTICAL_BONUS_NORMAL_AGE">
+			<Text>Toewijdingsbonus Lucht en sterren:[NEWLINE]Krijg +1 tijdperkscore voor elk gebouw dat op een vliegveld wordt gebouwd. Krijg +1 tijdperkscore telkens als een [ICON_GreatPerson] Belangrijk Persoon wordt verdiend of gekocht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_AERONAUTICAL_BONUS_DARK_AGE">
+			<Text>Toewijdingsbonus Lucht en sterren:[NEWLINE]Krijg +1 tijdperkscore voor elk gebouw dat op een vliegveld wordt gebouwd. Krijg +1 tijdperkscore telkens als een [ICON_GreatPerson] Belangrijk Persoon wordt verdiend of gekocht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_CULTURAL">
+			<Text>Pen, penseel en stem</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_CULTURAL_BONUS_GOLDEN_AGE">
+			<Text>Gouden Eeuw Pen, penseel en stem:[NEWLINE][ICON_CivicBoosted] Inspiraties leveren nog eens 10% van de kosten van een ontplooiing op. Elke stad krijgt +1 [ICON_Culture] cultuur voor elke gespecialiseerde wijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_CULTURAL_BONUS_NORMAL_AGE">
+			<Text>Toewijdingsbonus Pen, penseel en stem:[NEWLINE]Krijg +1 tijdperkscore voor elke [ICON_CivicBoosted] inspiratie die je behaalt. +1 tijdperkscore voor het bouwen van een gebouw met een plaats voor een Groots Werk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_CULTURAL_BONUS_DARK_AGE">
+			<Text>Toewijdingsbonus Pen, penseel en stem:[NEWLINE]Krijg +1 tijdperkscore voor elke [ICON_CivicBoosted] inspiratie die je behaalt. +1 tijdperkscore voor het bouwen van een gebouw met een plaats voor een Groots Werk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_ECONOMIC">
+			<Text>Munthervorming</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_ECONOMIC_BONUS_GOLDEN_AGE">
+			<Text>Gouden Eeuw Munthervorming:[NEWLINE]Je handelaren kunnen niet worden geplunderd. Internationale [ICON_TradeRoute] handelsroutes leveren +3 [ICON_Gold] goud op per gespecialiseerde wijk in de buitenlandse stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_ECONOMIC_BONUS_NORMAL_AGE">
+			<Text>Toewijdingsbonus Munthervorming:[NEWLINE]Krijg +1 tijdperkscore telkens als je met succes een [ICON_TradeRoute] handelsroute voltooit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_ECONOMIC_BONUS_DARK_AGE">
+			<Text>Toewijdingsbonus Munthervorming:[NEWLINE]Krijg +1 tijdperkscore telkens als je met succes een [ICON_TradeRoute] handelsroute voltooit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_ESPIONAGE">
+			<Text>Lijfwacht van leugens</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_ESPIONAGE_BONUS_GOLDEN_AGE">
+			<Text>Gouden Eeuw Lijfwacht van leugens:[NEWLINE]Spionnen hebben geen tijd nodig om zich in een stad van een andere beschaving te vestigen. De duur van alle offensieve missies is 25% korter.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_ESPIONAGE_BONUS_NORMAL_AGE">
+			<Text>Toewijdingsbonus Lijfwacht van leugens:[NEWLINE]Krijg +1 tijdperkscore voor elke geslaagde offensieve spionageoperatie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_ESPIONAGE_BONUS_DARK_AGE">
+			<Text>Toewijdingsbonus Lijfwacht van leugens:[NEWLINE]Krijg +1 tijdperkscore voor elke geslaagde offensieve spionageoperatie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_EXPLORATION">
+			<Text>Hic Sunt Dracones</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_EXPLORATION_BONUS_GOLDEN_AGE">
+			<Text>Gouden Eeuw Hic Sunt Dracones:[NEWLINE]+3 [ICON_Citizen] bevolking bij de start van steden die op een ander continent dan je eerste stad worden gesticht. +2 [ICON_Movement] verplaatsing voor zeevarende en ingescheepte eenheden. +2 loyaliteit per beurt voor steden die niet op het continent van je oorspronkelijke [ICON_Capital] hoofdstad liggen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_EXPLORATION_BONUS_NORMAL_AGE">
+			<Text>Toewijdingsbonus Hic Sunt Dracones:[NEWLINE]Krijg +3 tijdperkscore telkens als je een nieuw continent of natuurwonder ontdekt. Krijg +1 tijdperkscore telkens als je in een gevecht een niet-barbaarse zeevarende eenheid doodt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_EXPLORATION_BONUS_DARK_AGE">
+			<Text>Toewijdingsbonus Hic Sunt Dracones:[NEWLINE]Krijg +3 tijdperkscore telkens als je een nieuw continent of natuurwonder ontdekt. Krijg +1 tijdperkscore telkens als je in een gevecht een niet-barbaarse zeevarende eenheid doodt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_INDUSTRIAL">
+			<Text>Hartslag van stoom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_INDUSTRIAL_BONUS_GOLDEN_AGE">
+			<Text>Gouden Eeuw Hartslag van stoom:[NEWLINE]+10% [ICON_Production] productie voor wonderen uit het industriële tijdperk en later. De nabijheidsbonus voor [ICON_SCIENCE] wetenschap van de campus geeft ook [ICON_PRODUCTION] productie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_INDUSTRIAL_BONUS_NORMAL_AGE">
+			<Text>Toewijdingsbonus Hartslag van stoom:[NEWLINE]Krijg +1 tijdperkscore voor elk gebouw uit het industriële tijdperk of later dat je bouwt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_INDUSTRIAL_BONUS_DARK_AGE">
+			<Text>Toewijdingsbonus Hartslag van stoom:[NEWLINE]Krijg +1 tijdperkscore voor elk gebouw uit het industriële tijdperk of later dat je bouwt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_INFRASTRUCTURE">
+			<Text>Monumentaliteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_INFRASTRUCTURE_BONUS_GOLDEN_AGE">
+			<Text>Gouden Eeuw Monumentaliteit:[NEWLINE]+2 [ICON_Movement] verplaatsing voor alle bouwers. Je kunt burgereenheden kopen met [ICON_Faith] geloof. Bouwers en kolonisten zijn 30% goedkoper te koop met [ICON_FAITH] geloof en [ICON_GOLD] goud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_INFRASTRUCTURE_BONUS_NORMAL_AGE">
+			<Text>Toewijdingsbonus Monumentaliteit:[NEWLINE]Krijg +1 tijdperkscore telkens als je een nieuwe gespecialiseerde wijk bouwt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_INFRASTRUCTURE_BONUS_DARK_AGE">
+			<Text>Toewijdingsbonus Monumentaliteit:[NEWLINE]Krijg +1 tijdperkscore telkens als je een nieuwe gespecialiseerde wijk bouwt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_MILITARY">
+			<Text>Te wapen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_MILITARY_BONUS_GOLDEN_AGE">
+			<Text>Gouden Eeuw Te wapen!:[NEWLINE]Ontgrendelt een speciale casus belli die 75% minder straffen voor oorlogszucht geeft dan een formele oorlog en direct na het veroordelen van het doelwit kan worden gebruikt. +15% [ICON_Production] productie voor militaire eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_MILITARY_BONUS_NORMAL_AGE">
+			<Text>Toewijdingsbonus Te wapen!:[NEWLINE]Krijg +1 tijdperkscore telkens als je in een gevecht een niet-barbaars korps doodt en +2 tijdperkscore telkens als je in een gevecht een niet-barbaars leger doodt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_MILITARY_BONUS_DARK_AGE">
+			<Text>Toewijdingsbonus Te wapen!:[NEWLINE]Krijg +1 tijdperkscore telkens als je in een gevecht een niet-barbaars korps doodt en +2 tijdperkscore telkens als je in een gevecht een niet-barbaars leger doodt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_RELIGIOUS">
+			<Text>Uittocht van de evangelisten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_RELIGIOUS_BONUS_GOLDEN_AGE">
+			<Text>Gouden Eeuw Uittocht van de evangelisten:[NEWLINE]+2 [ICON_Movement] verplaatsing voor alle missionarissen, apostelen en inquisiteurs. Bovendien krijgen nieuw opgeleide eenheden +2 acties. +4 [ICON_GreatProphet] punten voor Grote Profeten per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_RELIGIOUS_BONUS_NORMAL_AGE">
+			<Text>Toewijdingsbonus Uittocht van de evangelisten:[NEWLINE]Krijg +2 tijdperkscore telkens als je een stad voor het eerst bekeert tot de door jou gestichte religie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_RELIGIOUS_BONUS_DARK_AGE">
+			<Text>Toewijdingsbonus Uittocht van de evangelisten:[NEWLINE]Krijg +2 tijdperkscore telkens als je een stad voor het eerst bekeert tot de door jou gestichte religie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_SCIENTIFIC">
+			<Text>Vrij onderzoek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_SCIENTIFIC_BONUS_GOLDEN_AGE">
+			<Text>Gouden Eeuw Vrij onderzoek:[NEWLINE][ICON_TechBoosted] Eureka's leveren nog eens 10% van de kosten van een technologie op. De nabijheidsbonus voor [ICON_GOLD] goud van het commercieel centrum en de haven geeft ook [ICON_Science] wetenschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_SCIENTIFIC_BONUS_NORMAL_AGE">
+			<Text>Toewijdingsbonus Vrij onderzoek:[NEWLINE]Krijg +1 tijdperkscore voor elke [ICON_TechBoosted] Eureka die je behaalt. +1 tijdperkscore voor het bouwen van een gebouw dat wetenschap als basisopbrengst levert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_SCIENTIFIC_BONUS_DARK_AGE">
+			<Text>Toewijdingsbonus Vrij onderzoek:[NEWLINE]Krijg +1 tijdperkscore voor elke [ICON_TechBoosted] Eureka die je behaalt. +1 tijdperkscore voor het bouwen van een gebouw dat wetenschap als basisopbrengst levert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_TOURISM">
+			<Text>Was je maar hier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_TOURISM_BONUS_GOLDEN_AGE">
+			<Text>Gouden Eeuw Was je maar hier:[NEWLINE]Steden met een [ICON_Governor] gouverneur krijgen +50% [ICON_Tourism] toerisme van wereldwonderen. +100% [ICON_Tourism] toerisme voor alle nationale parken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_TOURISM_BONUS_NORMAL_AGE">
+			<Text>Toewijdingsbonus Was je maar hier:[NEWLINE]Krijg +1 tijdperkscore voor elk opgegraven artefact.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_TOURISM_BONUS_DARK_AGE">
+			<Text>Toewijdingsbonus Was je maar hier:[NEWLINE]Krijg +1 tijdperkscore voor elk opgegraven artefact.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_NO_MOMENTS_TO_SHOW">
+			<Text>Je beschaving heeft nog geen historische momenten beleefd.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

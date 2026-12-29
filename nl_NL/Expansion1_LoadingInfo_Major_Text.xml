@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_CHANDRAGUPTA">
+			<Text>Vertrouw op je ambitie, Chandragupta, want zij bracht je ertoe heel India te verenigen. Laat je oorlogsolifanten los op elke rivaal die je naam vervloekt, trotse Mauryakoning. Zodra je het land voor je volk hebt teruggewonnen, zullen je trapputten het zien opbloeien. Mogen de grenzen van je rijk zich eeuwig uitbreiden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_GENGHIS_KHAN">
+			<Text>Genghis Khan, je sluwheid bouwde vanaf de rug van je paard een rijk voor Mongolië. Val vijandelijke cavalerie altijd aan, want een overwinning kan haar in jouw gelederen brengen. Stuur je snelle en machtige Keshigs om je burgers sneller door het land te voeren. Weldra zul je de wereld het gestage tromgeroffel van de Mongoolse cavalerie leren kennen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_LAUTARO">
+			<Text>Jij hebt de Mapuche niet bevrijd, jonge Lautaro: je inspireerde hen zichzelf te bevrijden. Bouw totems om je voorouders te eren en hun nazaten moed te geven. Zulke trots zal de harten van je cavalerie vullen als zij haar rooftochten in vijandelijk land verdubbelt. Sta naast de Mapuche, bijldrager, en werp één enkele schaduw.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_POUNDMAKER">
+			<Text>Poundmaker, je draagt het lot van de Cree zonder te klagen. Niemand twijfelt aan de bekwaamheid van je krijgers, maar zij vertrouwen op jouw wijsheid: je vijanden treffen heeft geen zin als je je eigen huis niet kunt beschermen. Terwijl de wereld onverwacht verandert, verbinden je bondgenootschappen je met een blijvende toekomst. Wie alleen staat, sterft alleen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_ROBERT_THE_BRUCE">
+			<Text>Robert the Bruce, als onwrikbare verdediger van Schotland ben je geen vreemde voor de oorlog, maar je zoekt die zelden zelf op. Als je je volk gelukkig houdt, inspireer je het tot grootse daden. Laat iedereen die misbruik maakt van je zwakkere buren kennismaken met je onverschrokken Highlanders. Zij kunnen hun de ware betekenis van vrijheid leren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_SEONDEOK">
+			<Text>Koningin Seondeok, de sterren onthullen dat jij Korea naar grootsheid leidt. Bouw Seowons om je volk te onderwijzen, want het mag de geheimen van de wereld ontdekken. Trakteer wie je kennis wil stelen op een regen van raketvuur uit je Hwacha. Reik naar de hemel, scherpzinnige koningin, en je volk zal met je meereiken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_SHAKA">
+			<Text>Slimme Shaka, koning van de Zoeloes, je soldaten zullen een rijk voor je winnen. De Impi-krijgers onder jouw bevel omsingelen en verslaan iedereen die zich tegen hen keert. De onverzettelijke legers van de Zoeloes zullen bewijzen dat je kracht in aantallen ligt. Je hoeft niet met elke buur oorlog te voeren, maar laat ze maar denken dat je het zou kunnen doen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_TAMAR">
+			<Text>Felle Tamar, alleen een dwaas kan de ware maat van Georgië verkeerd inschatten. Achtervolg je vijanden met trouwe clanleden die toeslaan vanuit de heuvels. Moedig je vijanden aan zich te pletter te lopen op de standvastige muren van je steden. De legers van je protectoraten zullen hen op de vlucht neerhalen. Als je geen dwazen duldt, grote koningin, zal Georgië niet lijden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_WILHELMINA">
+			<Text>Koningin Wilhelmina, je zult Nederland tot het uiterste verdedigen. Verander de kust in landbouwgrond met Nederlands vernuft. Je burgers zullen het land zeer efficiënt bewerken, in de wetenschap dat ze onder de bescherming van je machtige oorlogsschepen staan. Drijf bovenal handel met iedereen die je ontmoet. Een goede overeenkomst kan van een vijand een vriend maken, en zo niet, dan betaalt het geld je verzet.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

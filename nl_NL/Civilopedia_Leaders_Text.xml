@@ -743,7 +743,7 @@
 			<Text>Teddy hanteert een grote stok op zijn continent, maar als je hem met rust laat, zal hij vredig blijven. Probeer hem gewoon niet te omcirkelen tot een cultuuroverwinning.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_T_ROOSEVELT_CHAPTER_DETAILED_BODY">
-			<Text>In het begin van het spel is het enige Amerikaanse voordeel +5 [ICON_Strength] Combat Strength op hun thuiscontinent. Ze zullen snel over hun continent willen uitbreiden en zich willen verplaatsen om de steun te krijgen van de nabijgelegen stadstaten. Met dubbele-sterkte overheid legacy bonussen, is hun keuze van de overheid belangrijk, hoewel klassieke Republiek en democratie het meest nuttig zijn met Amerika's voorkeur: een cultuur overwinning. Met hun Film Studio, National Park-bonus en twee post-industriële unieke eenheden schitteren ze vanaf de 20ste eeuw.</Text>
+			<Text>In het begin van het spel is +5 [ICON_Strength] gevechtskracht op het eigen continent het enige voordeel van Amerika. Het wil zich snel over het continent uitbreiden en de steun van nabijgelegen stadstaten winnen. Omdat diplomatieke beleidsplaatsen veranderen in plaatsen voor vrije keuze, is de keuze van de regeringsvorm belangrijk. De klassieke republiek en de republiek van kooplui passen het best bij de voorkeur van Amerika: een cultuuroverwinning. Overweeg ook om toe te werken naar het Nationaal historisch museum op het regeringsplein. Met de filmstudio, de bonus voor nationale parken en twee unieke eenheden van na het industriële tijdperk schittert Amerika vanaf de 20e eeuw.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_VICTORIA_TITLE">
 			<Text>Victoria</Text>

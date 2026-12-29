@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_CITY_NAME_BABYLON">
+			<Text>Babylon</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

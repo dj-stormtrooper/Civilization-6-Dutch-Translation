@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_SPEC_OPS_NAME">
+			<Text>Speciale eenheid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_SPEC_OPS_DESCRIPTION">
+			<Text>Verkenningseenheid uit het atoomtijdperk. Kan vanaf een bevriend gebiedsdeel per parachute landen op een locatie tot 7 gebiedsdelen verderop (12 vanaf een vliegveld of landingsbaan). Kan ondersteuningseenheden rechtstreeks aanvallen zonder eerst de gevechtseenheid uit te schakelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_DRONE_NAME">
+			<Text>Drone</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_DRONE_DESCRIPTION">
+			<Text>Ondersteuningseenheid uit het atoomtijdperk. Geeft belegeringseenheden binnen 1 gebiedsdeel +1 [ICON_Range] bereik en +5 [ICON_Bombard] bombardeerkracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_PIKE_AND_SHOT_NAME">
+			<Text>Piek en musket</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_PIKE_AND_SHOT_DESCRIPTION">
+			<Text>Anticavalerie-eenheid uit de late renaissance.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_SUPPLY_CONVOY_NAME">
+			<Text>Bevoorradingskonvooi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_SUPPLY_CONVOY_DESCRIPTION">
+			<Text>Ondersteuningseenheid uit de moderne tijd. Verhoogt de genezing van aangrenzende eenheden. Geeft eenheden 1 extra [ICON_Movement] verplaatsing als ze hun verplaatsing naast het konvooi beginnen.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

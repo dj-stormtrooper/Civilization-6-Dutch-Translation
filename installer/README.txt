@@ -15,13 +15,12 @@ Uninstall removes only the files that Install added.
 
 WHAT TO TEST
 1. Base game: menus, some turns, save, and load that save again.
-2. Expansions: only 35 entries are in Dutch so far, as a test. Start a new
-   game with the Gathering Storm rules and look for these:
-   - Create Game, civilization list: Nederland (Rise and Fall),
-     Zweden and Hongarije (Gathering Storm)
-   - In the game: Gouverneurs and Tijdperkvoortgang (Rise and Fall),
-     Wereldklimaat (Gathering Storm)
-   Other expansion text is still English. That is expected.
+2. Rise and Fall: start a new game with the Rise and Fall or Gathering Storm rules
+   and look at the governors, loyalty in a city, the era score, the alliances and
+   the Civilopedia. These should all be in Dutch.
+3. Leader abilities: in Create Game, look at Poland and other DLC leaders.
+4. Most other Gathering Storm text and much DLC text is still English. That is
+   expected.
 
 PREFER TO DO IT BY HAND?
 Copy the "Text" folder from this package into

@@ -236,7 +236,7 @@
 			<Text>Sluit een defensief pact. Als een lid van het bondgenootschap wordt aangevallen, zullen alle leden automatisch de oorlog verklaren aan de agressor.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_ALLIANCE_DESCRIPTION">
-			<Text>Sluit een bondgenootschap met een verklaarde vriend. Bondgenoten mogen geen oorlog voeren, hebben automatisch open grenzen en ontvangen ieder een casus belli gericht tegen een agressieve beschaving als een van de bondgenoten een stad verliest.</Text>
+			<Text>Sluit een bondgenootschap met een verklaarde vriend. Bondgenoten mogen geen oorlog met elkaar voeren, hebben automatisch open grenzen, vormen automatisch een defensief pact en ontvangen ieder een casus belli tegen een agressieve beschaving als een van de bondgenoten een stad verliest.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_RESIDENT_EMBASSY_DESCRIPTION">
 			<Text>Richt een permanente ambassade op bij deze macht. Indien aanvaard zal de ontvanger een beetje vriendelijker en een niveau toegankelijker worden en de [ICON_Capital] hoofdstad van de ontvanger zal worden onthuld.</Text>

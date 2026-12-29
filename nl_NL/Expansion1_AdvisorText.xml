@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_GOVERNOR_INTRO">
+			<Text>Naarmate onze maatschappelijke kennis groeit, groeien ook onze bestuursmethoden. Als we hiermee doorgaan, kunnen we een gouverneur benoemen om onze macht in de steden te versterken.[NEWLINE][NEWLINE]Gouverneurs verbeteren de loyaliteit van hun stad aanzienlijk en geven haar bonussen op basis van de promoties die je voor hen kiest. Om nieuwe gouverneurs te benoemen of bestaande te bevorderen hebben we gouverneurstitels nodig. Die krijgen we vooral door bepaalde ontplooiingen te voltooien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_FIRST_GOVERNOR_POINT">
+			<Text>We kunnen nu een gouverneur voor onze beschaving benoemen. Deze gouverneur is een krachtige en productieve aanwinst voor de stad waaraan je hem of haar toewijst. Ik raad je aan zo snel mogelijk een kandidaat te kiezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_SECOND_GOVERNOR_POINT">
+			<Text>We krijgen opnieuw de kans om ons bestuur te versterken. We kunnen een van onze bestaande gouverneurs bevorderen of nog een nieuwe gouverneur voor onze beschaving benoemen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_FIRST_GOVERNOR_ASSIGNMENT">
+			<Text>Onze gouverneur is nu onderweg naar de toegewezen stad. Het duurt even voordat die zich daar heeft gevestigd. Daarna komen de talenten van de gouverneur tot hun recht en wordt ons gezag er sterker.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CITY_LOSING_LOYALTY">
+			<Text>We verliezen loyaliteit in een van onze steden. Als dit doorgaat, dreigen we de stad kwijt te raken. Als we er een van onze gouverneurs heen sturen, versterken we ons gezag en winnen we de loyaliteit van de burgers.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CITY_LOST_LOYALTY_TO_FOREIGN">
+			<Text>We hebben de loyaliteit van een van onze steden volledig verloren, en de stad heeft zich bij een buitenlandse macht aangesloten. Om haar terug te krijgen, moeten we haar loyaliteit aan de nieuwe eigenaar ontfutselen of militair geweld gebruiken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CITY_LOST_LOYALTY_TO_INDEPENDENT">
+			<Text>We hebben de loyaliteit van een van onze steden volledig verloren, en de stad heeft zich onafhankelijk verklaard. Om haar terug te krijgen, moeten we haar loyaliteit terugwinnen of militair geweld gebruiken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CITY_LOST_LOYALTY_TO_INDEPENDENT_THIRD_PARTY">
+			<Text>Na een verlies van loyaliteit heeft een nabije buitenlandse stad zich onafhankelijk verklaard van haar vroegere beschaving. Ze is nu een Vrije Stad. Als we haar loyaliteit winnen of militair geweld gebruiken, kunnen we haar bij onze eigen beschaving voegen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CITY_WON_LOYALTY_FROM_FOREIGN">
+			<Text>Een buitenlandse stad is niet langer loyaal aan haar vroegere eigenaar, maar aan ons, en vraagt om zich bij onze grote beschaving te mogen aansluiten!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CITY_WON_LOYALTY_FROM_INDEPENDENT">
+			<Text>Een onafhankelijke stad heeft ons trouw gezworen en vraagt om zich bij onze grote beschaving te mogen aansluiten!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CONQUERED_CITY_LOYALTY">
+			<Text>We hebben een nieuwe stad bij onze beschaving gevoegd. Om haar te behouden, moeten we de loyaliteit van haar burgers op peil houden. Een gouverneur hierheen sturen helpt daarbij.[NEWLINE][NEWLINE]Als de bezette stad nog steeds problemen heeft met loyaliteit, kunnen we er een militaire eenheid stationeren om de loyaliteit verder te verbeteren. Houd de loyaliteit van onze nieuwe bezette stad in de gaten, anders kan ze in opstand komen en een Vrije Stad worden die we opnieuw moeten innemen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_ALLIANCES_1">
+			<Text>Nu we vriendschappelijke betrekkingen met een naburige beschaving hebben, is het verstandig de band te versterken met een bondgenootschap. Dat bevestigt niet alleen onze status, maar levert beide beschavingen ook voordelen op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_ALLIANCES_2">
+			<Text>Onze bondgenootschappen zijn maar korte tijd geldig. Om ze te behouden, moeten we onze vriendschapsverklaring vernieuwen en een nieuw bondgenootschap voorstellen. Als we een bondgenootschap in stand houden, wordt het sterker en geeft het nog grotere voordelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_EMERGENCY_1">
+			<Text>We kunnen ons met andere beschavingen verenigen tegen een grotere dreiging, maar we moeten dit goed overwegen. Als we meedoen en slagen, worden we beloond. Maar als we meedoen en onze missie mislukt, wordt de vijand sterker.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_EMERGENCY_2">
+			<Text>We hebben onze missie met succes voltooid en onze beloning ontvangen. Voorlopig zou dat de agressor moeten tegenhouden, en mocht die het weer proberen, dan zijn we nu beter voorbereid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_EMERGENCY_3">
+			<Text>Onze missie is mislukt, en de volgende keer tegen deze vijand wordt het nog zwaarder. Misschien moeten we dan overwegen de andere kant op te kijken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_EMERGENCY_4">
+			<Text>Onze daden hebben de hele wereld verontrust, en andere beschavingen hebben zich verenigd om ons te stoppen. We kennen hun doel en moeten ons verdedigen als we sterk willen blijven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_EMERGENCY_5">
+			<Text>We hebben ons in deze crisis met succes verdedigd en zijn er nu sterker door. Ze zullen zich wel twee keer bedenken voordat ze ons weer dwarszitten!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_EMERGENCY_6">
+			<Text>We hebben ons in deze crisis niet kunnen verdedigen. Onze vijanden zijn nu sterker en vastberadener om ons te verslaan!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_GAME_ERA_CHANGING_SOON">
+			<Text>Beschavingen hebben nieuwe technologieën en ontplooiingen ontdekt, en binnenkort breekt er voor de hele wereld een nieuw tijdperk aan. Onze daden in dit tijdperk kunnen onze beschaving naar een Gouden Eeuw leiden. Of misschien staan ons donkerdere dagen te wachten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_GAME_ERA_CHANGED">
+			<Text>De geschiedenis schrijdt voort en de wereld is een nieuw tijdperk ingegaan. Onze daden uit het recente verleden kunnen onze beschaving een Gouden Eeuw of een Donkere Eeuw brengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_ENTER_GOLDEN_AGE">
+			<Text>Geweldig nieuws! Onze prestaties hebben onze beschaving een Gouden Eeuw gebracht. In deze tijd is onze beschaving sterker en loyaler dan ooit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_ENTER_DARK_AGE">
+			<Text>We zijn in een Donkere Eeuw beland. De loyaliteit van onze steden komt onder druk te staan, maar met genoeg inspanning moeten we deze Donkere Eeuw te boven kunnen komen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_OVERCOME_DARK_AGE">
+			<Text>Verheug je! Onze Donkere Eeuw is voorbij en onze beschaving is op weg naar een nog mooiere toekomst. Onze volgende Gouden Eeuw wordt werkelijk glorieus.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_DARK_AGE_TO_DARK_AGE">
+			<Text>Helaas zijn we er niet in geslaagd deze Donkere Eeuw achter ons te laten. We moeten vastberadener worden en deze tegenslag overwinnen als onze beschaving in deze wereld wil overleven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PRIDE_MOMENT_COMMEMORATION">
+			<Text>Het is tijd om te kiezen welke prestaties we in onze geschiedenis gedenken. Dit inspireert ons volk om verder te gaan op het pad dat jij kiest.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PRIDE_MOMENT_TRIGGERED">
+			<Text>Onze beschaving heeft iets historisch bereikt, dat het waard is om generaties lang gevierd en herinnerd te worden. Zulke prestaties helpen onze beschaving een Gouden Eeuw te bereiken en een Donkere Eeuw te vermijden.[NEWLINE][NEWLINE]Elk van deze historische momenten verhoogt onze tijdperkscore. Die bepaalt welke eeuw we in het volgende tijdperk krijgen, dus we moeten zo veel mogelijk historische momenten nastreven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_GOV_DISTRICT_1">
+			<Text>We kunnen nu een nationale wijk bouwen! Er mag er maar één in ons rijk staan, dus kies de plek zorgvuldig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_GOV_DISTRICT_1a">
+			<Text>We kunnen nu kiezen waar we onze regeringsgebouwen bouwen. We mogen er in ons rijk maar één zo'n wijk voor aanwijzen, dus kies zorgvuldig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_GOV_DISTRICT_2">
+			<Text>De gebouwen in je nieuwe wijk gedenken je regeringsvorm op het moment van bouwen en leveren beleid op dat de effecten van die regeringsvorm aanvult.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_GOV_DISTRICT_2a">
+			<Text>Mag ik voorstellen een regeringsgebouw te bouwen om onze huidige regeringsvorm te gedenken en te versterken?[NEWLINE][NEWLINE]Telkens als we een nieuw regeringsgebouw bouwen, ontgrendelen we nalatenschapsbeleid op basis van onze huidige regeringsvorm. Dit beleid is een krachtige herinnering aan ons verleden, die we kunnen meenemen naar toekomstige regeringsvormen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_GOV_DISTRICT_3">
+			<Text>Je Nationaal Bureau heeft nieuw beleid ontgrendeld. Overweeg het in te zetten zodra je beleid weer kan worden aangepast.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_GOV_DISTRICT_3a">
+			<Text>Je Nationaal Hof heeft nieuw beleid ontgrendeld. Overweeg het in te zetten zodra je beleid weer kan worden aangepast.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_GOV_DISTRICT_3b">
+			<Text>De voltooiing van ons regeringsgebouw heeft nieuw beleid ontgrendeld. Als we het in onze regering opnemen, kan het ons volk enorm helpen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_GOV_DISTRICT_3c">
+			<Text>De voltooiing van dit gebouw heeft onze beleidsmakers geïnspireerd! Als we dit nieuwe beleid in onze regering invoeren, kan het ons volk enorm helpen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_LOYALTY_PRESSURE">
+			<Text>Door een nieuwe stad te stichten is onze beschaving gegroeid! Nu ons rijk meer dan één stad telt, is het belangrijk de loyaliteit van onze burgers in de gaten te houden. Als de loyaliteit daalt, werkt de stad minder goed. Daalt ze tot 0, dan verklaart de stad zich onafhankelijk en wordt ze een Vrije Stad. Dat kan andere beschavingen ook overkomen, dus let op kansen om anderen te destabiliseren en misschien zelfs een Vrije Stad bij je eigen rijk te voegen![NEWLINE][NEWLINE]Loyaliteit wordt vooral beïnvloed door het aantal en de nationaliteit van de burgers in en rond de stad. Een grote eigen bevolking binnen 9 gebiedsdelen verbetert je loyaliteit elke beurt. De bevolking van andere beschavingen binnen 9 gebiedsdelen verlaagt haar. Hoe dichter steden bij elkaar liggen, hoe groter het effect. Bovendien is het effect veel sterker voor beschavingen in een Gouden Eeuw en zwakker in een Donkere Eeuw.[NEWLINE][NEWLINE]Je kunt de loyaliteit van je steden ook verzekeren door een gouverneur toe te wijzen en voor genoeg voorzieningen te zorgen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_LOYALTY_INTRO">
+			<Text>OM DE LOYALITEIT TE VERBETEREN:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_MARTIAL_LAW">
+			<Text>[NEWLINE][NEWLINE]Houd hier een militaire eenheid om de bezettingsstraf tegen te gaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_GOVERNOR">
+			<Text>[NEWLINE][NEWLINE]Vestig hier een [ICON_Governor] gouverneur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_AMBASSADOR">
+			<Text>[NEWLINE][NEWLINE]Vestig een bevorderde [ICON_Governor] gouverneur (Diplomaat) in een stad binnen 9 gebiedsdelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_DARK_AGE">
+			<Text>[NEWLINE][NEWLINE]Vermijd een Donkere Eeuw in het volgende tijdperk, zodat je [ICON_Citizen] burgers meer loyaliteit geven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_GOLDEN_AGE">
+			<Text>[NEWLINE][NEWLINE]Verdien een Gouden Eeuw in het volgende tijdperk, zodat je [ICON_Citizen] burgers meer loyaliteit geven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_CITY_PLACEMENT">
+			<Text>[NEWLINE][NEWLINE]Zorg voor zo veel mogelijk eigen steden en [ICON_Citizen] burgers binnen 9 gebiedsdelen, en zo min mogelijk buitenlandse steden en [ICON_Citizen] burgers binnen 9 gebiedsdelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_CITY_HAPPINESS">
+			<Text>[NEWLINE][NEWLINE]Maak je volk gelukkiger door de [ICON_Amenities] voorzieningen in deze stad te verhogen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_CITY_STARVATION">
+			<Text>[NEWLINE][NEWLINE]Zorg voor meer [ICON_Food] om te voorkomen dat je volk honger lijdt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_BREAD_AND_CIRCUSES">
+			<Text>[NEWLINE][NEWLINE]Laat een nabije stad het project Brood en spelen uitvoeren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_RELIGIOUS_FOLLOWERS">
+			<Text>[NEWLINE][NEWLINE]Zorg dat de [ICON_Citizen] burgers van de stad jouw religie volgen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_CULTURAL_ALLIANCE">
+			<Text>[NEWLINE][NEWLINE]Sluit een cultureel bondgenootschap met een buur om te voorkomen dat diens [ICON_Citizen] burgers een negatief effect hebben</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_WELCOME">
+			<Text>Welkom bij Civilization VI: Rise and Fall! Deze gids laat je kennismaken met de nieuwe functies van deze uitbreiding. Meer informatie vind je in de Civilopedia en bij de adviseur.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_ERAS">
+			<Text>Verdien historische momenten door grootse daden te verrichten in het spel. Elk moment geeft punten voor je tijdperkscore en is terug te zien in je tijdlijn. De tijdperkscore geeft aan hoe goed je beschaving het in het huidige tijdperk doet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_ERAS_DETAILS_1">
+			<Text>Historische momenten leggen belangrijke gebeurtenissen in het spel vast. Elk tijdperk heeft historische momenten, bijvoorbeeld voor het vernietigen van een barbarenkamp, het stichten van nieuwe steden, het ontdekken van nieuwe continenten, je eerste unieke eenheid of een reis rond de wereld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_AGES">
+			<Text>Volg je tijdperkscore om in het volgende tijdperk een Donkere Eeuw te vermijden of een Gouden Eeuw te verdienen. Als je de blauwe meter vult, vermijd je een Donkere Eeuw. Als je de gouden meter vult, verdien je een Gouden Eeuw. Gouden en Donkere Eeuwen geven je bonussen en kunnen de loyaliteit van de burgers in je steden beïnvloeden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_AGES_DETAILS_1">
+			<Text>Volg je tijdperkscore om in het volgende tijdperk een Donkere Eeuw te vermijden of een Gouden Eeuw te verdienen. Als je de blauwe meter vult, vermijd je een Donkere Eeuw. Als je de gouden meter vult, verdien je een Gouden Eeuw. Gouden en Donkere Eeuwen geven je bonussen en kunnen de loyaliteit van de burgers in je steden beïnvloeden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_AGES_DETAILS">
+			<Text>{LOC_TUTORIAL_XP1_INTRO_AGES_DETAILS_2}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP1_INTRO_AGES_DETAILS_3}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_AGES_DETAILS_2">
+			<Text>Donkere Eeuwen zijn moeilijke tijden voor je volk. Door de lagere loyaliteit kunnen steden aan de rand van je beschaving vertrekken en onafhankelijk worden, of door andere spelers worden veroverd en bij hun beschaving gevoegd. Wees niet te bezorgd als je in een Donkere Eeuw belandt, want je maakt kans op een Heroïsche Eeuw. In een Donkere Eeuw is je drempel voor een Gouden Eeuw lager, en als je die drempel haalt, krijg je een Heroïsche Eeuw. Ook krijg je toegang tot speciaal, sterk sociaal beleid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_AGES_DETAILS_3">
+			<Text>Een Gouden Eeuw is een tijd van grote voorspoed voor je volk. Niet alleen blijven je steden eerder bij je beschaving, maar misschien weet je zelfs nabije steden voor je beschaving te winnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_LOYALTY">
+			<Text>Loyaliteit geeft aan hoe trouw de [ICON_Citizen] burgers van je steden aan je beschaving zijn. Als de loyaliteit 0 bereikt, komt de stad in opstand en wordt ze een Vrije Stad, die met legers of loyaliteitsdruk kan worden opgeëist.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_LOYALTY_DETAILS">
+			<Text>{LOC_TUTORIAL_XP1_INTRO_LOYALTY_DETAIL_1}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP1_INTRO_LOYALTY_DETAIL_2}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_LOYALTY_DETAIL_1">
+			<Text>Veel factoren beïnvloeden de loyaliteit van een stad. Gouverneurs, Gouden of Donkere Eeuwen en loyaliteitsdruk van nabije steden zijn de belangrijkste, maar ook je keuze van sociaal beleid, spionageoperaties en de aanwezigheid van militaire eenheden hebben invloed.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_LOYALTY_DETAIL_2">
+			<Text>Als je de loyaliteit van je steden hoger houdt dan die van nabije beschavingen, kun je die steden misschien van je tegenstanders losmaken en voor je eigen beschaving winnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_GOVERNORS">
+			<Text>[ICON_Governor] Gouverneurs kunnen de loyaliteit van een stad stabiliseren. [ICON_Governor] Gouverneurs hebben ook unieke vaardigheden die je met titels ontgrendelt. Die geven speciale voordelen in de stad waaraan de [ICON_Governor] gouverneur is toegewezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_GOVERNORS_DETAILS">
+			<Text>{LOC_TUTORIAL_XP1_INTRO_GOVERNORS_DETAILS_1}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP1_INTRO_GOVERNORS_DETAILS_2}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_GOVERNORS_DETAILS_1">
+			<Text>Een [ICON_Governor] gouverneur kan veel meer dan de loyaliteit van een stad verhogen! Elke [ICON_Governor] gouverneur heeft unieke promoties. Daarmee kan de toegewezen stad bijvoorbeeld wijken kopen met goud, niet worden belegerd of unieke landverbeteringen bouwen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_GOVERNORS_DETAILS_2">
+			<Text>Telkens als je een gouverneurstitel krijgt, moet je kiezen: een van je bestaande gouverneurs bevorderen of een nieuwe [ICON_Governor] gouverneur werven. Denk vooruit over hoe je je [ICON_Governor] gouverneurs in de loop van het spel wilt inzetten, en wees niet bang je [ICON_Governor] gouverneurs aan andere steden toe te wijzen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_ALLIANCES">
+			<Text>Bondgenootschappen zijn nu gespecialiseerd en elk type geeft een eigen voordeel. Na verloop van tijd kun je een bondgenootschap versterken, zodat het nog krachtigere voordelen geeft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_EMERGENCIES">
+			<Text>Beschavingen kunnen zich verenigen en een noodsituatie uitroepen bij ingrijpende gebeurtenissen in het spel, zoals een kernaanval. Andere beschavingen roepen de noodsituatie uit tegen de speler die deze veroorzaakte. De partij die wint, krijgt een beloning.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_EMERGENCIES_DETAILS_1">
+			<Text>Bondgenootschappen richten zich op één aspect van je beschaving, zoals [Icon_Science] wetenschap, [Icon_Culture] cultuur, [Icon_Faith] geloof of handel. Elk bondgenootschap begint op niveau 1 en kan tot niveau 3 worden verbeterd. Je kunt met een andere beschaving maar één soort bondgenootschap tegelijk hebben.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_EMERGENCIES_DETAILS_2">
+			<Text>Bondgenootschappen van niveau 3 zijn erg krachtig. Een cultureel bondgenootschap van niveau 3 geeft je bijvoorbeeld een deel van het [Icon_Tourism] toerisme en de [Icon_Culture] cultuur van je bondgenoot, en met een economisch bondgenootschap van niveau 3 delen de bondgenoten al hun suzereinbonussen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_EMERGENCIES_DETAILS">
+			<Text>{LOC_TUTORIAL_XP1_INTRO_EMERGENCIES_DETAILS_1}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP1_INTRO_EMERGENCIES_DETAILS_2}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_CITYBANNER">
+			<Text>De stadsbanner is vernieuwd en toont belangrijke informatie duidelijker en sneller. Klik op het pictogram van je beschaving voor meer informatie over loyaliteit, of op het portret van de gouverneur om je [ICON_Governor] gouverneurs te beheren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_END">
+			<Text>Zal jouw beschaving opkomen of ondergaan? Hoe zul jij heersen in Sid Meier's Civilization VI?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP1_INTRO_END_DETAILS_1">
+			<Text>Je kunt deze informatie altijd teruglezen bij de adviseur, in de Civilopedia of door deze uitleg opnieuw te openen via de spelopties.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

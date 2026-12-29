@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_AUTOCRACY_NAME">
+			<Text>Autocratische nalatenschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_OLIGARCHY_NAME">
+			<Text>Oligarchische nalatenschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_CLASSICAL_REPUBLIC_NAME">
+			<Text>Republikeinse nalatenschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_MONARCHY_NAME">
+			<Text>Monarchale nalatenschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_THEOCRACY_NAME">
+			<Text>Theocratische nalatenschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_MERCHANT_REPUBLIC_NAME">
+			<Text>Nalatenschap van kooplui</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FASCISM_NAME">
+			<Text>Fascistische nalatenschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_COMMUNISM_NAME">
+			<Text>Communistische nalatenschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_DEMOCRACY_NAME">
+			<Text>Democratische nalatenschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_AFTER_ACTION_REPORTS_NAME">
+			<Text>Evaluatierapporten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_AFTER_ACTION_REPORTS_DESCRIPTION">
+			<Text>Alle eenheden krijgen +25% gevechtservaring.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_CIVIL_PRESTIGE_NAME">
+			<Text>Burgerlijk prestige</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_CIVIL_PRESTIGE_DESCRIPTION">
+			<Text>Gevestigde [ICON_GOVERNOR] gouverneurs met ten minste 2 promoties geven +1 [ICON_Amenities] voorziening en +2 [ICON_Housing] huisvesting.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_COMMUNICATIONS_OFFICE_NAME">
+			<Text>Communicatiebureau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_COMMUNICATIONS_OFFICE_DESCRIPTION">
+			<Text>[ICON_Governor] Gouverneurs geven hun stad +1 loyaliteit per beurt voor elke promotie die de [ICON_Governor] gouverneur heeft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_LIMITANEI_NAME">
+			<Text>Limitanei</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_LIMITANEI_DESCRIPTION">
+			<Text>+2 loyaliteit per beurt voor steden met een garnizoenseenheid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_PRAETORIUM_NAME">
+			<Text>Praetorium</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_PRAETORIUM_DESCRIPTION">
+			<Text>[ICON_Governor] Gouverneurs geven hun stad +2 loyaliteit per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_SECOND_STRIKE_CAPABILITY_NAME">
+			<Text>Tweede-aanvalscapaciteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_SECOND_STRIKE_CAPABILITY_DESCRIPTION">
+			<Text>Onderhoud van kernwapens verlaagd met 50% [ICON_Gold] goud per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_WISSELBANKEN_NAME">
+			<Text>Wisselbanken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_WISSELBANKEN_DESCRIPTION">
+			<Text>Je [ICON_TradeRoute] handelsroutes naar een stad van een bondgenoot leveren beide steden +2 [ICON_Food] voedsel en +2 [ICON_Production] productie op. Bondgenootschapspunten met alle bondgenoten stijgen met nog eens 0,25 per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_MONASTICISM_NAME">
+			<Text>Kloosterwezen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_ISOLATIONISM_NAME">
+			<Text>Isolationisme</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_LETTERS_OF_MARQUE_NAME">
+			<Text>Kaperbrieven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_ROBBER_BARONS_NAME">
+			<Text>Roofbaronnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_ELITE_FORCES_NAME">
+			<Text>Elitetroepen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_COLLECTIVISM_NAME">
+			<Text>Collectivisme</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_ROGUE_STATE_NAME">
+			<Text>Schurkenstaat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_MONASTICISM_DESCRIPTION">
+			<Text>+75% [ICON_Science] wetenschap in steden met een Heilige Plaats.[NEWLINE]MAAR: -25% [ICON_Culture] cultuur in alle steden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_TWILIGHT_VALOR_DESCRIPTION">
+			<Text>+5 [ICON_Strength] gevechtskracht voor alle melee-eenheden.[NEWLINE]MAAR: kan niet herstellen buiten je gebied.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_INQUISITION_DESCRIPTION">
+			<Text>Begin een inquisitie met 1 actie van een apostel. Alle religieuze eenheden +15 [ICON_Religion] religieuze gevechtskracht in bevriend gebied.[NEWLINE]MAAR: -25% [ICON_Science] wetenschap in alle steden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_ISOLATIONISM_DESCRIPTION">
+			<Text>Binnenlandse routes leveren +2 [ICON_Food] voedsel en +2 [ICON_Production] productie op.[NEWLINE]MAAR: je kunt geen kolonisten opleiden of kopen en geen nieuwe steden stichten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_LETTERS_OF_MARQUE_DESCRIPTION">
+			<Text>Kaperschepen: +100% [ICON_Production] productie en +2 [ICON_Movement] verplaatsing. Dubbele opbrengst van het plunderen van handelsroutes.[NEWLINE]MAAR: opbrengsten van [ICON_TradeRoute] handelsroutes -50%.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_ROBBER_BARONS_DESCRIPTION">
+			<Text>+50% [ICON_Gold] goud in steden met een aandelenbeurs. +25% [ICON_Production] productie in steden met een fabriek.[NEWLINE]MAAR: -2 [ICON_Amenities] voorzieningen in alle steden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_ELITE_FORCES_DESCRIPTION">
+			<Text>+100% gevechtservaring voor alle eenheden.[NEWLINE]MAAR: +2 [ICON_Gold] goud onderhoud voor elke gevechtseenheid en spion.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_COLLECTIVISM_DESCRIPTION">
+			<Text>Boerderijen +1 [ICON_Food] voedsel. Alle steden +2 [ICON_Housing] huisvesting. +100% nabijheidsbonussen voor industriegebieden.[NEWLINE]MAAR: punten voor [ICON_GreatPerson] Belangrijke Personen worden 50% langzamer verdiend.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_ROGUE_STATE_DESCRIPTION">
+			<Text>+50% [ICON_Production] productie voor projecten van het kernprogramma en kernwapens.[NEWLINE]MAAR: je verdient geen invloed voor nieuwe [ICON_Envoy] gezanten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_RAID_EXPANSION1_DESCRIPTION">
+			<Text>Opbrengsten van plunderingen en kustovervallen zijn +100%.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_RAID_EXPANSION1_ALT_DESCRIPTION">
+			<Text>Opbrengsten van plunderingen en kustovervallen zijn +50%.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_MILITARY_RESEARCH_EXPANSION1_DESCRIPTION">
+			<Text>Militaire academies, zeehavens en renaissancemuren leveren +2 [ICON_Science] wetenschap op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_PUBLIC_TRANSPORT_EXPANSION1_DESCRIPTION">
+			<Text>Ontvang 100 [ICON_Gold] goud per punt aantrekkingskracht van het gebiedsdeel als je een boerderij vervangt door een woonwijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_ECOMMERCE_EXPANSION1_DESCRIPTION">
+			<Text>+2 [ICON_Production] productie en +5 [ICON_Gold] goud van alle [ICON_TradeRoute] handelsroutes.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_TOTAL_WAR_EXPANSION1_DESCRIPTION">
+			<Text>Opbrengsten van plunderingen en kustovervallen zijn +100%. +50% beloning voor het plunderen van [ICON_TradeRoute] handelsroutes.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_TOTAL_WAR_EXPANSION1_ALT_DESCRIPTION">
+			<Text>Opbrengsten van plunderingen, kustovervallen en het plunderen van [ICON_TradeRoute] handelsroutes zijn +50%.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

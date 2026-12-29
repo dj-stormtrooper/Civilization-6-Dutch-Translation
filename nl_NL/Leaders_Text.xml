@@ -332,10 +332,10 @@
 			<Text>+2 [ICON_Science] wetenschap in je [ICON_Capital] hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCIENTIFIC_TRAIT_MEDIUM_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Science] wetenschap in iedere campuswijk.</Text>
+			<Text>+2 [ICON_Science] wetenschap in elke bibliotheek.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCIENTIFIC_TRAIT_LARGE_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Science] extra wetenschap in iedere campuswijk.</Text>
+			<Text>+2 [ICON_Science] wetenschap in elke universiteit.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_RELIGIOUS_TRAIT_NAME">
 			<Text>Religieuze stadstaat</Text>
@@ -347,10 +347,10 @@
 			<Text>+2 [ICON_Faith] geloof in de [ICON_Capital] hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_RELIGIOUS_TRAIT_MEDIUM_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Faith] geloof in iedere Heilige Plaats-wijk.</Text>
+			<Text>+2 [ICON_Faith] geloof in elk heiligdom.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_RELIGIOUS_TRAIT_LARGE_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Faith] extra geloof in iedere Heilige Plaats-wijk</Text>
+			<Text>+2 [ICON_Faith] geloof in elke tempel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_TRADE_TRAIT_NAME">
 			<Text>Handelsstadstaat</Text>
@@ -362,10 +362,10 @@
 			<Text>+4 [ICON_Gold] goud in de [ICON_Capital] hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_TRADE_TRAIT_MEDIUM_INFLUENCE_BONUS">
-			<Text>+4 [ICON_Gold] goud in ieder commercieel centrum.</Text>
+			<Text>+4 [ICON_Gold] goud in elke markt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_TRADE_TRAIT_LARGE_INFLUENCE_BONUS">
-			<Text>+4 [ICON_Gold] extra goud in ieder commercieel centrum.</Text>
+			<Text>+4 [ICON_Gold] goud in elke bank.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_CULTURAL_TRAIT_NAME">
 			<Text>Culturele stadstaat</Text>
@@ -377,10 +377,10 @@
 			<Text>+2 [ICON_Culture] cultuur in de [ICON_Capital] hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_CULTURAL_TRAIT_MEDIUM_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Culture] cultuur in ieder theaterplein.</Text>
+			<Text>+2 [ICON_Culture] cultuur in elk amfitheater.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_CULTURAL_TRAIT_LARGE_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Culture] extra cultuur in ieder theaterplein.</Text>
+			<Text>+2 [ICON_Culture] cultuur in elk kunstmuseum en archeologisch museum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_MILITARISTIC_TRAIT_NAME">
 			<Text>Militaristische stadstaat</Text>
@@ -392,10 +392,10 @@
 			<Text>+2 [ICON_Production] productie in de [ICON_Capital] hoofdstad bij het produceren van eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_MILITARISTIC_TRAIT_MEDIUM_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Production] productie in ieder kampement bij het produceren van eenheden.</Text>
+			<Text>+2 [ICON_Production] productie bij het produceren van eenheden in elke stad met een kazerne of stal.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_MILITARISTIC_TRAIT_LARGE_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Production] extra productie in ieder kampement bij het produceren van eenheden.</Text>
+			<Text>+2 [ICON_Production] productie bij het produceren van eenheden in elke stad met een wapenzaal.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_INDUSTRIAL_TRAIT_NAME">
 			<Text>Industriële stadstaat</Text>
@@ -407,10 +407,10 @@
 			<Text>+2 [ICON_Production] productie in de [ICON_Capital] hoofdstad bij het produceren van wonderen, gebouwen en wijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_INDUSTRIAL_TRAIT_MEDIUM_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Production] productie in ieder industriegebied bij het produceren van wonderen, gebouwen en wijken.</Text>
+			<Text>+2 [ICON_Production] productie bij het bouwen van wonderen, gebouwen en wijken in elke stad met een werkplaats.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_INDUSTRIAL_TRAIT_LARGE_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Production] extra productie in ieder industriegebied bij het produceren van wonderen, gebouwen en wijken.</Text>
+			<Text>+2 [ICON_Production] productie bij het bouwen van wonderen, gebouwen en wijken in elke stad met een fabriek.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_AMSTERDAM_NAME">
 			<Text>Amsterdam-suzerein-bonus</Text>
@@ -434,7 +434,7 @@
 			<Text>Carthago-suzerein-bonus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_CARTHAGE_DESCRIPTION">
-			<Text>Je kampementen voorzien in +1 [ICON_TradeRoute] handelsroutecapaciteit per wijk.</Text>
+			<Text>Landgevechtseenheden zijn 20% goedkoper om met [ICON_GOLD] goud te kopen voor elk gebouw in het kampement van die stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_GENEVA_NAME">
 			<Text>Geneve-suzerein-bonus</Text>
@@ -512,7 +512,7 @@
 			<Text>Preslav-suzerein-bonus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_PRESLAV_DESCRIPTION">
-			<Text>Je lichte en zware cavalerie-eenheden hebben +5 [ICON_Strength] gevechtskracht bij het vechten op heuvels.</Text>
+			<Text>Je steden krijgen +2 loyaliteit per beurt voor elk gebouw in hun kampement.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_SEOUL_NAME">
 			<Text>Seoul-suzerein-bonus</Text>
@@ -524,7 +524,7 @@
 			<Text>Stockholm-suzerein-bonus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_STOCKHOLM_DESCRIPTION">
-			<Text>Je wijken voorzien in +1 [ICON_GreatPerson] Belangrijk Persoon-punten van het type ([ICON_GreatWriter] Grote Schrijver, [ICON_GreatArtist] Grote Kunstenaar en [ICON_GreatMusician] Grote Muzikant voor theaterpleinen).</Text>
+			<Text>Je wijken met een gebouw geven +1 [ICON_GreatPerson] Belangrijk Persoon-punt van hun type ([ICON_GreatWriter] Grote Schrijver, [ICON_GreatArtist] Grote Kunstenaar en [ICON_GreatMusician] Grote Muzikant voor theaterpleinen met een gebouw).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_TORONTO_NAME">
 			<Text>Toronto-suzerein-bonus</Text>
@@ -542,7 +542,7 @@
 			<Text>Vilnius-suzerein-bonus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_VILNIUS_DESCRIPTION">
-			<Text>Wanneer je een nieuw tijdperk betreedt verdien je 1 willekeurig [ICON_CivicBoosted] 'Inspiratie'-moment uit dat tijdperk.</Text>
+			<Text>Voor het hoogste actieve bondgenootschapsniveau krijgen al je theaterpleinen +50% nabijheidsbonus.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_YEREVAN_NAME">
 			<Text>Yerevan-suzerein-bonus</Text>
@@ -587,7 +587,7 @@
 			<Text>Religieuze bekeerling</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_ROOSEVELT_COROLLARY_NAME">
-			<Text>Roosevelt Corollary</Text>
+			<Text>Roosevelt-corollarium</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SATYAGRAHA_NAME">
 			<Text>Satyagraha</Text>
@@ -599,7 +599,7 @@
 			<Text>De eerste keizer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_FLYING_SQUADRON_NAME">
-			<Text>Catherine's Flying Squadron</Text>
+			<Text>Catherine's vliegende eskader</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_TRAJANS_COLUMN_NAME">
 			<Text>Kolom van Trajanus</Text>

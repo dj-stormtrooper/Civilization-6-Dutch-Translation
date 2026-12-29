@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_GOLDEN_AGE_NAME">
+			<Text>Gouden Eeuw-oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WAR_TYPE_GOLDEN_AGE">
+			<Text>Gouden Eeuw-oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR_GOLDEN_AGE_WAR">
+			<Text>Gouden Eeuw-oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_WAR_NAME">
+			<Text>Noodoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR_EMERGENCY_WAR">
+			<Text>Noodoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WAR_OF_RETRIBUTION_NAME">
+			<Text>Vergeldingsoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IDEOLOGICAL_WAR_NAME">
+			<Text>Ideologische oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WAR_TYPE_IDEOLOGICAL">
+			<Text>Ideologische oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR_IDEOLOGICAL_WAR">
+			<Text>Ideologische oorlog</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -248,7 +248,7 @@
 			<Text>+1 [ICON_Production] productie van mijnen op strategische hulpbronnen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_GODDESS_OF_FESTIVALS_DESCRIPTION">
-			<Text>+1 [ICON_Food] voedsel van [ICON_RESOURCE_WINE] wijn-, [ICON_RESOURCE_INCENSE] wierook-, [ICON_RESOURCE_COCOA] cacao-, [ICON_RESOURCE_TOBACCO] tabak-, [ICON_RESOURCE_COFFEE] koffie- en [ICON_RESOURCE_TEA] theeplantages.</Text>
+			<Text>+1 [ICON_Food] voedsel van [ICON_RESOURCE_WINE] wijn-, [ICON_RESOURCE_INCENSE] wierook-, [ICON_RESOURCE_COCOA] cacao-, [ICON_RESOURCE_TOBACCO] tabaks-, [ICON_RESOURCE_OLIVES] olijven-, [ICON_RESOURCE_COFFEE] koffie- en [ICON_RESOURCE_TEA] theeplantages.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_ORAL_TRADITION_DESCRIPTION">
 			<Text>+1 [ICON_Culture] cultuur van [ICON_RESOURCE_BANANAS] bananen-, [ICON_RESOURCE_CITRUS] citrusvruchten-, [ICON_RESOURCE_COTTON] katoen-, [ICON_RESOURCE_DYES] verstoffen-, [ICON_RESOURCE_SILK] zijde-, [ICON_RESOURCE_SPICES] Specerijen- en [ICON_RESOURCE_SUGAR] suikerplantages.</Text>
@@ -329,7 +329,7 @@
 			<Text>Iedere Heilige Plaats- of theaterplein in een stad die deze religie aanhangt voorziet in +1 [ICON_Faith] geloof respectievelijk +1 [ICON_Culture] cultuur.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_PAPAL_PRIMACY_DESCRIPTION">
-			<Text>Typebonussen van stadstaten die deze religie aanhangen zijn 50% machtiger.</Text>
+			<Text>Als je een [ICON_ENVOY] gezant naar een stadstaat stuurt, voegt dat 200 religieuze druk toe aan die stadstaat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_PILGRIMAGE_DESCRIPTION">
 			<Text>+2 [ICON_Faith] geloof voor iedere stad die deze religie aanhangt in andere beschavingen en stadstaten.</Text>

@@ -280,7 +280,7 @@
 			<Text>Regenwoudgebiedsdelen voorzien in +1 nabijheidsbonus voor campus, commercieel centrum, Heilige Plaats en theaterplein. Voorzien ook in +1 [ICON_Housing] huisvesting voor aangrenzende woonwijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DYNASTIC_CYCLE_NAME">
-			<Text>Dynastic Cycle</Text>
+			<Text>Dynastieke cyclus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DYNASTIC_CYCLE_DESCRIPTION">
 			<Text>[ICON_TechBoosted] Eureka's en [ICON_CivicBoosted] Inspiraties leveren 60% van technologieën en ontplooiingen op in plaats van 50%.</Text>
@@ -292,19 +292,19 @@
 			<Text>Train bouwers in de helft van de tijd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_ADJACENT_DISTRICTS_NAME">
-			<Text>Meiji Restoration</Text>
+			<Text>Meiji-restauratie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_ADJACENT_DISTRICTS_DESCRIPTION">
 			<Text>Alle wijken ontvangen een extra standaard nabijheidsbonus voor het grenzen aan een andere wijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DOUBLE_ARCHAEOLOGY_SLOTS_NAME">
-			<Text>British Museum</Text>
+			<Text>Brits Museum</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DOUBLE_ARCHAEOLOGY_SLOTS_DESCRIPTION">
 			<Text>Ieder archeologisch museum biedt plaats aan 6 [ICON_GreatWork_Artifact] artefacten in plaats van 3 en kan twee archeologen tegelijk ondersteunen. Zij zijn automatisch gethematiseerd als ze 6 [ICON_GreatWork_Artifact] artefacten bevatten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_EXTRA_LIGHT_CAVALRY_NAME">
-			<Text>People of the Steppe</Text>
+			<Text>Volk van de steppe</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_EXTRA_LIGHT_CAVALRY_DESCRIPTION">
 			<Text>Ontvang iedere keer dat je een lichte cavalerie-eenheid of Saka bereden boogschutter traint een tweede cavalerie-eenheid of Saka.</Text>
@@ -316,7 +316,7 @@
 			<Text>Bonus tegen barbaren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_FIRST_CIVILIZATION_NAME">
-			<Text>Epic Quests</Text>
+			<Text>Epische zoektochten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_FIRST_CIVILIZATION_DESCRIPTION">
 			<Text>Wanneer je een barbaarse buitenpost inneemt ontvang je een 'stamdorp'-beloning bovenop het gebruikelijke [ICON_Gold] goud. Betaal de helft van de gebruikelijke kosten om stadstaateenheden te werven.</Text>
@@ -328,19 +328,19 @@
 			<Text>+15% [ICON_Production] productie richting wijken en wonderen indien geplaatst langs een rivier. Overstromingsvlakten blokkeren geen wijken en wonderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_PLATOS_REPUBLIC_NAME">
-			<Text>Plato's Republic</Text>
+			<Text>Plato's Republiek</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_PLATOS_REPUBLIC_DESCRIPTION">
 			<Text>Een extra vrije keuze-beleidsoptie in iedere regering.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_MOTHER_RUSSIA_NAME">
-			<Text>Mother Russia</Text>
+			<Text>Moeder Rusland</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_MOTHER_RUSSIA_DESCRIPTION">
 			<Text>Extra gebied bij het stichten van steden. +1 [ICON_Faith] geloof en +1 [ICON_Production] productie van toendra.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_LAST_PROPHET_NAME">
-			<Text>The Last Prophet</Text>
+			<Text>De laatste profeet</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_LAST_PROPHET_DESCRIPTION">
 			<Text>Ontvang automatisch de laatste [ICON_GreatProphet] Grote Profeet wanneer de een-na-laatste wordt geclaimd (als je nog geen [ICON_GreatProphet] Grote Profeet hebt verdiend). +1 [ICON_Science] wetenschap voor iedere buitenlandse stad die Arabië's religie aanhangt.</Text>
@@ -352,13 +352,13 @@
 			<Text>+2 [ICON_Food] voedsel, +2 [ICON_Production] productie en +4 [ICON_Gold] goud van iedere [ICON_GreatWork_Relic] relikwie, [ICON_GreatWork_Artifact] artefact en [ICON_GreatWork_Sculpture] Groot Kunstwerk bovenop de gebruikelijke [ICON_Culture] cultuur. Ontvang dubbele [ICON_GreatWriter] Grote Schrijver-, [ICON_GreatArtist] Grote Kunstenaar-, [ICON_GreatMusician] Grote Muzikant- en [ICON_GreatMerchant] Grote Koopmanpunten. Het paleis heeft plaats voor 5 Grootse Werken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_TREASURE_FLEET_NAME">
-			<Text>Treasure Fleet</Text>
+			<Text>Schatvloot</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_TREASURE_FLEET_DESCRIPTION">
 			<Text>Je kunt eerder een armada en vloot bouwen dan gebruikelijk (Mercantilisme). [ICON_TradeRoute] Handelsroutes tussen meerdere continenten ontvangen [ICON_Gold] goudbonus voor routes naar andere beschavingen en [ICON_Food] voedselbonus en [ICON_Production] productie voor routes tussen je eigen steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_FOUNDING_FATHERS_NAME">
-			<Text>Founding Fathers</Text>
+			<Text>Grondleggers</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_FOUNDING_FATHERS_DESCRIPTION">
 			<Text>Verdien alle verervingsbonussen in de helft van de tijd.</Text>
@@ -370,19 +370,19 @@
 			<Text>Ontvang aanhangersgeloofsbonus in een stad van iedere religie die ten minste 1 aanhanger heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_WONDER_TOURISM_NAME">
-			<Text>Grand Tour</Text>
+			<Text>Grand tour</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_WONDER_TOURISM_DESCRIPTION">
 			<Text>+20% [ICON_Production] productie richting wonderen uit middeleeuwse, Renaissance- en industriële tijdperk. [ICON_Tourism] Toerisme van wonderen uit ieder tijdperk wordt verdubbeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_IMPERIAL_FREE_CITIES_NAME">
-			<Text>Free Imperial Cities</Text>
+			<Text>Vrije rijkssteden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_IMPERIAL_FREE_CITIES_DESCRIPTION">
 			<Text>Iedere stad kan een wijk meer bouwen dan normaal (dus meer dan gebaseerd op [ICON_Citizen] bevolking).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_ALL_ROADS_TO_ROME_NAME">
-			<Text>All Roads Lead to Rome</Text>
+			<Text>Alle wegen leiden naar Rome</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_ALL_ROADS_TO_ROME_DESCRIPTION">
 			<Text>Alle door jou gestichte of veroverde steden beginnen met een handelspost. Indien in [ICON_TradeRoute] handelsroute binnen bereik van je [ICON_Capital] hoofdstad beginnen ze ook met een weg daarheen. Je [ICON_TradeRoute] handelsroutes verdienen +1 [ICON_Gold] goud voor het passeren van handelsposten in jouw eigen steden.</Text>

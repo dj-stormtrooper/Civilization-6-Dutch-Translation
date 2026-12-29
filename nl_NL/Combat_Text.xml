@@ -176,7 +176,7 @@
 			<Text>Aantal wijken aanwezig:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RAZE_CITY_LIBERATE_EXPLANATION">
-			<Text>Een bevrijde stad zal weer in handen komen van hun vorige eigenaren, wat hun beschaving mogelijk terugbrengt in het spel.[NEWLINE][NEWLINE]{1_WarmongerInfo}</Text>
+			<Text>Een bevrijde stad gaat terug naar een van de vorige eigenaren, waardoor die beschaving mogelijk terugkeert in het spel.[NEWLINE][NEWLINE]{1_WarmongerInfo}[NEWLINE][NEWLINE]Deze stad is immuun voor loyaliteitsdruk van jouw steden en gouverneurs.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RAZE_CITY_LIBERATE_WARMONGER_EXPLANATION">
 			<Text>Het bevrijden van een stad voorziet in een [COLOR_MEDIUM_GREEN]FLINKE REDUCTIE[ENDCOLOR]  van eerder opgelopen straf voor oorlogszucht.</Text>

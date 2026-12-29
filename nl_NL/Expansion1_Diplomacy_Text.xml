@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_ALLIANCE_LEVEL">
+			<Text>Niveau {1_Level}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_INTEL_REPORT_ALLIANCE">
+			<Text>Inlichtingenrapport: bondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_ALLIANCE_TAB_TOOLTIP">
+			<Text>Bekijk de huidige en toekomstige mogelijkheden en effecten van bondgenootschappen met deze leider.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_ALLIANCE_TAB_TURNS_TO_LEVEL">
+			<Text>{1_CurrentTurns} / {2_TurnsToLevel}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_CURRENT_ALLIANCE">
+			<Text>Huidig bondgenootschap:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_BENEFITS_NEXT_LEVEL">
+			<Text>Extra voordelen op volgend niveau:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_BENEFITS_CURRENT_LEVEL">
+			<Text>Beschikbare bondgenootschappen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_NO_CURRENT_ALLIANCE">
+			<Text>Je hebt momenteel geen bondgenootschap met deze speler.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_EXPIRES_IN_X_TURNS">
+			<Text>(Loopt af over [ICON_TURN] {1_Turns} beurten)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_OVERVIEW_EMERGENCIES">
+			<Text>Bekijk de noodsituaties waarin je met deze leider betrokken bent.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_EMERGENCIES_TARGET_YOU">
+			<Text>Tegen jou gericht:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_EMERGENCIES_PARTICIPATING_YOU">
+			<Text>Doet met jou mee:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_INTEL_REPORT_EMERGENCY">
+			<Text>Inlichtingenrapport: noodsituatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_EMERGENCY_TAB_TOOLTIP">
+			<Text>Noodsituatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_EMERGENCY">
+			<Text>Noodsituatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_AT_WAR_WITH_CS">
+			<Text>[COLOR_RED]Je bent in oorlog met deze stadstaat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_MAX_ALLIANCE_POINTS">
+			<Text>MAX</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_NEED_ALLIANCE_TO_GAIN_POINTS_TT">
+			<Text>[COLOR_RED]Je verdient alleen bondgenootschapspunten tijdens een actief bondgenootschap[ENDCOLOR][NEWLINE]{1_CityDetails}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCE_FLAG_TT">
+			<Text>{1_AllianceType}[NEWLINE]Niveau {2_AllianceLevel}</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PRIDE_MOMENT_RECORDED_MESSAGE">
+			<Text>Historisch moment</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PRIDE_MOMENT_RECORDED_SUMMARY">
+			<Text>Je volk viert een historisch moment! {1_MomentDescription} (+{2_EraScoreAmount} tijdperkscore)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_ESTABLISHED_IN_CITY_MESSAGE">
+			<Text>Gouverneur gevestigd in {1_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_ESTABLISHED_IN_CITY_SUMMARY">
+			<Text>Gouverneur {1_GovernorName} is nu gevestigd in {2_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_APPOINTMENT_AVAILABLE_MESSAGE">
+			<Text>Nieuwe gouverneur mogelijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_APPOINTMENT_AVAILABLE_SUMMARY">
+			<Text>Benoem een nieuwe gouverneur of bevorder een bestaande.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_OPPORTUNITY_AVAILABLE_MESSAGE">
+			<Text>Nieuwe gouverneurstitel beschikbaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_OPPORTUNITY_AVAILABLE_SUMMARY">
+			<Text>Bevorder een bestaande [ICON_Governor] gouverneur of benoem een nieuwe gouverneur voor je beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_GOVERNOR_OPPORTUNITY">
+			<Text>Gouverneurstitel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_GOVERNOR_OPPORTUNITY_TOOLTIP">
+			<Text>Bevorder een bestaande gouverneur of benoem een nieuwe gouverneur voor je beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_GOVERNOR_PROMOTION">
+			<Text>Gouverneurspromotie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_GOVERNOR_PROMOTION_TOOLTIP">
+			<Text>Er is een titel beschikbaar om een van je gouverneurs te bevorderen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_GOVERNOR_APPOINTMENT">
+			<Text>Benoeming gouverneur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_GOVERNOR_APPOINTMENT_TOOLTIP">
+			<Text>Benoem een nieuwe gouverneur voor je beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_CONSIDER_DISLOYAL_CITY">
+			<Text>Houd de stad of laat haar vrij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CONSIDER_DISLOYAL_CITY_MESSAGE">
+			<Text>Houd de stad of laat haar vrij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_CONSIDER_DISLOYAL_CITY_TOOLTIP">
+			<Text>Een buitenlandse stad is in opstand gekomen tegen de oude eigenaar, omdat de loyaliteit tot 0 is gedaald. Jouw loyaliteit is daar het sterkst, dus vraagt de stad nederig om zich bij je beschaving aan te sluiten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_PROMOTION_AVAILABLE_MESSAGE">
+			<Text>Gouverneurspromotie beschikbaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_PROMOTION_AVAILABLE_SUMMARY">
+			<Text>Er is een promotie beschikbaar voor een van je gouverneurs.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_REMOVED_FROM_CITY_MESSAGE">
+			<Text>Gouverneur weg uit {1_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_REMOVED_FROM_CITY_SUMMARY">
+			<Text>Gouverneur {1_GovernorName} is niet langer toegewezen aan {2_CityName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_CHANGED_CITIES_MESSAGE">
+			<Text>Gouverneur {1_GovernorName} verplaatst naar {2_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_CHANGED_CITIES_SUMMARY">
+			<Text>Gouverneur {1_GovernorName} is verplaatst van {2_CityName} naar {3_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_RETURNING_TO_SERVICE_MESSAGE">
+			<Text>Gouverneur {1_GovernorName} is weer in dienst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_RETURNING_TO_SERVICE_SUMMARY">
+			<Text>Gouverneur {1_GovernorName} is weer in dienst. {2_GovernorTitle} kan nu aan een stad worden toegewezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_LOSING_CULTURAL_IDENTITY_MESSAGE">
+			<Text>Stad verliest loyaliteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_LOSING_CULTURAL_IDENTITY_SUMMARY">
+			<Text>{1_CityName} verliest loyaliteit. Als de loyaliteit 0 bereikt, kan de stad zich losmaken van ons gezag. Wijs een gouverneur aan de stad toe om haar te stabiliseren en de loyaliteit van de burgers te winnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_BECAME_FREE_CITY_MESSAGE">
+			<Text>Loyaliteit van stad verloren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_BECAME_FREE_CITY_SUMMARY">
+			<Text>Omdat de loyaliteit tot 0 is gedaald, is {1_CityName} in opstand gekomen en een Vrije Stad geworden. Om de stad terug te krijgen, moet je er opnieuw loyaliteit uitoefenen of militair geweld gebruiken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_FOREIGN_CITY_BECAME_FREE_CITY_MESSAGE">
+			<Text>Buitenlandse stad wordt onafhankelijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_FOREIGN_CITY_BECAME_FREE_CITY_SUMMARY">
+			<Text>{1_CivName} heeft niet langer genoeg loyaliteit om {2_CityName} in het rijk te houden. Nabije beschavingen die loyaliteit uitoefenen of militair geweld gebruiken, kunnen deze Vrije Stad binnenkort in handen krijgen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_FREE_CITY_BECAME_FOREIGN_CITY_MESSAGE">
+			<Text>Vrije Stad zoekt aansluiting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_FREE_CITY_BECAME_FOREIGN_CITY_SUMMARY">
+			<Text>De Vrije Stad {2_CityName} bezwijkt onder buitenlandse druk en vraagt om aansluiting bij {1_CivName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WAR_TYPE_RETRIBUTION">
+			<Text>Vergeldingsoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_WAR_WAR_OF_RETRIBUTION">
+			<Text>Vergeldingsoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TRADING_POST_IMMEDIATELY_CREATED_SUMMARY">
+			<Text>Door een [ICON_TradeRoute] handelsroute te beginnen heb je een [ICON_TradingPost] handelspost gekregen in {1_CityName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CONSIDER_DISLOYAL_CITY_SUMMARY">
+			<Text>Een Vrije Stad wil niet langer onafhankelijk blijven. Omdat jouw loyaliteit daar het sterkst is, vraagt de stad nederig om zich bij je beschaving aan te sluiten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_FABRICATE_SCANDAL_SUMMARY">
+			<Text>Je agent {1_unitName} in {2_CityName} is erin geslaagd vijandelijke gezanten te verwijderen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_FABRICATE_SCANDAL_MESSAGE">
+			<Text>Schandaal met succes verzonnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ENEMY_FABRICATE_SCANDAL_SUMMARY">
+			<Text>Een vijandelijke spion in {1_CityName} is erin geslaagd enkele van onze gezanten te verwijderen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ENEMY_FABRICATE_SCANDAL_MESSAGE">
+			<Text>Vijand verzon schandaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_FOMENT_UNREST_SUMMARY">
+			<Text>Je agent {1_unitName} is erin geslaagd de loyaliteit aan de eigenaar in {2_cityName} te verlagen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_FOMENT_UNREST_MESSAGE">
+			<Text>Met succes onrust gestookt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ENEMY_FOMENT_UNREST_SUMMARY">
+			<Text>Een vijandelijke spion heeft de loyaliteit van je burgers in {1_cityName} verlaagd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ENEMY_FOMENT_UNREST_MESSAGE">
+			<Text>Vijand stookte onrust</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_NEUTRALIZE_GOVERNOR_SUMMARY">
+			<Text>Je agent {1_unitName} heeft de vijandelijke gouverneur in {2_cityName} uitgeschakeld. Deze is {3_turns} beurten buiten dienst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_NEUTRALIZE_GOVERNOR_MESSAGE">
+			<Text>Gouverneur met succes uitgeschakeld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ENEMY_NEUTRALIZE_GOVERNOR_SUMMARY">
+			<Text>Een vijandelijke spion heeft je gouverneur {1_governorName} in {2_cityName} uitgeschakeld. Deze is {3_turns} beurten buiten dienst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ENEMY_NEUTRALIZE_GOVERNOR_MESSAGE">
+			<Text>Vijandelijke spion schakelde gouverneur uit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_ALLIANCE_EXPIRED_MESSAGE">
+			<Text>Bondgenootschap afgelopen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_ALLIANCE_EXPIRED_SUMMARY">
+			<Text>Je bondgenootschap met {1_CivName} is afgelopen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_ALLIANCE_LEVELED_MESSAGE">
+			<Text>Bondgenootschapsniveau gestegen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_ALLIANCE_LEVELED_SUMMARY">
+			<Text>Je bondgenootschapsniveau met {1_CivName} is gestegen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_DECLARED_MESSAGE">
+			<Text>Noodsituatie uitgeroepen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_DECLARED_SUMMARY">
+			<Text>{1_CivName} is het doelwit van een noodsituatie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_DECLARED_UNKNOWN_TARGET_SUMMARY">
+			<Text>Een onbekende speler is het doelwit van een noodsituatie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_FAILED_MESSAGE">
+			<Text>Noodsituatie voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_SUCCEEDED_MESSAGE">
+			<Text>Noodsituatie voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_FAILED_TARGET_SUMMARY">
+			<Text>De noodsituatie tegen jou is mislukt. Je bent beloond.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_FAILED_SUMMARY">
+			<Text>De noodsituatie tegen {1_CivName} is mislukt. {1_CivName} is beloond.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_FAILED_UNKNOWN_TARGET_SUMMARY">
+			<Text>De noodsituatie tegen een onbekende speler is mislukt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_SUCCEEDED_TARGET_SUMMARY">
+			<Text>De noodsituatie tegen jou is geslaagd. Je tegenstanders zijn beloond.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_SUCCEEDED_SUMMARY">
+			<Text>De noodsituatie tegen {1_CivName} is geslaagd. De tegenstanders van {1_CivName} zijn beloond.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_SUCCEEDED_UNKNOWN_TARGET_SUMMARY">
+			<Text>De noodsituatie tegen een onbekende speler is geslaagd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_AVERTED_MESSAGE">
+			<Text>Noodsituatie afgewend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_AVERTED_CITY_DESTROYED">
+			<Text>{1_EmergencyType} tegen {2_CivName} is beëindigd omdat {3_CityName} is verwoest.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_AVERTED_CITY_RETURNED_ORIGINAL">
+			<Text>{1_EmergencyType} tegen {2_CivName} is beëindigd omdat {3_CityName} is teruggegeven aan de oorspronkelijke eigenaar.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_AVERTED_CITY_RETURNED_PREVIOUS">
+			<Text>{1_EmergencyType} tegen {2_CivName} is beëindigd omdat {3_CityName} is teruggegeven aan de vorige eigenaar.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_AVERTED_CITY_GIFTED">
+			<Text>{1_EmergencyType} tegen {2_CivName} is beëindigd omdat {3_CityName} niet langer toebehoort aan {2_CivName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_AVERTED_TARGET_DEFEATED">
+			<Text>{1_EmergencyType} tegen {2_CivName} is beëindigd omdat {2_CivName} is verslagen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_NEEDS_ATTENTION_MESSAGE">
+			<Text>NOODSITUATIE!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_EMERGENCY_NEEDS_ATTENTION_SUMMARY">
+			<Text>Een noodsituatie vereist je aandacht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PLEDGE_FROM_KEPT_MESSAGE">
+			<Text>Belofte aan jou nagekomen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PLEDGE_FROM_KEPT_SUMMARY">
+			<Text>De belofte van {1_CivName} aan jou ({2_PledgeType}) is nagekomen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PLEDGE_TO_KEPT_MESSAGE">
+			<Text>Jouw belofte nagekomen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PLEDGE_TO_KEPT_SUMMARY">
+			<Text>Jouw belofte aan {1_CivName} ({2_PledgeType}) is nagekomen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PLEDGE_FROM_BROKEN_MESSAGE">
+			<Text>Belofte aan jou gebroken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PLEDGE_FROM_BROKEN_SUMMARY">
+			<Text>De belofte van {1_CivName} aan jou ({2_PledgeType}) is gebroken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PLEDGE_TO_BROKEN_MESSAGE">
+			<Text>Jouw belofte gebroken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PLEDGE_TO_BROKEN_SUMMARY">
+			<Text>Jouw belofte aan {1_CivName} ({2_PledgeType}) is gebroken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_COMMEMORATION_AVAILABLE_MESSAGE">
+			<Text>Kies toewijding</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_COMMEMORATION_AVAILABLE_SUMMARY">
+			<Text>Er is een nieuw tijdperk aangebroken. Je kunt nu een toewijding kiezen om je volk naar de gewenste toekomst voor je beschaving te leiden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_QUEST_RECORDED_MESSAGE">
+			<Text>Toewijdingsbonus geactiveerd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_QUEST_RECORDED_SUMMARY">
+			<Text>{1_DedicationBonusTriggerSentence} Hiervoor ontvang je tijdperkscore van je toewijdingsbonus!</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

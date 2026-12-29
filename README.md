@@ -6,7 +6,7 @@ Een project dat vertaalbestanden voor Civilization 6 bevat.
 
 ## Installatiebestand maken
 
-`python3 installer/build.py "test version 3" civ6-dutch.zip` maakt een zip met `Install.bat` en `Uninstall.bat` voor Windows (Steam). De uitleg voor spelers staat in [installer/README.txt](installer/README.txt).
+`python3 installer/build.py "test version 4" civ6-dutch.zip` maakt een zip met `Install.bat` en `Uninstall.bat` voor Windows (Steam). De uitleg voor spelers staat in [installer/README.txt](installer/README.txt).
 
 `python3 -I installer/safety.py .` controleert of de tekstbestanden geldig zijn en alleen Nederlandse tekst toevoegen.
 
