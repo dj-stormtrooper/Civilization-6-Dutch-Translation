@@ -77,7 +77,7 @@
       <Text>Nilometer</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BUILDING_NILOMETER_DESCRIPTION">
-      <Text>+1 [ICON_Food] voedsel en +1 [ICON_Production] productie op alle overstromingsvlaktes. Kan alleen worden gebouwd in een stad naast een gebiedsdeel van de Nijl.</Text>
+      <Text>+1 [ICON_Food] voedsel en +1 [ICON_Production] productie op alle overstromingsvlakten. Kan alleen worden gebouwd in een stad naast een gebiedsdeel van de Nijl.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BUILDING_NUBIA_SCENARIO_WALLS_DESCRIPTION">
       <Text>Plaatst muren rond het stadscentrum en het Kampement. Muren maken [ICON_Ranged] afstandsaanvallen vanuit het stadscentrum en het Kampement mogelijk en moeten worden vernietigd voordat een stad kan worden bestormd.</Text>
@@ -302,7 +302,7 @@
       <Text>Horemheb</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_NUBIA_SCENARIO_SPHINX_DESCRIPTION">
-      <Text>Geeft de hogepriesteres de mogelijkheid een sfinx te bouwen, uniek voor Egypte.[NEWLINE][NEWLINE]+1 [ICON_Faith] geloof en +1 [ICON_Culture] cultuur. +1 aantrekkingskracht. +2 [ICON_Faith] geloof naast een wonder of Heilige Plaats. Kan niet naast een andere sfinx worden gebouwd. Kan op overstromingsvlaktes worden gebouwd.</Text>
+      <Text>Geeft de hogepriesteres de mogelijkheid een sfinx te bouwen, uniek voor Egypte.[NEWLINE][NEWLINE]+1 [ICON_Faith] geloof en +1 [ICON_Culture] cultuur. +1 aantrekkingskracht. +2 [ICON_Faith] geloof naast een wonder of Heilige Plaats. Kan niet naast een andere sfinx worden gebouwd. Kan op overstromingsvlakten worden gebouwd.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_POLICY_ABU_SIMBEL_NAME">
       <Text>Aboe Simbel</Text>

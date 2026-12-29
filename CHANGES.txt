@@ -1,8 +1,9 @@
 CHANGES IN TEST VERSION 6 (text of 2026-12-29)
 Not tested in the game yet.
 Added, in new files (4,901 entries, Expansion2_*.xml): all Gathering Storm text that was
-still missing, compared with a June 2020 copy of the English text. New text by one
-translator, not yet read by a second one.
+still missing, compared with a June 2020 copy of the English text. Other readers then
+compared it with the English text (city and citizen names were only spot-checked);
+153 entries were corrected.
 - Game screens: World Congress, diplomatic favor, grievances, climate, disasters, power,
   units, buildings, districts, wonders, policies, tutorial, notifications, moments.
 - Leader dialogue and quotes, and the names of cities, rivers, mountains and seas.

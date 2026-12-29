@@ -5,7 +5,7 @@
 			<Text>Ferdinand Magellaan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_FERDINAND_MAGELLAN_ACTIVE">
-			<Text>Geeft je [ICON_Capital] hoofdstad 1 gratis exemplaar van de luxe hulpbron op dit gebiedsdeel. Je krijgt 300 [ICON_GOLD] goud (op normale snelheid).</Text>
+			<Text>Geeft je [ICON_Capital] hoofdstad 1 gratis exemplaar van de luxe hulpbron op dit gebiedsdeel. Je krijgt 300 [ICON_GOLD] goud (op standaardsnelheid).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_CULTURE_BOMB_TRIGGER_INDUSTRIAL_ZONE">
 			<Text>Cultuurbom op aangrenzende gebiedsdelen bij het voltooien van een industriegebied in een willekeurige stad.</Text>

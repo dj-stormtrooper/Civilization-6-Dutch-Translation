@@ -26,16 +26,16 @@
 			<Text>Natuurlijk wonder van vier gebiedsdelen. Levert +1 [ICON_Food] voedsel, +2 [ICON_Production] productie en +1 [ICON_Science] wetenschap op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_DEVILSTOWER_DESCRIPTION">
-			<Text>Ontoegankelijk natuurlijk wonder van één gebiedsdeel. Geeft aangrenzende gebiedsdelen +1 [ICON_FAITH] geloof en +1 [ICON_Production] productie.</Text>
+			<Text>Onbegaanbaar natuurlijk wonder van één gebiedsdeel. Geeft aangrenzende gebiedsdelen +1 [ICON_FAITH] geloof en +1 [ICON_Production] productie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_GOBUSTAN_DESCRIPTION">
 			<Text>Natuurlijk wonder van drie gebiedsdelen. Levert +3 [ICON_CULTURE] cultuur en +1 [ICON_Production] productie op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_IKKIL_DESCRIPTION">
-			<Text>Ontoegankelijk natuurlijk wonder van één gebiedsdeel. +50% [ICON_Production] productie bij de bouw van wonderen en wijken op aangrenzende gebiedsdelen. Levert zoet water.</Text>
+			<Text>Onbegaanbaar natuurlijk wonder van één gebiedsdeel. +50% [ICON_Production] productie bij de bouw van wonderen en wijken op aangrenzende gebiedsdelen. Levert zoet water.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_PAMUKKALE_DESCRIPTION">
-			<Text>Ontoegankelijk natuurlijk wonder van twee gebiedsdelen. +1 [ICON_AMENITIES] voorziening. Geeft nog een [ICON_AMENITIES] voorziening als het naast een uitgaanscentrum ligt. Grote nabijheidsbonus voor Theaterpleinen, campussen en Commerciële centra. Standaard nabijheidsbonus voor Heilige Plaatsen. Levert zoet water.</Text>
+			<Text>Onbegaanbaar natuurlijk wonder van twee gebiedsdelen. +1 [ICON_AMENITIES] voorziening. Geeft nog een [ICON_AMENITIES] voorziening als het naast een uitgaanscentrum ligt. Grote nabijheidsbonus voor Theaterpleinen, campussen en Commerciële centra. Standaard nabijheidsbonus voor Heilige Plaatsen. Levert zoet water.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_PAMUKKALE_CULTURE">
 			<Text>+{1_num} [ICON_CULTURE] cultuur van het aangrenzende natuurlijke wonder Pamukkale.</Text>
@@ -50,16 +50,16 @@
 			<Text>+{1_num} [ICON_SCIENCE] wetenschap van het aangrenzende natuurlijke wonder Pamukkale.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_VESUVIUS_DESCRIPTION">
-			<Text>Ontoegankelijk natuurlijk wonder van één gebiedsdeel. Verschijnt als vulkaan en geeft aangrenzende gebiedsdelen +1 [ICON_Production] productie. Een uitbarsting geeft aangrenzende gebiedsdelen een hoge opbrengst, maar kost veel [ICON_Citizen] bevolking. Is altijd actief.</Text>
+			<Text>Onbegaanbaar natuurlijk wonder van één gebiedsdeel. Verschijnt als vulkaan en geeft aangrenzende gebiedsdelen +1 [ICON_Production] productie. Een uitbarsting geeft aangrenzende gebiedsdelen een hoge opbrengst, maar kost veel [ICON_Citizen] bevolking. Is altijd actief.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_WHITEDESERT_DESCRIPTION">
 			<Text>Natuurlijk wonder van vier gebiedsdelen. Levert +1 [ICON_SCIENCE] wetenschap, +1 [ICON_Culture] cultuur en +4 [ICON_GOLD] goud op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_EYJAFJALLAJOKULL_XP2_DESCRIPTION">
-			<Text>Ontoegankelijk natuurlijk wonder van twee gebiedsdelen. Verschijnt als vulkaan en levert +1 [ICON_Culture] cultuur en +1 [ICON_Food] voedsel op. Een uitbarsting geeft een middelgrote opbrengst en beschadigt vooral gebouwen en wijken. Barst zelden uit, maar is altijd actief.</Text>
+			<Text>Onbegaanbaar natuurlijk wonder van twee gebiedsdelen. Verschijnt als vulkaan en levert +1 [ICON_Culture] cultuur en +1 [ICON_Food] voedsel op. Een uitbarsting geeft een middelgrote opbrengst en beschadigt vooral gebouwen en wijken. Barst zelden uit, maar is altijd actief.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_KILIMANJARO_XP2_DESCRIPTION">
-			<Text>Ontoegankelijk natuurlijk wonder van één gebiedsdeel. Verschijnt als vulkaan en geeft aangrenzende gebiedsdelen +2 [ICON_Food] voedsel. Een uitbarsting geeft een lage opbrengst en beschadigt vooral landverbeteringen en gebouwen. Barst zelden uit, maar is altijd actief.</Text>
+			<Text>Onbegaanbaar natuurlijk wonder van één gebiedsdeel. Verschijnt als vulkaan en geeft aangrenzende gebiedsdelen +2 [ICON_Food] voedsel. Een uitbarsting geeft een lage opbrengst en beschadigt vooral landverbeteringen en gebouwen. Barst zelden uit, maar is altijd actief.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_FLOODPLAINS_DESERT_NAME">
 			<Text>Overstromingsvlakte (woestijn)</Text>

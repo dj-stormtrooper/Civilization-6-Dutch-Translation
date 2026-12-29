@@ -77,7 +77,7 @@
 			<Text>Ontsluit de mogelijkheid voor de bouwer om een alcázar te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Culture] cultuur. Levert [ICON_SCIENCE] wetenschap op gelijk aan 50% van de aantrekkingskracht van het gebiedsdeel. Een eenheid op dit gebiedsdeel krijgt +4 [ICON_Strength] verdedigingskracht en is automatisch 2 beurten verschanst. Levert [ICON_TOURISM] toerisme op na het onderzoek naar Luchtvaart. Kan niet naast een andere alcázar worden gebouwd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_CAMP_EXPANSION2_DESCRIPTION">
-			<Text>Ontsluit de mogelijkheid voor de bouwer om kampen te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Gold] goud. Kan alleen op geschikte hulpbronnen worden gebouwd.[NEWLINE][NEWLINE]Indien gebouwd op een luxehulpbron kan de stad die hulpbron gebruiken.</Text>
+			<Text>Ontsluit de mogelijkheid voor de bouwer om kampen te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Gold] goud. Kan alleen op geschikte hulpbronnen worden gebouwd.[NEWLINE][NEWLINE]Indien gebouwd op een luxe hulpbron kan de stad die hulpbron gebruiken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_COLOSSAL_HEAD_EXPANSION2_DESCRIPTION">
 			<Text>Ontsluit de mogelijkheid voor de bouwer om een Groot Hoofd te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Faith] geloof. +1 [ICON_Faith] geloof voor elke 2 aangrenzende regenwouden, of voor elk aangrenzend regenwoud na de ontdekking van Humanisme. +1 [ICON_Faith] geloof voor elke 2 aangrenzende bossen, of voor elk aangrenzend bos na de ontdekking van Humanisme. [ICON_TOURISM] Toerisme uit [ICON_FAITH] geloof na het onderzoek naar Luchtvaart. Kan niet op sneeuw of sneeuwheuvels worden gebouwd.</Text>

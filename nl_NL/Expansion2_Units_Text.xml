@@ -56,10 +56,10 @@
 			<Text>Kan de aanwezigheid van andere religies in het eigen gebied met 75% verminderen en theologische strijd aangaan met eenheden van andere religies.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BATTERING_RAM_EXPANSION2_DESCRIPTION">
-			<Text>Ondersteuningseenheid uit de oudheid. Naast een stad doen aanvallende melee- en anti-cavalerie-eenheden volledige schade aan de stadsmuren. Heeft geen effect op steden met middeleeuwse muren of Renaissance-muren. Niet effectief tegen stedelijke verdediging.</Text>
+			<Text>Ondersteuningseenheid uit de oudheid. Naast een stad doen aanvallende melee- en anti-cavalerie-eenheden volledige schade aan de stadsmuren. Heeft geen effect op steden met middeleeuwse muren of Renaissancemuren. Niet effectief tegen stedelijke verdediging.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SIEGE_TOWER_EXPANSION2_DESCRIPTION">
-			<Text>Ondersteuningseenheid uit de middeleeuwen. Naast een stad negeren aanvallende melee- en anti-cavalerie-eenheden de muren en bestormen ze de stad direct. Heeft geen effect op steden met Renaissance-muren. Niet effectief tegen stedelijke verdediging.</Text>
+			<Text>Ondersteuningseenheid uit de middeleeuwen. Naast een stad negeren aanvallende melee- en anti-cavalerie-eenheden de muren en bestormen ze de stad direct. Heeft geen effect op steden met Renaissancemuren. Niet effectief tegen stedelijke verdediging.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

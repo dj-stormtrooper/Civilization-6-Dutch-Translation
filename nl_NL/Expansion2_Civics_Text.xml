@@ -155,7 +155,7 @@
 			<Text>Ridderstanden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_EQUESTRIAN_ORDERS_DESCRIPTION">
-			<Text>Alle verbeterde [ICON_RESOURCE_HORSES] paarden en [ICON_RESOURCE_IRON] ijzerbronnen leveren 1 extra hulpbron per beurt op.</Text>
+			<Text>Alle verbeterde [ICON_RESOURCE_HORSES] paarden- en [ICON_RESOURCE_IRON] ijzerbronnen leveren 1 extra hulpbron per beurt op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_DRILL_MANUALS_NAME">
 			<Text>Exercitiereglement</Text>
@@ -224,7 +224,7 @@
 			<Text>+2 [ICON_Culture] cultuur en +4 [ICON_Gold] goud van elk laboratorium, elke militaire academie, kolencentrale, oliecentrale en kerncentrale.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_MARTIAL_LAW_DESCRIPTION_XP2">
-			<Text>Bouw 25% minder oorlogsmoeheid op dan gewoonlijk. Steden met een garnizoenseenheid krijgen +4 loyaliteit per beurt.</Text>
+			<Text>Je bouwt 25% minder oorlogsmoeheid op dan gewoonlijk. Steden met een garnizoenseenheid krijgen +4 loyaliteit per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_COLLECTIVIZATION_DESCRIPTION_XP2">
 			<Text>+2 [ICON_Production] productie en +4 [ICON_Food] voedsel van binnenlandse [ICON_TradeRoute] handelsroutes.</Text>

@@ -2,25 +2,25 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_UNITNAME_ROCK_BAND_SUFFIX_POWER">
-			<Text>Stroom</Text>
+			<Text>Power</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITNAME_ROCK_BAND_SUFFIX_EMERGENCIES">
-			<Text>Noodsituaties</Text>
+			<Text>Emergencies</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITNAME_ROCK_BAND_SUFFIX_CANAL">
-			<Text>Kanaal</Text>
+			<Text>Canal</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITNAME_ROCK_BAND_PREFIX_WATER">
 			<Text>Water</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITNAME_ROCK_BAND_PREFIX_LIGHT">
-			<Text>Licht</Text>
+			<Text>Light</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITNAME_ROCK_BAND_SUFFIX_EVENT">
-			<Text>Gebeurtenis</Text>
+			<Text>Event</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITNAME_ROCK_BAND_PREFIX_EXTREME">
-			<Text>Extreem</Text>
+			<Text>Extreme</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BANDNAME_BASE_TEMPLATE">
 			<Text>{1_Prefix} {2_Suffix}</Text>

@@ -11,7 +11,7 @@
       <Text>Etemenanki</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BUILDING_ETEMENANKI_DESCRIPTION">
-      <Text>+2 [ICON_SCIENCE] wetenschap en +1 [ICON_PRODUCTION] productie voor alle moerasgebiedsdelen in je rijk. +1 [ICON_SCIENCE] wetenschap en +1 [ICON_PRODUCTION] productie op alle overstromingsvlaktes van deze stad.[NEWLINE][NEWLINE]Moet op overstromingsvlakte of moeras worden gebouwd.</Text>
+      <Text>+2 [ICON_SCIENCE] wetenschap en +1 [ICON_PRODUCTION] productie voor alle moerasgebiedsdelen in je rijk. +1 [ICON_SCIENCE] wetenschap en +1 [ICON_PRODUCTION] productie op alle overstromingsvlakten van deze stad.[NEWLINE][NEWLINE]Moet op overstromingsvlakte of moeras worden gebouwd.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BUILDING_TORRE_DE_BELEM_QUOTE">
       <Text>“Geen schip kon deze kanonnen passeren zonder zwaar te worden bestookt.”[NEWLINE]- Laure Junot Abrantes</Text>

@@ -2,7 +2,7 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SOURCE_VENDOR">
-			<Text>Een verkoper bij je handelspost hoorde dat</Text>
+			<Text>Een verkoper bij je handelspost hoorde:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_TRADING_POST_TRAIT">
 			<Text>Örtöö-effect van Mongolië</Text>

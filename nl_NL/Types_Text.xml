@@ -192,7 +192,7 @@
 			<Text>Madrassa</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_MAHABODHI_TEMPLE_NAME">
-			<Text>Mahabodhi tempel</Text>
+			<Text>Mahabodhitempel</Text>
 			<Gender>Masculine:the</Gender>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_MARKET_NAME">
@@ -285,7 +285,7 @@
 			<Text>Stadion</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_STAR_FORT_NAME">
-			<Text>Renaissance-muren</Text>
+			<Text>Renaissancemuren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_STAVE_CHURCH_NAME">
 			<Text>Staafkerk</Text>

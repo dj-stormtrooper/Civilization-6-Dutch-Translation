@@ -536,7 +536,7 @@
 			<Text>Suzereinbonus van Valletta</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_VALLETTA_DESCRIPTION">
-			<Text>Gebouwen in het stadscentrum en in kampementen kunnen worden gekocht met [ICON_Faith] geloof. De aankoopprijs van stadsmuren, middeleeuwse muren en Renaissance-muren is lager, maar ze kunnen alleen met [ICON_Faith] geloof worden gekocht.</Text>
+			<Text>Gebouwen in het stadscentrum en in kampementen kunnen worden gekocht met [ICON_Faith] geloof. De aankoopprijs van stadsmuren, middeleeuwse muren en Renaissancemuren is lager, maar ze kunnen alleen met [ICON_Faith] geloof worden gekocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_VILNIUS_NAME">
 			<Text>Suzereinbonus van Vilnius</Text>
