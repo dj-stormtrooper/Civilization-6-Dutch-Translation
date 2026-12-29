@@ -68,7 +68,7 @@
       <Text>De beloning voor het voltooien van het AIF-project stijgt van +10 naar +20 [ICON_Gold] goud per beurt.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_AERIAL_SERVICES_DESCRIPTION">
-      <Text>Outbackveehouderijen krijgen +1 [ICON_Food] voedsel voor elke twee aangrenzende outbackveehouderijen.</Text>
+      <Text>Outbackstations krijgen +1 [ICON_Food] voedsel voor elke twee aangrenzende outbackstations.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_FUTURE_CIVIC_DESCRIPTION">
       <Text>Kan meerdere keren worden voltooid, maar levert in dit scenario GEEN punten op voor de scoreoverwinning.</Text>
@@ -101,10 +101,10 @@
       <Text>Geeft de goudzoeker de mogelijkheid mijnen te bouwen.[NEWLINE][NEWLINE]+1 [ICON_Production] productie. +2 [ICON_Gold] goud. -1 aantrekkingskracht. Kan alleen op heuvels of bepaalde hulpbronnen worden gebouwd.[NEWLINE][NEWLINE]Als de mijn op een luxe hulpbron of strategische hulpbron wordt gebouwd, kan de stad die hulpbron gebruiken.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_PASTURE_DESCRIPTION">
-      <Text>Geeft de veehouder de mogelijkheid weilanden te bouwen.[NEWLINE][NEWLINE]+1 [ICON_Production] productie. +1 [ICON_Gold] goud. Kan alleen op [ICON_RESOURCE_CATTLE] vee, [ICON_RESOURCE_SHEEP] schapen of [ICON_RESOURCE_HORSES] paarden worden gebouwd.[NEWLINE][NEWLINE]Als het weiland op [ICON_RESOURCE_HORSES] paarden wordt gebouwd, kan de stad die hulpbron gebruiken.</Text>
+      <Text>Geeft de veehouder de mogelijkheid weiden te bouwen.[NEWLINE][NEWLINE]+1 [ICON_Production] productie. +1 [ICON_Gold] goud. Kan alleen op [ICON_RESOURCE_CATTLE] vee, [ICON_RESOURCE_SHEEP] schapen of [ICON_RESOURCE_HORSES] paarden worden gebouwd.[NEWLINE][NEWLINE]Als de wei op [ICON_RESOURCE_HORSES] paarden wordt gebouwd, kan de stad die hulpbron gebruiken.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_OUTBACK_STATION_DESCRIPTION">
-      <Text>Geeft de veehouder de mogelijkheid een outbackveehouderij te bouwen.[NEWLINE][NEWLINE]+1 [ICON_FOOD] voedsel, +1 [ICON_Gold] goud en +1 [ICON_PRODUCTION] productie. +1 [ICON_Food] voedsel voor elk aangrenzend weiland. Extra [ICON_FOOD] voedsel en [ICON_PRODUCTION] productie voor aangrenzende outbackveehouderijen en weilanden naarmate je verder komt in de technologieboom en ontplooiingenboom. Kan alleen op woestijn, woestijnheuvels, grasland en vlaktes worden gebouwd.</Text>
+      <Text>Geeft de veehouder de mogelijkheid een outbackstation te bouwen.[NEWLINE][NEWLINE]+1 [ICON_FOOD] voedsel, +1 [ICON_Gold] goud en +1 [ICON_PRODUCTION] productie. +1 [ICON_Food] voedsel voor elke aangrenzende wei. Extra [ICON_FOOD] voedsel en [ICON_PRODUCTION] productie voor aangrenzende outbackstations en weiden naarmate je verder komt in de technologieboom en ontplooiingenboom. Kan alleen op woestijn, woestijnheuvels, grasland en vlaktes worden gebouwd.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_BEACH_RESORT_DESCRIPTION">
       <Text>Geeft de natuuronderzoeker de mogelijkheid badplaatsen te bouwen.[NEWLINE][NEWLINE]Geeft [ICON_Gold] goud, gelijk aan de aantrekkingskracht van het gebiedsdeel. Kan alleen op woestijn, vlaktes of grasland aan de kust worden gebouwd. De aantrekkingskracht moet minimaal adembenemend zijn.</Text>
@@ -212,7 +212,7 @@
       <Text>+2 [ICON_Gold] goud van alle steengroeven en mijnen op luxe hulpbronnen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_POLICY_FLYING_DOCTORS_DESCRIPTION">
-      <Text>+1 [ICON_Gold] goud van weilanden en outbackveehouderijen.</Text>
+      <Text>+1 [ICON_Gold] goud van weiden en outbackstations.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_POLICY_MILITARY_MATERIEL_DESCRIPTION">
       <Text>+4 [ICON_Gold] goud van mijnen op strategische hulpbronnen.</Text>
@@ -239,10 +239,10 @@
       <Text>Maakt het oogsten van [ICON_RESOURCE_STONE] steen mogelijk.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TECH_SCIENTIFIC_THEORY_SCENARIO_DESCRIPTION">
-      <Text>Upgradet boerderijen tot gemechaniseerde landbouw. +1 [ICON_Food] voedsel voor iedere aanliggende boerderij.</Text>
+      <Text>Upgradet boerderijen tot gemechaniseerde landbouw. +1 [ICON_Food] voedsel voor elke aangrenzende boerderij.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TECH_FLIGHT_SCENARIO_DESCRIPTION">
-      <Text>Outbackveehouderijen krijgen +1 [ICON_Production] productie voor elke twee aangrenzende outbackveehouderijen. Weilanden krijgen +1 [ICON_PRODUCTION] productie voor elke aangrenzende outbackveehouderij.</Text>
+      <Text>Outbackstations krijgen +1 [ICON_Production] productie voor elke twee aangrenzende outbackstations. Weiden krijgen +1 [ICON_PRODUCTION] productie voor elk aangrenzend outbackstation.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_UNIT_EXPLORER_NAME">
       <Text>Ontdekkingsreiziger</Text>
@@ -266,7 +266,7 @@
       <Text>Kan mijnen, steengroeven, oliebronnen en landingsbanen bouwen. Goudzoekers kunnen 3 keer worden gebruikt.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_UNIT_GRAZIER_DESCRIPTION">
-      <Text>Kan weilanden en outbackveehouderijen bouwen. Veehouders kunnen 3 keer worden gebruikt. Dit aantal is te verhogen met het beleid Bereden veedrijvers.</Text>
+      <Text>Kan weiden en outbackstations bouwen. Veehouders kunnen 3 keer worden gebruikt. Dit aantal is te verhogen met het beleid Bereden veedrijvers.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_UNIT_FARMER_DESCRIPTION">
       <Text>Kan boerderijen, plantages en houtzagerijen bouwen. Boeren kunnen 3 keer worden gebruikt. Dit aantal is te verhogen met het beleid Terra Nullius.</Text>
@@ -278,7 +278,7 @@
       <Text>Kan nieuwe steden stichten. In dit scenario krijg je kolonisten alleen door ontplooiingen te voltooien. Je kunt ze nooit bouwen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_NATURALIST_DESCRIPTION">
-      <Text>Een burger uit het late spel die één badplaats of één nationaal park kan maken om het [ICON_Gold] goud per [ICON_Turn] beurt te verhogen. Verdwijnt uit het spel nadat de badplaats of het nationale park is gemaakt.</Text>
+      <Text>Een burgereenheid voor laat in het spel, die één badplaats of één nationaal park kan maken om het [ICON_Gold] goud per [ICON_Turn] beurt te verhogen. Verdwijnt uit het spel nadat de badplaats of het nationale park is gemaakt.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_GOLD_RUSH">
       <Text>Onthul 1 keer [ICON_RESOURCE_GOLD] gouderts.</Text>
@@ -293,7 +293,7 @@
       <Text>Laat je beschaving groeien tot minstens 12 [ICON_Citizen] bevolking.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_PASTORAL_LEASES">
-      <Text>Bouw 3 weilanden.</Text>
+      <Text>Bouw 3 weiden.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_FEDERATION">
       <Text>Heb een inkomen van 30 [ICON_GOLD] goud per [ICON_Turn] beurt.</Text>
@@ -329,7 +329,7 @@
       <Text>Met zoveel burgers vinden sommigen tijd om zich in de kunsten te verdiepen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_PASTORAL_LEASES">
-      <Text>Je mooie winst uit weilanden trekt de aandacht van de overheid. Misschien verpacht die binnenkort kroonland.</Text>
+      <Text>Je mooie winst uit weiden trekt de aandacht van de overheid. Misschien verpacht die binnenkort kroonland.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_FEDERATION">
       <Text>Nu het je voor de wind gaat, roepen geboren Australiërs om een eigen natie, onafhankelijk van Groot-Brittannië.</Text>

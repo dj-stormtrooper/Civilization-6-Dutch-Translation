@@ -23,7 +23,7 @@
       <Text>Een wijk die uniek is voor Vietnam en het kampement vervangt. +2 [ICON_CULTURE] cultuur voor elke aangrenzende wijk. Na onderzoek naar Luchtvaart krijg je [ICON_TOURISM] toerisme ter waarde van de [ICON_CULTURE] cultuur. Deze wijk vereist geen bevolking, is goedkoper om te bouwen, kan niet naast het stadscentrum worden gebouwd, geeft geen punten voor [ICON_GreatPerson] Belangrijke Personen en is geen gespecialiseerde wijk.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DISTRICT_DISTRICT_CULTURE_MAJOR">
-      <Text>+{1_num} [ICON_Culture] cultuur van aangrenzende {1_Num : plural 1?wijk; other?wijken;}.</Text>
+      <Text>+{1_num} [ICON_Culture] cultuur van de aangrenzende {1_Num : plural 1?wijk; other?wijken;}.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_VIETNAM_NAME">
       <Text>Vietnam</Text>

@@ -143,13 +143,13 @@
       <Text>Mutanteneenheden nemen elke beurt 8 stralingsladingen op als ze de beurt beginnen in de Rode Dood of in fall-out van massavernietigingswapens. Ze verspreiden de Rode Dood naar niet-besmette gebiedsdelen, één keer per stralingslading. Mutanteneenheden lopen geen schade op door Rode Dood die door mutanten is verspreid.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LEADER_CIVROYALE_SCENARIO_PREPPERS_NAME">
-      <Text>Doemdenkers</Text>
+      <Text>Doemdagpreppers</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_PREPPERS_NAME">
       <Text>Preppers</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_PREPPERS_DESCRIPTION">
-      <Text>Krankzinnige doemdenkers</Text>
+      <Text>Krankzinnige doemdagpreppers</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_PREPPERS_ADJECTIVE">
       <Text>Preppers</Text>
@@ -230,10 +230,10 @@
       <Text>Tot later</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_WANDERERS_MOVE_BONUS_ABILITY_DESCRIPTION">
-      <Text>Infanterie en mitrailleurs, en burgers die met ze in formatie zijn, hebben een snellere [ICON_Movement] verplaatsing door bos, regenwoud en heuvels.</Text>
+      <Text>Infanterie en machinegeweren, en burgers die met ze in formatie zijn, hebben een snellere [ICON_Movement] verplaatsing door bos, regenwoud en heuvels.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_WANDERERS_MOVE_BONUS_ABILITY_DESCRIPTION_V2">
-      <Text>Infanterie, antitankeenheden en mitrailleurs, en burgers die met ze in formatie zijn, hebben een snellere [ICON_Movement] verplaatsing door bos, regenwoud en heuvels.</Text>
+      <Text>Infanterie, antitankeenheden en machinegeweren, en burgers die met ze in formatie zijn, hebben een snellere [ICON_Movement] verplaatsing door bos, regenwoud en heuvels.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_WANDERERS_ROAD_VISION_ABILITY_NAME">
       <Text>Wegvisie</Text>
@@ -326,7 +326,7 @@
       <Text>Tot later</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_WANDERERS_ABILITY_DESCRIPTION">
-      <Text>Infanterie en mitrailleurs, en burgers die met ze in formatie zijn, hebben een snellere [ICON_Movement] verplaatsing door bos, regenwoud en heuvels.</Text>
+      <Text>Infanterie en machinegeweren, en burgers die met ze in formatie zijn, hebben een snellere [ICON_Movement] verplaatsing door bos, regenwoud en heuvels.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_WANDERERS_ABILITY_DESCRIPTION_B">
       <Text>Alle militaire eenheden hebben een snellere [ICON_Movement] verplaatsing door bos, regenwoud en heuvels.</Text>

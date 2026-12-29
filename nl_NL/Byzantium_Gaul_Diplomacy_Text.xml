@@ -131,7 +131,7 @@
       <Text>Antichrist! Barbaar! Ketter! Je verderfelijke werken zijn de bron van al het lijden in de wereld!</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_BASIL_ANY">
-      <Text>Verdorvenheid en slechtheid sijpelen uit je land en besmeuren de wereld! Weldra komt de dag dat ik je rotheid zal uitroeien. (Veroordeelt je)</Text>
+      <Text>Verdorvenheid en slechtheid sijpelen uit je land en besmeuren de wereld! Weldra komt de dag dat ik je verrotting zal wegzuiveren. (Veroordeelt je)</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_BASIL_ANY">
       <Text>Je staat voor Basileios, alleenheerser en keizer van de Romeinen, gesel van mijn vijanden. Aanschouw Rome!</Text>
@@ -143,7 +143,7 @@
       <Text>Ja.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_BASIL_ANY">
-      <Text>Laat me je de glorie van het nieuwe Rome tonen, dan kun jij me vertellen over waar je ook vandaan mag komen.</Text>
+      <Text>Laat me je de glorie van het nieuwe Rome tonen, dan kun jij me vertellen over het land waar jij dan ook vandaan komt.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_BASIL_ANY">
       <Text>Je mag me naderen.</Text>

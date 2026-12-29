@@ -74,7 +74,7 @@
       <Text>Een industrie die op een bepaalde luxe hulpbron is gericht. Geeft de stad een uniek voordeel en +1 [ICON_GreatMerchant] Grote Koopman-punt.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_CORPORATION_NAME">
-      <Text>Corporation</Text>
+      <Text>Corporatie</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_CORPORATION_TYPE_NAME">
       <Text>Corporatie: {1_Resource}</Text>
@@ -92,7 +92,7 @@
       <Text>[NEWLINE]+30% [ICON_Production] productie voor militaire eenheden in deze stad.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_INDUSTRY_CIVILIAN_UNIT_DISCOUNT_DESCRIPTION">
-      <Text>[NEWLINE]+30% [ICON_Production] productie voor civiele eenheden in deze stad.</Text>
+      <Text>[NEWLINE]+30% [ICON_Production] productie voor burgereenheden in deze stad.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_INDUSTRY_BUILDING_DISCOUNT_DESCRIPTION">
       <Text>[NEWLINE]+30% [ICON_Production] productie voor gebouwen in deze stad.</Text>
@@ -116,7 +116,7 @@
       <Text>[NEWLINE]+60% [ICON_Production] productie voor militaire eenheden in deze stad.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CORPORATION_CIVILIAN_UNIT_DISCOUNT_DESCRIPTION">
-      <Text>[NEWLINE]+60% [ICON_Production] productie voor civiele eenheden in deze stad.</Text>
+      <Text>[NEWLINE]+60% [ICON_Production] productie voor burgereenheden in deze stad.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CORPORATION_BUILDING_DISCOUNT_DESCRIPTION">
       <Text>[NEWLINE]+60% [ICON_Production] productie voor gebouwen in deze stad.</Text>
@@ -254,10 +254,10 @@
       <Text>Maak een nieuw product voor de wereld op basis van de hulpbron [ICON_RESOURCE_TEA] thee. {LOC_INDUSTRY_SCIENCE_YIELD_BONUS_DESCRIPTION}</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_CORPORATION_PRODUCT_TOBACCO_NAME">
-      <Text>[ICON_RESOURCE_TOBACCO] Tabakcorporatie: nieuw product maken</Text>
+      <Text>[ICON_RESOURCE_TOBACCO] Tabakscorporatie: nieuw product maken</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_CORPORATION_PRODUCT_TOBACCO_SHORT_NAME">
-      <Text>[ICON_RESOURCE_TOBACCO] Nieuw tabakproduct maken</Text>
+      <Text>[ICON_RESOURCE_TOBACCO] Nieuw tabaksproduct maken</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_CORPORATION_PRODUCT_TOBACCO_DESCRIPTION">
       <Text>Maak een nieuw product voor de wereld op basis van de hulpbron [ICON_RESOURCE_TOBACCO] tabak. {LOC_INDUSTRY_MILITARY_UNIT_DISCOUNT_DESCRIPTION}</Text>
@@ -467,7 +467,7 @@
       <Text>Litham-indigo</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_GREATWORK_PRODUCT_DYES_2_NAME">
-      <Text>Konings scharlakenverf</Text>
+      <Text>Koninklijke scharlakenverf</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_GREATWORK_PRODUCT_DYES_3_NAME">
       <Text>Monochrome kleuren</Text>
@@ -488,7 +488,7 @@
       <Text>Lord Stevens hoge hoeden</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_GREATWORK_PRODUCT_FURS_4_NAME">
-      <Text>Fournituren Mercurius</Text>
+      <Text>Herenmode Mercurius</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_GREATWORK_PRODUCT_FURS_5_NAME">
       <Text>Elysium-angoragaren</Text>

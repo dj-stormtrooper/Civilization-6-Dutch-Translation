@@ -14,7 +14,7 @@
       <Text>Weelderige opschik</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_AGENDA_MAGNIFICENCES_DESCRIPTION">
-      <Text>Houdt van beschavingen die luxe hulpbronnen met haar verhandelen. Houdt niet van beschavingen die dat niet hebben gedaan. Probeert zo veel mogelijk exemplaren van luxe hulpbronnen te verzamelen.</Text>
+      <Text>Houdt van beschavingen die via handel luxe hulpbronnen aan haar leveren. Houdt niet van beschavingen die dat niet hebben gedaan. Probeert zo veel mogelijk exemplaren van luxe hulpbronnen te verzamelen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_CATHERINE_DE_MEDICI_ALT_ANY">
       <Text>Sorry, dit is een te plotselinge verandering. Misschien een andere keer?</Text>
@@ -29,10 +29,10 @@
       <Text>Ik accepteer je aanbod van vriendschap. En je bent uiteraard uitgenodigd voor de eerstvolgende koninklijke bruiloft.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_CATHERINE_DE_MEDICI_ALT_ANY">
-      <Text>Ik reik je de koninklijke hand in vriendschap. Aangenomen?</Text>
+      <Text>Ik reik je de koninklijke hand in vriendschap. Neem je die aan?</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_CATHERINE_DE_MEDICI_ALT_ANY">
-      <Text>Ons voordoen als vrienden was wel leuk, niet? Helaas is het nu tijd om pretenties te laten vallen en tot zaken te komen.</Text>
+      <Text>Ons voordoen als vrienden was wel leuk, niet? Helaas is het nu tijd om de schijn te laten varen en tot zaken te komen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_CATHERINE_DE_MEDICI_ALT_ANY">
       <Text>Je waagt het mijn soevereine rijk aan te vallen? Zelfs Nostradamus had dit volgens mij niet kunnen voorspellen!</Text>
@@ -53,7 +53,7 @@
       <Text>Het bevalt me niet wat ik van je zie. Wat zullen je vrienden van deze informatie denken? (Veroordeelt je).</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_CATHERINE_DE_MEDICI_ALT_ANY">
-      <Text>De glorie en macht van Frankrijk zal niet worden aangetast door zulke duidelijke leugens.</Text>
+      <Text>De glorie en macht van Frankrijk zullen niet worden aangetast door zulke duidelijke leugens.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_CATHERINE_DE_MEDICI_ALT_ANY">
       <Text>Je hebt niet geleefd voor je onze lekkernijen en dranken hebt geproefd. En ik kan je laten zien hoe je een vork gebruikt, als je wilt.</Text>
@@ -74,19 +74,19 @@
       <Text>Wil je een bondgenootschap sluiten?</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_CATHERINE_DE_MEDICI_ALT_ANY">
-      <Text>Ik wil niet als oorlogszuchtig worden herinnerd. Laten we onze verschillen opzij leggen.</Text>
+      <Text>Ik wil niet als oorlogsstoker worden herinnerd. Laten we onze geschillen opzijzetten.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_CATHERINE_DE_MEDICI_ALT_ANY">
       <Text>Absoluut niet.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_CATHERINE_DE_MEDICI_ALT_ANY">
-      <Text>Omwille van onze geliefden smeek ik je om vrede te laten zijn tussen ons.</Text>
+      <Text>Ik smeek je, omwille van onze dierbaren: laat er vrede tussen ons zijn.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_CATHERINE_DE_MEDICI_ALT_ANY">
       <Text>Ik kan het helaas uit veiligheidsoverwegingen niet toestaan.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_CATHERINE_DE_MEDICI_ALT_ANY">
-      <Text>MIjn militairen willen graag toestemming om je land door te trekken. Vreedzaam, uiteraard.</Text>
+      <Text>Mijn militairen willen graag toestemming om je land door te trekken. Vreedzaam, uiteraard.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_CATHERINE_DE_MEDICI_ALT_ANY">
       <Text>Oh, goed hoor. Je mag verder.</Text>
@@ -95,7 +95,7 @@
       <Text>Denk je dat je ons intimideert met je machtsvertoon? Dit loopt helemaal niet goed voor je af.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_MAGNIFICENCES_POSITIVE_TRADE">
-      <Text>Catherine is blij dat je luxe hulpbronnen met haar verhandelt.</Text>
+      <Text>Catherine is blij dat je via handel luxe hulpbronnen aan haar levert.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_MAGNIFICENCES_NEGATIVE_TRADE">
       <Text>Catherine is boos dat je luxe hulpbronnen oppot die ze liever zelf had gehad.</Text>

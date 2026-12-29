@@ -194,10 +194,10 @@
       <Text>Wat jammer.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_CYRUS_ANY">
-      <Text>Heb je de verhalen niet gehoord? Over de legendarische macht van mijn legers? Zie het zelf maar.</Text>
+      <Text>Heb je de verhalen niet gehoord? Over de legendarische macht van mijn legers? Kijk zelf maar.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_CYRUS_ANY">
-      <Text>Het is tijd dat ik je volk laat zien hoe het hun vergaat onder een bekwame heerser.</Text>
+      <Text>Het is tijd dat ik je volk laat zien hoe het zou varen onder een bekwame heerser.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_CYRUS_ANY">
       <Text>Ik heb je gezant persoonlijk verwelkomd in het koninkrijk Perzië. Ik hoop op vruchtbare onderhandelingen die onze beider belangen dienen.</Text>

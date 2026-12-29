@@ -5,7 +5,7 @@
       <Text>De Bull Moose</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_AGENDA_BULL_MOOSE_DESCRIPTION">
-      <Text>Wil zich vestigen bij gebiedsdelen met een hoge aantrekkingskracht en daar wijken en wonderen bouwen, en mag wie hetzelfde doet. Houdt niet van iedereen die genoegen neemt met gebied met een lage aantrekkingskracht.</Text>
+      <Text>Wil zich vestigen bij gebiedsdelen met een hoge aantrekkingskracht en daar wijken en wonderen bouwen, en houdt van wie hetzelfde doet. Houdt niet van wie genoegen neemt met gebied met een lage aantrekkingskracht.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_T_ROOSEVELT_ROUGHRIDER_ANY">
       <Text>Als ik moet kiezen tussen rechtvaardigheid en vrede, kies ik voor het eerste.</Text>
@@ -65,13 +65,13 @@
       <Text>Je hebt mijn respect verdiend. Zullen we een bondgenootschap aangaan?</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_T_ROOSEVELT_ROUGHRIDER_ANY">
-      <Text>Het is de plicht van onze natie om onze rechten en belangen te bewaken. Nu dat achter de rug is kunnen we verder gaan in vrede.</Text>
+      <Text>Het is de plicht van onze natie om onze rechten en belangen te bewaken. Nu dat achter de rug is, kunnen we verder gaan in vrede.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_T_ROOSEVELT_ROUGHRIDER_ANY">
       <Text>Dat meen je niet!</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_T_ROOSEVELT_ROUGHRIDER_ANY">
-      <Text>Ik heb de belangen van onze natie beschermd en onze rechten bewaakt. Nu dat achter de rug is kunnen we in vrede leven.</Text>
+      <Text>Ik heb de belangen van onze natie beschermd en onze rechten bewaakt. Nu dat achter de rug is, kunnen we in vrede leven.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_T_ROOSEVELT_ROUGHRIDER_ANY">
       <Text>We zullen graag onze grenzen voor je eenheden openen.</Text>
@@ -89,7 +89,7 @@
       <Text>Bedankt voor het bewaren van de vrede op het continent. Goed gedaan!</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_T_ROOSEVELT_ROUGHRIDER_REASON_ANY">
-      <Text>(Je hebt de vrede op zijn thuiscontinent gehouden)</Text>
+      <Text>(Je hebt de vrede op zijn thuiscontinent bewaard)</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_T_ROOSEVELT_ROUGHRIDER_ANY">
       <Text>Niemand staat boven de wet. Het betaamt je dat te onthouden.</Text>

@@ -62,7 +62,7 @@
       <Text>Over de plank</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DREAD_PIRATE_ACTIVE_ABILITY_DESCRIPTION">
-      <Text>Elk marineschip heeft de actie Over de plank. Je kunt Over de plank op elk zwaar beschadigd vijandelijk schip gebruiken om het tot zinken te brengen, in ruil voor 5 beurten lang +3 [ICON_Movement] verplaatsing en +5 [Icon_Strength] gevechtskracht. Over de plank heeft 5 beurten nodig om op te laden.</Text>
+      <Text>Elk schip heeft de actie Over de plank. Je kunt Over de plank op elk zwaar beschadigd vijandelijk schip gebruiken om het tot zinken te brengen, in ruil voor 5 beurten lang +3 [ICON_Movement] verplaatsing en +5 [Icon_Strength] gevechtskracht. Over de plank heeft 5 beurten nodig om op te laden.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LEADER_PIRATES_SCENARIO_PRIVATEER_NAME">
       <Text>Vrijbuiter</Text>
@@ -74,7 +74,7 @@
       <Text>Vrijbuiter</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_PRIVATEER_ADJECTIVE">
-      <Text>Kapers</Text>
+      <Text>Vrijbuiters</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_PRIVATEER_SCENARIO">
       <Text>De Royal Navy heeft doelen op zee: steden die geplunderd moeten worden, schepen die buitgemaakt moeten worden. Maar de Royal Navy heeft regels, wetten en verdragen, en haar officieren dragen pruiken. Daarom geven ze jou een kaperbrief, zodat jij kunt doen wat zij niet kunnen. Ga, en steek de vijanden van de Kroon in brand!</Text>
@@ -83,13 +83,13 @@
       <Text>Kaperbrief</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PRIVATEER_PASSIVE_ABILITY_DESCRIPTION">
-      <Text>De kaper heeft een willekeurig toegewezen koloniale mogendheid als beschermheer. De kaper kent de ligging van alle havens van die beschermheer. Handelsroutes plunderen levert 100 [ICON_Gold] goud extra op.</Text>
+      <Text>De vrijbuiter heeft een willekeurig toegewezen koloniale mogendheid als beschermheer. De vrijbuiter kent de ligging van alle havens van die beschermheer. Handelsroutes plunderen levert 100 [ICON_Gold] goud extra op.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PRIVATEER_ACTIVE_ABILITY_NAME">
       <Text>Breng haar thuis</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PRIVATEER_ACTIVE_ABILITY_DESCRIPTION">
-      <Text>Elk marineschip heeft de actie Breng haar thuis. Je kunt Breng haar thuis op zwaar beschadigde vijandelijke schepen gebruiken om het schip voor de beschermheer van de kaper buit te maken. Breng haar thuis geeft +5 punten voor beruchte piraat en +100 [ICON_Gold] goud, bovenop de gewone beloning voor een overwinning op zee. Breng haar thuis heeft 5 beurten nodig om op te laden.</Text>
+      <Text>Elk schip heeft de actie Breng haar thuis. Je kunt Breng haar thuis op zwaar beschadigde vijandelijke schepen gebruiken om het schip voor de beschermheer van de vrijbuiter buit te maken. Breng haar thuis geeft +5 punten voor Beruchte piraten en +100 [ICON_Gold] goud, bovenop de gewone beloning voor een overwinning op zee. Breng haar thuis heeft 5 beurten nodig om op te laden.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LEADER_PIRATES_SCENARIO_SWASHBUCKLER_NAME">
       <Text>Zeeschuimer</Text>
@@ -110,7 +110,7 @@
       <Text>Over de open zee</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_SWASHBUCKLER_PASSIVE_ABILITY_DESCRIPTION">
-      <Text>De zeeschuimer krijgt +1 punt voor beruchte piraat voor elke 50 gebiedsdelen die op de kaart worden onthuld.</Text>
+      <Text>De zeeschuimer krijgt +1 punt voor Beruchte piraten voor elke 50 gebiedsdelen die op de kaart worden onthuld.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_SWASHBUCKLER_ACTIVE_ABILITY_NAME">
       <Text>Tegen de wind in kruisen</Text>

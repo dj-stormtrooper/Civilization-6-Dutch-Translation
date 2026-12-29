@@ -56,10 +56,10 @@
       <Text>Norþhymbra rīce</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_IMPROVEMENT_ALCAZAR_NAME">
-      <Text>Unieke verbetering van Andalusië: alcázar</Text>
+      <Text>Unieke verbetering van Al-Andalus: alcázar</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="TRAIT_CIVILIZATION_UNIT_MOORISH_FARFANES_NAME">
-      <Text>Unieke eenheid van Andalusië: farfanes</Text>
+      <Text>Unieke eenheid van Al-Andalus: farfanes</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="TRAIT_CIVILIZATION_IMPROVEMENT_MONASTERY_NAME">
       <Text>Unieke verbetering: klooster</Text>
@@ -248,7 +248,7 @@
       <Text>Medehallen</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_PORTAGE_NAME">
-      <Text>Overdracht over land</Text>
+      <Text>Overtoom</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_SHIELDWALL_NAME">
       <Text>Schildmuur</Text>
@@ -293,7 +293,7 @@
       <Text>Dood een ridder.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_GREAT_HEATHEN_ARMY">
-      <Text>Heb 3 langschepen.</Text>
+      <Text>Heb 3 Vikingschepen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_HACKSILVER">
       <Text>Zet 4 handelsroutes op.</Text>
@@ -329,7 +329,7 @@
       <Text>Nu je een ridder hebt gedood, kunnen je Vikingen er misschien zelf een inzetten voor hun veroveringen?</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_GREAT_HEATHEN_ARMY">
-      <Text>Met 3 langschepen kan je leger elke plaats binnenvallen.</Text>
+      <Text>Met 3 Vikingschepen kan je leger elke plaats binnenvallen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_HACKSILVER">
       <Text>Nu je vier handelsroutes hebt opgezet, hoe breidt je handelsrijk zich verder uit?</Text>
@@ -365,7 +365,7 @@
       <Text>Dood een eenheid met een berserker.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_NAVAL_EMPIRE">
-      <Text>Win een gevecht met een Vikinglangschip.</Text>
+      <Text>Win een gevecht met een Vikingschip.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_MILITARY_TRAINING">
       <Text>Heb 6 landeenheden.</Text>
@@ -434,7 +434,7 @@
       <Text>In het scenario krijg je [ICON_Faith] geloof, vooral door Heilige Plaatsen, alcázars, kloosters en plantages te plunderen. Telkens als je [ICON_Faith] geloof verdient, neemt in je steden de druk toe om het katholicisme aan te nemen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_SCORING_DESCRIPTION1">
-      <Text>Steden kunnen niet met de grond gelijk worden gemaakt. Handelaren en admiraals kunnen niet tussen steden worden verplaatst. Overwinningspunten (OP) verdien je als volgt:[NEWLINE][ICON_Bullet]Rijk: {1_CityVP} OP per stad. {2_PopVP} OP per bevolking.[NEWLINE][ICON_Bullet]Aanzien: {3_GPVP} OP voor elk verdiend [ICON_GreatPerson] Belangrijk Persoon.[NEWLINE][ICON_Bullet]Handel: {4_TradeVP} OP per capaciteit voor [ICON_TradeRoute] handelsroutes.[NEWLINE][ICON_Bullet]Plundering: {5_PillageVP} OP per geplunderd gebiedsdeel.</Text>
+      <Text>Steden kunnen niet met de grond gelijk worden gemaakt. Handelaren en admiraals kunnen niet tussen steden worden verplaatst. Overwinningspunten (OP) verdien je als volgt:[NEWLINE][ICON_Bullet]Rijk: {1_CityVP} OP per stad. {2_PopVP} OP per bevolking.[NEWLINE][ICON_Bullet]Aanzien: {3_GPVP} OP voor elke verdiende [ICON_GreatPerson] Belangrijke Persoon.[NEWLINE][ICON_Bullet]Handel: {4_TradeVP} OP per capaciteit voor [ICON_TradeRoute] handelsroutes.[NEWLINE][ICON_Bullet]Plundering: {5_PillageVP} OP per geplunderd gebiedsdeel.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_SCORING_DESCRIPTION2">
       <Text>[NEWLINE][ICON_Bullet]Vinland: {1_VinlandA} OP als je als eerste een [ICON_GreatAdmiral] Grote Admiraal naast Vinland activeert, {2_VinlandB} als tweede, {3_VinlandC} als derde, {4_VinlandD} daarna.</Text>
@@ -662,7 +662,7 @@
       <Text>Thetford</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_TMUTARAKAN">
-      <Text>Tmutarakan</Text>
+      <Text>Tmoetarakan</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_VENICE">
       <Text>Venèxia</Text>
@@ -788,7 +788,7 @@
       <Text>Inis Sibhtonn</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_VEDRAFJORDR">
-      <Text>Veðrafjǫrðr,</Text>
+      <Text>Veðrafjǫrðr</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_VEISAFJORDR">
       <Text>Veisafjǫrðr</Text>

@@ -8,7 +8,7 @@
       <Text>Kun jij een rijk veroveren dat Alexander de Grote waardig is? Duurt maximaal 60 beurten.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_ALEXANDER_SCENARIO_DESCRIPTION">
-      <Text>In dit scenario voor één speler met een tijdslimiet moet je je rijk snel uitbreiden om de titel "Alexander de Grote" echt te verdienen. De nadruk ligt op gevechten, gebiedsuitbreiding en doordacht gebruik van de Grote Generaals die aan je zijde vechten.[NEWLINE][NEWLINE]Om te winnen moet je alle steden op de kaart veroveren binnen een aantal beurten dat van je moeilijkheidsgraad afhangt:[NEWLINE][NEWLINE]Kolonist: 60 beurten[NEWLINE]Krijgsheer of Stamhoofd: 55 beurten[NEWLINE]Koning of Prins: 50 beurten[NEWLINE]Onsterfelijk of Keizer: 45 beurten[NEWLINE]Godheid: 37 beurten</Text>
+      <Text>In dit scenario voor één speler met een tijdslimiet moet je je rijk snel uitbreiden om de titel "Alexander de Grote" echt te verdienen. De nadruk ligt op gevechten, gebiedsuitbreiding en doordacht gebruik van de Grote Generaals die aan je zijde vechten.[NEWLINE][NEWLINE]Om te winnen moet je alle steden op de kaart veroveren binnen een aantal beurten dat van je moeilijkheidsgraad afhangt:[NEWLINE][NEWLINE]Kolonist: 60 beurten[NEWLINE]Krijgsheer of Opperhoofd: 55 beurten[NEWLINE]Koning of Prins: 50 beurten[NEWLINE]Onsterfelijk of Keizer: 45 beurten[NEWLINE]Godheid: 37 beurten</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_MOD_ALEXANDERSCENARIO_MAP_NAME">
       <Text>Wereld van Alexander</Text>

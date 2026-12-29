@@ -8,7 +8,7 @@
       <Text>Uluru</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_FEATURE_ULURU_DESCRIPTION">
-      <Text>Ondoordringbaar natuurlijk wonder van één gebiedsdeel. Geeft +2 [ICON_CULTURE] cultuur en +2 [ICON_FAITH] geloof aan aangrenzende gebiedsdelen. Geeft aangrenzende gebiedsdelen +4 aantrekkingskracht in plaats van de gebruikelijke +2.</Text>
+      <Text>Onbegaanbaar natuurlijk wonder van één gebiedsdeel. Geeft +2 [ICON_CULTURE] cultuur en +2 [ICON_FAITH] geloof aan aangrenzende gebiedsdelen. Geeft aangrenzende gebiedsdelen +4 aantrekkingskracht in plaats van de gebruikelijke +2.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_OUTBACK_STATION_NAME">
       <Text>Outbackstation</Text>

@@ -29,7 +29,7 @@
       <Text>Suzereinbonus Chinguetti</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_CHINGUETTI_DESCRIPTION">
-      <Text>Internationale en binnenlandse [ICON_TradeRoute] handelsroutes krijgen +1 [ICON_FAITH] geloof voor elke volger in deze stad van de religie die je hebt gesticht of van je meerderheidsreligie.</Text>
+      <Text>Internationale en binnenlandse [ICON_TradeRoute] handelsroutes krijgen +1 [ICON_FAITH] geloof voor elke aanhanger in deze stad van de religie die je hebt gesticht of van je meerderheidsreligie.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_JOHANNESBURG_NAME">
       <Text>Johannesburg</Text>
@@ -59,7 +59,7 @@
       <Text>Suzereinbonus Nalanda</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_NALANDA_DESCRIPTION">
-      <Text>Je bouwers kunnen nu mahavihara's bouwen.[NEWLINE][NEWLINE]+2 [ICON_SCIENCE] wetenschap en +1 [Icon_Housing] huisvesting. +1 [ICON_Faith] geloof voor elke aangrenzende Heilige Plaats en +1 [ICON_Science] wetenschap voor elke aangrenzende campus. Na onderzoek naar Geleerde theorie nog eens +1 [Icon_Science] wetenschap voor elke aangrenzende campus. Als een speler de eerste mahavihara bouwt, levert dat een willekeurige technologie op. Moet op vlak terrein worden gebouwd dat niet aan een andere mahavihara grenst.</Text>
+      <Text>Je bouwers kunnen nu mahavihara's bouwen.[NEWLINE][NEWLINE]+2 [ICON_SCIENCE] wetenschap en +1 [Icon_Housing] huisvesting. +1 [ICON_Faith] geloof voor elke aangrenzende Heilige Plaats en +1 [ICON_Science] wetenschap voor elke aangrenzende campus. Na onderzoek naar Wetenschappelijke theorie nog eens +1 [Icon_Science] wetenschap voor elke aangrenzende campus. Als een speler zijn eerste mahavihara bouwt, levert dat een willekeurige technologie op. Moet op vlak terrein worden gebouwd dat niet aan een andere mahavihara grenst.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SAMARKAND_NAME">
       <Text>Samarkand</Text>
