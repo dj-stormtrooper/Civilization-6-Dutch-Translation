@@ -8,7 +8,7 @@
 			<Text>GEÏNSTALLEERD</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_SUBSCRIPTIONS">
-			<Text>VRIENDEN</Text>
+			<Text>ABONNEMENTEN</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_BROWSE_WORKSHOP">
 			<Text>BEKIJK WORKSHOP</Text>
@@ -26,19 +26,19 @@
 			<Text>Er zijn geen abonnementen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_SUBSCRIPTION_DOWNLOAD_INSTALLED">
-			<Text>geïnstalleerd</Text>
+			<Text>Geïnstalleerd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_SUBSCRIPTION_DOWNLOAD_PENDING">
 			<Text>Download in behandeling ...</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_SUBSCRIPTION_SUBSCRIBED">
-			<Text>Ingeschreven (maar niet gedownload)</Text>
+			<Text>Geabonneerd (maar niet gedownload)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_SUBSCRIPTION_DOWNLOADING">
-			<Text>Downloaden ... ({1: number} of {2: number} total)</Text>
+			<Text>Downloaden... ({1 : number} van {2 : number} in totaal)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_ENABLE_MOD">
-			<Text>Schakel Mod in</Text>
+			<Text>Schakel mod in</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DOWNLOADING">
 			<Text>Item downloaden ...</Text>
@@ -50,7 +50,7 @@
 			<Text>Bijwerken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_VIEW">
-			<Text>Uitzicht</Text>
+			<Text>Bekijken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_GROUP_DEFAULT_NAME">
 			<Text>(Standaard)</Text>
@@ -59,7 +59,7 @@
 			<Text>+</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_GROUP_ADD_DESCRIPTION">
-			<Text>Maak een nieuwe groep Mods. Groepen kunnen worden gebruikt om snel te wijzigen welke mods zijn ingeschakeld.</Text>
+			<Text>Maak een nieuwe groep mods. Groepen kunnen worden gebruikt om snel te wijzigen welke mods zijn ingeschakeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_GROUP_DELETE_NAME">
 			<Text>-</Text>
@@ -68,7 +68,7 @@
 			<Text>Voer de naam van de nieuwe mod-groep in.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_GROUP_DELETE_DESCRIPTION">
-			<Text>Verwijder de momenteel geselecteerde groep Mods. Hiermee worden de mods niet verwijderd, alleen de groep. De standaardgroep wordt mogelijk niet verwijderd.</Text>
+			<Text>Verwijder de momenteel geselecteerde groep mods. Hiermee worden de mods zelf niet verwijderd, alleen de groep. De standaardgroep kan niet worden verwijderd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_SEARCH_NAME">
 			<Text>Zoeken...</Text>
@@ -80,7 +80,7 @@
 			<Text>Sorteer op:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_SORTBY_NAME">
-			<Text>Sorteren op naam</Text>
+			<Text>Sorteren op: naam</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_SORTBY_ENABLED">
 			<Text>Sorteren op: ingeschakeld</Text>
@@ -104,22 +104,22 @@
 			<Text>Alles uitschakelen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_ENABLE">
-			<Text>in staat stellen</Text>
+			<Text>Inschakelen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_ENABLED">
 			<Text>Ingeschakeld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_ENABLE_INCLUDE">
-			<Text>Als je dit inschakelt, kun je ook het volgende inschakelen:</Text>
+			<Text>Als je dit inschakelt, wordt ook het volgende ingeschakeld:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_ENABLE_ERROR">
 			<Text>Kan niet inschakelen vanwege het volgende:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DISABLE">
-			<Text>onbruikbaar maken</Text>
+			<Text>Uitschakelen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DISABLED">
-			<Text>invalide</Text>
+			<Text>Uitgeschakeld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DISABLE_ERROR">
 			<Text>Kan niet uitschakelen vanwege het volgende:</Text>
@@ -137,22 +137,22 @@
 			<Text>Versie:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_AUTHOR">
-			<Text>Auteur (s):</Text>
+			<Text>Auteur(s):</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_SPECIAL_THANKS">
-			<Text>Speciaal bedankt:</Text>
+			<Text>Met speciale dank aan:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_DLC_STORE">
 			<Text>Klik hier om de winkelpagina te bezoeken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_SINGLEPLAYER">
-			<Text>Een speler?</Text>
+			<Text>Eén speler?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_MULTIPLAYER">
 			<Text>Multiplayer?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_AFFECTS_SAVED_GAMES">
-			<Text>Opgeslagen spellen:</Text>
+			<Text>Beïnvloedt opgeslagen spellen:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_OWNERSHIP">
 			<Text>Eigendom:</Text>
@@ -161,10 +161,10 @@
 			<Text>Tags:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_OWNERSHIP_YES">
-			<Text>Bezeten</Text>
+			<Text>In bezit</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_OWNERSHIP_NO">
-			<Text>Niet eigendom</Text>
+			<Text>Niet in bezit</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_DESCRIPTION">
 			<Text>Beschrijving</Text>
@@ -173,13 +173,13 @@
 			<Text>Referenties</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_REFERENCES_DEPENDENCY">
-			<Text>Hangt af van</Text>
+			<Text>Afhankelijk van</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_REFERENCES_REFERENCE">
 			<Text>Referenties</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_REFERENCES_BLOCK">
-			<Text>Blocks</Text>
+			<Text>Blokkeert</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_EXCLUSIVE">
 			<Text>Dit is een exclusieve mod.</Text>
@@ -200,7 +200,7 @@
 			<Text>Mod wordt geblokkeerd door een andere mod.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_ERROR_MOD_MISSING_DEPENDENCIES">
-			<Text>Mod ontbreekt vereiste afhankelijkheden.</Text>
+			<Text>Deze mod mist vereiste afhankelijkheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODS_ERROR_MOD_HAS_EXCLUSIVITY_CONFLICTS">
 			<Text>Mod wordt geblokkeerd door exclusiviteit.</Text>

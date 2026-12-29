@@ -5,10 +5,10 @@
 			<Text>Maakt het aanleggen van [ICON_TradeRoute] handelsroutes mogelijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_MILITARY_TRADITION_DESCRIPTION">
-			<Text>Geeft flankeer- en gevechtsondersteuning bonussen aan alle gevechtseenheden.</Text>
+			<Text>Geeft gevechtsbonussen voor flankeren en ondersteuning aan alle gevechtseenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_EARLY_EMPIRE_DESCRIPTION">
-			<Text>Ontsluit de mogelijkheid grenzen te versterken en staat open grenzen toe aan andere beschavingen.</Text>
+			<Text>Ontsluit de mogelijkheid je grenzen te handhaven en open grenzen te verlenen aan andere beschavingen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_MYSTICISM_DESCRIPTION">
 			<Text>Beloont je met 1 [ICON_Envoy] gezant.</Text>
@@ -23,7 +23,7 @@
 			<Text>Beloont je met 1 [ICON_Envoy] gezant.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_FEUDALISM_DESCRIPTION">
-			<Text>Boerderijen verdienen nu +1 [ICON_Food] voedsel voor iedere aangrenzende boerderij als er 3 boerderijen naast elkaar liggen.</Text>
+			<Text>Boerderijen krijgen nu +1 [ICON_Food] voedsel voor iedere 2 aangrenzende boerderijen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_CIVIL_SERVICE_DESCRIPTION">
 			<Text>Maakt bondgenootschappen mogelijk.</Text>
@@ -35,10 +35,10 @@
 			<Text>Weiden ontvangen +1 [ICON_Food] voedsel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_DIPLOMATIC_SERVICE_DESCRIPTION">
-			<Text>Maakt ambassades en het opleiden van een spion mogelijk. De eerste vier casus belli mogen nu worden gebruikt om oorlog te rechtvaardigden. Deze casus belli zijn: heilige oorlog, bevrijdingsoorlog, heroveringsoorlog en beschermingsoorlog.</Text>
+			<Text>Maakt het opleiden van een spion mogelijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_MERCANTILISM_DESCRIPTION">
-			<Text>Kampen ontvangen +1 [ICON_Production] productie. </Text>
+			<Text>Kampen krijgen +1 [ICON_Production] productie en +1 [ICON_Food] voedsel. Houtzagerijen kunnen in regenwoud worden gebouwd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_THE_ENLIGHTENMENT_DESCRIPTION">
 			<Text>Religieuze [ICON_Tourism] toerisme-effecten gericht tegen jouw beschaving worden gehalveerd.</Text>
@@ -47,7 +47,7 @@
 			<Text>Beloont je met 2 [ICON_Envoy] gezanten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_CIVIL_ENGINEERING_DESCRIPTION">
-			<Text>Kan boerderij bouwen op heuvels in grasland en vlaktes.</Text>
+			<Text>Je kunt boerderijen bouwen op grasland- en vlakteheuvels.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_NATIONALISM_DESCRIPTION">
 			<Text>Geeft je de mogelijkheid om een extra spion op te leiden. Maakt de omvorming van twee identieke eenheden tot een korps of vloot mogelijk. Geeft je een nieuwe casus belli die als rechtvaardiging voor een oorlog kan gelden: koloniale oorlog.</Text>
@@ -56,16 +56,16 @@
 			<Text>Beloont je met 2 [ICON_Envoy] gezanten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_NATURAL_HISTORY_DESCRIPTION">
-			<Text>Onthult [ICON_RESOURCE_ANTIQUITY_SITE] eeuwenoude plaatsen. Maakt ontwikkeling van archeologen mogelijk. Beloont je met 1 [ICON_Envoy] gezant.</Text>
+			<Text>Onthult [ICON_RESOURCE_ANTIQUITY_SITE] archeologische vindplaatsen. Maakt het opleiden van archeologen mogelijk. Beloont je met 2 [ICON_Envoy] gezanten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_SCORCHED_EARTH_DESCRIPTION">
 			<Text>Beloont je met 2 [ICON_Envoy] gezanten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_CONSERVATION_DESCRIPTION">
-			<Text>Beloont je met 3 [ICON_Envoy] gezanten. Maakt het aanleggen van nationale parken en de koop van naturalisten met [ICON_Faith] geloof mogelijk. Maakt planten van bos met bouwers mogelijk (tweede-groei). Bos op je gebied dat nog nooit is gekapt (oude-groei) verdient +1 aanlokking.</Text>
+			<Text>Beloont je met 3 [ICON_Envoy] gezanten. Maakt het aanleggen van nationale parken en de koop van natuuronderzoekers met [ICON_Faith] geloof mogelijk. Bouwers kunnen bos planten (secundair bos). Bos op je gebied dat nog nooit is gekapt (oerbos) krijgt +1 aantrekkingskracht. Je krijgt [ICON_TOURISM] toerisme van muren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_MOBILIZATION_DESCRIPTION">
-			<Text>Maakt het mogelijk om drie identieke eenheden om te vormen tot een leger of armada. Geeft je een nieuwe casus belli die als rechtvaardiging voor een oorlog kan gelden: oorlog van territoriale expansie.</Text>
+			<Text>Maakt defensieve pacten mogelijk. Maakt het mogelijk om drie identieke eenheden om te vormen tot een leger of armada. Geeft je een nieuwe casus belli die als rechtvaardiging voor een oorlog kan gelden: oorlog van territoriale expansie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_IDEOLOGY_DESCRIPTION">
 			<Text>Geeft je de mogelijkheid om een extra spion op te leiden.</Text>
@@ -80,10 +80,10 @@
 			<Text>Maakt het transport van landeenheden tussen vliegveldwijken die een luchthaven hebben mogelijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_GLOBALIZATION_DESCRIPTION">
-			<Text>+1 [ICON_Gold] goud naar plantages.</Text>
+			<Text>+2 [ICON_Gold] goud voor plantages.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_FUTURE_CIVIC_DESCRIPTION">
-			<Text>Kan meerdere malen worden voltooid, je punten richting een score-overwinning opstapelend.</Text>
+			<Text>Kan meerdere keren worden voltooid en levert je dan telkens extra punten op voor de scoreoverwinning.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_ENVOY_AWARDED_TOOLTIP">
 			<Text>Beloont je met {1_NumOfEnvoys} [ICON_Envoy] {1_NumOfEnvoys : plural 1?gezant; other?gezanten;}</Text>
@@ -95,13 +95,13 @@
 			<Text>ontdek een tweede continent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_MILITARY_TRADITION">
-			<Text>veeg een barbaarse buitenpost schoon.</Text>
+			<Text>ruim een barbaarse buitenpost op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_STATE_WORKFORCE">
-			<Text>leg een wijk aan.</Text>
+			<Text>leg een gespecialiseerde wijk aan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_EARLY_EMPIRE">
-			<Text>zorg voor beschaving van min. 6 inwoners.</Text>
+			<Text>laat je beschaving groeien tot min. 6 inwoners.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_MYSTICISM">
 			<Text>sticht een Pantheon.</Text>
@@ -149,7 +149,7 @@
 			<Text>bouw twee tempels.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_EXPLORATION">
-			<Text>bouw twee zeilschepen.</Text>
+			<Text>bouw twee karvelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_HUMANISM">
 			<Text>verdien een Grote Kunstenaar.</Text>
@@ -161,13 +161,13 @@
 			<Text>zes steden die jouw religie aanhangen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_MERCANTILISM">
-			<Text>Verdien een Grote Koopman.</Text>
+			<Text>verdien een Grote Koopman.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_THE_ENLIGHTENMENT">
 			<Text>verdien drie Belangrijke Personen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_CIVIL_ENGINEERING">
-			<Text>zeven wijken met verschillende specialiteiten.</Text>
+			<Text>bouw zeven verschillende gespecialiseerde wijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_NATIONALISM">
 			<Text>verklaar oorlog met gebruik van een casus belli.</Text>
@@ -212,7 +212,7 @@
 			<Text>bouw drie fabrieken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_COLD_WAR">
-			<Text>onderzoek kernfusie.</Text>
+			<Text>onderzoek Kernsplitsing.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_PROFESSIONAL_SPORTS">
 			<Text>leg vier uitgaanscentra aan.</Text>
@@ -242,7 +242,7 @@
 			<Text>Je soldaten hopen dat de overwinning op een barbaarse buitenpost een eerste is in een lange reeks van militaire zeges.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_STATE_WORKFORCE">
-			<Text>Met onze eerste wijk in functie hebben we de waarde van rijksprojecten aangetoond.</Text>
+			<Text>Met onze eerste wijk in functie hebben we de waarde aangetoond van het oproepen van arbeiders voor staatsprojecten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_EARLY_EMPIRE">
 			<Text>Het groeiende aantal burgers in je land droomt van het hebben van een rijk.</Text>
@@ -251,7 +251,7 @@
 			<Text>Aanbidding van je Pantheon heeft meer spirituele kwesties in onze wereld opgeroepen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_GAMES_RECREATION">
-			<Text>Je nieuwe bouwvaardigheden zullen zeker revenuen opleveren voor spel en vermaak.</Text>
+			<Text>Je nieuwe bouwvaardigheden zullen zeker helpen om locaties te bouwen voor spel en vermaak.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_POLITICAL_PHILOSOPHY">
 			<Text>Je contact met andere staten heeft je ideeën over hoe over je eigen volk te regeren verhelderd.</Text>
@@ -266,10 +266,10 @@
 			<Text>Geconfronteerd met een dreigende invasie komen je burgers met innovatieve verdedigingen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_RECORDED_HISTORY">
-			<Text>Vanwege de plannen om zoveel mogelijk documenten op te nemen in de bibliotheken van je campussen, beginnen mensen de geschiedenis van je rijk vast te leggen.</Text>
+			<Text>Nu er plannen zijn om vele boekrollen onder te brengen in de bibliotheken van je campussen, begint je volk de geschiedenis van je rijk vast te leggen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_THEOLOGY">
-			<Text>De stichting van een religie door je Grote Profeet inspireert tot diepere gedachten over de natuur van het goddelijke.</Text>
+			<Text>De stichting van een religie door je Grote Profeet inspireert tot diepere gedachten over de aard van het goddelijke.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_NAVAL_TRADITION">
 			<Text>Je overwinning op zee doet de mensen ernaar verlangen om een zeemacht te worden.</Text>
@@ -293,22 +293,22 @@
 			<Text>Je devote bevolking gelooft sterk dat jouw regeren een zegen van het goddelijke is.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_EXPLORATION">
-			<Text>De lessen die je hebt geleerd door de verkenningen met zeilschepen hebben tot een nieuwe manier van regeren geleid.</Text>
+			<Text>De lessen die je hebt geleerd door de verkenningen met karvelen hebben tot een nieuwe manier van regeren geleid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_HUMANISM">
 			<Text>De inspiratie opgedaan door je pas verworven Grote Kunstenaar heeft bij je mensen de kracht van het individu wakker gemaakt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_DIPLOMATIC_SERVICE">
-			<Text>De inspanning om een alliantie op te bouwen was een goede training voor je eerste korps diplomaten.</Text>
+			<Text>De inspanning om een bondgenootschap op te bouwen was een goede training voor je eerste korps diplomaten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_REFORMED_CHURCH">
 			<Text>De groei van je religie komt met het gevaar van een schisma. Grijp beter meteen in bij corrupte kerkpraktijken!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_MERCANTILISM">
-			<Text>Je nieuwe Grote Koopman wisselt gedachten uit over hoe we aan de top van onze economische medestrijders kunnen komen.</Text>
+			<Text>Je nieuwe Grote Koopman wisselt gedachten uit over hoe we onze economische concurrenten te slim af kunnen zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_THE_ENLIGHTENMENT">
-			<Text>De ideeën van je bevolking hebben de landelijke intellectuele discussie geïnspireerd.</Text>
+			<Text>De ideeën van je Belangrijke Personen hebben in het hele land tot intellectuele discussie geïnspireerd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_COLONIALISM">
 			<Text>Je nieuwe kennis van de sterrenhemel helpt je bij navigatie en het realiseren van een wereldrijk.</Text>
@@ -329,7 +329,7 @@
 			<Text>Je grote stad raakt overbevolkt. Het wordt tijd buitenwijken te plannen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCORCHED_EARTH">
-			<Text>Moderne oorlogsvoering is duidelijk een ruwe aangelegenheid. Je militaire doctrine begint zich te buigen over sommige principes van totale oorlog.</Text>
+			<Text>Moderne oorlogsvoering is duidelijk een ruwe aangelegenheid. Je militaire doctrine begint sommige principes van de totale oorlog te weerspiegelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_CONSERVATION">
 			<Text>De bewoners van je adembenemende nieuwe buurt schreeuwen om een plan om alle natuurlijke schatten van de wereld te kunnen bewaren.</Text>
@@ -341,13 +341,13 @@
 			<Text>Je militaire macht is beter georganiseerd. Nu is het tijd om je op het wereldpodium te laten gelden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_CAPITALISM">
-			<Text>Aandelenbeurzen ontspruiten in verschillende steden; met genoeg investeringskapitaal is een markteconomie klaar voor opkomst.</Text>
+			<Text>Nu in verschillende steden aandelenbeurzen verrijzen, is er volop investeringskapitaal en staat een markteconomie op het punt te ontstaan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_NUCLEAR_PROGRAM">
 			<Text>Met een toegewijd onderzoekslaboratorium begin je wetenschappers te werven, zodat een nucleair onderzoeksprogramma van start kan gaan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SUFFRAGE">
-			<Text>De vrouwen in je rijk schreeuwen om fatsoenlijke sanitaire voorzieningen. Die strijd gewonnen hebbend, vragen ze nu om stemrecht.</Text>
+			<Text>De vrouwen in je rijk eisten fatsoenlijke sanitaire voorzieningen. Nu die strijd is gewonnen, willen ze stemrecht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_TOTALITARIANISM">
 			<Text>De door je militaire academies ingeprente discipline is nu een tweede natuur voor je burgers.</Text>
@@ -356,31 +356,31 @@
 			<Text>Je fabrieksarbeiders schreeuwen om betere arbeidsomstandigheden. Het is tijd dat de arbeiders van de wereld zich verenigen!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_COLD_WAR">
-			<Text>De opkomst van nucleaire wapens zal de natuur van gewapende conflicten in de wereld zeker veranderen.</Text>
+			<Text>De opkomst van nucleaire wapens zal de aard van gewapende conflicten in de wereld zeker veranderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_PROFESSIONAL_SPORTS">
-			<Text>Je vier steden met een vermaakcentrum willen de strijd aangaan in een nieuwe professionele sportliga.</Text>
+			<Text>Je vier steden met een uitgaanscentrum willen de strijd aangaan in een nieuwe professionele sportcompetitie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_CULTURAL_HERITAGE">
-			<Text>Met een perfect verzorgd museum kan het sterke culturele erfgoed van je burgers's voor iedereen tentoon worden gesteld.</Text>
+			<Text>Met een perfect verzorgd museum kan het sterke culturele erfgoed van je burgers voor iedereen tentoon worden gesteld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_RAPID_DEPLOYMENT">
 			<Text>Nu je luchtbases de hele wereld omvatten, kan je militaire macht overal in de wereld worden ingezet.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SPACE_RACE">
-			<Text>De onthulling van je nieuwe ruimtehaven heeft je mensen ertoe aangezet naar de ruimte te willen doorstoten.</Text>
+			<Text>De onthulling van je nieuwe ruimtehaven heeft je volk geïnspireerd om de ruimte in te gaan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_GLOBALIZATION">
-			<Text>Met zoveel luchthavens is de wereld waarlijk een kleinere plaats geworden.</Text>
+			<Text>Met zoveel luchthavens wordt de wereld echt steeds kleiner.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SOCIAL_MEDIA">
-			<Text>Je vorderingen in communicatietechnologie stellen de mensen in staat om online te vergaderen.</Text>
+			<Text>Je vorderingen in communicatietechnologie stellen de mensen in staat om online samen te komen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNMENT_OF">
 			<Text>Regering van {1_civ}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CHANGE_GOVERNMENT">
-			<Text>Wijziging regering</Text>
+			<Text>Regering wijzigen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MY_GOVERNMENT">
 			<Text>Mijn regering</Text>
@@ -413,34 +413,34 @@
 			<Text>Geen beschikbare beleidsopties</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIEW_LOCKED_policIES">
-			<Text>Toon afgesloten beleidsopties</Text>
+			<Text>Toon vergrendelde beleidsopties</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_CHIEFDOM">
 			<Text>Geen bonus.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_AUTOCRACY">
-			<Text>Hoofdstad ontvangt +1 boost voor alle opbrengsten.</Text>
+			<Text>De hoofdstad krijgt +1 op alle opbrengsten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_OLIGARCHY">
-			<Text>Alle melee-landeenheden verdienen +4 [ICON_Strength] gevechtskracht.</Text>
+			<Text>Alle melee-landeenheden krijgen +4 [ICON_Strength] gevechtskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_CLASSREP">
-			<Text>Alle steden met een wijk ontvangen +1 [ICON_Amenities] voorzieningen.</Text>
+			<Text>Alle steden met een wijk ontvangen +1 [ICON_Amenities] voorziening.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_MONARCHY">
-			<Text>+2 [ICON_Housing] huisvesting in iedere stad met middeleeuwse muren.</Text>
+			<Text>+50% [ICON_Production] productie voor verdedigingsgebouwen. +1 [ICON_Housing] huisvesting voor ieder niveau stadsmuren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_THEOCRACY">
-			<Text>Kunt landgevechtseenheden kopen met geloof. Alle eenheden krijgen +5 [ICON_Religion] religieuze kracht in theologische strijd.</Text>
+			<Text>Je kunt landgevechtseenheden kopen met geloof. Alle eenheden krijgen +5 [ICON_Religion] religieuze kracht in theologische strijd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_MERCHREP">
 			<Text>+2 [ICON_TradeRoute] handelsroutes.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_FASCISM">
-			<Text>Alle gevechtseenheden verdienen +4 [ICON_Strength] gevechtskracht.</Text>
+			<Text>Alle gevechtseenheden krijgen +5 [ICON_Strength] gevechtskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_COMMUNISM">
-			<Text>Landeenheden verdienen +4 [ICON_Strength] gevechtskracht.</Text>
+			<Text>Landeenheden krijgen +4 [ICON_Strength] verdedigingskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_DEMOCRACY">
 			<Text>Aanwinnen van Belangrijke Personen kost 50% minder goud.</Text>
@@ -449,7 +449,7 @@
 			<Text>Geen bonus.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_AUTOCRACY">
-			<Text>Bonus op productie wonder.</Text>
+			<Text>Bonus op de productie van wonderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_OLIGARCHY">
 			<Text>Ervaring voor gevechtseenheden.</Text>
@@ -467,19 +467,19 @@
 			<Text>Korting op kopen met goud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_FASCISM">
-			<Text>Bonus op productie eenheid.</Text>
+			<Text>Bonus op de productie van eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_COMMUNISM">
 			<Text>Bonus op alle productie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_DEMOCRACY">
-			<Text>Bonus opbrengsten van wijkprojecten.</Text>
+			<Text>Bonusopbrengsten van wijkprojecten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_CHIEFDOM">
 			<Text>Geen bonus.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_AUTOCRACY">
-			<Text>Bonus op [ICON_Production] productie van wonder (10%, plus 1% voor iedere 20 beurten op standaardsnelheid).</Text>
+			<Text>Bonus op [ICON_Production] productie van wonderen (10%, plus 1% voor iedere 20 beurten op standaardsnelheid).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_OLIGARCHY">
 			<Text>Bonus gevechtservaring voor eenheden (20%, plus 1% voor iedere 5 beurten op standaardsnelheid).</Text>
@@ -497,43 +497,43 @@
 			<Text>Korting op [ICON_Gold] kopen met goud (15%, plus 1% voor iedere 15 beurten op standaardsnelheid).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_FASCISM">
-			<Text>Bonus naar [ICON_Production] productie eenheid (20%, plus 1% voor iedere 10 beurten op standaardsnelheid).</Text>
+			<Text>Bonus op [ICON_Production] productie van eenheden (20%, plus 1% voor iedere 10 beurten op standaardsnelheid).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_COMMUNISM">
-			<Text>Bonus naar alle [ICON_Production] productie (10%, plus 1% voor iedere 20 beurten op standaardsnelheid).</Text>
+			<Text>Bonus op alle [ICON_Production] productie (10%, plus 1% voor iedere 20 beurten op standaardsnelheid).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_DEMOCRACY">
-			<Text>Bonus opbrengsten wijkprojecten (30%, plus 1% voor iedere 10 beurten op standaardsnelheid).</Text>
+			<Text>Bonusopbrengsten van wijkprojecten (30%, plus 1% voor iedere 10 beurten op standaardsnelheid).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_POLICIES_NO_REMAINING_PLACED">
-			<Text>Geen {1_policyName} meer inzetbaar voor deze regering.</Text>
+			<Text>Er kan geen {1_policyName} meer worden ingesteld voor deze regering.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_POLICIES_NO_TOTAL_PLACED">
 			<Text>Geen {1_policyName} inzetbaar onder deze regering.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_POLICIES_REMAINING_PLACED">
-			<Text>Nog {1_Num: number #} {1_Num : plural 1?beleidsoptie; other?beleidsopties;} plaatsbaar in {2_policyName}gebied.</Text>
+			<Text>Nog {1_Num: number #} {1_Num : plural 1?beleidsoptie; other?beleidsopties;} te plaatsen in het gedeelte {2_policyName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_POLICIES_TOTAL_PLACED">
-			<Text>{1_Num: number #} {1_Num : plural 1?beleidsoptie; other?beleidsopties;} plaatsbaar in {2_policyName}gebied.</Text>
+			<Text>{1_Num: number #} {1_Num : plural 1?beleidsoptie; other?beleidsopties;} te plaatsen in het gedeelte {2_policyName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_INFLUENCE_POINTS_TOWARDS_ENVOYS">
 			<Text>Verdien {1_InfluencePointRate} invloeds{1_InfluencePointRate : plural 1?punt; other?punten;} per [ICON_Turn] beurt. Bij {2_InfluencePointThreshold} {2_InfluencePointThreshold : plural 1?punt; other?punten;}, verdien {3_EnvoysPerThreshold} [ICON_Envoy] {3_EnvoysPerThreshold : plural 1?gezant; other?gezanten;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_PLACEHOLDER_DESC">
-			<Text>Platshouder.</Text>
+			<Text>Tijdelijke tekst.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_AESTHETICS_DESCRIPTION">
 			<Text>+100% theaterplein-nabijheidsbonussen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_AGOGE_DESCRIPTION">
-			<Text>+50% [ICON_Production] productie richting gevechtseenheden uit het oude en klassieke tijdperk.</Text>
+			<Text>+50% [ICON_Production] productie voor melee-, anticavalerie- en afstandseenheden uit het oude en klassieke tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_ARSENAL_OF_DEMOCRACY_DESCRIPTION">
 			<Text>Je [ICON_TradeRoute] handelsroutes naar een stad van een bondgenoot leveren beide steden +4 [ICON_Food] voedsel en +4 [ICON_Production] productie op. Bondgenootschapspunten met alle bondgenoten stijgen met nog eens 0,25 per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_BASTIONS_DESCRIPTION">
-			<Text>+6 [ICON_Strength] stadsverdedigingskracht. +5 [ICON_Ranged] stadsgevechtskracht op afstand.</Text>
+			<Text>+6 [ICON_Strength] verdedigingskracht van steden. +5 [ICON_Ranged] afstandskracht van steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_CARAVANSARIES_DESCRIPTION">
 			<Text>+2 [ICON_Gold] goud van alle [ICON_TradeRoute] handelsroutes.</Text>
@@ -542,10 +542,10 @@
 			<Text>+2 invloedspunten per beurt voor het verdienen van [ICON_Envoy] gezanten bij stadstaten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_CHIVALRY_DESCRIPTION">
-			<Text>+50% [ICON_Production] productie richting lichte en zware cavalerie-eenheden uit middeleeuwen, Renaissance en industriële tijdperk.</Text>
+			<Text>+50% [ICON_Production] productie voor zware en lichte cavalerie-eenheden uit het industriële tijdperk en eerder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_COLLECTIVE_ACTIVISM_DESCRIPTION">
-			<Text>+10% [ICON_Culture] cultuur per stadstaat waar je suzerein van bent.</Text>
+			<Text>+5% [ICON_Culture] cultuur per stadstaat waar je suzerein van bent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_COLLECTIVIZATION_DESCRIPTION">
 			<Text>+4 [ICON_Food] voedsel van binnenlandse [ICON_TradeRoute] handelsroutes.</Text>
@@ -557,7 +557,7 @@
 			<Text>+25% [ICON_Gold] goud en +10% [ICON_PRODUCTION] productie in steden op een ander continent dan dat van je oorspronkelijke [ICON_Capital] hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_COLONIZATION_DESCRIPTION">
-			<Text>+50% [ICON_Production] productie richting kolonisten.</Text>
+			<Text>+50% [ICON_Production] productie voor kolonisten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_CONSCRIPTION_DESCRIPTION">
 			<Text>Onderhoud eenheden verminderd met 1 [ICON_Gold] goud per beurt per eenheid.</Text>
@@ -566,13 +566,13 @@
 			<Text>Iedere [ICON_Envoy] gezant die je naar een stadstaat zendt geldt voor twee als zijn suzerein een andere regering heeft dan jij.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_CORVEE_DESCRIPTION">
-			<Text>+15% [ICON_Production] productie richting oude en klassieke wonderen.</Text>
+			<Text>+15% [ICON_Production] productie voor wonderen uit het oude en klassieke tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_CRAFTSMEN_DESCRIPTION">
-			<Text>100% bonus voor nabijheid industriegebied.</Text>
+			<Text>+100% nabijheidsbonussen voor industriegebieden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_CRYPTOGRAPHY_DESCRIPTION">
-			<Text>Niveau vijandelijke spion in jouw gebied gereduceerd met 2. Jouw spionniveau is verhoogd met 1 voor offensieve operaties.</Text>
+			<Text>Het niveau van vijandelijke spionnen in jouw gebied is met 2 verlaagd. Het niveau van jouw spionnen is met 1 verhoogd voor offensieve operaties.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_DEFENSE_OF_MOTHERLAND_DESCRIPTION">
 			<Text>Geen oorlogsmoeheid van strijd op jouw gebied.</Text>
@@ -587,19 +587,19 @@
 			<Text>+5 [ICON_Production] productie en +10 [ICON_Gold] goud van internationale [ICON_TradeRoute] handelsroutes.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_ECONOMIC_UNION_DESCRIPTION">
-			<Text>+100% bonus voor nabijheid commercieel centrum en havenwijk.</Text>
+			<Text>+100% nabijheidsbonussen voor commerciële centra en havenwijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_EXPROPRIATION_DESCRIPTION">
-			<Text>Kosten kolonist verminderd met 50%. Kosten koop perceel verminderd met 20%.</Text>
+			<Text>+50% [ICON_Production] productie voor kolonisten. Aankoopkosten van gebiedsdelen 20% lager.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_FEUDAL_CONTRACT_DESCRIPTION">
-			<Text>+50% [ICON_Production] productie richting gevechtseenheden uit middeleeuwen en Renaissance.</Text>
+			<Text>+50% [ICON_Production] productie voor melee-, anticavalerie- en afstandseenheden uit de oudheid, de klassieke oudheid, de middeleeuwen en de Renaissance.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_FINEST_HOUR_DESCRIPTION">
-			<Text>+50% [ICON_Production] productie richting moderne en nucleaire luchteenheden.</Text>
+			<Text>+50% [ICON_Production] productie voor luchteenheden uit het moderne tijdperk en het atoomtijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_FIVE_YEAR_PLAN_DESCRIPTION">
-			<Text>+100% bonus voor nabijheid voor industriële en campuswijk.</Text>
+			<Text>+100% nabijheidsbonussen voor campuswijken en industriegebieden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_FREE_MARKET_DESCRIPTION">
 			<Text>Extra [ICON_Gold] goud van gebouwen in commerciële centra: +50% als de stad 10 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +4 heeft.</Text>
@@ -611,10 +611,10 @@
 			<Text>+1 [ICON_Faith] geloof en +1 [ICON_Gold] goud in de [ICON_Capital] hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_GOTHIC_ARCHITECTURE_DESCRIPTION">
-			<Text>+15% [ICON_Production] productie richting wonderen uit middeleeuwen en Renaissance.</Text>
+			<Text>+15% [ICON_Production] productie voor wonderen uit de oudheid, de klassieke oudheid, de middeleeuwen en de Renaissance.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_GRANDE_ARMEE_DESCRIPTION">
-			<Text>+50% [ICON_Production] productie richting gevechtseenheden uit industriële en moderne tijdperk.</Text>
+			<Text>+50% [ICON_Production] productie voor melee-, anticavalerie- en afstandseenheden uit het industriële tijdperk en eerder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_GRAND_OPERA_DESCRIPTION">
 			<Text>Extra [ICON_Culture] cultuur van gebouwen op theaterpleinen: +50% als de stad 10 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +3 heeft.</Text>
@@ -626,7 +626,7 @@
 			<Text>+100% [ICON_Tourism] toerisme van [ICON_GreatWork_Landscape] Grote Kunstwerken en [ICON_GreatWork_Artifact] artefacten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_ILKUM_DESCRIPTION">
-			<Text>+30% [ICON_Production] productie richting bouwers.</Text>
+			<Text>+30% [ICON_Production] productie voor bouwers.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_INSPIRATION_DESCRIPTION">
 			<Text>+2 [ICON_GreatScientist] Grote Wetenschapper-punten per beurt.</Text>
@@ -635,13 +635,13 @@
 			<Text>+1 [ICON_Housing] huisvesting in alle steden met ten minste twee gespecialiseerde wijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_INTEGRATED_SPACE_CELL_DESCRIPTION">
-			<Text>+15% [ICON_Production] productie richting ruimtewedloop als een stad of een militaire academie of een zeehaven heeft.</Text>
+			<Text>+15% [ICON_Production] productie voor projecten van de ruimtewedloop als een stad een militaire academie of een zeehaven heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_INTERNATIONAL_SPACE_AGENCY_DESCRIPTION">
-			<Text>+10% [ICON_Science] wetenschap per stadstaat waar je suzerein van bent.</Text>
+			<Text>+5% [ICON_Science] wetenschap per stadstaat waar je suzerein van bent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_INTERNATIONAL_WATERS_DESCRIPTION">
-			<Text>+100% [ICON_Production] productie richting zeevarende eenheden uit het moderne, nucleaire in informatietijdperk, exclusief vliegdekschepen.</Text>
+			<Text>+100% [ICON_Production] productie voor alle zeevarende eenheden, behalve vliegdekschepen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_INVENTION_DESCRIPTION">
 			<Text>+2 [ICON_GreatEngineer] Grote Ingenieur-punten per beurt.</Text>
@@ -650,37 +650,37 @@
 			<Text>+4 [ICON_GreatMerchant] Grote Koopman-punten per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_LAND_SURVEYORS_DESCRIPTION">
-			<Text>Verminderd de kosten van het kopen van een gebiedsdeel met 20%.</Text>
+			<Text>Vermindert de kosten van het kopen van een gebiedsdeel met 20%.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_LEVEE_EN_MASSE_DESCRIPTION">
 			<Text>Onderhoudskosten eenheden gereduceerd met 2 [ICON_Gold] goud per beurt per eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_LIBERALISM_DESCRIPTION">
-			<Text>+1 [ICON_Amenities] voorzieningen naar alle steden met ten minste twee gespecialiseerde wijken.</Text>
+			<Text>+1 [ICON_Amenities] voorziening voor alle steden met ten minste twee gespecialiseerde wijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_LIGHTNING_WARFARE_DESCRIPTION">
-			<Text>+50% [ICON_Production] productie voor lichte en zware cavalerie-eenheden uit het moderne, nucleaire en informatietijdperk.</Text>
+			<Text>+50% [ICON_Production] productie voor alle zware en lichte cavalerie-eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_LIMES_DESCRIPTION">
-			<Text>+100% [ICON_Production] productie richting defensieve gebouwen.</Text>
+			<Text>+100% [ICON_Production] productie voor defensieve gebouwen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_LITERARY_TRADITION_DESCRIPTION">
 			<Text>+2 [ICON_GreatWriter] Grote Schrijver-punten per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_LOGISTICS_DESCRIPTION">
-			<Text>+1 verplaatsing als de beurt is gestart op vriendschappelijk terrein.</Text>
+			<Text>+1 verplaatsing als de beurt in bevriend gebied begint.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_MACHIAVELLIANISM_DESCRIPTION">
-			<Text>+50% [ICON_Production] productie richting spionnen. Operaties van spionnen nemen 25% minder tijd in beslag.</Text>
+			<Text>+50% [ICON_Production] productie voor spionnen. Operaties van spionnen nemen 25% minder tijd in beslag.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_MANEUVER_DESCRIPTION">
-			<Text>+50% [ICON_Production] productie richting lichte en zware cavalerie-eenheden uit het oude en klassieke tijdperk.</Text>
+			<Text>+50% [ICON_Production] productie voor lichte en zware cavalerie-eenheden uit het oude en klassieke tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_MARITIME_INDUSTRIES_DESCRIPTION">
-			<Text>+100% [ICON_Production] productie richting zeevarende eenheden uit het oude en klassieke tijdperk.</Text>
+			<Text>+100% [ICON_Production] productie voor zeevarende eenheden uit het oude en klassieke tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_MARKET_ECONOMY_DESCRIPTION">
-			<Text>+1 [ICON_Gold] goud van je internationale [ICON_TradeRoute] handelsroutes per verbeterde luxe- en strategische hulpbron in de aankomstplaats; +2 [ICON_Culture] cultuur en +2 [ICON_Science] wetenschap.</Text>
+			<Text>Je internationale [ICON_TradeRoute] handelsroutes leveren +1 [ICON_Gold] goud op per verbeterde luxe- en strategische hulpbron op de bestemming, plus +2 [ICON_Culture] cultuur en +2 [ICON_Science] wetenschap.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_MARTIAL_LAW_DESCRIPTION">
 			<Text>Bouw 25% minder oorlogsmoeheid op dan gewoonlijk. +2 loyaliteit per beurt voor steden met een garnizoenseenheid.</Text>
@@ -695,7 +695,7 @@
 			<Text>Iedere stad ontvangt +1 [ICON_Culture] cultuur voor iedere door die stad aangelegde gespecialiseerde wijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_MILITARY_FIRST_DESCRIPTION">
-			<Text>+50% [ICON_Production] productie richting gevechtseenheden uit het nucleaire en informatietijdperk.</Text>
+			<Text>+50% [ICON_Production] productie voor alle melee-, anticavalerie- en afstandseenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_MILITARY_ORGANIZATION_DESCRIPTION">
 			<Text>+4 [ICON_GreatGeneral] Grote Generaal-punten per beurt.</Text>
@@ -710,52 +710,52 @@
 			<Text>Overwinningen op eenheden uit eerdere tijdperken voorzien in [ICON_Gold] goud gelijk aan 50% van de [ICON_Strength] gevechtskracht van de verslagen eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_NATURAL_PHILOSOPHY_DESCRIPTION">
-			<Text>+100% bonus voor nabijheid campuswijk.</Text>
+			<Text>+100% nabijheidsbonussen voor campuswijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_NAVAL_INFRASTRUCTURE_DESCRIPTION">
-			<Text>+100% bonus voor nabijheid havenwijk.</Text>
+			<Text>+100% nabijheidsbonussen voor havenwijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_NAVIGATION_DESCRIPTION">
 			<Text>+2 [ICON_GreatAdmiral] Grote Admiraal-punten per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_NEW_DEAL_DESCRIPTION">
-			<Text>+4 [ICON_Housing] huisvesting, +2 [ICON_Amenities] voorzieningen en -8 [ICON_Gold] goud naar alle steden met ten minste drie gespecialiseerde wijken.</Text>
+			<Text>+4 [ICON_Housing] huisvesting, +2 [ICON_Amenities] voorzieningen en -8 [ICON_Gold] goud voor alle steden met ten minste drie gespecialiseerde wijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_NOBEL_PRIZE_DESCRIPTION">
 			<Text>+4 [ICON_GreatScientist] Grote Wetenschapper-punten per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_NUCLEAR_ESPIONAGE_DESCRIPTION">
-			<Text>Spionnen die een Eureka stelen zonder ontdekt te worden, verdienen een extra Eureka.</Text>
+			<Text>Spionnen die een Eureka stelen zonder ontdekt te worden, krijgen een extra Eureka.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_ONLINE_COMMUNITIES_DESCRIPTION">
 			<Text>+50% [ICON_Tourism] toerisme-output voor beschavingen naar wie je een [ICON_TradeRoute] handelsroute hebt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_PATRIOTIC_WAR_DESCRIPTION">
-			<Text>+100% [ICON_Production] productie richting ondersteunende eenheden uit het moderne, nucleaire en informatietijdperk.</Text>
+			<Text>+100% [ICON_Production] productie voor ondersteunende eenheden uit het moderne tijdperk, het atoomtijdperk en het informatietijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_POLICE_STATE_DESCRIPTION">
-			<Text>Het niveau van vijandelijke spionnen in je land is met 2 verlaagd. Maar alle steden krijgen -2 loyaliteit per beurt.</Text>
+			<Text>Het niveau van vijandelijke spionnen in je land is met 2 verlaagd. Wel krijgen alle steden -2 loyaliteit per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_PRESS_GANGS_DESCRIPTION">
-			<Text>100% [ICON_Production] productie richting zeevarende eenheden uit Renaissance en industriële tijdperk.</Text>
+			<Text>100% [ICON_Production] productie voor zeevarende eenheden uit het industriële tijdperk en eerder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_PROFESSIONAL_ARMY_DESCRIPTION">
 			<Text>50% korting op alle eenhedenupgrades.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_PROPAGANDA_DESCRIPTION">
-			<Text>Bouwt 25% minder oorlogsmoeheid op dan gewoonlijk.</Text>
+			<Text>Bouw 25% minder oorlogsmoeheid op dan gewoonlijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_PUBLIC_TRANSPORT_DESCRIPTION">
-			<Text>Ontvang 50 [ICON_Gold] goud per punt aan aantrekkingskracht van gebiedsdeel wanneer je een boerderij door een woonwijk vervangt.</Text>
+			<Text>Ontvang 50 [ICON_Gold] goud per punt aan aantrekkingskracht van het gebiedsdeel wanneer je een boerderij door een woonwijk vervangt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_PUBLIC_WORKS_DESCRIPTION">
-			<Text>+30% [ICON_Production] productie richting bouwers en nieuw opgeleide bouwers verdienen twee extra bouwacties.</Text>
+			<Text>+30% [ICON_Production] productie voor bouwers en nieuw opgeleide bouwers krijgen twee extra bouwacties.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_RAJ_DESCRIPTION">
 			<Text>+2 [ICON_Science] wetenschap, [ICON_Culture] cultuur, [ICON_Faith] geloof en [ICON_Gold] goud van iedere stadstaat waarvan je suzerein bent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_RAID_DESCRIPTION">
-			<Text>Oogsten verdiend door plundering worden verdubbeld voor het plunderen van verbeteringen.</Text>
+			<Text>Opbrengsten van plundering worden verdubbeld bij het plunderen van verbeteringen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_RATIONALISM_DESCRIPTION">
 			<Text>Extra [ICON_Science] wetenschap van gebouwen in campussen: +50% als de stad 10 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +3 heeft.</Text>
@@ -764,10 +764,10 @@
 			<Text>Alle religieuze eenheden krijgen +5 [ICON_Religion] religieuze kracht in theologische strijd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_RESOURCE_MANAGEMENT_DESCRIPTION">
-			<Text>Eén exemplaar van een strategische hulpbron staat je toe in welke stad dan ook eenheden te produceren en te verkopen die deze bron vereisen.</Text>
+			<Text>Met 1 exemplaar van een strategische hulpbron kun je in elke stad eenheden produceren en kopen die deze hulpbron vereisen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_RETAINERS_DESCRIPTION">
-			<Text>+1 [ICON_Amenities] voorzieningen voor steden met een eenheid in garnizoen.</Text>
+			<Text>+1 [ICON_Amenities] voorziening voor steden met een eenheid in garnizoen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_REVELATION_DESCRIPTION">
 			<Text>+2 [ICON_GreatProphet] Grote Profeet-punten per beurt.</Text>
@@ -779,7 +779,7 @@
 			<Text>Verdriedubbelt [ICON_Tourism] toerisme van [ICON_GreatWork_Music] Grote Muziekwerken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_SCRIPTURE_DESCRIPTION">
-			<Text>+100% bonus voor nabijheid Heilige Plaats.</Text>
+			<Text>+100% nabijheidsbonussen voor Heilige Plaatsen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_SERFDOM_DESCRIPTION">
 			<Text>Nieuw opgeleide bouwers verdienen twee extra bouwacties.</Text>
@@ -788,13 +788,13 @@
 			<Text>Extra [ICON_Faith] geloof van gebouwen in Heilige Plaatsen: +50% als de stad 10 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +3 heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_SKYSCRAPERS_DESCRIPTION">
-			<Text>+15% [ICON_Production] productie richting wonderen uit industriële en latere tijdperken.</Text>
+			<Text>+15% [ICON_Production] productie voor alle wonderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_SPORTS_MEDIA_DESCRIPTION">
-			<Text>+100% bonus voor nabijheid theaterplein en stadions genereren +1 [ICON_Amenities] voorzieningen.</Text>
+			<Text>+100% nabijheidsbonussen voor theaterpleinen en stadions genereren +1 [ICON_Amenities] voorziening.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_STRATEGIC_AIR_FORCE_DESCRIPTION">
-			<Text>+50 [ICON_Production] richting luchteenheden uit het informatietijdperk en richting alle vliegdekschepen.</Text>
+			<Text>+50% [ICON_Production] productie voor alle luchteenheden en vliegdekschepen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_STRATEGOS_DESCRIPTION">
 			<Text>+2 [ICON_GreatGeneral] Grote Generaal-punten per beurt.</Text>
@@ -809,10 +809,10 @@
 			<Text>+4 [ICON_Gold] goud van ieder onderzoekslaboratorium, militaire academie en elektriciteitscentrale.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_TOTAL_WAR_DESCRIPTION">
-			<Text>Oogst van plundering wordt verdubbeld.</Text>
+			<Text>Opbrengsten van plundering worden verdubbeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_TOWN_CHARTERS_DESCRIPTION">
-			<Text>+100% bonus voor nabijheid commercieel centrum.</Text>
+			<Text>+100% nabijheidsbonussen voor commerciële centra.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_TRADE_CONFEDERATION_DESCRIPTION">
 			<Text>+1 [ICON_Culture] cultuur en +1 [ICON_Science] wetenschap van internationale [ICON_TradeRoute] handelsroutes.</Text>
@@ -827,19 +827,19 @@
 			<Text>+1 [ICON_Production] productie in alle steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_VETERANCY_DESCRIPTION">
-			<Text>+30% [ICON_Production] productie richting kampementen en de gebouwen voor die wijk.</Text>
+			<Text>+30% [ICON_Production] productie voor kampementen en de gebouwen voor die wijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_WARS_OF_RELIGION_DESCRIPTION">
-			<Text>+4 [ICON_Strength] gevechtskracht bij strijd tegen beschavingen die een andere religie aanhangen.</Text>
+			<Text>+4 [ICON_Strength] gevechtskracht wanneer een niet-religieuze eenheid strijdt tegen een beschaving die een andere religie aanhangt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_OLIGARCHY_COMBAT_BONUS_DESCRIPTION">
 			<Text>+4 Oligarchie-bonus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_STARTED">
-			<Text>Voortgang gestart richting ontplooiing: {1_CivicName}</Text>
+			<Text>Voortgang begonnen voor ontplooiing: {1_CivicName}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_COMPLETE">
-			<Text>Staatbestel voltooid: {1_CivicName}</Text>
+			<Text>Ontplooiing voltooid: {1_CivicName}</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

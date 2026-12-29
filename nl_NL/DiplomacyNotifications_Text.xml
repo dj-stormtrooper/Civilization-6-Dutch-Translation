@@ -26,7 +26,7 @@
 			<Text>{1_name} heeft je vriendschapsverklaring geweigerd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_SEND_DELEGATION_NOTIFICATION_MESSAGE_INITIAL">
-			<Text>In afwachting van diplomatieke delegatie</Text>
+			<Text>Diplomatieke delegatie wacht op antwoord</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_SEND_DELEGATION_NOTIFICATION_SUMMARY_INITIAL">
 			<Text>{1_name} heeft gevraagd om een diplomatieke delegatie naar je [Icon_Capital] hoofdstad te sturen.</Text>
@@ -74,7 +74,7 @@
 			<Text>{1_name} heeft je verzoek om een ambassade afgewezen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_MAKE_ALLIANCE_NOTIFICATION_MESSAGE_INITIAL">
-			<Text>Bondgenootschap verzocht</Text>
+			<Text>Verzoek om bondgenootschap</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_MAKE_ALLIANCE_NOTIFICATION_SUMMARY_INITIAL">
 			<Text>{1_name} wil bondgenoot met je natie worden.</Text>
@@ -113,7 +113,7 @@
 			<Text>Verzoek om open grenzen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_OPEN_BORDERS_NOTIFICATION_SUMMARY_INITIAL">
-			<Text>{1_name}heeft verzocht om open grenzen met je beschaving.</Text>
+			<Text>{1_name} heeft verzocht om open grenzen met je beschaving.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_OPEN_BORDERS_NOTIFICATION_MESSAGE_POSITIVE">
 			<Text>Open grenzen geaccepteerd</Text>
@@ -176,10 +176,10 @@
 			<Text>{1_name} heeft je deal aangepast.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_MAKE_DEAL_NOTIFICATION_MESSAGE_DEMANDED">
-			<Text>Deal gevraagd</Text>
+			<Text>Deal geëist</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_MAKE_DEAL_NOTIFICATION_SUMMARY_DEMANDED">
-			<Text>{1_name} heeft om een deal gevraagd.</Text>
+			<Text>{1_name} heeft een deal geëist.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_MAKE_DEAL_NOTIFICATION_MESSAGE_PROPOSED">
 			<Text>Deal voorgesteld</Text>

@@ -5,7 +5,7 @@
 			<Text>Dit is het stadscentrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_CAMPUS_DESCRIPTION">
-			<Text>Een wijk in je stad voor wetenschappelijke inspanningen.</Text>
+			<Text>Een wijk in je stad voor wetenschappelijke activiteiten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_CAMPUS_DESCRIPTION_ADJACENCY">
 			<Text>Nabijheid: standaard [ICON_Science] wetenschapsbonus voor iedere aangrenzende berg. Kleine [ICON_Science] wetenschapsbonus voor aangrenzende wijk- en regenwoudgebiedsdelen.</Text>
@@ -23,19 +23,19 @@
 			<Text>Een wijk in je stad die je volk gelukkig houdt door meer [ICON_Amenities] voorzieningen te bieden. Kan niet worden gebouwd in een stad met een waterpark.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_THEATER_DESCRIPTION">
-			<Text>Een wijk in je stad voor culturele vestigingen.</Text>
+			<Text>Een wijk in je stad voor culturele locaties.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_THEATER_DESCRIPTION_ADJACENCY">
 			<Text>Nabijheid: standaard [ICON_Culture] cultuurbonus voor ieder aangrenzend wonder. Kleine [ICON_Culture] cultuurbonus voor aangrenzende wijkgebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_HARBOR_DESCRIPTION">
-			<Text>Een wijk voor zeevarende activiteiten in je stad. Verwijdert ook de [ICON_Movement] verplaatsingsstraf voor inschepen en aan land gaan van en naar dit gebiedsdeel. Moet worden gebouwd aan de kust of een meer nabij land.[NEWLINE][NEWLINE]+1 [ICON_TradeRoute] handelsroutecapaciteit</Text>
+			<Text>Een wijk voor scheepvaart in je stad. Heft ook de [ICON_Movement] verplaatsingsstraf op voor inschepen en aan land gaan van en naar dit gebiedsdeel. Moet worden gebouwd op een kust- of meergebiedsdeel naast land.[NEWLINE][NEWLINE]+1 [ICON_TradeRoute] handelsroutecapaciteit, als deze stad nog geen commercieel centrum heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_HARBOR_DESCRIPTION_ADJACENCY">
-			<Text>Nabijheid: standaard [ICON_Gold] goudbonus voor iedere aangrenzende hulpbron aan de kust. Kleine [ICON_Gold] goudbonus voor aangrenzende wijkgebiedsdelen.</Text>
+			<Text>Nabijheid: grote [ICON_Gold] goudbonus voor ieder aangrenzend stadscentrum. Standaard [ICON_Gold] goudbonus voor iedere aangrenzende hulpbron aan de kust. Kleine [ICON_Gold] goudbonus voor aangrenzende wijkgebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_NEIGHBORHOOD_DESCRIPTION">
-			<Text>Een wijk in je stad die voorziet in huisvesting gebaseerd op de aanlokkelijkheid van het gebiedsdeel:[NEWLINE]Adembenemend: +6 [ICON_Housing] huisvesting.[NEWLINE]Charmant: +5 [ICON_Housing] huisvesting.[NEWLINE]Gemiddeld: +4 [ICON_Housing] huisvesting.[NEWLINE]Onaantrekkelijk: +3 [ICON_Housing] huisvesting.[NEWLINE]Belabberd: +2 [ICON_Housing] huisvesting.</Text>
+			<Text>Een wijk in je stad die voorziet in huisvesting gebaseerd op de aantrekkingskracht van het gebiedsdeel:[NEWLINE]Adembenemend: +6 [ICON_Housing] huisvesting.[NEWLINE]Charmant: +5 [ICON_Housing] huisvesting.[NEWLINE]Gemiddeld: +4 [ICON_Housing] huisvesting.[NEWLINE]Onaantrekkelijk: +3 [ICON_Housing] huisvesting.[NEWLINE]Afstotelijk: +2 [ICON_Housing] huisvesting.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_INDUSTRIAL_ZONE_DESCRIPTION">
 			<Text>Een wijk in je stad voor industriële activiteiten.</Text>
@@ -44,49 +44,49 @@
 			<Text>Nabijheid: standaard [ICON_Production] productiebonus voor iedere aangrenzende mijn of groeve. Kleine [ICON_Production] productiebonus voor aangrenzende wijkgebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_COMMERCIAL_HUB_DESCRIPTION">
-			<Text>Een wijk in je stad gespecialiseerd in financiën en handel.[NEWLINE][NEWLINE]+1 [ICON_TradeRoute] handelsroutecapaciteit</Text>
+			<Text>Een wijk in je stad gespecialiseerd in financiën en handel.[NEWLINE][NEWLINE]+1 [ICON_TradeRoute] handelsroutecapaciteit, als deze stad nog geen havenwijk heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_COMMERCIAL_HUB_DESCRIPTION_ADJACENCY">
-			<Text>Nabijheid: grote [ICON_Gold] goudbonus voor iedere aangrenzende havenwijk of gebiedsdeel met rivier aan de rand. Kleine [ICON_Gold] goudbonus voor aangrenzende wijkgebiedsdelen.</Text>
+			<Text>Nabijheid: grote [ICON_Gold] goudbonus voor iedere aangrenzende havenwijk of gebiedsdeelrand met een rivier. Kleine [ICON_Gold] goudbonus voor aangrenzende wijkgebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_AQUEDUCT_DESCRIPTION">
 			<Text>Een wijk die de stad voorziet van zoet water van een aangrenzende rivier, meer, oase of berg. Steden die nog niet beschikken over zoet water ontvangen tot 6 [ICON_Housing] huisvesting. Steden met zoet water ontvangen in plaats daarvan +2 [ICON_Housing] huisvesting. Moet worden gebouwd naast het stadscentrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_AERODROME_DESCRIPTION">
-			<Text>Een wijk die je de mogelijkheid geeft om vliegtuigen te bouwen en onderdak te bieden. Kan niet worden gebouwd op een heuvel.</Text>
+			<Text>Een wijk die je de mogelijkheid geeft om vliegtuigen te bouwen en te stallen. Kan niet worden gebouwd op een heuvel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_SPACEPORT_DESCRIPTION">
-			<Text>Een wijk die vereist is om wetenschappelijke projecten t.b.v. een wetenschappelijke overwinning te kunnen bouwen. Het betreft lanceren van satelliet, maanlanding en Marskolonie (bewoning en reactor). Kan niet worden gebouwd op een heuvel.</Text>
+			<Text>Een wijk die vereist is voor de projecten van de wetenschappelijke overwinning: de lancering van een aardsatelliet, de maanlanding, en de bewoning, hydrocultuur en reactor van de Marskolonie. Kan niet worden gebouwd op een heuvel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION">
-			<Text>Een culturele wijk uniek voor Griekenland. Vervangt het theaterplein.</Text>
+			<Text>Een wijk uniek voor Griekenland voor culturele locaties. Vervangt het theaterplein en is goedkoper om te bouwen. Geeft 1 [ICON_Envoy] gezant wanneer voltooid.[NEWLINE][NEWLINE]+1 [ICON_Culture] cultuurbonus voor een aangrenzend stadscentrum. +1 [ICON_Culture] cultuurbonus voor ieder aangrenzend wonder en iedere aangrenzende wijk. Kan alleen op een heuvel worden gebouwd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION_ADJACENCY">
 			<Text>Nabijheid: standaard [ICON_Culture] cultuurbonus voor aangrenzend stadscentrum. Standaard [ICON_Culture] cultuurbonus voor ieder aangrenzend wonder en aangrenzende wijk. Kan alleen worden gebouwd op een heuvel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_BATH_DESCRIPTION">
-			<Text>Een wijk uniek voor Rome t.b.v. stadsgroei. Vervangt de aquaductwijk.[NEWLINE][NEWLINE]Het voorziet de stad van een bron van zoet water van aangrenzende rivier, meer, oase of berg. Steden die nog niet beschikken over zoet water ontvangen tot 6 [ICON_Housing] huisvesting. Steden met zoet water ontvangen in plaats daarvan +2 [ICON_Housing] huisvesting. Moet worden gebouwd naast het stadscentrum. In ieder geval voorziet het badhuis in een extra bonus van +2 [ICON_Housing] huisvesting en +1 [ICON_Amenities] voorzieningen. Moet worden gebouwd naast het stadscentrum.</Text>
+			<Text>Een wijk uniek voor Rome voor stadsgroei. Vervangt de aquaductwijk en is goedkoper om te bouwen.[NEWLINE][NEWLINE]Het voorziet de stad van zoet water uit een aangrenzende rivier, meer, oase of berg. Steden die nog niet beschikken over zoet water ontvangen tot 6 [ICON_Housing] huisvesting. Steden met zoet water ontvangen in plaats daarvan +2 [ICON_Housing] huisvesting. Moet worden gebouwd naast het stadscentrum. In beide gevallen geeft het bad een extra bonus van +2 [ICON_Housing] huisvesting en +1 [ICON_Amenities] voorziening. Moet worden gebouwd naast het stadscentrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_HANSA_DESCRIPTION">
-			<Text>Een wijk uniek voor Duitsland voor industriële activiteiten. Vervangt de industriële wijk.</Text>
+			<Text>Een wijk uniek voor Duitsland voor industriële activiteiten. Vervangt het industriegebied en is goedkoper om te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Production] productiebonus als hij aan een commercieel centrum grenst. +1 [ICON_Production] productiebonus voor iedere aangrenzende hulpbron. +1 [ICON_Production] productiebonus voor elke twee aangrenzende wijkgebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_HANSA_DESCRIPTION_ADJACENCY">
-			<Text>Nabijheid: grote [ICON_Production] productiebonus indien grenzend aan commercieel centrum. Standaard [ICON_Production] productiebonus voor iedere aangrenzende hulpbron. Kleine [ICON_Production] productiebonus voor aangrenzende wijkgebiedsdelen.</Text>
+			<Text>Nabijheid: grote [ICON_Production] productiebonus indien grenzend aan een commercieel centrum, aquaduct, kanaal of dam. Standaard [ICON_Production] productiebonus voor iedere aangrenzende hulpbron. Kleine [ICON_Production] productiebonus voor aangrenzende wijkgebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_LAVRA_DESCRIPTION">
-			<Text>Een wijk uniek voor Rusland voor religieuze activiteit. Vervangt de Heilige Plaats-wijk.[NEWLINE][NEWLINE]Iedere keer dat een Belangrijk Persoon opdoemt, breidt je stad zich met een gebiedsdeel uit.</Text>
+			<Text>Een wijk uniek voor Rusland voor religieuze activiteit. Vervangt de Heilige Plaats en is goedkoper om te bouwen.[NEWLINE][NEWLINE]Iedere keer dat je in deze stad een Belangrijk Persoon verbruikt, breidt het stadsgebied zich met één gebiedsdeel uit.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_MBANZA_DESCRIPTION">
-			<Text>Een wijk uniek voor Congo, alleen te bouwen in bos of regenwoud. Vervangt de woonwijk, maar is al eerder beschikbaar. Voorziet in +5 [ICON_Housing] huisvesting, +2 [ICON_Food] voedsel en +4 [ICON_Gold] goud, ongeacht aantrekkingskracht.</Text>
+			<Text>Een wijk uniek voor Kongo, alleen te bouwen in bos of regenwoud. Vervangt de woonwijk, maar is eerder beschikbaar en goedkoper om te bouwen. Voorziet in +5 [ICON_Housing] huisvesting, +2 [ICON_Food] voedsel en +4 [ICON_Gold] goud, ongeacht aantrekkingskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_STREET_CARNIVAL_DESCRIPTION">
 			<Text>Een wijk die uniek is voor Brazilië. Vervangt het uitgaanscentrum, geeft +2 [ICON_Amenities] voorzieningen en is goedkoper om te bouwen. Kan niet worden gebouwd in een stad met een Copacabana. Ontgrendelt ook het project Carnaval, dat tijdens de uitvoering nog eens +1 [ICON_Amenities] voorziening geeft en na voltooiing verschillende punten voor [ICON_GreatPerson] Belangrijke Personen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ROYAL_NAVY_DOCKYARD_DESCRIPTION">
-			<Text>Een wijk uniek voor Engeland voor zeevarende activiteit in je stad. Vervangt de havenwijk. Verwijdert ook de [ICON_Movement] verplaatsingsstraf voor inschepen en van boord gaan van en naar dit gebiedsdeel. Moet worden gebouwd aan kust op meer grenzend aan land.[NEWLINE][NEWLINE]+1 [ICON_Movement] verplaatsing voor alle zeevarende eenheden gebouwd in scheepswerf[NEWLINE]+2 [ICON_Gold] goud indien gebouwd op buitenlands continent[NEWLINE]+1 [ICON_TradeRoute] handelsroutecapaciteit</Text>
+			<Text>Een wijk uniek voor Engeland voor scheepvaart in je stad. Vervangt de havenwijk en is goedkoper om te bouwen. Heft ook de [ICON_Movement] verplaatsingsstraf op voor inschepen en van boord gaan van en naar dit gebiedsdeel. Moet worden gebouwd op een kust- of meergebiedsdeel naast land.[NEWLINE][NEWLINE]+1 [ICON_Movement] verplaatsing voor alle zeevarende eenheden die in de Royal Navy Dockyard zijn gebouwd[NEWLINE]+2 [ICON_Gold] goud indien gebouwd op een ander continent[NEWLINE]+1 [ICON_TradeRoute] handelsroutecapaciteit</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ROYAL_NAVY_DOCKYARD_DESCRIPTION_ADJACENCY">
-			<Text>Nabijheid: standaard [ICON_Gold] goudbonus voor iedere aangrenzende kusthulpbron. Kleine [ICON_Gold] goudbonus voor aangrenzende wijkgebiedsdelen.</Text>
+			<Text>Nabijheid: grote [ICON_Gold] goudbonus voor ieder aangrenzend stadscentrum. Standaard [ICON_Gold] goudbonus voor iedere aangrenzende kusthulpbron. Kleine [ICON_Gold] goudbonus voor aangrenzende wijkgebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_REQUIRE_DISTRICT_Adjacency">
 			<Text>Moet grenzen aan een bestaande wijk of stadscentrum.</Text>
@@ -95,34 +95,34 @@
 			<Text>Mag niet grenzen aan een stadscentrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_MOUNTAINS_SCIENCE1">
-			<Text>+{1_num} [ICON_Science] wetenschap van aangrenzende berg{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Science] wetenschap van {1_Num : plural 1?een aangrenzend berggebiedsdeel; other?aangrenzende berggebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_MOUNTAINS_SCIENCE2">
-			<Text>+{1_num} [ICON_Science] wetenschap van aangrenzende berg{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Science] wetenschap van {1_Num : plural 1?een aangrenzend berggebiedsdeel; other?aangrenzende berggebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_MOUNTAINS_SCIENCE3">
-			<Text>+{1_num} [ICON_Science] wetenschap van aangrenzende berg {1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Science] wetenschap van {1_Num : plural 1?een aangrenzend berggebiedsdeel; other?aangrenzende berggebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_MOUNTAINS_SCIENCE4">
-			<Text>+{1_num} [ICON_Science] wetenschap van aangrenzende berg{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Science] wetenschap van {1_Num : plural 1?een aangrenzend berggebiedsdeel; other?aangrenzende berggebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_MOUNTAINS_SCIENCE5">
-			<Text>+{1_num} [ICON_Science] wetenschap van aangrenzende berg {1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Science] wetenschap van {1_Num : plural 1?een aangrenzend berggebiedsdeel; other?aangrenzende berggebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_JUNGLE_SCIENCE">
-			<Text>+{1_num} [ICON_Science] wetenschap van aangrenzend regenwoud{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Science] wetenschap van {1_Num : plural 1?een aangrenzend regenwoudgebiedsdeel; other?aangrenzende regenwoudgebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_JUNGLE_2_GOLD">
-			<Text>+{1_num} [ICON_Gold] goud van aangrenzend regenwoud{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Gold] goud van {1_Num : plural 1?een aangrenzend regenwoudgebiedsdeel; other?aangrenzende regenwoudgebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_JUNGLE_2_FAITH">
-			<Text>+{1_num} [ICON_Faith] geloof van aangrenzend regenwoud{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Faith] geloof van {1_Num : plural 1?een aangrenzend regenwoudgebiedsdeel; other?aangrenzende regenwoudgebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_JUNGLE_2_CULTURE">
-			<Text>+{1_num} [ICON_Culture] cultuur van aangrenzend regenwoud{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Culture] cultuur van {1_Num : plural 1?een aangrenzend regenwoudgebiedsdeel; other?aangrenzende regenwoudgebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_JUNGLE_2_SCIENCE">
-			<Text>+{1_num} [ICON_Science] wetenschap van aangrenzend regenwoud{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Science] wetenschap van {1_Num : plural 1?een aangrenzend regenwoudgebiedsdeel; other?aangrenzende regenwoudgebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_DISTRICT_SCIENCE">
 			<Text>+{1_num} [ICON_Science] wetenschap van aangrenzende {1_Num : plural 1?wijk; other?wijken;}.</Text>
@@ -131,25 +131,25 @@
 			<Text>+{1_num} [ICON_Science] wetenschap van aangrenzende {1_Num : plural 1?wijk; other?wijken;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_NATURALWONDER_FAITH">
-			<Text>+{1_num} [ICON_Faith] geloof van aangrenzende natuurlijke {1_Num : plural 1?wonder; other?wonderen;}.</Text>
+			<Text>+{1_num} [ICON_Faith] geloof van {1_Num : plural 1?een aangrenzend natuurlijk wonder; other?aangrenzende natuurlijke wonderen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_MOUNTAIN_FAITH1">
-			<Text>+{1_num} [ICON_Faith] geloof van aangrenzende berg{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Faith] geloof van {1_Num : plural 1?een aangrenzend berggebiedsdeel; other?aangrenzende berggebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_MOUNTAIN_FAITH2">
-			<Text>+{1_num} [ICON_Faith] geloof van aangrenzende berg{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Faith] geloof van {1_Num : plural 1?een aangrenzend berggebiedsdeel; other?aangrenzende berggebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_MOUNTAIN_FAITH3">
-			<Text>+{1_num} [ICON_Faith] geloof van aangrenzende berg{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Faith] geloof van {1_Num : plural 1?een aangrenzend berggebiedsdeel; other?aangrenzende berggebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_MOUNTAIN_FAITH4">
-			<Text>+{1_num} [ICON_Faith] geloof van aangrenzende berg{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Faith] geloof van {1_Num : plural 1?een aangrenzend berggebiedsdeel; other?aangrenzende berggebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_MOUNTAIN_FAITH5">
-			<Text>+{1_num} [ICON_Faith] geloof van aangrenzende berg{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Faith] geloof van {1_Num : plural 1?een aangrenzend berggebiedsdeel; other?aangrenzende berggebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_FOREST_FAITH">
-			<Text>+{1_num} [ICON_Faith] geloof van aangrenzend bos{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Faith] geloof van {1_Num : plural 1?een aangrenzend bosgebiedsdeel; other?aangrenzende bosgebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_DISTRICT_FAITH">
 			<Text>+{1_num} [ICON_Faith] geloof van aangrenzende wijken.</Text>
@@ -158,16 +158,16 @@
 			<Text>+{1_num} [ICON_Faith] geloof van aangrenzende wijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_TUNDRA_FAITH">
-			<Text>+{1_num} [ICON_Faith] geloof van aangrenzende toendra{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Faith] geloof van {1_Num : plural 1?een aangrenzend toendragebiedsdeel; other?aangrenzende toendragebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_DESERT_FAITH">
-			<Text>+{1_num} [ICON_Faith] geloof van aangrenzende woestijn{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Faith] geloof van {1_Num : plural 1?een aangrenzend woestijngebiedsdeel; other?aangrenzende woestijngebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_JUNGLE_FAITH">
-			<Text>+{1_num} [ICON_Faith] geloof van aangrenzende regenwoud{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Faith] geloof van {1_Num : plural 1?een aangrenzend regenwoudgebiedsdeel; other?aangrenzende regenwoudgebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_STAVE_CHURCH_FOREST_FAITH">
-			<Text>+{1_num} [ICON_Faith] geloof van aangrenzende bos{1_Num : plural 1?gebiedsdeel; other?gebiedsdelen;}.</Text>
+			<Text>+{1_num} [ICON_Faith] geloof van {1_Num : plural 1?een aangrenzend bosgebiedsdeel; other?aangrenzende bosgebiedsdelen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_RIVER_GOLD">
 			<Text>+{1_num} [ICON_Gold] goud van aangrenzende rivier.</Text>
@@ -182,16 +182,16 @@
 			<Text>+{1_num} [ICON_Gold] goud van aangrenzende {1_Num : plural 1?wijk; other?wijken;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_CITY_CENTER_GOLD">
-			<Text>+{1_num} [ICON_Gold] goud van aangrenzende stadscentrumwijk.</Text>
+			<Text>+{1_num} [ICON_Gold] goud van het aangrenzende stadscentrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_DISTRICT_1_GOLD">
 			<Text>+{1_num} [ICON_Gold] goud van aangrenzende {1_Num : plural 1?wijk; other?wijken;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_SEARESOURCE_GOLD">
-			<Text>+{1_num} [ICON_Gold] goud van aangrenzende sea {1_Num : plural 1?resource; other?resources;}.</Text>
+			<Text>+{1_num} [ICON_Gold] goud van aangrenzende {1_Num : plural 1?zeehulpbron; other?zeehulpbronnen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_WONDER_CULTURE">
-			<Text>+{1_num} [ICON_Culture] cultuur van aangrenzende {1_Num : plural 1?wonder; other?wonderen;}.</Text>
+			<Text>+{1_num} [ICON_Culture] cultuur van {1_Num : plural 1?een aangrenzend wonder; other?aangrenzende wonderen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_DISTRICT_CULTURE">
 			<Text>+{1_num} [ICON_Culture] cultuur van aangrenzende {1_Num : plural 1?wijk; other?wijken;}.</Text>
@@ -203,7 +203,7 @@
 			<Text>+{1_num} [ICON_Culture] cultuur van aangrenzende {1_Num : plural 1?wijk; other?wijken;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_CULTURE_CITY_CENTER">
-			<Text>+{1_num} [ICON_Culture] cultuur van aangrenzende stadscentrum.</Text>
+			<Text>+{1_num} [ICON_Culture] cultuur van het aangrenzende stadscentrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_MINE_PRODUCTION">
 			<Text>+{1_num} [ICON_Production] productie van aangrenzende {1_Num : plural 1?mijn; other?mijnen;}.</Text>
@@ -218,25 +218,25 @@
 			<Text>+{1_num} [ICON_Production] productie van aangrenzende {1_Num : plural 1?wijk; other?wijken;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_COMMERCIAL_HUB_PRODUCTION">
-			<Text>+{1_num} [ICON_Production] productie van aangrenzende commercieel centrum-wijk.</Text>
+			<Text>+{1_num} [ICON_Production] productie van het aangrenzende commerciële centrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_RESOURCE_PRODUCTION">
 			<Text>+{1_num} [ICON_Production] productie van aangrenzende {1_Num : plural 1?hulpbron; other?hulpbronnen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_APPEAL_SCIENCE">
-			<Text>+{1_num} [ICON_Science] wetenschap van aantrekkingskracht gebiedsdeel.</Text>
+			<Text>+{1_num} [ICON_Science] wetenschap van de aantrekkingskracht van het gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_APPEAL_CULTURE">
-			<Text>+{1_num} [ICON_Culture] cultuur van aantrekkingskracht gebiedsdeel.</Text>
+			<Text>+{1_num} [ICON_Culture] cultuur van de aantrekkingskracht van het gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_APPEAL_PRODUCTION">
-			<Text>+{1_num} [ICON_Production] productie van aantrekkingskracht gebiedsdeel.</Text>
+			<Text>+{1_num} [ICON_Production] productie van de aantrekkingskracht van het gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_APPEAL_GOLD">
-			<Text>+{1_num} [ICON_Gold] goud van aantrekkingskracht gebiedsdeel.</Text>
+			<Text>+{1_num} [ICON_Gold] goud van de aantrekkingskracht van het gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_APPEAL_FAITH">
-			<Text>+{1_num} [ICON_Faith] geloof van aantrekkingskracht gebiedsdeel.</Text>
+			<Text>+{1_num} [ICON_Faith] geloof van de aantrekkingskracht van het gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_BLOCKED_IMPROVEMENT">
 			<Text>[COLOR_RED]De verbetering zal worden verwijderd als je de wijk aanlegt. [ENDCOLOR]</Text>
@@ -245,13 +245,13 @@
 			<Text>[COLOR_RED]Je hebt {1_TechName} nodig om {2_FeatureName} te verwijderen en hier de wijk aan te leggen. [ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_OK_REMOVE_FEATURE">
-			<Text>[COLOR_RED]De wijk hier aanleggen verwijdert {1_FeatureName}. [ENDCOLOR]</Text>
+			<Text>[COLOR_RED]Als je de wijk hier aanlegt, wordt {1_FeatureName} verwijderd. [ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_BLOCKED_HARVEST_TECH">
 			<Text>[COLOR_RED]Je hebt {1_TechName} nodig om {2_ResourceName} te verwijderen en hier de wijk aan te leggen. [ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_OK_HARVEST_RESOURCE">
-			<Text>[COLOR_RED]De wijk hier aanleggen verwijdert {1_ResourceName}. [ENDCOLOR]</Text>
+			<Text>[COLOR_RED]Als je de wijk hier aanlegt, wordt {1_ResourceName} verwijderd. [ENDCOLOR]</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

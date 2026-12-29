@@ -11,7 +11,7 @@
 			<Text>VOOR {1_number} BEURTEN</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_LUXURY_RESOURCES">
-			<Text>LUXEGOEDERENBRONNEN</Text>
+			<Text>LUXE HULPBRONNEN</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_STRATEGIC_RESOURCES">
 			<Text>STRATEGISCHE HULPBRONNEN</Text>
@@ -47,13 +47,13 @@
 			<Text>Stel deal voor</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_DEMAND_DEAL">
-			<Text>Vraag deal</Text>
+			<Text>Eis deal</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_ACCEPT_DEMAND">
-			<Text>Accepteer vraag</Text>
+			<Text>Accepteer eis</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_REFUSE_DEMAND">
-			<Text>Weiger vraag</Text>
+			<Text>Weiger eis</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_GIFT_DEAL">
 			<Text>Geef geschenk</Text>
@@ -65,10 +65,10 @@
 			<Text>Annuleer deal</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_CANCEL_DEMAND">
-			<Text>Annuleer vraag</Text>
+			<Text>Annuleer eis</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_RESUME_GAME">
-			<Text>Begin opnieuw</Text>
+			<Text>Hervatten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_YOUR_ITEMS">
 			<Text>Jouw items</Text>
@@ -122,13 +122,13 @@
 			<Text>Groots Werk niet gevonden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DEAL_INVALID_PLAYER">
-			<Text>Invalide speler</Text>
+			<Text>Ongeldige speler</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DEAL_NO_SLOT_TO_RECEIVE_WORK">
 			<Text>Geen plaats om werk in te zetten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DEAL_RESOURCES_NOT_ENOUGH">
-			<Text>Onvoldoende van deze bron</Text>
+			<Text>Onvoldoende van deze hulpbron</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DEAL_SPY_NOT_FOUND">
 			<Text>Spion niet gevonden</Text>
@@ -143,7 +143,7 @@
 			<Text>Residente ambassade</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DEMAND_TRIBUTE_NAME">
-			<Text>Verlang bijdrage</Text>
+			<Text>Eis tribuut</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_OPEN_BORDERS_NAME">
 			<Text>Open grenzen</Text>
@@ -179,7 +179,7 @@
 			<Text>Militair verzoek</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_WAR_MINOR_CIV_NAME">
-			<Text>Verklaar oorlog aan mineure beschaving</Text>
+			<Text>Verklaar oorlog aan stadstaat</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_FORMAL_WAR_NAME">
 			<Text>Verklaar oorlog</Text>
@@ -188,7 +188,7 @@
 			<Text>Verklaar heilige oorlog</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_LIBERATION_WAR_NAME">
-			<Text>Verklaar vrijheidsoorlog</Text>
+			<Text>Verklaar bevrijdingsoorlog</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_RECONQUEST_WAR_NAME">
 			<Text>Verklaar heroveringsoorlog</Text>
@@ -227,10 +227,10 @@
 			<Text>Deze deal zal ik onder geen enkele omstandigheid afsluiten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_RESEARCH_AGREEMENT_DESCRIPTION">
-			<Text>Sluit een onderzoeksovereenkomst af met een verklaarde vriend of bondgenoot. Dit veroorlooft twee partijen gezamenlijk een bepaalde techniek te onderzoeken. Hoe duurder te techniek, hoe langer de overeenkomst zal duren. Tijdens de overeenkomst ontvangen beiden de boost voor die technologie.</Text>
+			<Text>Sluit een onderzoeksovereenkomst met een verklaarde vriend of bondgenoot. Hiermee kunnen twee partijen samen een bepaalde technologie onderzoeken. Hoe duurder de technologie, hoe langer de overeenkomst duurt. Aan het einde van de overeenkomst ontvangen beide partijen de boost voor die technologie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_JOINT_WAR_DESCRIPTION">
-			<Text>Voer een gezamenlijke oorlog tegen een andere beschaving.</Text>
+			<Text>Voer een gezamenlijke oorlog tegen een doelbeschaving.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DEFENSIVE_PACT_DESCRIPTION">
 			<Text>Sluit een defensief pact. Als een lid van het bondgenootschap wordt aangevallen, zullen alle leden automatisch de oorlog verklaren aan de agressor.</Text>
@@ -239,67 +239,67 @@
 			<Text>Sluit een bondgenootschap met een verklaarde vriend. Bondgenoten mogen geen oorlog met elkaar voeren, hebben automatisch open grenzen, vormen automatisch een defensief pact en ontvangen ieder een casus belli tegen een agressieve beschaving als een van de bondgenoten een stad verliest.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_RESIDENT_EMBASSY_DESCRIPTION">
-			<Text>Richt een permanente ambassade op bij deze macht. Indien aanvaard zal de ontvanger een beetje vriendelijker en een niveau toegankelijker worden en de [ICON_Capital] hoofdstad van de ontvanger zal worden onthuld.</Text>
+			<Text>Richt een permanente ambassade op bij deze macht. Als deze wordt aanvaard, wordt de ontvanger iets vriendelijker, krijg jij een toegangsniveau erbij en wordt de [ICON_Capital] hoofdstad van de ontvanger onthuld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DEMAND_TRIBUTE_DESCRIPTION">
-			<Text>Vraag om een diplomatieke gift van deze macht.</Text>
+			<Text>Eis een diplomatiek geschenk van deze macht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_OPEN_BORDERS_DESCRIPTION">
-			<Text>Vraag de macht om toestemming voor je eenheden om door hun gecontroleerd gebied te reizen.</Text>
+			<Text>Vraag deze macht om je eenheden door hun grondgebied te laten reizen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_REQUEST_ASSISTANCE_DESCRIPTION">
-			<Text>Vraag deze macht om een diplomatieke gift.</Text>
+			<Text>Vraag deze macht om een diplomatiek geschenk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DENOUNCE_DESCRIPTION">
-			<Text>Gebruikt om formeel kenbaar te maken dat je ongelukkig bent met deze macht. Een formele oorlogsverklaring (met of zonder casus belli) kan volgen nadat vervolgens weer 5 beurten voorbij zijn.</Text>
+			<Text>Hiermee maak je formeel kenbaar dat je ontevreden bent over deze macht. Een formele oorlogsverklaring (met of zonder casus belli) kan volgen nadat nog eens 5 beurten zijn verstreken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_SURPRISE_WAR_DESCRIPTION">
-			<Text>Gebruikt om meteen een oorlog te beginnen. Normale straffen voor oorlogszucht worden verhoogd met 50%.</Text>
+			<Text>Hiermee begin je meteen een oorlog. Normale straffen voor oorlogszucht worden met 50% verhoogd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_MAKE_PEACE_DESCRIPTION">
 			<Text>Onderhandel een deal met deze macht om een einde aan de huidige oorlog te maken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DIPLOMATIC_DELEGATION_DESCRIPTION">
-			<Text>Stuur een delegatie met een geschenk van [ICON_Gold] voor deze macht. Indien geaccepteerd zal de ontvanger een beetje vriendelijker en een niveau toegankelijker worden. Duurt totdat je de ontplooiing 'diplomatieke dienst' verkrijgt. </Text>
+			<Text>Stuur een delegatie met een geschenk van [ICON_Gold] goud voor deze macht. Als deze wordt aanvaard, wordt de ontvanger iets vriendelijker en krijg jij een toegangsniveau erbij. Blijft van kracht totdat je de ontplooiing Diplomatieke dienst voltooit. </Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_FRIENDSHIP_DESCRIPTION">
-			<Text>Formaliseer je bedoeling om een vriendschappelijke relatie te onderhouden met deze macht. Op deze manier kom je in aanmerking voor een bondgenootschap maar zul je deze macht geen oorlog kunnen verklaren.</Text>
+			<Text>Maak formeel kenbaar dat je vriendschappelijke betrekkingen met deze macht wilt onderhouden. Zolang jullie vrienden zijn, kom je in aanmerking voor een bondgenootschap, maar kun je deze macht geen formele oorlog verklaren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_FORMAL_WAR_DESCRIPTION">
-			<Text>Gebruikt om een oorlog te verklaren aan een macht die je tenminste 5 beurten geleden hebt veroordeeld. Geen beperkingen qua in te nemen steden.</Text>
+			<Text>Hiermee verklaar je de oorlog aan een speler die jou heeft veroordeeld of die jij minstens 5 beurten geleden hebt veroordeeld. Geen beperkingen aan welke steden je mag innemen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_HOLY_WAR_DESCRIPTION">
-			<Text>Gebruikt om een oorlog te verklaren aan een macht die een van je steden bekeerd heeft. Alle straffen voor oorlogszucht gehalveerd.</Text>
+			<Text>Hiermee verklaar je de oorlog aan een macht die een van je steden tot een andere religie heeft bekeerd. Alle straffen voor oorlogszucht worden gehalveerd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_LIBERATION_WAR_DESCRIPTION">
-			<Text>Gebruikt om een oorlog te verklaren aan een macht die een stad van jouw of je vrienden of bondgenoten heeft ingenomen.  Geen straffen voor oorlogszucht bij bevrijding van zo'n stad.</Text>
+			<Text>Hiermee verklaar je de oorlog aan een macht die een stad van een van je vrienden of bondgenoten heeft ingenomen.  Geen straf voor oorlogszucht bij het bevrijden van zo'n stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_RECONQUEST_WAR_DESCRIPTION">
-			<Text>Gebruikt om een oorlog te verklaren aan een macht die een van je steden heeft ingenomen. Geen straffen voor oorlogszucht van toepassing.</Text>
+			<Text>Hiermee verklaar je de oorlog aan een macht die een van je steden heeft ingenomen. Er gelden geen straffen voor oorlogszucht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_PROTECTORATE_WAR_DESCRIPTION">
-			<Text>Gebruikt om een oorlog te verklaren aan een macht die een van je bondgenootschappelijke stadstaten heeft aangevallen. Geen straffen voor oorlogszucht bij bevrijding van die stadstaat.</Text>
+			<Text>Hiermee verklaar je de oorlog aan een macht die een van de met jou verbonden stadstaten heeft aangevallen. Geen straf voor oorlogszucht bij het bevrijden van die stadstaat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_COLONIAL_WAR_DESCRIPTION">
-			<Text>Gebruikt om een oorlog te verklaren aan een macht die twee technologische tijdperken achter je ligt. Alle straffen voor oorlogszucht gehalveerd.</Text>
+			<Text>Hiermee verklaar je de oorlog aan een macht die twee technologische tijdperken op je achterligt. Alle straffen voor oorlogszucht worden gehalveerd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_TERRITORIAL_WAR_DESCRIPTION">
-			<Text>Gebruikt om een oorlog te verklaren aan een macht die aan jouw rijk grenst. Je moet twee steden hebben binnen 10 gebiedsdelen van 2 steden van de tegenstander. Straf voor oorlogszucht verminderd met 25%.</Text>
+			<Text>Hiermee verklaar je de oorlog aan een macht die aan jouw rijk grenst. Je moet 2 steden hebben binnen 10 gebiedsdelen van 2 steden van de tegenstander. Straffen voor oorlogszucht worden met 25% verlaagd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_PROPOSE_TRADE_DESCRIPTION">
-			<Text>Initieer onderhandelingen over handel drijven met deze macht.</Text>
+			<Text>Open handelsbesprekingen met deze macht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_PROPOSE_PEACE_DEAL_DESCRIPTION">
 			<Text>Stel een vredesovereenkomst met deze macht voor.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DEAL_CITY_GREAT_WORKS_TOOLTIP">
-			<Text>Grote werken:</Text>
+			<Text>Grootse Werken:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DEAL_CITY_RESOURCES_TOOLTIP">
 			<Text>Hulpbronnen:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DEAL_ITEM_TRANSFERRED_WITH_CITY_TOOLTIP">
-			<Text>Overdragen met {1_CityName}</Text>
+			<Text>Wordt overgedragen met {1_CityName}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_HOW_MANY">
 			<Text>Hoeveel?</Text>
@@ -317,19 +317,19 @@
 			<Text>Ik wil liever onderhandelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_LEADER_DEMAND_EFFECT">
-			<Text>Eisen stellen schaad de onderlinge verhoudingen</Text>
+			<Text>Eisen stellen schaadt de onderlinge verhoudingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_LEADER_EQUALIZE_FAILED">
 			<Text>Ik wil dat niet ruilen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_LEADER_EQUALIZE_SUCCEEDED">
-			<Text>En dit?</Text>
+			<Text>Wat dacht je hiervan?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_LEADER_GIFT">
-			<Text>Ik wil deze gift ontvangen</Text>
+			<Text>Ik zou dit geschenk aanvaarden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_LEADER_GIFT_EFFECT">
-			<Text>Giften verbeteren je onderlinge verhoudingen</Text>
+			<Text>Geschenken verbeteren jullie relatie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_LEADER_GIFT_EQUALIZE_FAILED">
 			<Text>Ik heb niets dat ik daarvoor wil ruilen</Text>
@@ -338,10 +338,10 @@
 			<Text>Wat heb je aan geld als je het niet laat rollen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_LEADER_TRADE_REFUSED_AGGRESSIVE_2">
-			<Text>Op de een of andere manier komt je rijkdom wel tot me.</Text>
+			<Text>Hoe dan ook zul je me geven wat ik wil.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_LEADER_TRADE_REFUSED_AGGRESSIVE_3">
-			<Text>Ik accepteer je afwijzing voor het moment</Text>
+			<Text>Ik accepteer je weigering, voorlopig.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_LEADER_TRADE_REFUSED_FRIENDLY_1">
 			<Text>Misschien dat we in de toekomst tot een overeenkomst kunnen komen?</Text>
@@ -350,22 +350,22 @@
 			<Text>Een andere keer misschien?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_LEADER_TRADE_REFUSED_FRIENDLY_3">
-			<Text>Ik ben verbaasd dat we niet tot een overeenstemming konden komen!</Text>
+			<Text>Ik ben verbaasd dat we niet tot overeenstemming konden komen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_LEADER_TRADE_REFUSED_NEUTRAL_1">
 			<Text>Dat is jammer.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_LEADER_TRADE_REFUSED_NEUTRAL_2">
-			<Text>Ik zou niet durven hoger te bieden.</Text>
+			<Text>Hoger durf ik niet te bieden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_LEADER_TRADE_REFUSED_NEUTRAL_3">
-			<Text>Hoe spijtig.</Text>
+			<Text>Wat spijtig.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_UNACCEPTABLE_DEAL">
-			<Text>Ik kan aan dit voorstel onder geen omstandigheden accepteren.</Text>
+			<Text>Ik kan dit voorstel onder geen omstandigheden accepteren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_UNACCEPTABLE_ITEM_TOOLTIP">
-			<Text>Een blokkerend voorstel</Text>
+			<Text>Dit aanbod blokkeert de deal</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_UNFAIR">
 			<Text>Ik kan dit oneerlijke voorstel niet accepteren.</Text>

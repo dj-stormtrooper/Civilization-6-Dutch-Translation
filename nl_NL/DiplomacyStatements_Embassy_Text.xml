@@ -17,7 +17,7 @@
 			<Text>Teleurstellend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_EMBASSY_CHOICE_NEGATIVE">
-			<Text>Onze hoofdstad accepteert momenteel geen nieuwe residenties.</Text>
+			<Text>Onze hoofdstad laat momenteel geen nieuwe bewoners toe.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_EMBASSY_CHOICE_POSITIVE">
 			<Text>Je ambassade is een welkome toevoeging aan onze hoofdstad.</Text>

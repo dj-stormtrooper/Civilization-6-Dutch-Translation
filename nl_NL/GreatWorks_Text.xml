@@ -284,7 +284,7 @@
 			<Text>Marriage of Hiawatha and Minnehaha</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_LEWIS_3_NAME">
-			<Text>Pompeiian Girl</Text>
+			<Text>Hagar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_COLLOT_1_NAME">
 			<Text>Portrait of Pierre Etienne Falconet</Text>
@@ -395,7 +395,7 @@
 			<Text>1812 Overture</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_TCHAIKOVSKY_2_NAME">
-			<Text>Romeo and Juliet Fantasy Overture</Text>
+			<Text>Dans van de kleine zwanen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_TIANHUA_1_NAME">
 			<Text>Liáng Xiāo</Text>
@@ -446,73 +446,73 @@
 			<Text>Prelude for Choir</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_1_NAME">
-			<Text>Ark of the Covenant</Text>
+			<Text>Ark van het Verbond</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_2_NAME">
-			<Text>Beard of the Evangelist</Text>
+			<Text>Baard van de Evangelist</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_3_NAME">
-			<Text>Blood of the Martyr</Text>
+			<Text>Bloed van de Martelaar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_4_NAME">
-			<Text>Book of Thoth</Text>
+			<Text>Boek van Thoth</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_5_NAME">
-			<Text>Footprint of the Apostle</Text>
+			<Text>Voetafdruk van de Apostel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_6_NAME">
-			<Text>Grass Cutting Sword</Text>
+			<Text>Grassnijdend zwaard</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_7_NAME">
-			<Text>Holy Grail</Text>
+			<Text>Heilige Graal</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_8_NAME">
-			<Text>Philosopher's Stone</Text>
+			<Text>Steen der wijzen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_9_NAME">
-			<Text>Robes of the Guru</Text>
+			<Text>Gewaden van de Goeroe</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_10_NAME">
-			<Text>Saint Aubert's Skull</Text>
+			<Text>Schedel van Sint-Aubertus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_11_NAME">
-			<Text>Sandals of the Prophet</Text>
+			<Text>Sandalen van de Profeet</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_12_NAME">
-			<Text>Shroud of Turin</Text>
+			<Text>Lijkwade van Turijn</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_13_NAME">
-			<Text>Silk Texts</Text>
+			<Text>Zijden teksten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_14_NAME">
-			<Text>Splinter of the True Cross</Text>
+			<Text>Splinter van het Ware Kruis</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_15_NAME">
-			<Text>Stone of Scone</Text>
+			<Text>Steen van Scone</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_16_NAME">
-			<Text>Tooth of the Prophet</Text>
+			<Text>Tand van de Profeet</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_17_NAME">
-			<Text>Bones of the Magi</Text>
+			<Text>Beenderen van de Drie Koningen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_18_NAME">
-			<Text>Chains of the Apostle</Text>
+			<Text>Ketenen van de Apostel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_19_NAME">
-			<Text>Eight-Hand Mirror</Text>
+			<Text>Achthandige spiegel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_20_NAME">
-			<Text>Gundestrup Cauldron</Text>
+			<Text>Ketel van Gundestrup</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_21_NAME">
-			<Text>Casket of the Evangelist</Text>
+			<Text>Schrijn van de Evangelist</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_22_NAME">
-			<Text>Cincture of the Theotokos</Text>
+			<Text>Gordel van de Theotokos</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_23_NAME">
-			<Text>Grapevine Cross</Text>
+			<Text>Wijnrankkruis</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_RELIC_24_NAME">
 			<Text>Heilige Lans</Text>
@@ -521,13 +521,13 @@
 			<Text>Mummie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_ARTIFACT_2_NAME">
-			<Text>Stenen tablet</Text>
+			<Text>Stenen plaat</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_ARTIFACT_3_NAME">
-			<Text>Speer</Text>
+			<Text>Werpspeer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_ARTIFACT_4_NAME">
-			<Text>Rol</Text>
+			<Text>Schriftrol</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_ARTIFACT_5_NAME">
 			<Text>Masker</Text>
@@ -554,22 +554,22 @@
 			<Text>Zilveren munt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_ARTIFACT_13_NAME">
-			<Text>Zwaard</Text>
+			<Text>Langzwaard</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_ARTIFACT_14_NAME">
-			<Text>Plate Mail</Text>
+			<Text>Plaatharnas</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_ARTIFACT_15_NAME">
 			<Text>Zegelring</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_ARTIFACT_16_NAME">
-			<Text>Astrolabia</Text>
+			<Text>Astrolabium</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_ARTIFACT_17_NAME">
-			<Text>Doubloon</Text>
+			<Text>Dubloen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_ARTIFACT_18_NAME">
-			<Text>Heilebaard</Text>
+			<Text>Hellebaard</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_ARTIFACT_19_NAME">
 			<Text>Fresco</Text>
@@ -584,7 +584,7 @@
 			<Text>Vlugschrift</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_ARTIFACT_23_NAME">
-			<Text>Flintlock pistool</Text>
+			<Text>Vuursteenpistool</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_ARTIFACT_24_NAME">
 			<Text>Kaart</Text>

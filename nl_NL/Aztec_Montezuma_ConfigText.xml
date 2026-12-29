@@ -11,7 +11,7 @@
 			<Text>Cadeaus voor de Tlatoani</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_GIFTS_FOR_TLATOANI_DESCRIPTION">
-			<Text>Luxe hulpbronnen op zijn grondgebied bieden een [ICON_Amenities] voorziening voor 2 extra steden. Militaire eenheden krijgen +1 [ICON_Strength] Gevechtskracht bij aanvallen op elke verschillende Luxe hulpbron die verbeterd is in Azteekse landen.</Text>
+			<Text>Luxe hulpbronnen op zijn grondgebied geven een [ICON_Amenities] voorziening aan 2 extra steden. Militaire eenheden krijgen +1 [ICON_Strength] gevechtskracht bij een aanval voor elke verschillende luxe hulpbron die op Azteeks grondgebied is verbeterd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_AZTEC_EAGLE_WARRIOR_NAME">
 			<Text>Eagle Warrior</Text>
@@ -24,7 +24,7 @@
 			<Text>Tlachtli</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_TLACHTLI_DESCRIPTION">
-			<Text>Een gebouw dat uniek is voor de Azteken. Biedt een [ICON_Amenities] Voorzieningen, +2 [ICON_Faith] Geloof en een [ICON_GreatGeneral] Grote Generaal Punten.</Text>
+			<Text>Een gebouw dat uniek is voor de Azteken. Geeft 2 [ICON_Amenities] voorzieningen, +1 [ICON_Culture] cultuur, +2 [ICON_Faith] geloof en 1 [ICON_GreatGeneral] Grote Generaal-punt.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

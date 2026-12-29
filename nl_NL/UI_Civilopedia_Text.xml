@@ -8,7 +8,7 @@
 			<Text>Beschavingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_GEOGRAPHY_AND_SOCIAL_DATA">
-			<Text>Geography &amp; Social Data</Text>
+			<Text>Geografische en sociale gegevens</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_PREFERENCES">
 			<Text>Voorkeuren</Text>
@@ -26,7 +26,7 @@
 			<Text>Rivieren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_PREFERS_RIVERS_FOOTNOTE">
-			<Text>(heeft voorkeur voor rivieren)</Text>
+			<Text>(heeft ook voorkeur voor rivieren)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_SPECIAL_INFRASTRUCTURE">
 			<Text>Speciale infrastructuur</Text>
@@ -38,25 +38,25 @@
 			<Text>Suzerein over</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_START_BIAS">
-			<Text>Start Bias</Text>
+			<Text>Voorkeur startlocatie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_DESCRIPTION">
-			<Text>Description</Text>
+			<Text>Beschrijving</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_BELIEF_CLASS">
-			<Text>Geloofsklasse</Text>
+			<Text>Klasse van geloofsovertuiging</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_PROMOTION_CLASS">
-			<Text>Promotie klasse</Text>
+			<Text>Promotieklasse</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_TRAITS">
 			<Text>Eigenschappen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_MADE_OBSOLETE_BY">
-			<Text>Made obsolete by</Text>
+			<Text>Raakt verouderd door</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_APPLIES_TO">
-			<Text>Applies To</Text>
+			<Text>Van toepassing op</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_REPLACES">
 			<Text>Vervangt</Text>
@@ -68,22 +68,22 @@
 			<Text>Benodigde technologieën</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_UNLOCKS">
-			<Text>Maakt vrij</Text>
+			<Text>Ontsluit</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_BOOSTS">
 			<Text>Boosts</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_FOLLOWERS">
-			<Text>Volgers</Text>
+			<Text>Aanhangers</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_PROGRESSION">
 			<Text>Voortgang</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_LEADS_TO_CIVICS">
-			<Text>Leidt naar maatschappelijke vooruitgang</Text>
+			<Text>Leidt tot ontplooiingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_LEADS_TO_TECHS">
-			<Text>Leidt naar technologie</Text>
+			<Text>Leidt tot technologieën</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_PRODUCTION_COST">
 			<Text>Productiekosten</Text>
@@ -95,46 +95,46 @@
 			<Text>Onderhoudskosten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_CULTURE_COST">
-			<Text>Culuuurkosten</Text>
+			<Text>Cultuurkosten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_RESEARCH_COST">
 			<Text>Onderzoekskosten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_BASE_COST">
-			<Text>Basale kosten: {1_Amount : number #} {2_YieldIcon} {3_YieldName}</Text>
+			<Text>Basiskosten: {1_Amount : number #} {2_YieldIcon} {3_YieldName}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_REQUIREMENTS">
 			<Text>Vereisten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_BUILD_CHARGES">
-			<Text>Bouw mogelijkheden</Text>
+			<Text>Bouwladingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_HEAL_CHARGES">
-			<Text>Genees mogelijkheden</Text>
+			<Text>Genezingsladingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_MOVEMENT_POINTS">
-			<Text>Verplaatsingen</Text>
+			<Text>Verplaatsingspunten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_MELEE_STRENGTH">
 			<Text>Meleekracht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_RANGED_STRENGTH">
-			<Text>Afstand kracht</Text>
+			<Text>Afstandskracht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_BOMBARD_STRENGTH">
-			<Text>Bombardeer kracht</Text>
+			<Text>Bombardeerkracht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_RELIGIOUS_STRENGTH">
 			<Text>Religieuze kracht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_ANTIAIR_STRENGTH">
-			<Text>Luchtaanvalskracht</Text>
+			<Text>Luchtafweerkracht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_SPREAD_CHARGES">
-			<Text>Verspreid kosten</Text>
+			<Text>Verspreidingsladingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_RANGE">
-			<Text>Afstand</Text>
+			<Text>Reikwijdte</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_REPLACED_BY">
 			<Text>Vervangen door</Text>
@@ -164,19 +164,19 @@
 			<Text>Nabijheid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_EXCLUSIVE_WITH">
-			<Text>Wederzijds exclusief met</Text>
+			<Text>Sluit uit</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_PLACEMENT_ADJ_TO_COAST">
 			<Text>Moet op de kust geplaatst worden, naast land</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_PLACEMENT_ADJ_TO_CITY">
-			<Text>Moet naast een stadscentrum geplaatst worden, maar ook naast een rivier, meer, oase of berg</Text>
+			<Text>Moet naast het stadscentrum liggen en ook naast een rivier, meer, oase of berg</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_PLACEMENT_NOT_ADJ_TO_CITY">
 			<Text>Mag niet naast een stadscentrum geplaatst worden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_ADJACENCY_BONUS">
-			<Text>Nabijheids bonus</Text>
+			<Text>Nabijheidsbonus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_CITIZEN_YIELDS">
 			<Text>Inwoneropbrengsten (per inwoner)</Text>
@@ -185,19 +185,19 @@
 			<Text>Handelsopbrengsten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_TRADE_ORIGIN">
-			<Text>Oorsprong</Text>
+			<Text>Vertrekpunt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_TRADE_DOMESTIC_DESTINATION">
-			<Text>Nationale bestemming</Text>
+			<Text>Binnenlandse bestemming</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_TRADE_INTERNATIONAL_DESTINATION">
 			<Text>Internationale bestemming</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_UPGRADES_TO">
-			<Text>Waardert op tot</Text>
+			<Text>Upgrade naar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_UPGRADE_FROM">
-			<Text>Opwaardering van</Text>
+			<Text>Upgrade van</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_UNIQUE_TO">
 			<Text>Uniek voor</Text>
@@ -212,7 +212,7 @@
 			<Text>Project(en)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_CITY_STATE_TYPE">
-			<Text>Stadsstaattype</Text>
+			<Text>Stadstaattype</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_CREATES">
 			<Text>Maakt</Text>
@@ -224,16 +224,16 @@
 			<Text>Verbeterd door</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_HARVEST">
-			<Text>Ontgint</Text>
+			<Text>Oogst</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_REQUIRES">
 			<Text>Vereist: {1_Name}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_GREATPERSON_ACTION">
-			<Text>{1_ActionName} ({2_ChargeAmount} {2_ChargeAmount : plural 1?charge; other?charges;})</Text>
+			<Text>{1_ActionName} ({2_ChargeAmount} {2_ChargeAmount : plural 1?lading; other?ladingen;})</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_GREAT_WORKS">
-			<Text>Grootse werken</Text>
+			<Text>Grootse Werken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_TERRAIN_MOUNTAINS">
 			<Text>Bergen</Text>
@@ -248,16 +248,16 @@
 			<Text>Ondiep water</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_TERRAIN_IMPASSABLE">
-			<Text>Ondoordringbaar</Text>
+			<Text>Onbegaanbaar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_ABILITY_INACTIVE">
 			<Text>Inactief</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_ABILITY_INACTIVE_DESC">
-			<Text>Speciale vereisten om te activeren.  Zie voor de omschrijving voor details.</Text>
+			<Text>Er moet aan speciale vereisten worden voldaan om dit te activeren.  Zie de beschrijving voor details.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_MADE_REMOVED_IF">
-			<Text>Verwijderd in dien spel gestart na</Text>
+			<Text>Verwijderd als het spel begint na</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_PLACEMENT_REQUIRES_ADJACENT_RIVER">
 			<Text>Moet naast een rivier geplaatst worden</Text>
@@ -278,7 +278,7 @@
 			<Text>Moet een religie hebben gesticht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_REQUIRED_BUILDINGS_OR">
-			<Text>Bouwwerken (iedere)</Text>
+			<Text>Gebouwen (minstens één)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_MOVEMENT_CHANGE">
 			<Text>[ICON_Movement] Verplaatsing: {1_Amount}</Text>

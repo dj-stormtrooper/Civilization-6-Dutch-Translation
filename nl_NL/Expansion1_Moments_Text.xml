@@ -95,7 +95,7 @@
 			<Text>Je hebt voor het eerst alle gebouwen in een kampement voltooid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FULL_ENCAMPMENT_FIRST_INSTANCE_DESCRIPTION">
-			<Text>Soldaten marcheren in formatie voorbij en zingen in de maat: Ik weet niet, maar men heeft gezegd/In {CityName} lig je lang in bed.</Text>
+			<Text>Soldaten marcheren in formatie voorbij en zingen in de maat: Ik weet het niet, maar heb gehoord/Dat men in {CityName} van verveling smoort.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOMENT_BUILDING_CONSTRUCTED_FULL_ENTERTAINMENT_COMPLEX_FIRST">
 			<Text>Eerste uitgaanscentrum volledig ontwikkeld</Text>
@@ -173,7 +173,7 @@
 			<Text>Woestijnstad</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_ON_DESERT_DESCRIPTION">
-			<Text>Er is een stad gesticht in lastig woestijnterrein, waardoor je bereik tot in de wildernis reikt.</Text>
+			<Text>Er is een stad gesticht in lastig woestijnterrein, waarmee je invloed tot in de wildernis reikt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_ON_DESERT_INSTANCE_DESCRIPTION">
 			<Text>Bezoekers klagen over de hitte in {CityName}, maar het is tenminste een droge hitte.</Text>
@@ -182,7 +182,7 @@
 			<Text>Sneeuwstad</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_ON_SNOW_DESCRIPTION">
-			<Text>Er is een stad gesticht in lastig sneeuwterrein, waardoor je bereik tot in de wildernis reikt.</Text>
+			<Text>Er is een stad gesticht in lastig sneeuwterrein, waarmee je invloed tot in de wildernis reikt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_ON_SNOW_INSTANCE_DESCRIPTION">
 			<Text>De burgers van {CityName} hebben honderd woorden voor "sneeuw".</Text>
@@ -191,7 +191,7 @@
 			<Text>Toendrastad</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_ON_TUNDRA_DESCRIPTION">
-			<Text>Er is een stad gesticht in lastig toendraterrein, waardoor je bereik tot in de wildernis reikt.</Text>
+			<Text>Er is een stad gesticht in lastig toendraterrein, waarmee je invloed tot in de wildernis reikt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_ON_TUNDRA_INSTANCE_DESCRIPTION">
 			<Text>De burgers van {CityName} zijn trots op de ruige schoonheid van het land en hun eigen gehardheid.</Text>
@@ -608,7 +608,7 @@
 			<Text>Je beschaving neemt als eerste ter wereld een regeringsvorm van niveau 1 aan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_1_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
-			<Text>Het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} neemt een nieuwe regeringsvorm aan: {GovernmentType}, de grote synthese van hun politieke filosofie.</Text>
+			<Text>Het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} neemt een nieuwe regeringsvorm aan: {GovernmentType}, de grote synthese van zijn politieke filosofie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_2_FIRST">
 			<Text>Eerste regeringsvorm van niveau 2</Text>

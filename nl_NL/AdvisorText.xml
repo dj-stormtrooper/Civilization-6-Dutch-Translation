@@ -1118,7 +1118,7 @@
 			<Text>[NEWLINE][NEWLINE]Plaats verbeteringen: {1_Improvements}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_IMPROVE_LUXURIES">
-			<Text>[NEWLINE][NEWLINE]Luxegoederenbronnen verbeteren.</Text>
+			<Text>[NEWLINE][NEWLINE]Luxe hulpbronnen verbeteren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ADVISOR_CITYPANEL_RESEARCH">
 			<Text>[NEWLINE][NEWLINE]Onderzoekstechnologie: {1_Techs}</Text>

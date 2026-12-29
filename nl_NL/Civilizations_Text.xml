@@ -38,7 +38,7 @@
 			<Text>Japanse rijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_KONGO_DESCRIPTION">
-			<Text>Congolese rijk</Text>
+			<Text>Kongolese rijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NORWAY_DESCRIPTION">
 			<Text>Noorse rijk</Text>
@@ -50,13 +50,13 @@
 			<Text>Russische rijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCYTHIA_DESCRIPTION">
-			<Text>Scytheense rijk</Text>
+			<Text>Scythische rijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SPAIN_DESCRIPTION">
 			<Text>Spaanse rijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SUMERIA_DESCRIPTION">
-			<Text>Sumeriaanse rijk</Text>
+			<Text>Sumerische rijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AMSTERDAM_DESCRIPTION">
 			<Text>stadstaat Amsterdam</Text>
@@ -71,7 +71,7 @@
 			<Text>stadstaat Carthago</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GENEVA_DESCRIPTION">
-			<Text>stadstaat Geneve</Text>
+			<Text>stadstaat Genève</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_HATTUSA_DESCRIPTION">
 			<Text>stadstaat Hattusa</Text>
@@ -83,7 +83,7 @@
 			<Text>stadstaat Jakarta</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_JERUSALEM_DESCRIPTION">
-			<Text>stadstaat Jerusalem</Text>
+			<Text>stadstaat Jeruzalem</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_KABUL_DESCRIPTION">
 			<Text>stadstaat Kabul</Text>
@@ -172,7 +172,7 @@
 			<Text>Japanse</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_KONGO_ADJECTIVE">
-			<Text>Congolese</Text>
+			<Text>Kongolese</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NORWAY_ADJECTIVE">
 			<Text>Noorse</Text>
@@ -190,7 +190,7 @@
 			<Text>Spaanse</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SUMERIA_ADJECTIVE">
-			<Text>Sumeriaanse</Text>
+			<Text>Sumerische</Text>
 			<Gender>Masculine:een</Gender>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AMSTERDAM_ADJECTIVE">
@@ -220,13 +220,13 @@
 			<Gender>Masculine:een</Gender>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_JERUSALEM_ADJECTIVE">
-			<Text>Jerusalemse</Text>
+			<Text>Jeruzalemse</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_KABUL_ADJECTIVE">
 			<Text>Kabul</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_KANDY_ADJECTIVE">
-			<Text>Kandyan</Text>
+			<Text>Kandyaanse</Text>
 			<Gender>Masculine:an</Gender>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_KUMASI_ADJECTIVE">
@@ -248,36 +248,36 @@
 			<Text>Nan Madol</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SEOUL_ADJECTIVE">
-			<Text>Seoulite</Text>
+			<Text>Seoulse</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_STOCKHOLM_ADJECTIVE">
 			<Text>Stockholmse</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_TORONTO_ADJECTIVE">
-			<Text>Torontonian</Text>
+			<Text>Torontose</Text>
 			<Gender>Masculine:an</Gender>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_VALLETTA_ADJECTIVE">
 			<Text>Valletta</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_VILNIUS_ADJECTIVE">
-			<Text>Vilnian</Text>
+			<Text>Vilniuse</Text>
 			<Gender>Masculine:an</Gender>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_YEREVAN_ADJECTIVE">
-			<Text>Yerevantsi</Text>
+			<Text>Yerevanse</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ZANZIBAR_ADJECTIVE">
 			<Text>Zanzibarese</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_PLACEHOLDER">
-			<Text>[PLACEHOLDER] No unique ability implemented</Text>
+			<Text>[PLACEHOLDER] Geen unieke vaardigheid geïmplementeerd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_AMAZON_NAME">
 			<Text>Amazone</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_AMAZON_DESCRIPTION">
-			<Text>Regenwoudgebiedsdelen voorzien in +1 nabijheidsbonus voor campus, commercieel centrum, Heilige Plaats en theaterplein. Voorzien ook in +1 [ICON_Housing] huisvesting voor aangrenzende woonwijken.</Text>
+			<Text>Regenwoudgebiedsdelen voorzien in +1 nabijheidsbonus voor campus, commercieel centrum, Heilige Plaats en theaterplein. Ze geven aangrenzende gebiedsdelen +1 aantrekkingskracht in plaats van de gebruikelijke -1.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DYNASTIC_CYCLE_NAME">
 			<Text>Dynastieke cyclus</Text>
@@ -295,22 +295,22 @@
 			<Text>Meiji-restauratie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_ADJACENT_DISTRICTS_DESCRIPTION">
-			<Text>Alle wijken ontvangen een extra standaard nabijheidsbonus voor het grenzen aan een andere wijk.</Text>
+			<Text>Alle wijken ontvangen een extra standaard nabijheidsbonus als ze aan een andere wijk grenzen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DOUBLE_ARCHAEOLOGY_SLOTS_NAME">
 			<Text>Brits Museum</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DOUBLE_ARCHAEOLOGY_SLOTS_DESCRIPTION">
-			<Text>Ieder archeologisch museum biedt plaats aan 6 [ICON_GreatWork_Artifact] artefacten in plaats van 3 en kan twee archeologen tegelijk ondersteunen. Zij zijn automatisch gethematiseerd als ze 6 [ICON_GreatWork_Artifact] artefacten bevatten.</Text>
+			<Text>Ieder archeologisch museum biedt plaats aan 6 [ICON_GreatWork_Artifact] artefacten in plaats van 3 en kan twee archeologen tegelijk ondersteunen. Archeologische musea krijgen automatisch de themabonus als ze 6 [ICON_GreatWork_Artifact] artefacten bevatten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_EXTRA_LIGHT_CAVALRY_NAME">
 			<Text>Volk van de steppe</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_EXTRA_LIGHT_CAVALRY_DESCRIPTION">
-			<Text>Ontvang iedere keer dat je een lichte cavalerie-eenheid of Saka bereden boogschutter traint een tweede cavalerie-eenheid of Saka.</Text>
+			<Text>Ontvang iedere keer dat je een lichte cavalerie-eenheid of Scythische bereden boogschutter traint een tweede lichte cavalerie-eenheid of Scythische bereden boogschutter.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BONUS_AGAINST_BARBS_NAME">
-			<Text>Savage</Text>
+			<Text>Woest</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BONUS_AGAINST_BARBS_DESCRIPTION">
 			<Text>Bonus tegen barbaren.</Text>
@@ -325,13 +325,13 @@
 			<Text>Iteru</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_ITERU_DESCRIPTION">
-			<Text>+15% [ICON_Production] productie richting wijken en wonderen indien geplaatst langs een rivier. Overstromingsvlakten blokkeren geen wijken en wonderen.</Text>
+			<Text>+15% [ICON_Production] productie voor wijken en wonderen indien geplaatst langs een rivier. Overstromingsvlakten blokkeren geen wijken en wonderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_PLATOS_REPUBLIC_NAME">
 			<Text>Plato's Republiek</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_PLATOS_REPUBLIC_DESCRIPTION">
-			<Text>Een extra vrije keuze-beleidsoptie in iedere regering.</Text>
+			<Text>Een extra beleidsplaats voor vrije keuze in iedere regering.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_MOTHER_RUSSIA_NAME">
 			<Text>Moeder Rusland</Text>
@@ -349,43 +349,43 @@
 			<Text>Nkisi</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_NKISI_DESCRIPTION">
-			<Text>+2 [ICON_Food] voedsel, +2 [ICON_Production] productie en +4 [ICON_Gold] goud van iedere [ICON_GreatWork_Relic] relikwie, [ICON_GreatWork_Artifact] artefact en [ICON_GreatWork_Sculpture] Groot Kunstwerk bovenop de gebruikelijke [ICON_Culture] cultuur. Ontvang dubbele [ICON_GreatWriter] Grote Schrijver-, [ICON_GreatArtist] Grote Kunstenaar-, [ICON_GreatMusician] Grote Muzikant- en [ICON_GreatMerchant] Grote Koopmanpunten. Het paleis heeft plaats voor 5 Grootse Werken.</Text>
+			<Text>+2 [ICON_Food] voedsel, +2 [ICON_Production] productie, +1 [ICON_Faith] geloof en +4 [ICON_Gold] goud van iedere [ICON_GreatWork_Relic] relikwie, ieder [ICON_GreatWork_Artifact] artefact en ieder beeldhouwwerk ([ICON_GreatWork_Sculpture] Groot Kunstwerk) bovenop de gebruikelijke [ICON_Culture] cultuur. Ontvang 50% meer punten voor [ICON_GreatArtist] Grote Kunstenaars, [ICON_GreatMusician] Grote Muzikanten en [ICON_GreatMerchant] Grote Kooplieden. Het paleis heeft plaats voor 5 Grootse Werken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_TREASURE_FLEET_NAME">
 			<Text>Schatvloot</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_TREASURE_FLEET_DESCRIPTION">
-			<Text>Je kunt eerder een armada en vloot bouwen dan gebruikelijk (Mercantilisme). [ICON_TradeRoute] Handelsroutes tussen meerdere continenten ontvangen [ICON_Gold] goudbonus voor routes naar andere beschavingen en [ICON_Food] voedselbonus en [ICON_Production] productie voor routes tussen je eigen steden.</Text>
+			<Text>Je kunt eerder vloten en armada's vormen dan gebruikelijk (Mercantilisme). [ICON_TradeRoute] Handelsroutes tussen meerdere continenten krijgen extra [ICON_Gold] goud voor routes naar andere beschavingen en extra [ICON_Food] voedsel en [ICON_Production] productie voor routes tussen je eigen steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_FOUNDING_FATHERS_NAME">
 			<Text>Grondleggers</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_FOUNDING_FATHERS_DESCRIPTION">
-			<Text>Verdien alle verervingsbonussen in de helft van de tijd.</Text>
+			<Text>Verdien alle nalatenschapsbonussen van regeringen in de helft van de tijd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DHARMA_NAME">
 			<Text>Dharma</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DHARMA_DESCRIPTION">
-			<Text>Ontvang aanhangersgeloofsbonus in een stad van iedere religie die ten minste 1 aanhanger heeft.</Text>
+			<Text>Een stad ontvangt de bonussen van het aanhangersgeloof van iedere religie die er ten minste 1 aanhanger heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_WONDER_TOURISM_NAME">
 			<Text>Grand tour</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_WONDER_TOURISM_DESCRIPTION">
-			<Text>+20% [ICON_Production] productie richting wonderen uit middeleeuwse, Renaissance- en industriële tijdperk. [ICON_Tourism] Toerisme van wonderen uit ieder tijdperk wordt verdubbeld.</Text>
+			<Text>+20% [ICON_Production] productie voor wonderen uit de middeleeuwen, de Renaissance en het industriële tijdperk. [ICON_Tourism] Toerisme van wonderen uit ieder tijdperk wordt verdubbeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_IMPERIAL_FREE_CITIES_NAME">
 			<Text>Vrije rijkssteden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_IMPERIAL_FREE_CITIES_DESCRIPTION">
-			<Text>Iedere stad kan een wijk meer bouwen dan normaal (dus meer dan gebaseerd op [ICON_Citizen] bevolking).</Text>
+			<Text>Iedere stad kan één wijk meer bouwen dan normaal (boven op de normale limiet op basis van [ICON_Citizen] bevolking).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_ALL_ROADS_TO_ROME_NAME">
 			<Text>Alle wegen leiden naar Rome</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_ALL_ROADS_TO_ROME_DESCRIPTION">
-			<Text>Alle door jou gestichte of veroverde steden beginnen met een handelspost. Indien in [ICON_TradeRoute] handelsroute binnen bereik van je [ICON_Capital] hoofdstad beginnen ze ook met een weg daarheen. Je [ICON_TradeRoute] handelsroutes verdienen +1 [ICON_Gold] goud voor het passeren van handelsposten in jouw eigen steden.</Text>
+			<Text>Alle door jou gestichte of veroverde steden beginnen met een handelspost. Liggen ze binnen [ICON_TradeRoute] handelsroutebereik van je [ICON_Capital] hoofdstad, dan beginnen ze ook met een weg daarheen. Je [ICON_TradeRoute] handelsroutes verdienen +1 [ICON_Gold] goud voor het passeren van handelsposten in jouw eigen steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_EARLY_OCEAN_NAVIGATION_NAME">
 			<Text>Knarr</Text>
@@ -394,232 +394,232 @@
 			<Text>Eenheden kunnen oceaangebiedsdelen betreden na onderzoek van scheepsbouw. Zeevarende melee-eenheden genezen op neutraal terrein. Eenheden negeren extra [ICON_Movement] verplaatsingskosten voor aan en van boord gaan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_LOCATION">
-			<Text>Location</Text>
+			<Text>Locatie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_SIZE">
-			<Text>Size</Text>
+			<Text>Grootte</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_POPULATION">
-			<Text>Population</Text>
+			<Text>Bevolking</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_CAPITAL">
-			<Text>Capital</Text>
+			<Text>Hoofdstad</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_AMERICA_LOCATION">
-			<Text>North America</Text>
+			<Text>Noord-Amerika</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_AMERICA_SIZE">
-			<Text>Roughly 3.8 million square miles (9.6 million square kilometers)</Text>
+			<Text>Ongeveer 9,6 miljoen vierkante kilometer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_AMERICA_POPULATION">
-			<Text>About 318 million</Text>
+			<Text>Ongeveer 318 miljoen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_AMERICA_CAPITAL">
-			<Text>Various (Philadelphia, New York, currently Washington)</Text>
+			<Text>Diverse (Philadelphia, New York, nu Washington)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_ARABIA_LOCATION">
 			<Text>Azië-Afrika</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_ARABIA_SIZE">
-			<Text>Under Umayyad Caliphate, Est. 5.79 million square miles (15 million square km)</Text>
+			<Text>Onder het Omajjadenkalifaat naar schatting 15 miljoen vierkante kilometer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_ARABIA_POPULATION">
-			<Text>Under Umayyads, around 34 million</Text>
+			<Text>Onder de Omajjaden ongeveer 34 miljoen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_ARABIA_CAPITAL">
-			<Text>Many (Medina, Kufa, Damascus, Baghdad, Cairo)</Text>
+			<Text>Vele (Medina, Kufa, Damascus, Bagdad, Caïro)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_BRAZIL_LOCATION">
-			<Text>South America</Text>
+			<Text>Zuid-Amerika</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_BRAZIL_SIZE">
-			<Text>Some 3.29 million square miles (8.5 million square km)</Text>
+			<Text>Zo'n 8,5 miljoen vierkante kilometer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_BRAZIL_POPULATION">
-			<Text>Est. 193 million</Text>
+			<Text>Naar schatting 193 miljoen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_BRAZIL_CAPITAL">
-			<Text>Various (Salvador, Rio de Janeiro, currently Brasilia)</Text>
+			<Text>Diverse (Salvador, Rio de Janeiro, nu Brasilia)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_CHINA_LOCATION">
-			<Text>Asia</Text>
+			<Text>Azië</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_CHINA_SIZE">
-			<Text>Est. 3.7 million square miles (9.6 million square km)</Text>
+			<Text>Naar schatting 9,6 miljoen vierkante kilometer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_CHINA_POPULATION">
-			<Text>1.1 billion in 1990</Text>
+			<Text>1,1 miljard in 1990</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_CHINA_CAPITAL">
-			<Text>Many (the four primary ones: Beijing, Nanjing, Luoyang, and Chang'an)</Text>
+			<Text>Vele (de vier belangrijkste: Nanjing, Luoyang, Chang'an en nu Beijing)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_ENGLAND_LOCATION">
-			<Text>Europe</Text>
+			<Text>Europa</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_ENGLAND_SIZE">
-			<Text>Roughly 94 thousand square miles (243458.88 square km)</Text>
+			<Text>Ongeveer 243.458,88 vierkante kilometer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_ENGLAND_POPULATION">
-			<Text>Est. 64.1 million</Text>
+			<Text>Naar schatting 64,1 miljoen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_ENGLAND_CAPITAL">
-			<Text>London (generally)</Text>
+			<Text>Londen (doorgaans)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_EGYPT_LOCATION">
 			<Text>Afrika</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_EGYPT_SIZE">
-			<Text>Est. 390 thousand square miles (1 million square km)</Text>
+			<Text>Naar schatting 1 miljoen vierkante kilometer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_EGYPT_POPULATION">
-			<Text>Est. 7.5 million (Ptolemaic Dynasty)</Text>
+			<Text>Naar schatting 7,5 miljoen (Ptolemaeïsche dynastie)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_EGYPT_CAPITAL">
-			<Text>Various (Memphis, Thebes, Alexandria, Cairo)</Text>
+			<Text>Diverse (Memphis, Thebe, Alexandrië en nu Caïro)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_FRANCE_LOCATION">
-			<Text>Europe</Text>
+			<Text>Europa</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_FRANCE_SIZE">
-			<Text>Est. 246.2 thousand square miles (640.6 thousand square km)</Text>
+			<Text>Naar schatting 640.600 vierkante kilometer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_FRANCE_POPULATION">
-			<Text>Est. 66.6 million</Text>
+			<Text>Naar schatting 66,6 miljoen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_FRANCE_CAPITAL">
-			<Text>Various (Orleans, Tours, Versailles, Vichy, mostly Paris)</Text>
+			<Text>Diverse (Orléans, Tours, Versailles, Vichy, meestal Parijs)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_GERMANY_LOCATION">
-			<Text>Europe</Text>
+			<Text>Europa</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_GERMANY_SIZE">
-			<Text>Est. 390 thousand square miles ( 1 million square km in 1050 AD)</Text>
+			<Text>Naar schatting 1 miljoen vierkante kilometer (in 1050 n.Chr.)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_GERMANY_POPULATION">
-			<Text>Est. 26.3 million (in 1780 AD)</Text>
+			<Text>Naar schatting 26,3 miljoen (in 1780 n.Chr.)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_GERMANY_CAPITAL">
-			<Text>None (wherever the Emperor was)</Text>
+			<Text>Nu Berlijn</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_GREECE_LOCATION">
-			<Text>Europe</Text>
+			<Text>Europa</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_GREECE_SIZE">
-			<Text>Roughly (very) 50.9 thousand square miles (131.9 thousand square km)</Text>
+			<Text>(Zeer) ruwweg 131.900 vierkante kilometer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_GREECE_POPULATION">
-			<Text>Est. 667.5 thousand (during Peloponnesian War)</Text>
+			<Text>Naar schatting 667.500 (tijdens de Peloponnesische Oorlog)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_GREECE_CAPITAL">
-			<Text>All of the cities, but primarily Sparta and Athens</Text>
+			<Text>Alle steden, maar vooral Sparta en Athene, en nu Athene</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_INDIA_LOCATION">
-			<Text>Asia</Text>
+			<Text>Azië</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_INDIA_SIZE">
-			<Text>Est. 1.3 square miles (3.3 million square km)</Text>
+			<Text>Naar schatting 3,3 miljoen vierkante kilometer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_INDIA_POPULATION">
-			<Text>Est. 1.2 billion (increasing daily)</Text>
+			<Text>Naar schatting 1,2 miljard (groeit dagelijks)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_INDIA_CAPITAL">
-			<Text>Various (Calcutta, Delhi, now New Delhi)</Text>
+			<Text>Diverse (Calcutta, Delhi, nu New Delhi)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_JAPAN_LOCATION">
-			<Text>Asia</Text>
+			<Text>Azië</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_JAPAN_SIZE">
-			<Text>Est. 146 thousand square miles (378 thousand square km)</Text>
+			<Text>Naar schatting 378.000 vierkante kilometer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_JAPAN_POPULATION">
-			<Text>Latest 126.4 million</Text>
+			<Text>Laatste telling 126,4 miljoen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_JAPAN_CAPITAL">
-			<Text>Various (too numerous to list until Kyoto; currently Tokyo)</Text>
+			<Text>Diverse (te veel om op te noemen tot Kyoto; nu Tokio)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_KONGO_LOCATION">
 			<Text>Afrika</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_KONGO_SIZE">
-			<Text>At greatest extent, 49.9 thousand square miles (129.4 thousand square km)</Text>
+			<Text>Op het hoogtepunt 129.400 vierkante kilometer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_KONGO_POPULATION">
-			<Text>Est. 509 thousand in 1650 AD</Text>
+			<Text>Naar schatting 509.000 in 1650 n.Chr.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_KONGO_CAPITAL">
 			<Text>M'banza Kongo</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_NORWAY_LOCATION">
-			<Text>Europe</Text>
+			<Text>Europa</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_NORWAY_SIZE">
-			<Text>Est. 148.7 thousand square miles (385.2 thousand square km)</Text>
+			<Text>Naar schatting 385.200 vierkante kilometer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_NORWAY_POPULATION">
-			<Text>Most recent est. 5.1 million</Text>
+			<Text>Laatste schatting 5,1 miljoen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_NORWAY_CAPITAL">
-			<Text>Various (Trondheim, Bergen, and Oslo)</Text>
+			<Text>Diverse (Trondheim, Bergen en nu Oslo)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_ROME_LOCATION">
-			<Text>Europe (and Asia Minor, Africa, Middle East and other bits)</Text>
+			<Text>Europa (en Klein-Azië, Afrika, het Midden-Oosten en nog wat stukjes)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_ROME_SIZE">
-			<Text>Some 2.5 million square miles (6.5 million square km) under Trajan</Text>
+			<Text>Zo'n 6,5 miljoen vierkante kilometer onder Trajanus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_ROME_POPULATION">
-			<Text>Est. 88 million (at peak)</Text>
+			<Text>Naar schatting 88 miljoen (op het hoogtepunt)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_ROME_CAPITAL">
 			<Text>Rome</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_RUSSIA_LOCATION">
-			<Text>Europe-Asia (and briefly a piece of North America)</Text>
+			<Text>Europa-Azië (en even een stuk van Noord-Amerika)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_RUSSIA_SIZE">
-			<Text>Some 8.4 million square miles (21.8 million square km)</Text>
+			<Text>Zo'n 21,8 miljoen vierkante kilometer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_RUSSIA_POPULATION">
-			<Text>Est. 181.5 million</Text>
+			<Text>Naar schatting 181,5 miljoen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_RUSSIA_CAPITAL">
-			<Text>Moscow, then St. Petersburg</Text>
+			<Text>Moskou, daarna Sint-Petersburg</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_SCYTHIA_LOCATION">
-			<Text>Asia</Text>
+			<Text>Azië</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_SCYTHIA_SIZE">
-			<Text>Roughly 384 thousand square miles (994 thousand square km)</Text>
+			<Text>Ongeveer 994.000 vierkante kilometer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_SCYTHIA_POPULATION">
-			<Text>Unknown, best guess is 40-50 thousand at peak</Text>
+			<Text>Onbekend, de beste gok is 40.000 tot 50.000 op het hoogtepunt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_SCYTHIA_CAPITAL">
-			<Text>None (the only city mentioned in the histories is "Scythian Neapolis," destroyed by the Goths in 3rd Century AD)</Text>
+			<Text>Geen (de enige stad die in de geschiedschrijving wordt genoemd is "Scythisch Neapolis", in de 3e eeuw n.Chr. verwoest door de Goten)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_SPAIN_LOCATION">
-			<Text>Europe</Text>
+			<Text>Europa</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_SPAIN_SIZE">
-			<Text>Est. 195 thousand square miles (504.4 thousand square km)</Text>
+			<Text>Naar schatting 504.400 vierkante kilometer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_SPAIN_POPULATION">
-			<Text>Est. 47.6 million</Text>
+			<Text>Naar schatting 47,6 miljoen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_SPAIN_CAPITAL">
-			<Text>Madrid (mostly)</Text>
+			<Text>Madrid (meestal)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_SUMERIA_LOCATION">
-			<Text>Asia</Text>
+			<Text>Azië</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_SUMERIA_SIZE">
-			<Text>Impossible to say</Text>
+			<Text>Onmogelijk te zeggen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_SUMERIA_POPULATION">
-			<Text>Est. between 1.1 and 1.5 million</Text>
+			<Text>Naar schatting tussen 1,1 en 1,5 miljoen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_SUMERIA_CAPITAL">
-			<Text>Many (Lagash, Eridu, Uruk, Kish, Ur, or wherever the current king hailed from)</Text>
+			<Text>Vele (Lagash, Eridu, Uruk, Kish, Ur, of waar de koning van dat moment vandaan kwam)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_BUILDING_FILM_STUDIO_NAME">
 			<Text>Amerikaans uniek gebouw: Filmstudio</Text>
@@ -637,7 +637,7 @@
 			<Text>Egyptische unieke eenheid: Maryannu wagenboogschutter</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_UNIT_CHINESE_CROUCHING_TIGER_NAME">
-			<Text>Chinese unieke eenheid: Kruipende tijger</Text>
+			<Text>Chinese unieke eenheid: Sluipende tijger</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_IMPROVEMENT_CHATEAU_NAME">
 			<Text>Franse unieke verbetering: Château</Text>
@@ -661,7 +661,7 @@
 			<Text>Japanse unieke eenheid: Samoerai</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_MBANZA_NAME">
-			<Text>Congolese unieke wijk: Mbanza</Text>
+			<Text>Kongolese unieke wijk: Mbanza</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_BUILDING_STAVE_CHURCH_NAME">
 			<Text>Noors uniek gebouw: Staafkerk</Text>
@@ -673,16 +673,16 @@
 			<Text>Romeinse unieke eenheid: Legioen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_UNIT_KONGO_SHIELD_BEARER_NAME">
-			<Text>Congolese unieke eenheid: Ngao Mbeba</Text>
+			<Text>Kongolese unieke eenheid: Ngao Mbeba</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DISTRICT_LAVRA_NAME">
 			<Text>Russische unieke wijk: Lavra</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_IMPROVEMENT_KURGAN_NAME">
-			<Text>Scytheense unieke verbetering: Koergan</Text>
+			<Text>Scythische unieke verbetering: Koergan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_UNIT_SCYTHIAN_HORSE_ARCHER_NAME">
-			<Text>Scytheense unieke eenheid: Scytheense bereden boogschutter</Text>
+			<Text>Scythische unieke eenheid: Scythische bereden boogschutter</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_IMPROVEMENT_MISSION_NAME">
 			<Text>Spaanse unieke verbetering: Missie</Text>
@@ -694,13 +694,13 @@
 			<Text>Russische unieke eenheid: Kozak</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_IMPROVEMENT_ZIGGURAT_NAME">
-			<Text>Sumeriaanse unieke verbetering: Ziggoerat</Text>
+			<Text>Sumerische unieke verbetering: Ziggoerat</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_UNIT_SUMERIAN_WAR_CART_NAME">
-			<Text>Sumeriaanse unieke eenheid: Oorlogswagen</Text>
+			<Text>Sumerische unieke eenheid: Sumerische strijdwagen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_UNIT_INDIAN_VARU_NAME">
-			<Text>Indiaase unieke eenheid: Varu</Text>
+			<Text>Indiase unieke eenheid: Varu</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_UNIT_ENGLISH_SEADOG_NAME">
 			<Text>Engelse unieke eenheid: Sea Dog</Text>
@@ -730,10 +730,10 @@
 			<Text>Engelse unieke wijk: Royal Navy Dockyard</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BANDAR_BRUNEI_ADJECTIVE">
-			<Text>Bandar Seri Begawanese</Text>
+			<Text>Bandar Seri Begawanse</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BANDAR_BRUNEI_DESCRIPTION">
-			<Text>Stadstaat Bandar Seri Begawan</Text>
+			<Text>stadstaat Bandar Seri Begawan</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

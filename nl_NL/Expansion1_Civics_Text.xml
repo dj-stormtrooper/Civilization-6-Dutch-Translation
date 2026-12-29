@@ -95,7 +95,7 @@
 			<Text>+75% [ICON_Science] wetenschap in steden met een Heilige Plaats.[NEWLINE]MAAR: -25% [ICON_Culture] cultuur in alle steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_TWILIGHT_VALOR_DESCRIPTION">
-			<Text>+5 [ICON_Strength] gevechtskracht voor alle melee-eenheden.[NEWLINE]MAAR: kan niet herstellen buiten je gebied.</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht voor alle eenheden met een melee-aanval.[NEWLINE]MAAR: kan niet herstellen buiten je gebied.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_INQUISITION_DESCRIPTION">
 			<Text>Begin een inquisitie met 1 actie van een apostel. Alle religieuze eenheden +15 [ICON_Religion] religieuze gevechtskracht in bevriend gebied.[NEWLINE]MAAR: -25% [ICON_Science] wetenschap in alle steden.</Text>

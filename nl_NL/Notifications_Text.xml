@@ -5,7 +5,7 @@
 			<Text>Kies artefact</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CHOOSE_ARTIFACT_PLAYER_SUMMARY">
-			<Text>Je hebt een eeuwenoude plaats uitgegraven. Kies een artefact om naar je museum terug te brengen.</Text>
+			<Text>Je hebt een archeologische vindplaats opgegraven. Kies nu een artefact om mee terug te nemen naar je museum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CHOOSE_TECH_MESSAGE">
 			<Text>Kies een technologie</Text>
@@ -17,7 +17,7 @@
 			<Text>Kies productie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CHOOSE_CITY_PRODUCTION_SUMMARY">
-			<Text>Productie in deze stad is voltooid. Kies wat nu te produceren.</Text>
+			<Text>De productie in deze stad is voltooid. Kies wat we hierna zullen produceren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CHOOSE_CIVIC_MESSAGE">
 			<Text>Kies een ontplooiing</Text>
@@ -38,13 +38,13 @@
 			<Text>Je hebt een ontplooiing voltooid die een nieuwe regering heeft ontsloten. Overweeg die regeringsvorm.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CONSIDER_RAZE_CITY_MESSAGE">
-			<Text>Houd de stad of brand hem plat</Text>
+			<Text>Stad platbranden of houden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CONSIDER_RAZE_CITY_SUMMARY">
 			<Text>Je hebt deze beurt een stad veroverd. Beslis over bevrijden, platbranden of houden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_FILL_CIVIC_SLOT_MESSAGE">
-			<Text>Vul plaats met beleidsoptie</Text>
+			<Text>Vul beleidsplaats</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_FILL_CIVIC_SLOT_SUMMARY">
 			<Text>Een beleidsoptie moet worden toegevoegd aan onze regering.</Text>
@@ -56,7 +56,7 @@
 			<Text>Kies religie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CHOOSE_BELIEF_MESSAGE">
-			<Text>Kies geloof</Text>
+			<Text>Kies geloofsovertuiging</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAIM_GREAT_PERSON_MESSAGE">
 			<Text>Claim Belangrijk Persoon</Text>
@@ -71,16 +71,16 @@
 			<Text>Eenheid gedood</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_UNIT_DISBANDED_MESSAGE">
-			<Text>Eenheid ontslagen</Text>
+			<Text>Eenheid ontbonden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_UNIT_DISBANDED_SUMMARY">
-			<Text>Je [ICON_Gold] goudbalans is negatief. Je {1_UnitName} is ontslagen.</Text>
+			<Text>Je saldo aan [ICON_Gold] goud is negatief. Je {1_UnitName} is ontbonden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_UNIT_PROMOTION_AVAILABLE_MESSAGE">
-			<Text>Eenheid beschikbaar voor promotie</Text>
+			<Text>Eenheid kan promotie krijgen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_UNIT_PROMOTION_AVAILABLE_SUMMARY">
-			<Text>{1_UnitName} is beschikbaar voor promotie.</Text>
+			<Text>{1_UnitName} kan promotie krijgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_DEFEATED_MESSAGE">
 			<Text>Verslagen!</Text>
@@ -98,10 +98,10 @@
 			<Text>Een niet ontmoete speler is verslagen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_UNIT_LOST_TO_OCCUPATION">
-			<Text>Je hebt een {1_UnitName}-eenheid verloren door vijandelijke bezetting.</Text>
+			<Text>Je hebt een eenheid ({1_UnitName}) verloren door vijandelijke bezetting.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_UNIT_RETREAT_FROM_OCCUPATION">
-			<Text>Een vijandelijke bezetting heeft je gedwongen je {1_UnitName}-eenheid terug te trekken.</Text>
+			<Text>Een vijandelijke bezetting heeft je eenheid ({1_UnitName}) gedwongen zich terug te trekken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DECLARE_WAR_MESSAGE">
 			<Text>Oorlogsverklaring</Text>
@@ -125,22 +125,22 @@
 			<Text>Je hebt {1_leader} van {2_CivDesc} ontmoet.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_BORDERS_NOW_ENFORCED_MESSAGE">
-			<Text>{1_leader} houdt zich aan grenzen</Text>
+			<Text>{1_leader} handhaaft de grenzen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_BORDERS_NOW_ENFORCED_SUMMARY">
-			<Text>{1_leader} versterkt de grenzen. Je eenheden binnen hun rijk zijn verplaatst naar een gebiedsdeel net buiten hun land.</Text>
+			<Text>{1_leader} handhaaft nu de grenzen. Je eenheden binnen hun rijk zijn verplaatst naar een gebiedsdeel net buiten hun gebied.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_FRIENDSHIP_EXPIRED_MESSAGE">
 			<Text>Vriendschap verlopen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_FRIENDSHIP_EXPIRED_SUMMARY">
-			<Text>Je vriendschap met {1_leader} heeft zijn loop gehad en dient te worden vernieuwd.</Text>
+			<Text>Je vriendschap met {1_leader} is ten einde en moet worden vernieuwd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_ALLIANCE_EXPIRED_MESSAGE">
 			<Text>Bondgenootschap verlopen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_ALLIANCE_EXPIRED_SUMMARY">
-			<Text>Je bondgenootschap met {1_leader} heeft zijn loop gehad en dient te worden vernieuwd.</Text>
+			<Text>Je bondgenootschap met {1_leader} is ten einde en moet worden vernieuwd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CASUS_BELLI_GAINED_MESSAGE">
 			<Text>Casus belli verworven</Text>
@@ -170,7 +170,7 @@
 			<Text>Kies ontsnappingsroute</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_CHOOSE_DRAGNET_PRIORITY_MESSAGE">
-			<Text>Kies prioriteit achtervolging</Text>
+			<Text>Kies prioriteit voor achtervolging</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_HEIST_GREAT_WORK_SUMMARY">
 			<Text>Je agent {1_unitName} in {2_CityName} is erin geslaagd het Grootse Werk "{3_Work}" te stelen.</Text>
@@ -251,7 +251,7 @@
 			<Text>Bronnen verzameld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_LISTENING_POST_SUMMARY">
-			<Text>Je agent {1_unitName} heeft de benodigde tijd op de afluisterpost in {2_CityName} afgesloten.</Text>
+			<Text>Je agent {1_unitName} heeft zijn tijd op de afluisterpost in {2_CityName} erop zitten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_LISTENING_POST_MESSAGE">
 			<Text>Afluisterpost voltooid</Text>
@@ -299,16 +299,16 @@
 			<Text>Missie spion afgebroken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_COUNTERSPY_PROMOTED_SUMMARY">
-			<Text>Vanwege de rol gespeeld bij het stoppen van de vijandelijke missie "{1_mission}" in de stad {2_cityName}, is je spion {3_unitName} gepromoveerd!</Text>
+			<Text>Vanwege zijn rol bij het stoppen van de vijandelijke missie "{1_mission}" in de stad {2_cityName}, is je spion {3_unitName} gepromoveerd!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_COUNTERSPY_PROMOTED_MESSAGE">
 			<Text>Contraspion gepromoveerd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_COUNTERSPY_ASSIST">
-			<Text>Je contraspion {1_unitName} was van wezenlijk belang in deze overwinning van je veiligheidsdienst.</Text>
+			<Text>Je contraspion {1_unitName} speelde een cruciale rol in deze overwinning van onze veiligheidsdiensten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ESCAPED_CAPTURE_SUMMARY">
-			<Text>Je spion {1_unitName} is aan gevangenneming ontsnapt en zal naar je [ICON_Capital] hoofdstad terugkeren in {2_turns} beurten.</Text>
+			<Text>Je spion {1_unitName} is aan gevangenneming ontsnapt en keert over {2_turns} beurten terug naar je [ICON_Capital] hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ESCAPED_CAPTURE_MESSAGE">
 			<Text>Spion ontsnapt</Text>
@@ -329,28 +329,28 @@
 			<Text>Ontmoetingsbonus stadstaat</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITYSTATE_MET_FIRST_SUMMARY">
-			<Text>Als eerste majeure beschaving die de {1_CityStateName} heeft ontmoet, heb je daar {2_NumEnvoys} [ICON_Envoy] {2_NumEnvoys : plural 1?gezant; other?gezanten;} verdiend.</Text>
+			<Text>Als eerste grote beschaving die de {1_CityStateName} heeft ontmoet, heb je daar {2_NumEnvoys} [ICON_Envoy] {2_NumEnvoys : plural 1?gezant; other?gezanten;} verdiend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITYSTATE_USURPED_MESSAGE">
 			<Text>Status van suzerein verloren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITYSTATE_USURPED_SUMMARY">
-			<Text>Na een wisseling van [ICON_Envoy] gezanten ben je niet langer suzerein van de {1_CityStateName}.</Text>
+			<Text>Na een verschuiving in [ICON_Envoy] gezanten ben je niet langer suzerein van de {1_CityStateName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TRADE_ROUTE_PLUNDERED_MESSAGE">
 			<Text>Handelsroute geplunderd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TRADE_ROUTE_PLUNDERED_SUMMARY_NO_ROUTE">
-			<Text>{1_PlayerName} heeft je handelseenheid geplunderd.</Text>
+			<Text>{1_PlayerName} heeft je handelaar geplunderd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TRADE_ROUTE_PLUNDERED_SUMMARY_ACTIVE_ROUTE">
-			<Text>{1_PlayerName} heeft je handelseenheid geplunderd. Je [ICON_TradeRoute] handelsroute van {2_OriginCityName} naar {3_DestinationCityName} is niet langer actief.</Text>
+			<Text>{1_PlayerName} heeft je handelaar geplunderd. Je [ICON_TradeRoute] handelsroute van {2_OriginCityName} naar {3_DestinationCityName} is niet langer actief.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TRADING_POST_CREATED_MESSAGE">
 			<Text>Handelspost opgericht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TRADING_POST_CREATED_SUMMARY">
-			<Text>Voltooiing van een [ICON_TradeRoute] handelsroute heeft een [ICON_TradingPost] handelspost voor je opgeleverd in de stad {1_CityName}.</Text>
+			<Text>Door de voltooiing van een [ICON_TradeRoute] handelsroute heb je een [ICON_TradingPost] handelspost gekregen in de stad {1_CityName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TRADE_ROUTE_CAPACITY_INCREASED_MESSAGE">
 			<Text>Handelsroutecapaciteit vergroot</Text>
@@ -362,13 +362,13 @@
 			<Text>Rebellie!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_REBELLION_SUMMARY">
-			<Text>Het gebrek aan [ICON_Amenities] voorzieningen in {1_CityName} heeft mensen de wapens doen oppakken tegen ons en {2_NumUnits} vijandige eenheden doen uitspuwen.</Text>
+			<Text>Door het gebrek aan [ICON_Amenities] voorzieningen in {1_CityName} heeft het volk de wapens tegen ons opgenomen. Er zijn {2_NumUnits} vijandige eenheden verschenen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_LOW_AMENITIES_MESSAGE">
 			<Text>Meer voorzieningen nodig</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_LOW_AMENITIES_SUMMARY">
-			<Text>{1_CityName} heeft meer [ICON_Amenities] voorzieningen nodig om het productief te houden. Als het verder verslechtert komen de mensen in opstand tegen ons!</Text>
+			<Text>{1_CityName} heeft meer [ICON_Amenities] voorzieningen nodig om productief te blijven. Als dit erger wordt, kan het volk tegen ons in opstand komen!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HOUSING_PREVENTING_GROWTH_MESSAGE">
 			<Text>Meer huisvesting nodig</Text>
@@ -380,106 +380,106 @@
 			<Text>Stad in hongersnood!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_STARVING_SUMMARY">
-			<Text>{1_CityName} voorziet niet in genoeg [ICON_Food] voedsel voor zijn inwoners. Als het zo doorgaat zal het [ICON_Citizen] inwoners verliezen!</Text>
+			<Text>{1_CityName} levert niet genoeg [ICON_Food] voedsel op voor zijn inwoners. Als het zo doorgaat, zal de stad [ICON_Citizen] inwoners verliezen!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_FOOD_FOCUS_MESSAGE">
 			<Text>Stad heeft voedsel nodig</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_FOOD_FOCUS_SUMMARY">
-			<Text>{1_CityName} voorziet niet in genoeg [ICON_Food] voedsel voor zijn inwoners om te groeien. Overweeg je stad zich te laten focussen op [ICON_Food] voedsel.</Text>
+			<Text>{1_CityName} levert niet genoeg [ICON_Food] voedsel op om de bevolking te laten groeien. Overweeg de stad op [ICON_Food] voedsel te richten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TREASURY_BANKRUPT_MESSAGE">
-			<Text>Schatkist failliet!</Text>
+			<Text>Schatkist leeg!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TREASURY_BANKRUPT_SUMMARY">
 			<Text>We hebben geen [ICON_Gold] goud meer en onze kosten zijn hoger dan ons inkomen. Als het zo doorgaat zullen onze steden [ICON_Amenities] voorzieningen verliezen en onze eenheden ons verlaten!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CAN_PURCHASE_WITH_FAITH_MESSAGE">
-			<Text>Kan kopen met geloof</Text>
+			<Text>Aankoop met geloof mogelijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CAN_PURCHASE_WITH_FAITH_SUMMARY">
 			<Text>Je hebt genoeg [ICON_Faith] geloof verzameld om een {1_ItemName} te kopen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_CONNECTING">
-			<Text>{1_playerName} Joining</Text>
+			<Text>{1_playerName} neemt deel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_CONNECTING_TT">
-			<Text>{1_playerName} is joining the game.  This process might take a few minutes.</Text>
+			<Text>{1_playerName} voegt zich bij het spel.  Dit kan enkele minuten duren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_CONNECTED">
-			<Text>{1_playerName} Joined</Text>
+			<Text>{1_playerName} doet mee</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_CONNECTED_TT">
-			<Text>{1_playerName} has finished joining the game.</Text>
+			<Text>{1_playerName} heeft zich bij het spel gevoegd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_DISCONNECT">
-			<Text>{1_playerName} Disconnected</Text>
+			<Text>{1_playerName}: verbinding verbroken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_DISCONNECT_TT">
-			<Text>{1_playerName} has disconnected from the game.</Text>
+			<Text>De verbinding van {1_playerName} met het spel is verbroken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_KICKED">
-			<Text>{1_playerName} Kicked</Text>
+			<Text>{1_playerName} verwijderd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_KICKED_TT">
-			<Text>{1_playerName} has been kicked from the game.</Text>
+			<Text>{1_playerName} is uit het spel verwijderd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_MOD_STATUS">
-			<Text>{1_playerName} download mods</Text>
+			<Text>{1_playerName} downloadt mods</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_MOD_STATUS_TT">
-			<Text>{1_playerName} is de voor het spel vereiste mods aan het downloaden. ({2 : number} van {3 : number} in totaal)</Text>
+			<Text>{1_playerName} downloadt de mods die voor dit spel nodig zijn. ({2 : number} van {3 : number} in totaal)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFCATION_HOST_MIGRATION">
-			<Text>Host Migration</Text>
+			<Text>Nieuwe host wordt gezocht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFCATION_HOST_MIGRATION_TT">
-			<Text>The game is migrating to a new game host.  The game will resume shortly.</Text>
+			<Text>Het spel wordt overgezet naar een nieuwe host.  Het spel wordt zo dadelijk hervat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFCATION_HOST_CHANGED">
-			<Text>Host Migrated</Text>
+			<Text>Nieuwe host</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFCATION_HOST_CHANGED_TT">
-			<Text>{1_playerName} is the new game host.</Text>
+			<Text>{1_playerName} is de nieuwe host van het spel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WRONG_PHASE_TT">
-			<Text>[color:Civ6Red]Wrong Phase[ENDCOLOR]</Text>
+			<Text>[color:Civ6Red]Verkeerde fase[ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SIMULTANEOUS_TURNS">
-			<Text>Simultaneous Turns</Text>
+			<Text>Gelijktijdige beurten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SIMULTANEOUS_TURNS_TT">
-			<Text>Your war with a human player has ended. Your turns will be played simultaneously with all non-warring civilizations.</Text>
+			<Text>Je oorlog met een menselijke speler is voorbij. Je beurten worden gelijktijdig gespeeld met die van alle beschavingen die niet in oorlog zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SEQUENTIAL_TURNS">
-			<Text>Sequential Turns</Text>
+			<Text>Opeenvolgende beurten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SEQUENTIAL_TURNS_TT">
-			<Text>You are at war with a human player.  Your turns will be played sequentially with all warring civilizations until the conflict is over.</Text>
+			<Text>Je bent in oorlog met een menselijke speler.  Totdat het conflict voorbij is, worden je beurten om de beurt gespeeld met die van alle oorlogvoerende beschavingen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_DESYNCED">
-			<Text>{1_playerName} Desynced</Text>
+			<Text>{1_playerName} niet meer gesynchroniseerd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_DESYNCED_TT">
-			<Text>{1_playerName}'s game has deviated from the host's.  They are reloading to correct the problem.</Text>
+			<Text>Het spel van {1_playerName} wijkt af van dat van de host.  Het wordt opnieuw geladen om het probleem te verhelpen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_RESYNC_COMPLETE">
-			<Text>{1_playerName} Resync Complete</Text>
+			<Text>{1_playerName} weer gesynchroniseerd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_RESYNC_COMPLETE_TT">
-			<Text>{1_playerName} has finished loading.</Text>
+			<Text>{1_playerName} is klaar met laden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RELIC_CREATED_MESSAGE">
 			<Text>Relikwie gecreëerd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_RELIC_CREATED_SUMMARY">
-			<Text>Het [ICON_GreatWork_Relic] heilige relikwie {1_RelicName} is geplaatst in een {2_BuildingName} in {3_CityName}.</Text>
+			<Text>De [ICON_GreatWork_Relic] heilige relikwie {1_RelicName} is geplaatst in: {2_BuildingName} in {3_CityName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DISCOVER_CONTINENT_MESSAGE">
 			<Text>Nieuw continent ontdekt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DISCOVER_CONTINENT_SUMMARY">
-			<Text>We hebben een nieuw continent ontdekt. Onze verkenner geeft het als naam {1_ContinentName}.</Text>
+			<Text>We hebben een nieuw continent ontdekt. Onze verkenner noemt het {1_ContinentName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DISCOVER_GOODY_HUT_MESSAGE">
 			<Text>Stamdorp ontdekt</Text>
@@ -500,7 +500,7 @@
 			<Text>We hebben een nieuwe bron van {1_ResourceName} ontdekt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_BARBARIANS_SIGHTED_MESSAGE">
-			<Text>Nadering van barbaren</Text>
+			<Text>Barbaren naderen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_BARBARIANS_SIGHTED_SUMMARY">
 			<Text>We hebben barbaren gespot die onze stad {1_CityName} naderen.</Text>
@@ -509,25 +509,25 @@
 			<Text>Jouw cultuur dominant</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_MY_DOMINANT_CULTURE_SUMMARY">
-			<Text>Je hebt genoeg [ICON_Tourism] toerisme aangetrokken om je cultuur te laten domineren over {1_CivName}.</Text>
+			<Text>Je hebt genoeg [ICON_Tourism] toeristen aangetrokken om je cultuur te laten domineren over die van {1_CivName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_OTHER_DOMINANT_CULTURE_MESSAGE">
 			<Text>Buitenlandse cultuur dominant</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_OTHER_DOMINANT_CULTURE_SUMMARY">
-			<Text>{1_CivName} heeft genoeg [ICON_Tourism] toerisme aangetrokken om hun cultuur te laten domineren over die van jou.</Text>
+			<Text>{1_CivName} heeft genoeg [ICON_Tourism] toeristen aangetrokken om hun cultuur te laten domineren over die van jou.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_MY_CULTURE_VICTORY_SOON_MESSAGE">
 			<Text>Je culturele overwinning op handen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_MY_CULTURE_VICTORY_SOON_SUMMARY">
-			<Text>Je cultuur is dominant geworden over op een na alle buitenlandse beschavingen. Een culturele overwinning is binnen je bereik.</Text>
+			<Text>Je cultuur is dominant geworden over op één na alle buitenlandse beschavingen. Een culturele overwinning ligt binnen je bereik.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_OTHER_CULTURE_VICTORY_SOON_MESSAGE">
 			<Text>Buitenlandse culturele overwinning op handen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_OTHER_CULTURE_VICTORY_SOON_SUMMARY">
-			<Text>{1_CivName} hoeft alleen nog maar over een speler te domineren om een culturele overwinning te behalen.</Text>
+			<Text>{1_CivName} hoeft met zijn cultuur nog maar één speler te domineren om een culturele overwinning te behalen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CASUS_BELLI_AVAILABLE_MESSAGE">
 			<Text>Nieuwe casus belli beschikbaar</Text>
@@ -542,7 +542,7 @@
 			<Text>De stad {1_CityName} heeft vijandelijke troepen op schootsafstand.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_ENCAMPMENT_RANGED_ATTACK_MESSAGE">
-			<Text>Kampementaaval op afstand</Text>
+			<Text>Kampementaanval op afstand</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_ENCAMPMENT_RANGED_ATTACK_SUMMARY">
 			<Text>Het kampement buiten de stad {1_CityName} heeft vijandelijke troepen op schootsafstand.</Text>
@@ -557,10 +557,10 @@
 			<Text>Waterstofbom ontploft</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_THERMONUKE_DROPPED_SUMMARY">
-			<Text>{1_CivName} heeft een verwoestend waterstofbom laten ontploffen nabij de stad {2_CityName}.</Text>
+			<Text>{1_CivName} heeft een verwoestende waterstofbom laten ontploffen nabij de stad {2_CityName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_NEW_AGENT_MESSAGE">
-			<Text>Kan spion opleiden</Text>
+			<Text>Spion op te leiden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_NEW_AGENT_SUMMARY">
 			<Text>Je kunt nu een extra spion opleiden.</Text>
@@ -569,7 +569,7 @@
 			<Text>Eenheid gevangengenomen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_UNIT_CAPTURED_SUMMARY">
-			<Text>Je {1_UnitType} is gevangengenomen door een {2_EnemyUnitType} van het {3_CivName}.</Text>
+			<Text>Je {1_UnitType} is gevangengenomen door een {2_EnemyUnitType} van {3_CivName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_UNIT_ATTACKED_MESSAGE">
 			<Text>Eenheid aangevallen</Text>
@@ -596,10 +596,10 @@
 			<Text>De stad {1_CityName} is ingenomen door {2_CivName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_WALLS_BREACHED_MESSAGE">
-			<Text>Stadsmuren verbrijzeld</Text>
+			<Text>Stadsmuren doorbroken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_WALLS_BREACHED_SUMMARY">
-			<Text>De muren van de stad {1_CityName} zijn verbrijzeld door krachten van {2_CivName}.</Text>
+			<Text>De muren van de stad {1_CityName} zijn doorbroken door troepen van {2_CivName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CAPITAL_LOST_MESSAGE">
 			<Text>Hoofdstad ingenomen</Text>
@@ -608,10 +608,10 @@
 			<Text>De [ICON_Capital] hoofdstad van {1_CivName} is ingenomen door {2_CivName}!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CAPITAL_RECLAIMED_MESSAGE">
-			<Text>Hoofdstad teruggevorderd</Text>
+			<Text>Hoofdstad heroverd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CAPITAL_RECLAIMED_SUMMARY">
-			<Text>{1_CivName} heeft hun hoofdstad teruggevorderd.</Text>
+			<Text>{1_CivName} heeft de eigen hoofdstad heroverd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_ENEMY_IN_TERRITORY_MESSAGE">
 			<Text>Vijand binnen grenzen</Text>
@@ -620,16 +620,16 @@
 			<Text>Vijandelijke troepen zijn gespot binnen onze grenzen nabij de stad {1_CityName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DISCOVER_ANTIQUITY_SITE_MESSAGE">
-			<Text>Eeuwenoude plaats ontdekt</Text>
+			<Text>Archeologische vindplaats ontdekt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DISCOVER_ANTIQUITY_SITE_SUMMARY">
-			<Text>Je hebt een nieuwe eeuwenoude plaats ontdekt. Stuur een archeoloog om het artefact op te graven.</Text>
+			<Text>Je hebt een nieuwe archeologische vindplaats ontdekt. Stuur een archeoloog om het artefact op te graven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DISCOVER_SHIPWRECK_MESSAGE">
 			<Text>Scheepswrak ontdekt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DISCOVER_SHIPWRECK_SUMMARY">
-			<Text>Je hebt de plaats van een oud scheepswrak ontdekt. Wanneer je de ontplooiing 'cultureel erfgoed' hebt omarmd kun je het gezonken artefact door een archeoloog naar boven laten halen.</Text>
+			<Text>Je hebt de plek van een oud scheepswrak gevonden. Zodra je de ontplooiing Cultureel erfgoed hebt voltooid, kun je een archeoloog sturen om het gezonken artefact te bergen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_COUNTERDEAL_RECEIVED_MESSAGE">
 			<Text>Tegenaanbod ontvangen</Text>
@@ -644,61 +644,61 @@
 			<Text>Door {1_CivName} is je een deal voorgesteld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_DENUNCIATION_BY_AI_EXPIRED_MESSAGE">
-			<Text>De aanklacht tegen jou is verlopen</Text>
+			<Text>Veroordeling van jou verlopen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_DENUNCIATION_BY_AI_EXPIRED_SUMMARY">
-			<Text>De aanklacht tegen jou van {1_CivName} is verlopen. Ze zullen deze opnieuw moeten indienen als ze een formele oorlogsverklaring willen afleggen.</Text>
+			<Text>De veroordeling van jou door {1_CivName} is verlopen. Ze moeten je opnieuw veroordelen als ze een formele oorlog willen verklaren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_DENUNCIATION_BY_HUMAN_EXPIRED_MESSAGE">
-			<Text>Je aanklacht is verlopen</Text>
+			<Text>Jouw veroordeling verlopen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_DENUNCIATION_BY_HUMAN_EXPIRED_SUMMARY">
-			<Text>Je aanklacht tegen {1_CivName} is verlopen en zal hernieuwd moeten worden als je een formele oorlogsverklaring wilt afleggen.</Text>
+			<Text>Je veroordeling van {1_CivName} is verlopen en moet worden herhaald als je een formele oorlog wilt verklaren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PROMISE_FROM_KEPT_MESSAGE">
-			<Text>Belofte ingelost</Text>
+			<Text>Belofte aan jou nagekomen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PROMISE_FROM_KEPT_SUMMARY">
-			<Text>De jou door het {1_CivName} gedane belofte '{2_PromiseType}' is ingelost.</Text>
+			<Text>De belofte van {1_CivName} aan jou om {2_PromiseType} is nagekomen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PROMISE_TO_KEPT_MESSAGE">
 			<Text>Je belofte ingelost</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PROMISE_TO_KEPT_SUMMARY">
-			<Text>Jouw aan het {1_CivName} gedane belofte '{2_PromiseType}' is ingelost.</Text>
+			<Text>Je belofte aan {1_CivName} om {2_PromiseType} is nagekomen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PROMISE_FROM_BROKEN_MESSAGE">
 			<Text>Belofte aan jou gebroken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PROMISE_FROM_BROKEN_SUMMARY">
-			<Text>De door het {1_CivName} aan jou gedane belofte '{2_PromiseType}' is gebroken.</Text>
+			<Text>De belofte van {1_CivName} aan jou om {2_PromiseType} is gebroken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PROMISE_TO_BROKEN_MESSAGE">
 			<Text>Je belofte gebroken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_PROMISE_TO_BROKEN_SUMMARY">
-			<Text>Je aan het {1_CivName} gedane belofte '{2_PromiseType}' is gebroken.</Text>
+			<Text>Je belofte aan {1_CivName} om {2_PromiseType} is gebroken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PROMISE_TYPE_ARTIFACTS">
-			<Text>stop uitgraven artefacten</Text>
+			<Text>geen artefacten meer op te graven</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PROMISE_TYPE_ON_BORDER">
-			<Text>verplaats de troepen aan de grens</Text>
+			<Text>de troepen aan de grens te verplaatsen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PROMISE_TYPE_RELIGIOUS">
-			<Text>stop steden te bekeren</Text>
+			<Text>geen steden meer te bekeren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PROMISE_TYPE_SETTLING">
-			<Text>stop vestiging vlakbij</Text>
+			<Text>geen steden meer in de buurt te stichten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PROMISE_TYPE_SPYING">
-			<Text>stop spioneren</Text>
+			<Text>niet meer te spioneren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_DEAL_EXPIRED_MESSAGE">
 			<Text>Deal verlopen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DIPLO_DEAL_EXPIRED_SUMMARY">
-			<Text>Een met {1_CivName} gemaakte afspraak is verlopen.</Text>
+			<Text>Een deal die je met {1_CivName} hebt gesloten, is verlopen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DISTRICT_PILLAGED_MESSAGE">
 			<Text>Wijk geplunderd</Text>
@@ -707,7 +707,7 @@
 			<Text>Je {1_DistrictName} in {2_CityName} is geplunderd door {3_CivName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_IMPROVEMENT_PILLAGED_MESSAGE">
-			<Text>Verbetering geplunderd</Text>
+			<Text>Landverbetering geplunderd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_IMPROVEMENT_PILLAGED_SUMMARY">
 			<Text>Je {1_ImprovementName} in {2_CityName} is geplunderd door {3_CivName}.</Text>
@@ -722,7 +722,7 @@
 			<Text>Weg geplunderd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_ROUTE_PILLAGED_SUMMARY">
-			<Text>Een (gebieds)deel van de weg {1_RoadName} nabij {2_CityName} is geplunderd door {3_CivName}.</Text>
+			<Text>Een gebiedsdeel met {1_RoadName} nabij {2_CityName} is geplunderd door {3_CivName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_RESURRECTED_MESSAGE">
 			<Text>Speler herrezen</Text>
@@ -734,52 +734,52 @@
 			<Text>Speler uitgeschakeld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_ELIMINATED_SUMMARY">
-			<Text>{1_civName} uitgeschakeld.</Text>
+			<Text>{1_civName} is uitgeschakeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_ROADS_UPGRADED_MESSAGE">
-			<Text>Wegen geüpdatet</Text>
+			<Text>Wegen verbeterd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_ROADS_UPGRADED_SUMMARY">
-			<Text>{1_RoadName} is ontsloten, wat een update betekent voor al je wegen in je gebied ({2_MovementCost} [ICON_Movement] verplaatsings{2_MovementCost : plural 1?punt; other?punten;} ongeacht terrein).</Text>
+			<Text>{1_RoadName} is ontsloten, waardoor alle wegen in je gebied zijn verbeterd ({2_MovementCost} [ICON_Movement] verplaatsings{2_MovementCost : plural 1?punt; other?punten;} ongeacht terrein).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_FREE_RELIGIOUS_UNIT_MESSAGE">
 			<Text>Eerste religieuze eenheid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_FREE_RELIGIOUS_UNIT_SUMMARY">
-			<Text>Dankzij de ambitie van je volk om greep te krijgen op het stichten van een nieuwe religie, heb je je eerste {1_UnitName} gratis ontvangen. Gebruik [ICON_Faith] geloof om in de toekomst anderen te kopen.</Text>
+			<Text>Door het vuur dat je volk heeft bevangen bij de stichting van een nieuwe religie, heb je je eerste {1_UnitName} gratis ontvangen. Gebruik [ICON_Faith] geloof om er in de toekomst meer te kopen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_FREE_ESPIONAGE_UNIT_MESSAGE">
 			<Text>Eerste spion</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_FREE_ESPIONAGE_UNIT_SUMMARY">
-			<Text>Dankzij de opwinding over je nieuwe spionagenetwerk heb je je eerste {1_UnitName} gratis ontvangen. Wanneer je de mogelijkheid ontsluit om er meer te construeren, leid ze dan op in je steden.</Text>
+			<Text>Door de opwinding over je nieuwe spionagenetwerk heb je je eerste {1_UnitName} gratis ontvangen. Zodra je er meer kunt opleiden, kun je dat in je steden doen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_BESIEGED_BY_OTHER_PLAYER_MESSAGE">
-			<Text>Stad onder beleg</Text>
+			<Text>Stad belegerd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_BESIEGED_BY_OTHER_PLAYER_SUMMARY">
-			<Text>{1_CityName} is onder beleg. Totdat de verwerende eenheden controle hebben over alle gebiedsdelen rond je stad zal deze niet genezen.</Text>
+			<Text>{1_CityName} wordt belegerd. Zolang vijandelijke eenheden een controlezone hebben over alle gebiedsdelen rond je stad, herstelt die niet.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TILE_LOST_CULTURE_BOMB_MESSAGE">
-			<Text>Land verloren gegaan</Text>
+			<Text>Gebied verloren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TILE_LOST_CULTURE_BOMB_SUMMARY">
-			<Text>We hebben land verloren door een cultuurbombardement van {1_CivName}.</Text>
+			<Text>We hebben gebied verloren door een cultuurbom van {1_CivName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_AIRCRAFT_BASE_OVERRUN_MESSAGE">
-			<Text>Luchtbasis overlopen</Text>
+			<Text>Luchtbasis onder de voet gelopen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_AIRCRAFT_BASE_OVERRUN_SUMMARY">
-			<Text>{1_AirUnit} kan zichzelf niet opnieuw baseren en is vernietigd.</Text>
+			<Text>{1_AirUnit} kon niet naar een andere basis verplaatsen en is vernietigd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_AIRCRAFT_FORCED_REBASE_MESSAGE">
-			<Text>Vliegtuig geforceerd om opnieuw te baseren</Text>
+			<Text>Vliegtuig gedwongen tot verplaatsing</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_AIRCRAFT_FORCED_REBASE_SUMMARY">
-			<Text>{1_AirUnit} location has been compromised and has been forced to re-base.</Text>
+			<Text>De basis van {1_AirUnit} is niet meer veilig. Het toestel is gedwongen naar een andere basis te verplaatsen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_RANGE_ATTACK_MESSAGE">
-			<Text>Stads afstandsaanval</Text>
+			<Text>Afstandsaanval van stad</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_RANGE_ATTACK_SUMMARY">
 			<Text>Je stad kan een afstandsaanval doen.</Text>
@@ -791,7 +791,7 @@
 			<Text>Boost voor ontplooiing: {1_Name}!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CIVIC_DISCOVERED_MESSAGE">
-			<Text>Ontdekt {1_Name}</Text>
+			<Text>{1_Name} ontdekt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CIVIC_DISCOVERED_SUMMARY">
 			<Text>Je hebt {1_Name} ontdekt!</Text>
@@ -803,7 +803,7 @@
 			<Text>Een vijandelijke spion van een onbekende beschaving is ontsnapt uit jouw stad {1_cityName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_MISSION_ABORTED_TO_CAPITAL">
-			<Text>Je spion {1_unitName} heeft zijn reis afgebroken sinds de doelstad van eigenaar veranderde. Je kunt hem in je hoofdstad vinden.</Text>
+			<Text>Je spion {1_unitName} heeft zijn reis afgebroken omdat de doelstad van eigenaar is veranderd. Je vindt hem in je hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TECH_BOOST_MESSAGE">
 			<Text>Boost voor technologie</Text>
@@ -812,19 +812,19 @@
 			<Text>Boost voor technologie: {1_Name}!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TECH_DISCOVERED_MESSAGE">
-			<Text>Ontdekking van {1_Name}</Text>
+			<Text>{1_Name} ontdekt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TECH_DISCOVERED_SUMMARY">
 			<Text>Je hebt {1_Name} ontdekt!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_UNMET_CITY_STATE_DEFEATED_SUMMARY">
-			<Text>Een niet ontmoette stadstaat is verloren</Text>
+			<Text>Een niet-ontmoete stadstaat is verslagen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WONDER_FAILED_MESSAGE">
-			<Text>Productie geborgen</Text>
+			<Text>Productie gered</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WONDER_FAILED_SUMMARY">
-			<Text>Je bent niet in staat geweest om het wereldwonder {1_WonderName} op tijd af te ronden. {2_Production} [ICON_Production] Productie is echter gered van de poging en toegekend aan de stad {3_CityName}.</Text>
+			<Text>Je hebt het wereldwonder {1_WonderName} niet op tijd kunnen voltooien. Er is echter {2_Production} [ICON_Production] productie gered van de poging en toegekend aan de stad {3_CityName}.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

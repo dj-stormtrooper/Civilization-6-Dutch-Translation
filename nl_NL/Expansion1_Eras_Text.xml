@@ -38,7 +38,7 @@
 			<Text>DREMPELS VOOR VOLGEND TIJDPERK</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_ERA_TYPE_EFFECTS">
-			<Text>Effecten van {1_EraName}</Text>
+			<Text>Effecten: {1_EraName}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_THE_ERA">
 			<Text>{1_EraName : upper}</Text>
@@ -77,13 +77,13 @@
 			<Text>Toewijding</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_COMMEMORATION_POPUP_DEDICATION_SUBHEADER">
-			<Text>Kies je toewijding voor {1_EraName}</Text>
+			<Text>Kies je toewijding voor dit tijdperk: {1_EraName}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_COMMEMORATION_POPUP_CONFIRM">
 			<Text>Bevestig {1_NumSelected}/{2_NeededSelected}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_TITLE">
-			<Text>DE WERELD HEEFT[NEWLINE]{1_EraName} BETREDEN</Text>
+			<Text>DE WERELD BETREEDT EEN NIEUW TIJDPERK:[NEWLINE]{1_EraName}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_HEROIC_AGE">
 			<Text>Je bent in een Heroïsche Eeuw!</Text>
@@ -128,10 +128,10 @@
 			<Text>Je bent gedurende dit tijdperk in een [ICON_GLORY_GOLDEN_AGE] Gouden Eeuw![NEWLINE][NEWLINE][ICON_BULLET]Elk van je [ICON_Citizen] burgers oefent 1,5 loyaliteitsdruk uit in de eigen stad. Deze druk werkt ook op andere steden binnen 9 gebiedsdelen, maar is 10% minder effectief per gebiedsdeel. Het wordt makkelijker om de loyaliteit in je steden te behouden en die van nabije buitenlandse steden te ondermijnen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_TT_HAVE_DARK_AGE_EFFECT">
-			<Text>Je bent gedurende dit tijdperk in een [ICON_GLORY_DARK_AGE] Donkere Eeuw.[NEWLINE][NEWLINE][ICON_BULLET]Elk van je [ICON_Citizen] burgers oefent 0,5 loyaliteitsdruk uit in de eigen stad. Deze druk werkt ook op andere steden binnen 9 gebiedsdelen, maar is 10% minder effectief per gebiedsdeel. Het wordt moeilijker om de loyaliteit in je steden te behouden en die van nabije buitenlandse steden te beïnvloeden.[NEWLINE][NEWLINE][ICON_BULLET]Je mag krachtig beleid voor een Donkere Eeuw invoeren in je regering, maar daar kan een hoge prijs aan verbonden zijn.[NEWLINE][NEWLINE][ICON_BULLET]Als je niet in het laatste tijdperk bent en in het volgende tijdperk genoeg tijdperkscore verdient voor een Gouden Eeuw, krijg je in plaats daarvan een Heroïsche Eeuw, waarin je meerdere toewijdingen met krachtige bonussen kunt kiezen.</Text>
+			<Text>Je bent gedurende dit tijdperk in een [ICON_GLORY_DARK_AGE] Donkere Eeuw.[NEWLINE][NEWLINE][ICON_BULLET]Elk van je [ICON_Citizen] burgers oefent 0,5 loyaliteitsdruk uit in de eigen stad. Deze druk werkt ook op andere steden binnen 9 gebiedsdelen, maar is 10% minder effectief per gebiedsdeel. Het wordt moeilijker om de loyaliteit in je steden te behouden en die van nabije buitenlandse steden te beïnvloeden.[NEWLINE][NEWLINE][ICON_BULLET]Je mag krachtig beleid voor een Donkere Eeuw invoeren in je regering, maar daar kan een hoge prijs aan verbonden zijn.[NEWLINE][NEWLINE][ICON_BULLET]Als je niet in het laatste tijdperk bent en genoeg tijdperkscore verdient voor een Gouden Eeuw in het volgende tijdperk, krijg je in plaats daarvan een Heroïsche Eeuw, waarin je meerdere toewijdingen met krachtige bonussen kunt kiezen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_TT_HAVE_NORMAL_AGE_EFFECT">
-			<Text>Je bent gedurende dit tijdperk in een [ICON_GLORY_NORMAL_AGE] Normale Tijd.[NEWLINE][NEWLINE][ICON_BULLET]Elk van je [ICON_Citizen] burgers oefent de normale 1 loyaliteitsdruk uit in de eigen stad. Deze druk werkt ook op andere steden binnen 9 gebiedsdelen, maar is 10% minder effectief per gebiedsdeel.</Text>
+			<Text>Je bent gedurende dit tijdperk in een [ICON_GLORY_NORMAL_AGE] Normale Tijd.[NEWLINE][NEWLINE][ICON_BULLET]Elk van je [ICON_Citizen] burgers oefent de normale loyaliteitsdruk van 1 uit in de eigen stad. Deze druk werkt ook op andere steden binnen 9 gebiedsdelen, maar is 10% minder effectief per gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_PRIDE_MOMENTS">
 			<Text>Historische momenten (elk +1 tot +6)</Text>

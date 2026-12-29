@@ -5,7 +5,7 @@
 			<Text>We zijn blij je aanbod van vriendschap te kunnen accepteren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_MVEMBA_ANY">
-			<Text>Namens het Congolese volk accepteer ik je vriendschap.</Text>
+			<Text>Namens het Kongolese volk accepteer ik je vriendschap.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_CATHERINE_DE_MEDICI_ANY">
 			<Text>Ik accepteer je aanbod van vriendschap. En je bent uiteraard uitgenodigd voor de eerstvolgende koninklijke bruiloft.</Text>
@@ -23,7 +23,7 @@
 			<Text>Gilgamesh accepteert graag je vriendschap. Laat de wereld weten dat we gezworen vrienden zijn!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_GORGO_ANY">
-			<Text>Je hebt bewezen een goede vriend van Sparta te zijn. Geaccepteerd namens mijn volk.</Text>
+			<Text>Je hebt bewezen een goede vriend van Sparta te zijn. Namens mijn volk neem ik je aanbod aan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_HARDRADA_ANY">
 			<Text>Vrienden? Ja, ik ben een vriend.</Text>
@@ -35,16 +35,16 @@
 			<Text>We aanvaarden met graagte je aanbod van vriendschap.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_PERICLES_ANY">
-			<Text>Terwille van de democratie accepteer ik je vriendschap.</Text>
+			<Text>Namens de democratie accepteer ik je vriendschap.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_PETER_GREAT_ANY">
-			<Text>Je aanbod is vriendelijk. Ik accepteer het als het beste voor jouw en mijn volk.</Text>
+			<Text>Dat is een vriendelijk aanbod. Ik neem het aan, voor het welzijn van mijn volk en het jouwe.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_PHILIP_II_ANY">
 			<Text>Je bent door de Heer gezegend en een vriend voor me. Laat de wereld weten dat je door Zijn macht beschermd wordt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_QIN_ANY">
-			<Text>Je hebt je als een waardige vriend van het koninkrijk bewezen, we aanvaarden je aanbod.</Text>
+			<Text>Je hebt je een waardige vriend van het Middenrijk getoond; we aanvaarden je aanbod.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SALADIN_ANY">
 			<Text>Ik begrijp dat je een vriend van onze natie bent. Laten we onze vriendschap aan de wereld verklaren.</Text>
@@ -56,7 +56,7 @@
 			<Text>Ik zal je vriendschap accepteren, maar schend mijn vertrouwen niet.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_TRAJAN_ANY">
-			<Text>Laat weten dat je rijk een vriend van ons is en dat we ons zullen verbinden in vriendschap.</Text>
+			<Text>Laat het bekend zijn dat jouw rijk een vriend is van het onze en dat we in vriendschap verbonden zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_VICTORIA_ANY">
 			<Text>Ja, dit doet ons plezier. Onze naties zullen hiervan zeker profiteren.</Text>
@@ -65,19 +65,19 @@
 			<Text>We zijn hierin momenteel niet geïnteresseerd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_MVEMBA_ANY">
-			<Text>Congo is nog niet klaar voor je vriendschap. Laat onze relatie eerst maar eens rijpen.</Text>
+			<Text>Kongo is nog niet klaar voor je vriendschap. Laat onze relatie eerst maar eens rijpen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_CATHERINE_DE_MEDICI_ANY">
 			<Text>Sorry, dit is een te plotselinge verandering. Misschien een andere keer?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_CLEOPATRA_ANY">
-			<Text>Ha! Ik tel keizers en farao's onder mijn metgezellen; wat doet je denken daarbij te mogen horen?</Text>
+			<Text>Ha! Ik heb keizers en farao's tot mijn metgezellen gerekend. Waarom zou jij het waard zijn?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_BARBAROSSA_ANY">
-			<Text>Nee, ik kan je vriendschap niet accepteren, voor de bestwil van mijn rijk.</Text>
+			<Text>Nee, in het belang van het rijk kan ik je vriendschap niet accepteren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_GANDHI_ANY">
-			<Text>Ik kan deze overeenkomst niet met je aangaan. Begrijp me, het is echt het beste.</Text>
+			<Text>Het spijt me, maar ik kan deze overeenkomst niet met je aangaan. Begrijp alsjeblieft dat het beter is zo.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_GILGAMESH_ANY">
 			<Text>Gilgamesh is geen vriend van je.</Text>
@@ -95,10 +95,10 @@
 			<Text>We hebben momenteel geen belangstelling.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_PERICLES_ANY">
-			<Text>Nee, we zullen geen vrienden kunnen worden, tenzij je ons van het tegendeel kunt overtuigen.</Text>
+			<Text>Nee, we worden geen vrienden zolang je het niet met daden bewijst of ons anderszins overtuigt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_PETER_GREAT_ANY">
-			<Text>Ik met afwijzen. Een oude vriend is beter dan twee nieuwe.</Text>
+			<Text>Ik moet je aanbod afslaan. Eén oude vriend is beter dan twee nieuwe.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_PHILIP_II_ANY">
 			<Text>Nee, ik accepteer je aanbod niet. Je bent een zondaar en geen vriend van Spanje.</Text>
@@ -116,67 +116,67 @@
 			<Text>Ik geef mijn vriendschap niet lichtvaardig weg. Je moet eerst mijn vertrouwen verdienen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_TRAJAN_ANY">
-			<Text>Rome moet  Rome blijven: een vriend van alleen zichzelf.</Text>
+			<Text>Rome moet Rome blijven: voor niemand een betere vriend dan voor zichzelf.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_VICTORIA_ANY">
-			<Text>Het is te vroeg om zo'n afspraak te maken. We zullen het natuurlijk op een geschikt moment opnieuw bezien, dat begrijp je toch?</Text>
+			<Text>Het is te vroeg om ons zo vast te leggen. We zullen het te zijner tijd natuurlijk opnieuw bezien. Dat begrijp je toch?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_ANY_ANY">
-			<Text>Zou je ons formeel vriendschap willen verklaren?</Text>
+			<Text>Zullen we onze vriendschap officieel verklaren?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_MVEMBA_ANY">
-			<Text>Ik steek mijn hand in vriendschap naar je uit. Laat ons volk broeders en zusters onder de Heer zijn.</Text>
+			<Text>Ik reik je de hand in vriendschap. Laat onze volken broeders en zusters zijn onder de Heer.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_CATHERINE_DE_MEDICI_ANY">
-			<Text>Ik reik je de koninklijke hand in vriendschap. Aangenomen?</Text>
+			<Text>Ik reik je de koninklijke hand in vriendschap. Neem je die aan?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_CLEOPATRA_ANY">
-			<Text>Velen zouden een moord begaan voor mijn vriendschap. Het is een genereus aanbod. Wat is je antwoord?</Text>
+			<Text>Velen zouden een moord doen voor mijn vriendschap. Het is een genereus aanbod, en toch doe ik het jou. Wat is je antwoord?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_BARBAROSSA_ANY">
-			<Text>We reiken je wederom de hand, maar dit keer in vriendschap. Aangenomen?</Text>
+			<Text>Weer reiken we je de hand, maar dit keer in vriendschap. Neem je die aan?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_GANDHI_ANY">
-			<Text>Ik neem aan dat leiderschap soms geweld betekent, maar vandaag betekent het met elkaar overweg kunnen. Dus... wil je mijn vriendschap accepteren?</Text>
+			<Text>Ik neem aan dat leiderschap ooit geweld betekende, maar vandaag de dag betekent het met mensen kunnen opschieten. Dus… wil je mijn vriendschap aannemen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_GILGAMESH_ANY">
 			<Text>De hele wereld weet hoe genereus ik ben tegenover mijn vrienden. Laten we dus vrienden zijn en geen vijanden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_GORGO_ANY">
-			<Text>Hierbij bied ik je Sparta’s vriendschap aan. Aangenomen?</Text>
+			<Text>Hierbij bied ik je de vriendschap van Sparta aan. Neem je die aan?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_HARDRADA_ANY">
-			<Text>Op al mijn reizen ben ik niemand groter dan ikzelf tegengekomen totdat ik jou ontmoette. Laten we vrienden zijn.</Text>
+			<Text>Op al mijn reizen heb ik nooit iemand ontmoet die zo groots is als ik, tot ik jou ontmoette. Laten we dus vrienden zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_HOJO_ANY">
 			<Text>Je bent harmonieus en wijs. We bieden je trouw en eer aan als je onze vriendschap accepteert.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_PEDRO_ANY">
-			<Text>Wil je ons formeel vriendschap verklaren?</Text>
+			<Text>Wil je onze vriendschap officieel verklaren?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_PERICLES_ANY">
-			<Text>Laten we onze verschillen even opzij zetten. Vriendschap is belangrijker dan kleinzielig beleid.</Text>
+			<Text>Zullen we onze verschillen even opzijzetten? Vriendschap is belangrijker dan kleinzielige politiek.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_PETER_GREAT_ANY">
-			<Text>Ik ben vereerd je mijn vriendschap te kunnen aanbieden. Aangenomen?</Text>
+			<Text>Het is me een eer je mijn vriendschap aan te bieden, en vriendschap tussen onze naties. Neem je die aan?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_PHILIP_II_ANY">
 			<Text>Ik geloof dat jij de wijsheid en het licht van de Heer hebt gezien. Laten we zijn zegen delen in vriendschap.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_QIN_ANY">
-			<Text>Laat je vriendschap met ons alsjeblieft terugkeren.</Text>
+			<Text>Sta ons toe je vriendschap met de onze te beantwoorden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_SALADIN_ANY">
-			<Text>Je hebt jezelf als een wijs en rechtvaardig leider bewezen. Wil je mijn aanbod van vriendschap accepteren?</Text>
+			<Text>Je hebt je een wijs en rechtvaardig leider getoond. Wil je mijn aanbod van vriendschap aannemen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_T_ROOSEVELT_ANY">
 			<Text>Je hebt mijn respect verdiend. Zullen we onze vriendschap verklaren?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_TOMYRIS_ANY">
-			<Text>Vriendschap tussen naties is een zeer waardevol iets. Laten we het hebben.</Text>
+			<Text>Vriendschap is het kostbaarste wat er tussen naties bestaat. Laten we die sluiten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_TRAJAN_ANY">
-			<Text>Glorieus Rome doet je aan aanbod van vriendschap. Aangenomen?</Text>
+			<Text>Het roemrijke Rome biedt je zijn vriendschap aan. Neem je die aan?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_VICTORIA_ANY">
 			<Text>We zijn blij je als een gewaardeerde vriend te kunnen beschouwen. We hopen dat dat wederzijds is…</Text>
@@ -248,7 +248,7 @@
 			<Text>Dat is jammer.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_CATHERINE_DE_MEDICI_ANY">
-			<Text>Hoe ongelukkig!</Text>
+			<Text>Wat jammer!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_CLEOPATRA_ANY">
 			<Text>Dat is ontzettend jammer.</Text>
@@ -257,7 +257,7 @@
 			<Text>Dan volgende keer misschien.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_GANDHI_ANY">
-			<Text>Een ongelukkige beurt.</Text>
+			<Text>Een ongelukkige wending.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_GILGAMESH_ANY">
 			<Text>Ben je gek?</Text>
@@ -284,7 +284,7 @@
 			<Text>Dat is jammer.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_QIN_ANY">
-			<Text>Pech gehad.</Text>
+			<Text>Wat een pech.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_SALADIN_ANY">
 			<Text>Let op wat je zegt.</Text>
@@ -302,10 +302,10 @@
 			<Text>Wat jammer.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_CHOICE_NEGATIVE">
-			<Text>Sorry, maar we kunnen ons momenteel geen formele vriendschap veroorloven.</Text>
+			<Text>Sorry, maar we kunnen ons nu niet vastleggen op een officiële vriendschap.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_CHOICE_POSITIVE">
-			<Text>We willen de wereld graag laten weten dat we samen zullen optrekken als vrienden.</Text>
+			<Text>We laten de wereld graag weten dat we als vrienden één front vormen.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

@@ -1094,7 +1094,7 @@
 			<Text>Nagahama</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_NAME_MBANZA_KONGO">
-			<Text>Mbanza Congo</Text>
+			<Text>Mbanza Kongo</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_NAME_MBUMBI">
 			<Text>Mbumbi</Text>

@@ -14,7 +14,7 @@
 			<Text>confucianisme</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGION_HINDUISM">
-			<Text>hindoeisme</Text>
+			<Text>hindoeïsme</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGION_ISLAM">
 			<Text>islam</Text>
@@ -23,7 +23,7 @@
 			<Text>jodendom</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGION_ORTHODOXY">
-			<Text>orthodoxe kerk</Text>
+			<Text>oosterse orthodoxie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGION_PROTESTANTISM">
 			<Text>protestantisme</Text>
@@ -56,7 +56,7 @@
 			<Text>Versterker</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGION_MARTYRED_APOSTLE">
-			<Text>Gemartelde apostel</Text>
+			<Text>Apostel-martelaar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_DANCE_OF_THE_AURORA_NAME">
 			<Text>Dance of the Aurora</Text>
@@ -218,10 +218,10 @@
 			<Text>Heilige Plaats-wijken krijgen +1 [ICON_Faith] geloof van aangrenzende regenwoudgebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_RIVER_GODDESS_DESCRIPTION">
-			<Text>+1 [ICON_Amenities] voorzieningen naar steden die een Heilige Plaats-wijk hebben langs een rivier.</Text>
+			<Text>+1 [ICON_Amenities] voorziening voor steden met een Heilige Plaats langs een rivier.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_MONUMENT_TO_THE_GODS_DESCRIPTION">
-			<Text>+15% [ICON_Production] productie richting wonderen uit het oude en klassieke tijdperk.</Text>
+			<Text>+15% [ICON_Production] productie voor wonderen uit de Oudheid en de klassieke oudheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_DIVINE_SPARK_DESCRIPTION">
 			<Text>+1 [ICON_GreatPerson] Belangrijk Persoon-punt van Heilige Plaats (profeet), campus (wetenschapper) en theaterplein (schrijver).</Text>
@@ -242,7 +242,7 @@
 			<Text>+2 [ICON_Faith] geloof van groeven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_RELIGIOUS_IDOLS_DESCRIPTION">
-			<Text>+1 [ICON_Faith] geloof van mijnen op luxegoederen- en bonushulpbronnen.</Text>
+			<Text>+2 [ICON_Faith] geloof van mijnen op luxe en bonushulpbronnen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_GOD_OF_CRAFTSMEN_DESCRIPTION">
 			<Text>+1 [ICON_Production] productie van mijnen op strategische hulpbronnen.</Text>
@@ -251,61 +251,61 @@
 			<Text>+1 [ICON_Food] voedsel van [ICON_RESOURCE_WINE] wijn-, [ICON_RESOURCE_INCENSE] wierook-, [ICON_RESOURCE_COCOA] cacao-, [ICON_RESOURCE_TOBACCO] tabaks-, [ICON_RESOURCE_OLIVES] olijven-, [ICON_RESOURCE_COFFEE] koffie- en [ICON_RESOURCE_TEA] theeplantages.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_ORAL_TRADITION_DESCRIPTION">
-			<Text>+1 [ICON_Culture] cultuur van [ICON_RESOURCE_BANANAS] bananen-, [ICON_RESOURCE_CITRUS] citrusvruchten-, [ICON_RESOURCE_COTTON] katoen-, [ICON_RESOURCE_DYES] verstoffen-, [ICON_RESOURCE_SILK] zijde-, [ICON_RESOURCE_SPICES] Specerijen- en [ICON_RESOURCE_SUGAR] suikerplantages.</Text>
+			<Text>+1 [ICON_Culture] cultuur van [ICON_RESOURCE_BANANAS] bananen-, [ICON_RESOURCE_CITRUS] citrusvruchten-, [ICON_RESOURCE_COTTON] katoen-, [ICON_RESOURCE_DYES] verfstoffen-, [ICON_RESOURCE_SILK] zijde-, [ICON_RESOURCE_SPICES] specerijen- en [ICON_RESOURCE_SUGAR] suikerplantages.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_GOD_OF_THE_FORGE_DESCRIPTION">
-			<Text>+25% [ICON_Production] productie richting militaire eenheden uit oude en klassieke tijdperk.</Text>
+			<Text>+25% [ICON_Production] productie voor militaire eenheden uit de Oudheid en de klassieke oudheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_GOD_OF_HEALING_DESCRIPTION">
-			<Text>Versnelt genezing met +30 in je Heilige Plaats-wijk of ieder aangrenzend gebiedsdeel.</Text>
+			<Text>Verhoogt genezing met +30 in je Heilige Plaats en op alle aangrenzende gebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_GOD_OF_WAR_DESCRIPTION">
-			<Text>Bonus [ICON_Faith] geloof gelijk aan 50% van de kracht van iedere vijand gedood binnen 8 gebiedsdelen van een Heilige Plaats-wijk in jouw bezit.</Text>
+			<Text>Bonus [ICON_Faith] geloof gelijk aan 50% van de kracht van iedere gevechtseenheid die binnen 8 gebiedsdelen van een Heilige Plaats wordt gedood.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_INITIATION_RITES_DESCRIPTION">
-			<Text>+50 [ICON_Faith] geloof voor iedere schoongeveegde barbaarse buitenpost.</Text>
+			<Text>+50 [ICON_Faith] geloof voor iedere vernietigde barbaarse buitenpost.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_FERTILITY_RITES_DESCRIPTION">
-			<Text>\Ratio stadsgroei is 10% hoger.</Text>
+			<Text>Steden groeien 10% sneller.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_RELIGIOUS_SETTLEMENTS_DESCRIPTION">
-			<Text>Ratio grensuitbreiding is 15% hoger.</Text>
+			<Text>Grenzen breiden 15% sneller uit.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_GODDESS_OF_THE_HARVEST_DESCRIPTION">
-			<Text>Oogst van hulpbron of verwijdering van een gebiedskenmerk levert [ICON_Faith] geloof op gelijk aan de oogsthoeveelheid.</Text>
+			<Text>Het oogsten van een hulpbron of verwijderen van een terreinkenmerk levert [ICON_Faith] geloof op, gelijk aan de hoeveelheid van de andere opbrengst.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_CATHEDRAL_DESCRIPTION">
-			<Text>Maakt de bouw van kathedralen (+3 [ICON_Faith] geloof mogelijk, 1 plaats voor religieuze kunst).</Text>
+			<Text>Maakt de bouw van kathedralen mogelijk (+3 [ICON_Faith] geloof, 1 plaats voor religieuze kunst).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_DAR_E_MEHR_DESCRIPTION">
-			<Text>Maakt de bouw van Dar-e Mehrs (+3 [ICON_Faith] geloof mogelijk, +1 extra [ICON_FAITH] geloof voor ieder era sinds gebouwd of laatst gerepareerd).</Text>
+			<Text>Maakt de bouw van Dar-e Mehrs mogelijk (+3 [ICON_Faith] geloof, +1 extra [ICON_FAITH] geloof voor elk tijdperk sinds de bouw of laatste reparatie).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_DAR_E_MEHR_DESCRIPTION">
-			<Text>+1 extra [ICON_FAITH] geloof voor ieder era sinds gebouwd of laatst gerepareerd.</Text>
+			<Text>+1 extra [ICON_FAITH] geloof voor ieder tijdperk sinds de bouw of laatste reparatie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_GURDWARA_DESCRIPTION">
-			<Text>Maakt de bouw van Gurdwara's (+3 [ICON_Faith] geloof mogelijk, +2 [ICON_Food] voedsel).</Text>
+			<Text>Maakt de bouw van gurdwara's mogelijk (+3 [ICON_Faith] geloof, +2 [ICON_Food] voedsel).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_MEETING_HOUSE_DESCRIPTION">
-			<Text>Maakt de bouw van Kapellen (+3 [ICON_Faith] geloof mogelijk, +2 [ICON_Production] productie).</Text>
+			<Text>Maakt de bouw van kapellen mogelijk (+3 [ICON_Faith] geloof, +2 [ICON_Production] productie).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_MOSQUE_DESCRIPTION">
-			<Text>Maakt de bouw van Moskeeën (+3 [ICON_Faith] geloof). Missionarissen en apostelen +1 verspreiding.</Text>
+			<Text>Maakt de bouw van moskeeën mogelijk (+3 [ICON_Faith] geloof). Missionarissen en apostelen krijgen +1 verspreiding.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_PAGODA_DESCRIPTION">
-			<Text>Maakt de bouw van Pagode's (+3 [ICON_Faith] geloof mogelijk, +1 [ICON_Housing] huisvesting).</Text>
+			<Text>Maakt de bouw van pagodes mogelijk (+3 [ICON_Faith] geloof, +1 [ICON_Housing] huisvesting).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_SYNAGOGUE_DESCRIPTION">
-			<Text>Maakt de bouw van synagoges (+5 [ICON_Faith] geloof).</Text>
+			<Text>Maakt de bouw van synagoges mogelijk (+5 [ICON_Faith] geloof).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_WAT_DESCRIPTION">
-			<Text>Maakt de bouw van Wats (+3 [ICON_Faith] geloof, +2 [ICON_Science] wetenschap).</Text>
+			<Text>Maakt de bouw van wats mogelijk (+3 [ICON_Faith] geloof, +2 [ICON_Science] wetenschap).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_DIVINE_INSPIRATION_DESCRIPTION">
-			<Text>Alle wereldwonderen voorzien in +4 [ICON_Faith] geloof.</Text>
+			<Text>Alle wereldwonderen leveren +4 [ICON_Faith] geloof op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_FEED_THE_WORLD_DESCRIPTION">
-			<Text>Heiligdommen en tempels voorzien in [ICON_Food] voedsel gelijk aan hun intrinsieke [ICON_Faith] output van geloof.</Text>
+			<Text>Heiligdommen en tempels leveren evenveel [ICON_Food] voedsel op als hun eigen opbrengst aan [ICON_Faith] geloof.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_JESUIT_EDUCATION_DESCRIPTION">
 			<Text>Kan campus- en theaterpleingebouwen kopen met [ICON_Faith] geloof.</Text>
@@ -317,7 +317,7 @@
 			<Text>Heiligdommen en tempels voorzien ieder in +1 [ICON_Housing] huisvesting.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_WORK_ETHIC_DESCRIPTION">
-			<Text>+1% [ICON_Production] productie voor iedere aanhanger.</Text>
+			<Text>+1% [ICON_Production] productie voor elke inwoner in de stad die deze religie aanhangt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_ZEN_MEDITATION_DESCRIPTION">
 			<Text>+1 [ICON_Amenities] voorziening in steden met 2 gespecialiseerde wijken.</Text>
@@ -326,7 +326,7 @@
 			<Text>+2 [ICON_Gold] goud voor iedere stad die deze religie aanhangt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_LAY_MINISTRY_DESCRIPTION">
-			<Text>Iedere Heilige Plaats- of theaterplein in een stad die deze religie aanhangt voorziet in +1 [ICON_Faith] geloof respectievelijk +1 [ICON_Culture] cultuur.</Text>
+			<Text>Elke Heilige Plaats of elk theaterplein in een stad die deze religie aanhangt, levert respectievelijk +1 [ICON_Faith] geloof of +1 [ICON_Culture] cultuur op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_PAPAL_PRIMACY_DESCRIPTION">
 			<Text>Als je een [ICON_ENVOY] gezant naar een stadstaat stuurt, voegt dat 200 religieuze druk toe aan die stadstaat.</Text>
@@ -335,7 +335,7 @@
 			<Text>+2 [ICON_Faith] geloof voor iedere stad die deze religie aanhangt in andere beschavingen en stadstaten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_STEWARDSHIP_DESCRIPTION">
-			<Text>Iedere campus- of commerciële wijk in een stad die deze religie aanhangt voorziet in +1 [ICON_Science] wetenschap respectievelijk +1 [ICON_Gold] goud.</Text>
+			<Text>Elke campus of elk commercieel centrum in een stad die deze religie aanhangt, levert respectievelijk +1 [ICON_Science] wetenschap of +1 [ICON_Gold] goud op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_TITHE_DESCRIPTION">
 			<Text>+1 [ICON_Gold] goud voor elke 4 aanhangers van deze religie.</Text>
@@ -344,52 +344,52 @@
 			<Text>+1 [ICON_Culture] cultuur voor iedere 5 aanhangers van deze religie in andere beschavingen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_DEFENDER_OF_FAITH_DESCRIPTION">
-			<Text>Gevechtseenheden verdienen +10 [ICON_Strength] gevechtskracht binnen de grenzen van vriendschappelijke steden die deze religie aanhangen.</Text>
+			<Text>Gevechtseenheden krijgen +5 [ICON_Strength] gevechtskracht binnen de grenzen van bevriende steden die deze religie aanhangen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_HOLY_ORDER_DESCRIPTION">
-			<Text>Missionarissen apostelen zijn 30% goedkoper.</Text>
+			<Text>Missionarissen en apostelen zijn 30% goedkoper om te kopen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_ITINERANT_PREACHERS_DESCRIPTION">
-			<Text>Religie verspreid naar steden 30% verder weg.</Text>
+			<Text>Religie verspreidt zich naar steden die 30% verder weg liggen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_JUST_WAR_DESCRIPTION">
-			<Text>Gevechtseenheden verdienen +10 [ICON_Strength] gevechtskracht nabij buitenlandse steden die deze religie aanhangen.</Text>
+			<Text>Gevechtseenheden krijgen +10 [ICON_Strength] gevechtskracht binnen de grenzen van buitenlandse steden die deze religie aanhangen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_MISSIONARY_ZEAL_DESCRIPTION">
-			<Text>Religieuze eenheden negeren [ICON_Movement] verplaatsingskosten van terrein en de gesteldheid daarvan.</Text>
+			<Text>Religieuze eenheden negeren de [ICON_Movement] verplaatsingskosten van terrein en terreinkenmerken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_MONASTIC_ISOLATION_DESCRIPTION">
-			<Text>Je religieuze overtuigingskracht daalt nooit als gevolg van verliezen in theologische strijd.</Text>
+			<Text>De druk van je religie daalt nooit door verliezen in theologische strijd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_SCRIPTURE_DESCRIPTION">
-			<Text>Religieuze verspreidingsinvloed van aangrenzende stad is 25% sterker. Geboost naar 50% wanneer boekdrukkunst is onderzocht.</Text>
+			<Text>Religieuze verspreiding door druk van aangrenzende steden is 25% sterker. Dit wordt 50% zodra Boekdrukkunst is onderzocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_DEFENDER_OF_FAITH_DESCRIPTION">
-			<Text>+{1_Value} Geloof "verdediger van het geloof"</Text>
+			<Text>+{1_Value} geloofsovertuiging Defender of the Faith</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_JUST_WAR_DESCRIPTION">
-			<Text>+{1_Value} "Geloof "kruistocht"</Text>
+			<Text>+{1_Value} geloofsovertuiging Crusade</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_BURIAL_GROUNDS_DESCRIPTION">
-			<Text>Cultuur bom aangrenzende gebiedsdelen bij het voltooien van een Heilige Plaats.</Text>
+			<Text>Cultuurbom op aangrenzende gebiedsdelen bij het voltooien van een Heilige Plaats.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_BURIAL_GROUNDS_NAME">
 			<Text>Begraafplaats</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_CHORAL_MUSIC_DESCRIPTION">
-			<Text>Heiligdommen en Tempels bieden [ICON_Culture] cultuur gelijk aan hun intrinsieke [ICON_Faith] geloofuitvoer.</Text>
+			<Text>Heiligdommen en tempels leveren evenveel [ICON_Culture] cultuur op als hun eigen opbrengst aan [ICON_Faith] geloof.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_CHORAL_MUSIC_NAME">
 			<Text>Koormuziek</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_CITY_PATRON_GODDESS_DESCRIPTION">
-			<Text>+ 25% [ICON_Production] Productie naar wijken in steden zonder een specialiteitenwijk.</Text>
+			<Text>+25% [ICON_Production] productie voor wijken in steden zonder gespecialiseerde wijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_CITY_PATRON_GODDESS_NAME">
 			<Text>City Patron Goddess</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_CROSS_CULTURAL_DIALOGUE_DESCRIPTION">
-			<Text>+1 [ICON_Science] Wetenschap voor elke 5 volgers van deze religie in andere beschavingen.</Text>
+			<Text>+1 [ICON_Science] wetenschap voor elke 5 aanhangers van deze religie in andere beschavingen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_CROSS_CULTURAL_DIALOGUE_NAME">
 			<Text>Multiculturele dialoog</Text>
@@ -398,49 +398,49 @@
 			<Text>Dar-e Mehr</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_EARTH_GODDESS_DESCRIPTION">
-			<Text>+1 Geloof [ICON_Faith] van gebiedsdelen met Charming of beter aantrekkingskracht.</Text>
+			<Text>+1 [ICON_Faith] geloof van gebiedsdelen met een charmante of betere aantrekkingskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_EARTH_GODDESS_NAME">
 			<Text>Godin van de Aarde</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_RELIGIOUS_COLONIZATION_DESCRIPTION">
-			<Text>Steden beginnen met deze religie als deze is opgericht door een speler die dit als hun religie heeft.</Text>
+			<Text>Steden beginnen met deze religie als ze worden gesticht door een speler die deze religie als meerderheidsreligie heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_RELIGIOUS_COLONIZATION_NAME">
 			<Text>Religieuze kolonisatie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_RELIGIOUS_UNITY_DESCRIPTION">
-			<Text>+1 [ICON_Envoy] Gezant in elke stadstaat wanneer deze religie voor het eerst wordt geadopteerd, in aanvulling op een gezant van een opdracht van een stadstaat.</Text>
+			<Text>+1 [ICON_Envoy] gezant in elke stadstaat die deze religie voor het eerst aanneemt, naast een eventuele gezant uit een queeste van die stadstaat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_RELIGIOUS_UNITY_NAME">
 			<Text>Religieuze eenheid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_STUPA_DESCRIPTION">
-			<Text>Staat de constructie van Stupas toe (+3 [ICON_Faith] geloof, +1 [ICON_Amenities] voorzieningen).</Text>
+			<Text>Maakt de bouw van stupa's mogelijk (+3 [ICON_Faith] geloof, +1 [ICON_Amenities] voorziening).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_STUPA_NAME">
 			<Text>Stupa</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_WARRIOR_MONKS_DESCRIPTION">
-			<Text>Laat [ICON_Faith] geloof doorbrengen met het trainen van Oorlog monniken, middeleeuwse landgevechtseenheden met een unieke promotiestructuur. Kan alleen worden gekocht in een stad met een tempel op zijn heilige plaats.</Text>
+			<Text>Hiermee kun je [ICON_Faith] geloof besteden om oorlogsmonniken op te leiden: middeleeuwse landgevechtseenheden met een unieke promotieboom. Ze kunnen alleen worden gekocht in een stad met een tempel in de Heilige Plaats.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_WARRIOR_MONKS_NAME">
-			<Text>Oorlog monniken</Text>
+			<Text>Oorlogsmonniken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_BANNER_FOLLOWER_PRESSURE_TOOLTIP">
-			<Text>{1_ReligionName}:[NEWLINE]{2_Followers} volgers, {3_TotalPressure} invloed</Text>
+			<Text>{1_ReligionName}:[NEWLINE]{2_Followers} aanhangers, {3_TotalPressure} druk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_BANNER_FOLLOWER_PRESSURE_TOOLTIP_HEADER">
-			<Text>Volgers / Totale invloed ontvangen:</Text>
+			<Text>Aanhangers / totale ontvangen druk:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_BANNER_INCOMING_RELIGION_PRESSURE">
-			<Text>Inkomende invloed per beurt</Text>
+			<Text>Inkomende druk per beurt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_BANNER_OUTGOING_RELIGION_PRESSURE">
-			<Text>Uitgaande invloed per beurt</Text>
+			<Text>Uitgaande druk per beurt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_BANNER_PREDOMINANT_RELIGION">
-			<Text>{1_ReligionName} (Overheersend)</Text>
+			<Text>{1_ReligionName} (overwegend)</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

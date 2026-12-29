@@ -42,7 +42,7 @@
 			<Plurality>1|2</Plurality>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MODIFIER_OBJECT_UNIT_PROMOTION">
-			<Text>Promotie eenheid|Promoties eenheid</Text>
+			<Text>Eenheidspromotie|Eenheidspromoties</Text>
 			<Plurality>1|2</Plurality>
 		</Replace>
 	</LocalizedText>

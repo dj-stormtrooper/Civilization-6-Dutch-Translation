@@ -1,3 +1,18 @@
+CHANGES IN TEST VERSION 5 (text of 2026-12-29)
+Not tested in the game yet.
+Second quality check of all Dutch text, by readers who had not written it, with the
+English text and the place where each text is shown. About 3,030 entries changed:
+- Wrong meanings and machine translation in the menus, multiplayer, notifications,
+  diplomacy, leader dialogue, unit abilities and the Aztec Civilopedia.
+- Texts that were still English in the menus and notifications.
+- Numbers and conditions that no longer matched the English text (August 2024 copy).
+  Rules that only Gathering Storm changes are not part of this.
+- One spelling for names and terms: Kongo/Kongolees, Sumerië/Sumerisch,
+  Scythisch, Gilgamesh, luxe hulpbron, handelaar, suzerein, kustoverval, host.
+Not changed: the tutorial and the base-game Civilopedia still are largely machine
+translation (only names and clear errors were corrected there). Leader names are still
+partly English. Most promotion and belief names and many quotes are still English.
+
 CHANGES IN TEST VERSION 4 (text of 2026-12-29)
 Not tested in the game yet.
 Added, in new files (3,592 entries):

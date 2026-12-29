@@ -2,13 +2,13 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_EXPANSION1_MOD_TITLE">
-			<Text>Expansion: Rise and Fall</Text>
+			<Text>Uitbreiding: Rise and Fall</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_EXPANSION1_MOD_TEASER">
-			<Text>An Expansion pack with Great Ages, Loyalty, Governors, Emergencies, new civilizations and leaders and much, much more!</Text>
+			<Text>Een uitbreiding met Grote Tijdperken, loyaliteit, gouverneurs, noodsituaties, nieuwe beschavingen en leiders en nog veel, veel meer!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_EXPANSION1_MOD_DESCRIPTION">
-			<Text>This is a game using the Rise and Fall Expansion, which includes Great Ages, Loyalty, Governors, and Emergencies. Can you lead your people into a Golden Age of prosperity? Or will your empire face the challenges of a Dark Age?</Text>
+			<Text>Dit is een spel met de uitbreiding Rise and Fall, met Grote Tijdperken, loyaliteit, gouverneurs en noodsituaties. Leid jij je volk naar een Gouden Eeuw van voorspoed? Of krijgt je rijk te maken met de beproevingen van een Donkere Eeuw?</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

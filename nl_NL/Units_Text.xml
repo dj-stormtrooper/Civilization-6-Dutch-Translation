@@ -2,13 +2,13 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_RECON_NAME">
-			<Text>Verkennen</Text>
+			<Text>Verkenning</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_MELEE_NAME">
 			<Text>Melee</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_RANGED_NAME">
-			<Text>Van afstand</Text>
+			<Text>Afstand</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_SIEGE_NAME">
 			<Text>Belegering</Text>
@@ -29,10 +29,10 @@
 			<Text>Bommenwerper</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_NAVAL_MELEE_NAME">
-			<Text>Zeevarend melee</Text>
+			<Text>Marine-melee</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_NAVAL_RANGED_NAME">
-			<Text>Zeevarend op afstand</Text>
+			<Text>Marine-afstandseenheid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_NAVAL_CARRIER_NAME">
 			<Text>Vliegdekschip</Text>
@@ -68,7 +68,7 @@
 			<Text>Ondersteuning</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_FAITH_INCREASE_FLOATER">
-			<Text>+{1_Num}</Text>
+			<Text>+{1_Num} [ICON_Faith]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_UNIT_DAMAGE_DECREASE_FLOATER">
 			<Text>[COLOR_GREEN]+{1_Num}[ENDCOLOR]</Text>
@@ -83,25 +83,25 @@
 			<Text>[COLOR_LIGHTBLUE]+{1_Num}XP[NEWLINE]*PROMOTIE BESCHIKBAAR*[ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_PRODUCTION_INCREASE_FLOATER">
-			<Text>[COLOR_FLOAT_PRODUCTION]+{1_Num}[ENDCOLOR]</Text>
+			<Text>[COLOR_FLOAT_PRODUCTION]+{1_Num} [ICON_Production][ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_PRODUCTION_DECREASE_FLOATER">
-			<Text>[COLOR_RED]{1_Num}[ENDCOLOR]</Text>
+			<Text>[COLOR_FLOAT_PRODUCTION]{1_Num}[ICON_Production][ENDCOLOR] [COLOR_RED]VERLOREN[ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_FOOD_INCREASE_FLOATER">
-			<Text>[COLOR_FLOAT_FOOD]+{1_Num}[ENDCOLOR]</Text>
+			<Text>[COLOR_FLOAT_FOOD]+{1_Num} [ICON_Food][ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_FOOD_DECREASE_FLOATER">
-			<Text>[COLOR_RED]{1_Num}[ENDCOLOR]</Text>
+			<Text>[COLOR_FLOAT_FOOD]{1_Num} [ICON_Food][ENDCOLOR] [COLOR_RED]VERLOREN[ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_GOLD_INCREASE_FLOATER">
-			<Text>[COLOR_FLOAT_GOLD]+{1_Num}[ENDCOLOR]</Text>
+			<Text>[COLOR_FLOAT_GOLD]+{1_Num} [ICON_Gold][ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SETTLER_DESCRIPTION">
-			<Text>Kan nieuwe steden stichten. Vermindert [ICON_Citizen] stadsbevolking met 1 als voltooid.</Text>
+			<Text>Kan nieuwe steden stichten. Vermindert de [ICON_Citizen] bevolking van de stad met 1 zodra de eenheid voltooid is.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BUILDER_DESCRIPTION">
-			<Text>Kan een gebiedsdeel verbeteren of zaken als bos of regenwoud verwijderen. Bouwers kunnen 3 keer worden gebruikt. Dit aantal kan worden verhoogd door beleid of wonderen als Piramiden.</Text>
+			<Text>Kan gebiedsdelen verbeteren, kenmerken als bos of regenwoud verwijderen of sommige hulpbronnen oogsten. Bouwers kunnen 3 keer worden gebruikt. Dit aantal kan worden verhoogd door beleid of wonderen als de Piramiden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_TRADER_DESCRIPTION">
 			<Text>Kan een enkele [ICON_TradeRoute] handelsroute aanleggen en onderhouden. Legt automatisch een weg aan op zijn tocht.</Text>
@@ -110,112 +110,112 @@
 			<Text>Kan [ICON_Citizen] burgers bekeren tot hun religie. Kan geen theologische strijd beginnen met eenheden van andere religies (maar kan wel verdedigen).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_APOSTLE_DESCRIPTION">
-			<Text>Kan [ICON_Citizen] burgers bekeren tot hun religie en theologische strijd beginnen met eenheden van een andere religie.</Text>
+			<Text>Kan [ICON_Citizen] burgers bekeren tot hun religie en theologische strijd beginnen met eenheden van andere religies. Kan één keer per spel een inquisitie starten, zodat inquisiteurs kunnen worden gekocht. Kan één keer per spel een geloofsovertuiging verkondigen om een extra geloofsovertuiging aan de religie toe te voegen. Deze acties verbruiken de apostel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_INQUISITOR_DESCRIPTION">
 			<Text>Kan de aanwezigheid van andere religies in hun gebied uitwissen en theologische strijd beginnen met eenheden van een andere religie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GURU_DESCRIPTION">
-			<Text>Kan een lading gebruiken om zichzelf en alle aangrenzende vriendelijke religieuze eenheden te genezen. Mag geen theologische strijd beginnen met eenheden van andere religies (maar kan verdedigen).</Text>
+			<Text>Kan een lading gebruiken om zichzelf en alle aangrenzende bevriende religieuze eenheden te genezen. Kan geen theologische strijd beginnen met eenheden van andere religies (maar kan verdedigen).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_WARRIOR_MONK_DESCRIPTION">
 			<Text>Snel bewegende landgevechtseenheid met een unieke promotiestructuur.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_ARCHAEOLOGIST_DESCRIPTION">
-			<Text>Vindt en graaft [ICON_GreatWork_Artifact] artefacten uit van [ICON_RESOURCE_ANTIQUITY_SITE] eeuwenoude plaatsen om in het museum van de eigen stad tentoon te stellen.</Text>
+			<Text>Vindt [ICON_GreatWork_Artifact] artefacten op [ICON_RESOURCE_ANTIQUITY_SITE] archeologische vindplaatsen en graaft ze op om ze in het museum van de eigen stad tentoon te stellen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SPY_DESCRIPTION">
 			<Text>Voert geheime missies uit in buitenlandse steden en beschermt jouw steden tegen vijandelijke spionnen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_NATURALIST_DESCRIPTION">
-			<Text>Een burger laat in het spel die een nationaal park kan aanleggen om [ICON_Tourism] toeristen te lokken. Moet worden gekocht met [ICON_Faith] geloof.</Text>
+			<Text>Een burgereenheid voor laat in het spel die één nationaal park kan aanleggen om [ICON_Tourism] toeristen te trekken. Moet met [ICON_Faith] geloof worden gekocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GREAT_GENERAL_DESCRIPTION">
-			<Text>Iedere [ICON_GreatGeneral] Grote Generaal heeft unieke bekwaamheden, inclusief een passief effect en een terugtrekkingseffect. Bezoek het Belangrijke Personen-panel om wijzer te worden en de voortgang te volgen.</Text>
+			<Text>Iedere [ICON_GreatGeneral] Grote Generaal heeft unieke bekwaamheden, inclusief een passief effect en een effect bij pensionering. Bezoek het Belangrijke Personen-panel om meer te weten te komen en je voortgang te volgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GREAT_ADMIRAL_DESCRIPTION">
-			<Text>Iedere [ICON_GreatAdmiral] Grote Admiraal heeft unieke bekwaamheden, inclusief een passief effect en een terugtrekkingseffect. Bezoek het Belangrijke Personen-panel om wijzer te worden en de voortgang te volgen.</Text>
+			<Text>Iedere [ICON_GreatAdmiral] Grote Admiraal heeft unieke bekwaamheden, inclusief een passief effect en een effect bij pensionering. Bezoek het Belangrijke Personen-panel om meer te weten te komen en je voortgang te volgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GREAT_ENGINEER_DESCRIPTION">
-			<Text>Iedere [ICON_GreatEngineer] Grote Ingenieur heeft unieke bekwaamheden wanneer geactiveerd. Bezoek het Belangrijke Personen-panel om wijzer te worden en de voortgang te volgen.</Text>
+			<Text>Iedere [ICON_GreatEngineer] Grote Ingenieur heeft unieke bekwaamheden bij activering. Bezoek het Belangrijke Personen-panel om meer te weten te komen en je voortgang te volgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GREAT_MERCHANT_DESCRIPTION">
-			<Text>Iedere [ICON_GreatMerchant] Grote Koopman heeft unieke bekwaamheden wanneer geactiveerd. Bezoek het Belangrijke Personen-panel om wijzer te worden en de voortgang te volgen.</Text>
+			<Text>Iedere [ICON_GreatMerchant] Grote Koopman heeft unieke bekwaamheden bij activering. Bezoek het Belangrijke Personen-panel om meer te weten te komen en je voortgang te volgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GREAT_PROPHET_DESCRIPTION">
-			<Text>Grote [ICON_GreatProphet] Profeten kunnen een religie stichten wanneer geactiveerd. Bezoek het Belangrijke Personen-panel om wijzer te worden en de voortgang te volgen.</Text>
+			<Text>Grote [ICON_GreatProphet] Profeten kunnen een religie stichten bij activering. Bezoek het Belangrijke Personen-panel om meer te weten te komen en je voortgang te volgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GREAT_SCIENTIST_DESCRIPTION">
-			<Text>Iedere [ICON_GreatScientist] Grote Wetenschapper heeft unieke bekwaamheden wanneer geactiveerd. Bezoek het Belangrijke Personen-panel om wijzer te worden en de voortgang te volgen.</Text>
+			<Text>Iedere [ICON_GreatScientist] Grote Wetenschapper heeft unieke bekwaamheden bij activering. Bezoek het Belangrijke Personen-panel om meer te weten te komen en je voortgang te volgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GREAT_WRITER_DESCRIPTION">
-			<Text>Iedere [ICON_GreatWriter] Grote Schrijver genereert een [ICON_GreatWork_Writing] Groot Boekwerk wanneer geactiveerd. Bezoek het Belangrijke Personen-panel om wijzer te worden en de voortgang te volgen.</Text>
+			<Text>Iedere [ICON_GreatWriter] Grote Schrijver genereert een [ICON_GreatWork_Writing] Groot Boekwerk bij activering. Bezoek het Belangrijke Personen-panel om meer te weten te komen en je voortgang te volgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GREAT_ARTIST_DESCRIPTION">
-			<Text>Iedere [ICON_GreatArtist] Grote Kunstenaar genereert een [ICON_GreatWork_Landscape] Groot Kunstwerk wanneer geactiveerd. Bezoek het Belangrijke Personen-panel om wijzer te worden en de voortgang te volgen.</Text>
+			<Text>Iedere [ICON_GreatArtist] Grote Kunstenaar genereert een [ICON_GreatWork_Landscape] Groot Kunstwerk bij activering. Bezoek het Belangrijke Personen-panel om meer te weten te komen en je voortgang te volgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GREAT_MUSICIAN_DESCRIPTION">
-			<Text>Iedere [ICON_GreatMusician] Grote Muzikant produceert een [ICON_GreatWork_Music] Groot Muziekwerk wanneer geactiveerd. Bezoek het Belangrijke Personen-panel om wijzer te worden en de voortgang te volgen.</Text>
+			<Text>Iedere [ICON_GreatMusician] Grote Muzikant genereert een [ICON_GreatWork_Music] Groot Muziekwerk bij activering. Bezoek het Belangrijke Personen-panel om meer te weten te komen en je voortgang te volgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SCOUT_DESCRIPTION">
-			<Text>Snelle verkenningseenheid uit het oude tijdperk.</Text>
+			<Text>Snelle verkenningseenheid uit de Oudheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_RANGER_DESCRIPTION">
 			<Text>Snelle verkenningseenheid uit het industriële tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_WARRIOR_DESCRIPTION">
-			<Text>Zwakke melee-eenheid uit oude tijdperk.</Text>
+			<Text>Zwakke melee-eenheid uit de Oudheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SPEARMAN_DESCRIPTION">
-			<Text>Melee-eenheid uit oude tijdperk, effectief tegen bereden eenheden.</Text>
+			<Text>Anticavalerie-eenheid uit de Oudheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SWORDSMAN_DESCRIPTION">
-			<Text>Sterke melee-eenheid uit klassieke tijdperk.</Text>
+			<Text>Sterke melee-eenheid uit de klassieke oudheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_PIKEMAN_DESCRIPTION">
-			<Text>Melee-eenheid uit middeleeuwen, sterk tegen bereden eenheden.</Text>
+			<Text>Anticavalerie-eenheid uit de middeleeuwen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MUSKETMAN_DESCRIPTION">
-			<Text>Melee-eenheid uit Renaissance.</Text>
+			<Text>Melee-eenheid uit de Renaissance.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_INFANTRY_DESCRIPTION">
 			<Text>Moderne melee-eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MECHANIZED_INFANTRY_DESCRIPTION">
-			<Text>Melee-eenheid uit informatietijdperk.</Text>
+			<Text>Melee-eenheid uit het informatietijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_AT_CREW_DESCRIPTION">
-			<Text>Moderne eenheden tegen cavalerieklasse.</Text>
+			<Text>Moderne eenheid tegen cavalerie-eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MODERN_AT_DESCRIPTION">
-			<Text>Eenheden uit informatietijdperk tegen cavalerie eenheden.</Text>
+			<Text>Eenheid uit het informatietijdperk tegen cavalerie-eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SLINGER_DESCRIPTION">
-			<Text>Zwakke afstandseenheid uit oude tijdperk. Beter in aanval dan in verdediging.</Text>
+			<Text>Zwakke afstandseenheid uit de Oudheid. Beter in aanval dan in verdediging.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_ARCHER_DESCRIPTION">
-			<Text>Eerste afstandseenheid uit oude tijdperk met een [ICON_Range] reikwijdte van 2.</Text>
+			<Text>Eerste afstandseenheid uit de Oudheid met een [ICON_Range] reikwijdte van 2.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_CROSSBOWMAN_DESCRIPTION">
 			<Text>Middeleeuwse afstandseenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_FIELD_CANNON_DESCRIPTION">
-			<Text>Afstandseenheid uit industriële tijdperk.</Text>
+			<Text>Afstandseenheid uit het industriële tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MACHINE_GUN_DESCRIPTION">
-			<Text>Afstandseenheid uit atoomtijdperk.</Text>
+			<Text>Afstandseenheid uit het atoomtijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_HORSEMAN_DESCRIPTION">
-			<Text>Snelle lichte cavalerie-eenheid uit klassieke tijdperk.</Text>
+			<Text>Snelle lichte cavalerie-eenheid uit de klassieke oudheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_CAVALRY_DESCRIPTION">
-			<Text>Snelle lichte cavalerie-eenheid uit industriële tijdperk.</Text>
+			<Text>Snelle lichte cavalerie-eenheid uit het industriële tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_HELICOPTER_DESCRIPTION">
-			<Text>Snelle lichte cavalerie-eenheid uit atoomtijdperk.</Text>
+			<Text>Snelle lichte cavalerie-eenheid uit het atoomtijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_CATAPULT_DESCRIPTION">
-			<Text>Bombardeereenheid uit het klassieke tijdperk, ideaal om steden aan te vallen. Kan zich niet verplaatsen en aanvallen in dezelfde beurt, tenzij ze de promotie 'expert crew' hebben verdiend.</Text>
+			<Text>Bombardeereenheid uit de klassieke oudheid, ideaal om steden aan te vallen. Kan zich niet verplaatsen en aanvallen in dezelfde beurt, tenzij ze de promotie 'expert crew' hebben verdiend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BOMBARD_DESCRIPTION">
 			<Text>Bombardeereenheid uit de Renaissance, ideaal om steden aan te vallen. Kan zich niet verplaatsen en aanvallen in dezelfde beurt, tenzij ze de promotie 'expert crew' hebben verdiend.</Text>
@@ -227,160 +227,160 @@
 			<Text>Bombardeereenheid uit het informatietijdperk, ideaal om steden aan te vallen. Kan zich niet verplaatsen en aanvallen in dezelfde beurt, tenzij ze de promotie 'expert crew' hebben verdiend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BATTERING_RAM_DESCRIPTION">
-			<Text>Ondersteuningseenheid uit oude tijdperk. Wanneer naast een stad doen aanvallende melee-eenheden volledige schade aan de stadsmuren.</Text>
+			<Text>Ondersteuningseenheid uit de Oudheid. Naast een stad brengen aanvallende melee-eenheden volledige schade toe aan de stadsmuren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SIEGE_TOWER_DESCRIPTION">
-			<Text>Ondersteuningseenheid uit klassieke tijdperk. Wanneer naast een stad negeren aanvallende melee-eenheden stadsmuren en vallen meteen de stad aan.</Text>
+			<Text>Ondersteuningseenheid uit de klassieke oudheid. Naast een stad negeren aanvallende melee-eenheden de stadsmuren en vallen ze meteen de stad aan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MEDIC_DESCRIPTION">
-			<Text>Ondersteuningseenheid uit industriële tijdperk. Kan nabije eenheden genezen.</Text>
+			<Text>Ondersteuningseenheid uit het industriële tijdperk. Kan aangrenzende eenheden genezen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_OBSERVATION_BALLOON_DESCRIPTION">
-			<Text>Ondersteuningseenheid uit moderne tijdperk. Voegt +1 [ICON_Range] reikwijdte toe aan nabije bombardeereenheden.</Text>
+			<Text>Ondersteuningseenheid uit het moderne tijdperk. Geeft belegeringseenheden binnen 1 gebiedsdeel +1 [ICON_Range] reikwijdte.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MILITARY_ENGINEER_DESCRIPTION">
-			<Text>Ondersteuningseenheid uit middeleeuwen. Vereist een wapenzaal om te produceren. Kan weg-, fort- en landingsbaanverbeteringen bouwen.</Text>
+			<Text>Ondersteuningseenheid uit de middeleeuwen. Vereist een wapenzaal om te produceren. Kan wegen, forten, landingsbanen en raketsilo's bouwen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_ANTIAIR_GUN_DESCRIPTION">
-			<Text>Luchtafweereenheid uit atoomtijdperk. Geeft dekking tegen luchtaanvallen tot en met een gebiedsdeel vanaf het wapen.</Text>
+			<Text>Luchtafweereenheid uit het atoomtijdperk. Geeft dekking tegen luchtaanvallen tot 1 gebiedsdeel van het wapen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MOBILE_SAM_DESCRIPTION">
-			<Text>Luchtafweereenheid uit het informatietijdperk. Geeft dekking tegen lucht- en nucleaire aanvallen tot en met een gebiedsdeel vanaf het wapen.</Text>
+			<Text>Luchtafweereenheid uit het informatietijdperk. Geeft dekking tegen lucht- en nucleaire aanvallen tot 1 gebiedsdeel van het wapen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_HEAVY_CHARIOT_DESCRIPTION">
-			<Text>Zware cavalerie-eenheid uit het oude tijdperk. Verdient 1 [ICON_Movement] verplaatsingsbonus als beurt begint op vlak terrein zonder bos, regenwoud of heuvel.</Text>
+			<Text>Krachtige zware cavalerie-eenheid uit de Oudheid. Krijgt 1 extra [ICON_Movement] verplaatsing als ze de beurt begint op vlak terrein zonder bos, regenwoud of heuvels.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_KNIGHT_DESCRIPTION">
 			<Text>Zware cavalerie-eenheid uit de middeleeuwen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MODERN_ARMOR_DESCRIPTION">
-			<Text>Snelle en sterke cavalerie-eenheid uit het informatietijdperk.</Text>
+			<Text>Snelle en sterke zware cavalerie-eenheid uit het informatietijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_TANK_DESCRIPTION">
 			<Text>Snelle zware cavalerie-eenheid uit het moderne tijdperk, die controlezones negeert.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GALLEY_DESCRIPTION">
-			<Text>Zeevarende melee-gevechtseenheid uit het oude tijdperk. Kan alleen aan de kust opereren, totdat cartografie is onderzocht.</Text>
+			<Text>Zeevarende melee-gevechtseenheid uit de Oudheid. Kan alleen aan de kust opereren, totdat cartografie is onderzocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_QUADRIREME_DESCRIPTION">
-			<Text>Zeevarende afstandseenheid uit het klassieke tijdperk. Kan alleen aan de kust opereren, totdat cartografie is onderzocht.</Text>
+			<Text>Zeevarende afstandseenheid uit de klassieke oudheid. Kan alleen aan de kust opereren, totdat cartografie is onderzocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_CARAVEL_DESCRIPTION">
-			<Text>Snelle zeevarende melee-verkenningseenheid uit Renaissance.</Text>
+			<Text>Snelle zeevarende melee-verkenningseenheid uit de Renaissance.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_IRONCLAD_DESCRIPTION">
-			<Text>Machtige gepantserde zeevarende melee-eenheid.</Text>
+			<Text>Krachtige gepantserde zeevarende melee-eenheid uit het industriële tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_NUCLEAR_SUBMARINE_DESCRIPTION">
-			<Text>Hoogst geavanceerde zeevarende afstandseenheid uit het informatietijdperk die met nucleaire wapens kan worden uitgerust. Is onzichtbaar totdat je je ernaast bevindt.</Text>
+			<Text>Hoogst geavanceerde zeevarende afstandseenheid uit het informatietijdperk die met nucleaire wapens kan worden uitgerust. Is alleen zichtbaar voor andere kaperschepen, tenzij je ernaast staat. Onthult kaperschepen binnen zichtbereik.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SUBMARINE_DESCRIPTION">
-			<Text>Moderne zeevarende afstandseenheid. Is onzichtbaar totdat je je ernaast bevindt.</Text>
+			<Text>Moderne zeevarende afstandseenheid. Is alleen zichtbaar voor andere kaperschepen, tenzij je ernaast staat. Onthult kaperschepen binnen zichtbereik.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_PRIVATEER_DESCRIPTION">
-			<Text>Zeevarende afstandseenheid uit Renaissance met de mogelijkheid van aanvallen op de kust. Is onzichtbaar totdat je je ernaast bevindt.</Text>
+			<Text>Zeevarende afstandseenheid uit de Renaissance die kustovervallen kan uitvoeren. Is alleen zichtbaar voor andere kaperschepen, tenzij je ernaast staat. Onthult kaperschepen binnen zichtbereik.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_FRIGATE_DESCRIPTION">
-			<Text>Zeevarende afstandseenheid uit Renaissance.</Text>
+			<Text>Zeevarende afstandseenheid uit de Renaissance.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_AIRCRAFT_CARRIER_DESCRIPTION">
-			<Text>Zeevarende melee-eenheid uit atoomtijdperk die luchteenheden kan vervoeren.</Text>
+			<Text>Zeevarende melee-eenheid uit het atoomtijdperk die luchteenheden kan vervoeren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BATTLESHIP_DESCRIPTION">
-			<Text>Moderne zeevarende afstandseenheid. Geeft dekking tegen lucht- en nucleaire aanvallen tot en met een gebiedsdeel vanaf de eenheid.</Text>
+			<Text>Moderne zeevarende afstandseenheid. Geeft dekking tegen lucht- en nucleaire aanvallen tot 1 gebiedsdeel van de eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MISSILE_CRUISER_DESCRIPTION">
 			<Text>Sterkste zeevarende afstandseenheid, beschikbaar in het informatietijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_DESTROYER_DESCRIPTION">
-			<Text>Sterkste zeevarende melee-eenheid. Onthult onderzeeboten binnen zichtafstand.</Text>
+			<Text>Sterkste zeevarende melee-eenheid. Onthult kaperschepen binnen zichtbereik.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BIPLANE_DESCRIPTION">
 			<Text>Eerste luchtgevechtseenheid, beschikbaar in het moderne tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_FIGHTER_DESCRIPTION">
-			<Text>Upgrade van dubbeldekker in atoomtijdperk.</Text>
+			<Text>Upgrade van de dubbeldekker in het atoomtijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BOMBER_DESCRIPTION">
 			<Text>Eerste bommenwerper, beschikbaar in het atoomtijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_JET_FIGHTER_DESCRIPTION">
-			<Text>Jachtvliegtuig (upgrade) in informatietijdperk.</Text>
+			<Text>Upgrade van het jachtvliegtuig in het informatietijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_JET_BOMBER_DESCRIPTION">
-			<Text>Bommenwerper (upgrade) in informatietijdperk.</Text>
+			<Text>Upgrade van de bommenwerper in het informatietijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BARBARIAN_HORSEMAN_DESCRIPTION">
-			<Text>Primitieve bereden strijder uit oude tijdperk.</Text>
+			<Text>Primitieve bereden strijder uit de Oudheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BARBARIAN_HORSE_ARCHER_DESCRIPTION">
-			<Text>Primitieve bereden boogschutter uit oude tijdperk.</Text>
+			<Text>Primitieve bereden boogschutter uit de Oudheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BARBARIAN_GALLEY_DESCRIPTION">
-			<Text>Primitieve zeevarende melee-eenheid uit oude tijdperk.</Text>
+			<Text>Primitieve zeevarende melee-eenheid uit de Oudheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_EGYPTIAN_CHARIOT_ARCHER_DESCRIPTION">
-			<Text>Unieke Egyptische afstandseenheid uit het oude tijdperk die de zware strijdwagen vervangt. 4 [ICON_Movement] verplaatsing als gestart in open terrein.</Text>
+			<Text>Unieke Egyptische afstandseenheid uit de Oudheid die de strijdwagen vervangt. 4 [ICON_Movement] verplaatsing als de beurt op open terrein begint.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GREEK_HOPLITE_DESCRIPTION">
-			<Text>Unieke Griekse eenheid uit het oude tijdperk die de speerdrager vervangt. +10 [ICON_Strength] gevechtskracht als minstens 1 nabije hopliet-eenheid.</Text>
+			<Text>Unieke Griekse eenheid uit de Oudheid die de speerdrager vervangt. +10 [ICON_Strength] gevechtskracht als er minstens 1 hopliet naast staat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SCYTHIAN_HORSE_ARCHER_DESCRIPTION">
-			<Text>Unieke Scythische eenheid uit het klassieke tijdperk. Afstandseenheid met 4 [ICON_Movement] verplaatsing met een [ICON_Range] reikwijdte van 1.</Text>
+			<Text>Unieke Scythische eenheid uit de klassieke oudheid. Afstandseenheid met 4 [ICON_Movement] verplaatsing met een [ICON_Range] reikwijdte van 1.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SUMERIAN_WAR_CART_DESCRIPTION">
-			<Text>Unieke Soemerische eenheid uit het oude tijdperk. Sterker dan alle andere startende eenheden. Geen straf tegen anti-cavalerie-eenheden. 4 [ICON_Movement] Verplaatsing als de eenheid start op open terrein.</Text>
+			<Text>Unieke Sumerische eenheid uit de Oudheid. Sterker dan alle andere starteenheden. Geen nadeel tegen anticavalerie-eenheden. 4 [ICON_Movement] verplaatsing als deze eenheid op open terrein begint.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_ENGLISH_REDCOAT_DESCRIPTION">
-			<Text>Unieke Engelse eenheid uit het industriële tijdperk toen Victoria hun leider was. +10 [ICON_Strength] gevechtskracht op een ander continent dan dat van je hoofdstad. Geen kosten bij aan land gaan.</Text>
+			<Text>Unieke Engelse eenheid uit het industriële tijdperk als Victoria de leider is. +10 [ICON_Strength] gevechtskracht op een ander continent dan dat van je hoofdstad. Ontschepen kost geen verplaatsing.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_AMERICAN_ROUGH_RIDER_DESCRIPTION">
-			<Text>Unieke moderne Amerikaanse eenheid toen Teddy Roosevelt hun leider was. [ICON_Culture] cultuur wordt verdiend van overwinningen op het continent van de eigen [ICON_Capital] hoofdstad. +10 [ICON_Strength] gevechtskracht bij gevecht op heuvel. Lagere onderhoudskosten.</Text>
+			<Text>Unieke Amerikaanse eenheid uit het industriële tijdperk als Teddy Roosevelt de leider is. Verdient [ICON_Culture] cultuur met overwinningen op het continent van de eigen [ICON_Capital] hoofdstad. +10 [ICON_Strength] gevechtskracht bij gevechten op heuvels. Lagere onderhoudskosten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_ROMAN_LEGION_DESCRIPTION">
-			<Text>Unieke Romeinse melee-eenheid uit het klassieke tijdperk, die de zwaardvechter vervangt. Kan een Romeins fort bouwen.</Text>
+			<Text>Unieke Romeinse melee-eenheid uit de klassieke oudheid, die de zwaardvechter vervangt. Kan een Romeins fort bouwen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_JAPANESE_SAMURAI_DESCRIPTION">
-			<Text>Unieke Japanse middeleeuwse melee-eenheid. Heeft geen last van straffen wanneer beschadigd.</Text>
+			<Text>Unieke Japanse middeleeuwse melee-eenheid. Heeft geen verminderde gevechtskracht bij schade.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_NORWEGIAN_BERSERKER_DESCRIPTION">
-			<Text>Unieke Noorse middeleeuwse eenheid. 4 [ICON_Movement] verplaatsing indien gestart op vijandelijk gebied. +7 [ICON_Strength] gevechtskracht bij aanval en -7 [ICON_Strength] gevechtskracht bij verdediging.</Text>
+			<Text>Unieke Noorse middeleeuwse melee-eenheid. 4 [ICON_Movement] verplaatsing als deze eenheid op vijandelijk gebied begint. +10 [ICON_Strength] gevechtskracht bij aanvallen en -5 [ICON_Strength] gevechtskracht bij verdedigen tegen melee-aanvallen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_NORWEGIAN_LONGSHIP_DESCRIPTION">
-			<Text>Unieke Noorse zeevarende eenheid uit het oude tijdperk die de galei vervangt. Kan vijandelijke kusten plunderen en burgers aan de kust gevangen nemen. 4 [ICON_Movement] verplaatsing wanneer aan de kust.</Text>
+			<Text>Unieke Noorse zeevarende eenheid uit de Oudheid die de galei vervangt. Kan met kustovervallen aangrenzende vijandelijke kusten plunderen en burgereenheden gevangennemen. 4 [ICON_Movement] verplaatsing in kustwateren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_CHINESE_CROUCHING_TIGER_DESCRIPTION">
 			<Text>Unieke Chinese middeleeuwse afstandseenheid met een [ICON_Range] reikwijdte van 1 en grote gevechtskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SPANISH_CONQUISTADOR_DESCRIPTION">
-			<Text>Unieke Spaanse eenheid ui de Renaissance die de musketier vervangt. +10 [ICON_Strength] gevechtskracht als er een missionaris, inquisiteur of apostel in hetzelfde gebiedsdeel is. Als deze eenheid een stad inneemt of naast een stad is wanneer gevangen, zal de stad automatisch het geloof van de conquistador overnemen als dominante religie.</Text>
+			<Text>Unieke Spaanse eenheid uit de Renaissance die de musketier vervangt. +10 [ICON_Strength] gevechtskracht als er een religieuze eenheid op hetzelfde gebiedsdeel staat. Als deze eenheid een stad inneemt of naast een stad staat wanneer die wordt ingenomen, neemt de stad automatisch de religie van de conquistadorspeler over als dominante religie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_RUSSIAN_COSSACK_DESCRIPTION">
-			<Text>Unieke Russische eenheid uit het industriële tijdperk die cavalerie vervangt. Sterker dan cavalerie en verdient +5 [ICON_Strength] gevechtskracht indien vechtend in of in nabijheid van zijn thuisland. Kan zich verplaatsen na aanval als [ICON_Movement] verplaatsingspunten resteren.</Text>
+			<Text>Unieke Russische eenheid uit het industriële tijdperk die de cavalerie vervangt. Sterker dan cavalerie en krijgt +5 [ICON_Strength] gevechtskracht bij gevechten in of naast het eigen gebied. Kan zich na een aanval verplaatsen als er nog [ICON_Movement] verplaatsingspunten over zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_INDIAN_VARU_DESCRIPTION">
-			<Text>Unieke Indiase eenheid uit het klassieke tijdperk die de ruiter vervangt. -5 [ICON_Strength] gevechtskracht voor alle nabije vijandelijke eenheden.</Text>
+			<Text>Unieke Indiase zware cavalerie-eenheid uit de klassieke oudheid. Aangrenzende vijandelijke eenheden krijgen -5 [ICON_Strength] gevechtskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_KONGO_SHIELD_BEARER_DESCRIPTION">
-			<Text>Unieke Kongolese eenheid uit klassieke tijdperk die de zwaardvechter vervangt. +10 [ICON_Strength] gevechtskracht wanneer verdedigend tegen aanvallen van afstand. Kan zich verplaatsen en kijken door bos en regenwoud.</Text>
+			<Text>Unieke Kongolese eenheid uit de klassieke oudheid die de zwaardvechter vervangt. +10 [ICON_Strength] gevechtskracht bij verdediging tegen afstandsaanvallen. Kan door bos en regenwoud bewegen en kijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_ARABIAN_MAMLUK_DESCRIPTION">
 			<Text>Unieke Arabische middeleeuwse eenheid die de ridder vervangt. Geneest aan het eind van elke beurt, zelfs na verplaatsen of aanvallen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_ENGLISH_SEADOG_DESCRIPTION">
-			<Text>Unieke Engelse zeevarende eenheid uit de Renaissance die de vrijbuiter vervangt. Kan vijandelijke schepen overnemen. Is onzichtbaar tot je ernaast bent.</Text>
+			<Text>Unieke Engelse zeevarende eenheid uit de Renaissance die de vrijbuiter vervangt. Heeft een kans om verslagen vijandelijke schepen buit te maken. Is alleen zichtbaar voor andere kaperschepen, tenzij je ernaast staat. Onthult kaperschepen binnen zichtbereik.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_FRENCH_GARDE_IMPERIALE_DESCRIPTION">
-			<Text>Unieke Franse melee-eenheid uit het industriële tijdperk. +10 [ICON_Strength] gevechtskracht wanneer vechtend op het continent van je hoofdstad. [ICON_GreatGeneral] Grote Generaal-punten voor het doden van eenheden.</Text>
+			<Text>Unieke Franse melee-eenheid uit het industriële tijdperk. +10 [ICON_Strength] gevechtskracht bij gevechten op het continent van je hoofdstad. [ICON_GreatGeneral] punten voor Grote Generaals voor het doden van eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GERMAN_UBOAT_DESCRIPTION">
-			<Text>Unieke moderne Duitse marine eenheid die de onderzeeboot vervangt. Goedkoper te produceren, +1 zicht, en +10 [ICON_Strength] gevechtskracht op oceaangebiedsdelen. In staat andere stealth-eenheden te onthullen.</Text>
+			<Text>Unieke moderne Duitse marine-eenheid die de onderzeeboot vervangt. Goedkoper te produceren, +1 zicht, en +10 [ICON_Strength] gevechtskracht op oceaangebiedsdelen. Kan andere stealth-eenheden onthullen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_AMERICAN_P51_DESCRIPTION">
-			<Text>Unieke moderne Amerikaanse luchteenheid die het jachtvliegtuig vervangt. Verdient +5 aanval tegen jachtvliegtuigen, heeft +2 vluchtreikwijdte en verdient +50% ervaring.</Text>
+			<Text>Unieke Amerikaanse luchteenheid uit het atoomtijdperk die het jachtvliegtuig vervangt. Krijgt +5 [ICON_Strength] gevechtskracht tegen jachtvliegtuigen, heeft +2 vluchtreikwijdte en krijgt +50% ervaring.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BRAZILIAN_MINAS_GERAES_DESCRIPTION">
-			<Text>Unieke moderne Braziliaanse eenheid die het slagschip vervangt. Sterker dan het slagschip. Ontsloten door Nationalisme.</Text>
+			<Text>Unieke Braziliaanse eenheid uit het industriële tijdperk die het slagschip vervangt. Sterker dan het slagschip. Ontsloten door Nationalisme.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_MONK_NAME">
 			<Text>Oorlogsmonnik</Text>

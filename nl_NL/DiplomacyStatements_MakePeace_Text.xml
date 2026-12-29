@@ -8,13 +8,13 @@
 			<Text>Vrede zij met jou.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_CATHERINE_DE_MEDICI_ANY">
-			<Text>Ik wil niet als oorlogszuchtig worden herinnerd. Laten we onze verschillen opzij leggen.</Text>
+			<Text>Ik wil niet als oorlogsstoker worden herinnerd. Laten we onze geschillen terzijde schuiven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_CLEOPATRA_ANY">
-			<Text>Ik moet toegeven dat ik liever vrede met je wil.</Text>
+			<Text>Ik moet toegeven dat ik veel liever in vrede met je leef.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_BARBAROSSA_ANY">
-			<Text>Je hebt dapper gevochten en verdient vrede. We bieden je graag een wapenstilstand aan.</Text>
+			<Text>Je hebt dapper gevochten en de vrede verdiend. We bieden je graag een wapenstilstand aan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_GANDHI_ANY">
 			<Text>Ja, ja. Dat is een goede zaak.</Text>
@@ -29,7 +29,7 @@
 			<Text>Uitstekend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_HOJO_ANY">
-			<Text>Ik ben vereerd om mijn gelijke op het slagveld te vinden. Ik steek mijn zwaard liever weg dan zo'n groot strijder te vernietigen.</Text>
+			<Text>Het is me een eer mijn gelijke op het slagveld te hebben gevonden. Ik steek mijn zwaard liever in de schede dan dat ik zo'n groot krijger vernietig.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_PEDRO_ANY">
 			<Text>Ik accepteer je vredesvoorwaarden.</Text>
@@ -38,7 +38,7 @@
 			<Text>Een goed voorstel. Akkoord.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_PETER_GREAT_ANY">
-			<Text>Ik ben meer geïnteresseerd in het najagen van het leven dan van de dood. Laat er vrede zijn tussen ons.</Text>
+			<Text>Ik ben meer geïnteresseerd in het najagen van het leven dan in het brengen van de dood. Laat er vrede zijn tussen ons.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_PHILIP_II_ANY">
 			<Text>Vrede voor jou en je rijk. We zijn de oorlog moe.</Text>
@@ -50,16 +50,16 @@
 			<Text>Laten we wijsheid en vrede leren kennen nu we zoveel oorlog hebben gekend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_T_ROOSEVELT_ANY">
-			<Text>Het is de plicht van onze natie om onze rechten en belangen te bewaken. Nu dat achter de rug is kunnen we verder gaan in vrede.</Text>
+			<Text>Het is de plicht van onze natie om haar rechten en belangen te bewaken. Dat werk is gedaan; laten we in vrede verdergaan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_TOMYRIS_ANY">
 			<Text>Ik accepteer je vredesvoorwaarden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_TRAJAN_ANY">
-			<Text>Ja, laten we een wapenstilstand afspreken. Deze oorlog brengt ons nergens.</Text>
+			<Text>Ja, laten we een wapenstilstand sluiten. Deze oorlog levert ons niets op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_VICTORIA_ANY">
-			<Text>Namens het Verenigd Koninkrijk en Ierland bekrachtig ik deze vrede tussen onze twee naties.</Text>
+			<Text>Namens het Verenigd Koninkrijk van Groot-Brittannië en Ierland bekrachtig ik deze vrede tussen onze twee naties.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_ANY_ANY">
 			<Text>Er kan geen sprake zijn van vrede tussen ons!</Text>
@@ -80,7 +80,7 @@
 			<Text>Sorry, maar nee.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_GILGAMESH_ANY">
-			<Text>Gilgamesh wijst af.</Text>
+			<Text>Gilgamesh weigert.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_GORGO_ANY">
 			<Text>Ik zal het later nog eens bezien.</Text>
@@ -95,16 +95,16 @@
 			<Text>Er kan geen sprake zijn van vrede tussen ons!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_PERICLES_ANY">
-			<Text>Athene is afwijzend.</Text>
+			<Text>Athene weigert.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_PETER_GREAT_ANY">
-			<Text>Niet voor alle Russen.</Text>
+			<Text>Voor geen van alle Ruslanden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_PHILIP_II_ANY">
-			<Text>Nee, mijn hemel!</Text>
+			<Text>Nee, bij God!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_QIN_ANY">
-			<Text>We zullen je pleidooien negeren.</Text>
+			<Text>We zullen je smeekbeden negeren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_SALADIN_ANY">
 			<Text>Je moet met een beter voorstel komen.</Text>
@@ -119,46 +119,46 @@
 			<Text>Niet voor je hele rijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_VICTORIA_ANY">
-			<Text>Een zeer emphatisch nee.</Text>
+			<Text>Een zeer nadrukkelijk nee.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_ANY_ANY">
 			<Text>Vrede, goed?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_MVEMBA_ANY">
-			<Text>Laaat deze oorlog tot een einde komen. Laten we in het heilige licht van vrede lopen.</Text>
+			<Text>Laat deze oorlog ten einde komen. Laten we in plaats daarvan in het heilige licht van de vrede wandelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_CATHERINE_DE_MEDICI_ANY">
-			<Text>Omwille van onze geliefden smeek ik je om vrede te laten zijn tussen ons.</Text>
+			<Text>Ik smeek je, omwille van onze dierbaren: laat er vrede zijn tussen ons.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_CLEOPATRA_ANY">
 			<Text>Vrede is veel interessanter dan oorlog, vind je niet?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_BARBAROSSA_ANY">
-			<Text>Je hebt je volk goed verdedigd. Als je wilt verleen ik je vrede.</Text>
+			<Text>Je hebt je volk goed verdedigd. Ik schenk je nu vrede, als je die wilt aanvaarden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_GANDHI_ANY">
-			<Text>Ooog om oog maakt de wereld alleen maar blind. Laten we in plaats daarvan vrede sluiten.</Text>
+			<Text>Oog om oog maakt de hele wereld alleen maar blind. Laten we in plaats daarvan vrede sluiten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_GILGAMESH_ANY">
-			<Text>Van de diepte van de onderwereld tot de bergen van Ea heb ik nooit zo'n sterke tegenstander gehad als jij. Laten we vrede sluiten.</Text>
+			<Text>Van de diepten van de onderwereld tot de bergen van Ea heb ik nog nooit tegen iemand gestreden die zo sterk is als jij. Laten we vrede sluiten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_GORGO_ANY">
-			<Text>Je hebt je respijt gehad...vrede?</Text>
+			<Text>Je hebt je respijt verdiend… vrede?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_HARDRADA_ANY">
-			<Text>Ik geef je vrede als je wilt. Tijd om onze knopen te tellen.</Text>
+			<Text>Je krijgt vrede, als je die wilt. We hebben allebei buit te tellen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_HOJO_ANY">
-			<Text>Er is niets meer over om voor te vechten. Laten we ons bezinnen op onze acties.</Text>
+			<Text>Er is niets meer om voor te vechten. Laten we ons liever bezinnen op onze daden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_PEDRO_ANY">
 			<Text>De tijd voor vrede is aangebroken, vind je niet?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_PERICLES_ANY">
-			<Text>De democratie heeft gekozen voor vrede. Accepteer je een einde aan deze oorlog?</Text>
+			<Text>De democratie heeft voor vrede gestemd. Stem je in met het einde van deze oorlog?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_PETER_GREAT_ANY">
-			<Text>Ik kan wel een gemeenschappelijke reden vinden om deze oorlog te stoppen, als je bereid bent te onderhandelen.</Text>
+			<Text>We kunnen vast een gemeenschappelijke basis vinden om deze oorlog te beëindigen, als je bereid bent te onderhandelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_PHILIP_II_ANY">
 			<Text>Laat de vrede van de Heer tussen ons neerdalen.</Text>
@@ -167,19 +167,19 @@
 			<Text>Het is tijd voor vrede. Laten we deze oorlog stoppen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_SALADIN_ANY">
-			<Text>Moge vrede over jou en ons beiden komen. Help je me deze oorlog te stoppen?</Text>
+			<Text>Moge er vrede zijn met jou, en met ons beiden. Help je me deze oorlog te beëindigen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_T_ROOSEVELT_ANY">
-			<Text>Ik heb de belangen van onze natie beschermd en onze rechten bewaakt. Nu dat achter de rug is kunnen we in vrede leven.</Text>
+			<Text>Ik heb de belangen van de natie beschermd en onze rechten bewaakt. Dat werk is gedaan. Nu kunnen we in vrede leven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_TOMYRIS_ANY">
 			<Text>De tijd voor vrede is gekomen, vind je niet?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_TRAJAN_ANY">
-			<Text>Oorlog, vreselijke oorlog! Laten we in plaats daarvan een Romeinse vrede sluiten. Wat is daarop je antwoord?</Text>
+			<Text>Oorlog, afschuwelijke oorlog! Laten we liever een Romeinse vrede sluiten. Wat is je antwoord?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_VICTORIA_ANY">
-			<Text>We denken echt dat een overeenkomst kan worden bereikt die ons beiden voldoening schenkt.</Text>
+			<Text>Wij zijn ervan overtuigd dat er een overeenkomst mogelijk is die ons beiden tevredenstelt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_PEACE_FROM_AI_ANY_ANY">
 			<Text>De oorlog is voorbij.</Text>
@@ -188,10 +188,10 @@
 			<Text>Dan blijft het oorlog.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_CHOICE_NEGATIVE">
-			<Text>Weiger vredevoorstel</Text>
+			<Text>Weiger vredesvoorstel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_CHOICE_POSITIVE">
-			<Text>Accepteer vredevoorstel</Text>
+			<Text>Accepteer vredesvoorstel</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

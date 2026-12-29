@@ -662,7 +662,7 @@
 			<Text>Of het nu gaat om het maken van een deal of een vraag, sommige items worden permanent gegeven en sommige worden alleen aan de leider uitgeleend. Sommen van [ICON_Gold] Gold, Great Works, [ICON_GreatWork_Relic] Relics, [ICON_GreatWork_Artifact] Artifacts en captured Spies zijn allemaal permanente transacties - als je die items eenmaal hebt weggegeven, moet je opnieuw handelen om ze terug te krijgen. Middelen en goud per beurt zijn echter tijdelijk en als de deal eenmaal is afgelopen, krijg je ze terug.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_7_CHAPTER_CONTENT_PARA_4">
-			<Text>Afhankelijk van je interacties met een leider, heb je mogelijk ook de optie Discussiëren in het diplomatiepanel. Als je dit selecteert, krijg je een lijst met acties te zien die je de leider kunt vragen om te beloven dat hij niet meer met je zal doen, maar alleen als de leider deze actie al minstens eenmaal heeft gedaan. Je kunt ze vragen om te stoppen met het vestigen van nieuwe steden bij jou in de buurt, om te stoppen met het verspreiden van hun religie, om te stoppen met het bespioneren van jou, of om te stoppen met aanvallen op een City State waar je Suzerain van bent.</Text>
+			<Text>Afhankelijk van je interacties met een leider, heb je mogelijk ook de optie Discussiëren in het diplomatiepanel. Als je dit selecteert, krijg je een lijst met acties te zien die je de leider kunt vragen om te beloven dat hij niet meer met je zal doen, maar alleen als de leider deze actie al minstens eenmaal heeft gedaan. Je kunt ze vragen om te stoppen met het vestigen van nieuwe steden bij jou in de buurt, om te stoppen met het verspreiden van hun religie, om te stoppen met het bespioneren van jou, of om te stoppen met aanvallen op een City State waar je Suzerein van bent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_7_CHAPTER_CONTENT_PARA_5">
 			<Text>Alle deals, eisen en beloftes duren 30 beurten, en op dat moment moeten ze worden vernieuwd.</Text>
@@ -716,7 +716,7 @@
 			<Text>Diplomatic Territory is onderverdeeld in 3 types:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_15_CHAPTER_CONTENT_PARA_2">
-			<Text>Vriendelijk: grondgebied dat eigendom is van je beschaving. Vriendelijk gebied kan ook worden gevestigd door bondgenoten te worden met een grote beschaving, of door de Suzerain van een stadstaat te worden. Eenheden genezen sneller in een voor hen vriendelijk gebied, en profiteren ook van speciale vaardigheden en beleid die verband houden met vriendelijk territorium. Eenheden moeten zich in een vriendelijk gebied bevinden om te worden geüpgraded.</Text>
+			<Text>Vriendelijk: grondgebied dat eigendom is van je beschaving. Bevriend gebied kan ook worden gevestigd door bondgenoten te worden met een grote beschaving, of door de Suzerein van een stadstaat te worden. Eenheden genezen sneller in een voor hen bevriend gebied, en profiteren ook van speciale vaardigheden en beleid die verband houden met vriendelijk territorium. Eenheden moeten zich in een bevriend gebied bevinden om te worden geüpgraded.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_15_CHAPTER_CONTENT_PARA_3">
 			<Text>Neutraal: territorium dat momenteel niet in bezit is van een beschaving of stadstaat. Dit gebied kan worden opgeëist door een beschaving of een stadstaat, door uitbreiding van de stadsgrenzen of door er een nieuwe stad te stichten. Met uitzondering van de Fort en Airstrip-verbeteringen mogen spelers geen items in neutraal gebied bouwen.</Text>
@@ -815,7 +815,7 @@
 			<Text>Suzerein</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITYSTATES_5_CHAPTER_CONTENT_PARA_1">
-			<Text>De beschaving met de meeste [ICON_Envoy] gezanten in een stadstaat, en ten minste 3 [ICON_Envoy] gezanten, wordt beschouwd als de suzerain van de stadstaat. Er kan hooguit één Suzerain zijn; stropdassen zijn niet toegestaan. Als niemand [ICON_Envoy] gezanten heeft in een stadstaat, is er geen Suzerain. De Suzerain krijgt verschillende belangrijke voordelen:</Text>
+			<Text>De beschaving met de meeste [ICON_Envoy] gezanten in een stadstaat, en ten minste 3 [ICON_Envoy] gezanten, wordt beschouwd als de suzerein van de stadstaat. Er kan hooguit één Suzerein zijn; stropdassen zijn niet toegestaan. Als niemand [ICON_Envoy] gezanten heeft in een stadstaat, is er geen Suzerein. De Suzerein krijgt verschillende belangrijke voordelen:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITYSTATES_5_CHAPTER_CONTENT_PARA_2">
 			<Text>Unieke bonus: dit is een krachtige bonus die geen enkele andere stadstaat biedt (bijvoorbeeld Jeruzalem fungeert als een tweede heilige stad voor je religie.)</Text>
@@ -824,7 +824,7 @@
 			<Text>{LOC_CITY_STATES_SUZERAIN_DIPLOMATIC_BONUS}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITYSTATES_5_CHAPTER_CONTENT_PARA_5">
-			<Text>Vriendelijk gebied: het territorium van de stadstaat wordt als 'vriendelijk' beschouwd voor zijn suzerein, waardoor de suzerein dezelfde privileges krijgen die door zijn eigen grondgebied worden geboden.</Text>
+			<Text>Bevriend gebied: het territorium van de stadstaat wordt als 'vriendelijk' beschouwd voor zijn suzerein, waardoor de suzerein dezelfde privileges krijgen die door zijn eigen grondgebied worden geboden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGEGROUP_TRADE_NAME">
 			<Text>Handel</Text>

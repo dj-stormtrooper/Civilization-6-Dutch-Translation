@@ -5,19 +5,19 @@
 			<Text>{1_Prefix} {2_Suffix}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITNAME_RANDOMIZE_BUTTON_TEXT">
-			<Text>Randomize</Text>
+			<Text>Willekeurig</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITNAME_CHOOSE_NAME">
-			<Text>Choose a title for this unit:</Text>
+			<Text>Kies een titel voor deze eenheid:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITNAME_CONFIRM">
-			<Text>Confirm Name</Text>
+			<Text>Bevestig naam</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITNAME_RANDOM_FIRST">
-			<Text>Randomize First Name</Text>
+			<Text>Willekeurige voornaam</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITNAME_RANDOM_SECOND">
-			<Text>Randomize Second Name</Text>
+			<Text>Willekeurige achternaam</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITNAME_PREFIX_1ST">
 			<Text>The 1st</Text>
