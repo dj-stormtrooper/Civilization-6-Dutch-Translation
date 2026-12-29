@@ -164,13 +164,13 @@
 			<Text>Niet mogelijk: {1_WarActionType}[NEWLINE]In dit spel duren oorlogen eeuwig.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_DECLARE_LIBERATION_WAR_TOOLTIP">
-			<Text>[NEWLINE][NEWLINE](Geen straf voor oorlogszucht bij het innemen van bevriende steden)</Text>
+			<Text>[NEWLINE][NEWLINE](Geen [ICON_STAT_GRIEVANCE] grieven bij het veroveren van bevriende steden)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_DECLARE_PROTECTORATE_WAR_TOOLTIP">
-			<Text>[NEWLINE][NEWLINE](Geen straf voor oorlogszucht bij het verdedigen van stadstaten die je bondgenoot zijn)</Text>
+			<Text>[NEWLINE][NEWLINE](Geen [ICON_STAT_GRIEVANCE] grieven bij het verdedigen van stadstaten die je bondgenoot zijn)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_DECLARE_RECONQUEST_WAR_TOOLTIP">
-			<Text>[NEWLINE][NEWLINE](Geen straf voor oorlogszucht bij het heroveren van je eigen steden)</Text>
+			<Text>[NEWLINE][NEWLINE](Geen [ICON_STAT_GRIEVANCE] grieven bij het heroveren van je eigen steden)</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_DIDO_ANY">
+			<Text>Moge voorspoed je steden ten deel vallen, althans die ver van de kust.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_DIDO_ANY">
+			<Text>Het land interesseert ons niet, dat mag jij opeisen, maar de zeeën en de kusten zijn Fenicisch.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Ik hoor dat je grote steden bij onze gemeenschappelijke grens hebt gebouwd, als een tuin vol prachtige rozen. Verrukkelijk!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Ik hoor dat je grote steden bij onze gemeenschappelijke grens hebt gebouwd, als een tuin vol prachtige rozen. Verrukkelijk!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Als je dan toch de moeite neemt om steden bij onze grens te bouwen, maak er dan tenminste mooie, welvarende steden van, zodat ik van het uitzicht kan genieten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Als je dan toch de moeite neemt om steden bij onze grens te bouwen, maak er dan tenminste mooie, welvarende steden van, zodat ik van het uitzicht kan genieten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_KRISTINA_ANY">
+			<Text>Ik heb net een nieuw werk aangeschaft en geef binnenkort een bezichtiging. Je gezanten zijn uitgenodigd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_KRISTINA_ANY">
+			<Text>Jij vindt kunst zeker mooi als ze goed bij de kamer past, cultuurbarbaar.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_KUPE_ANY">
+			<Text>Je land blijft groen en je water is schoon en helder. Top.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_KUPE_ANY">
+			<Text>Je stapelt vuil op het land en dumpt het in zee! Je verspilt en bederft de wereld!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_LAURIER_ANY">
+			<Text>Je bent een betrouwbare partner gebleken bij het oplossen van internationale conflicten. Canada prijst je daarvoor.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_LAURIER_ANY">
+			<Text>Waarom help je niet bij het oplossen van de crises die de wereld treffen? Laat het leed van anderen je koud?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_MANSA_MUSA_ANY">
+			<Text>Verheug je met mij, want we zijn vrij van elk gebrek en kunnen onze tijd wijden aan de wil van God.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_MANSA_MUSA_ANY">
+			<Text>Wat heb je gedaan, dat God zijn overvloed van je heeft weggenomen? Zorg dat je terugkeert naar de rechtschapenheid!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>De snelste weg naar succes is de kracht van je kleine bondgenoten te vorderen, vind je niet?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Ze zeggen dat je je hulptroepen in vaderlandsliefde betaalt. Daar kopen ze nog geen biertje van.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_PACHACUTI_ANY">
+			<Text>Je erkent dat de Inca's de meesters van de hoogten zijn. Dat getuigt van wijsheid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_PACHACUTI_ANY">
+			<Text>De Inca's zijn de meesters van de bergen. Daag me op dit terrein niet uit. Wees tevreden met het laagland.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_SULEIMAN_ANY">
+			<Text>Ook jij moet de wijsheid van Salomo bezitten, want je natie bestaat uit vele volkeren die in harmonie leven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_SULEIMAN_ANY">
+			<Text>Wie meester van de wereld wil zijn, moet eerst meester van zijn eigen volk zijn, en daar lijk je bepaald niet in te slagen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_EXPANSIONIST">
+			<Text>Het is maar beter dat je niet de ambitie hebt om land op te eisen, want volgens mij mis je het inzicht om te besturen wat je zou veroveren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_EXPANSIONIST">
+			<Text>Hoe durf je zulke landen voor jezelf op te eisen, terwijl je volk zwak is en zo slecht wordt geleid?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_QIN_REASON_EXPANSIONIST">
+			<Text>Het bevalt me dat jullie ervoor kiezen een barbaars volk te blijven, waarvan het koninkrijk alleen maar mijn glorie benadrukt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_QIN_REASON_EXPANSIONIST">
+			<Text>Ik ben de keizer van alles onder de hemel. Dat betekent dat alle landen, ook die jij voor jezelf wilt, rechtens van mij zijn. Probeer niet mijn gelijke te worden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_FLAT_EARTHER">
+			<Text>Ik ben het met je eens: er zijn te veel dringende problemen op aarde om onze hoop op de ruimte te vestigen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_FLAT_EARTHER">
+			<Text>Hoe kun je aan een toekomst in de ruimte denken, terwijl de huidige toestand op aarde je volledige aandacht vraagt!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_CLEOPATRA_REASON_AGENDA_FLAT_EARTHER">
+			<Text>Gezegend is wie de hemel aan de goden overlaat en niet verlangt om tussen hen te wandelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_CLEOPATRA_REASON_AGENDA_FLAT_EARTHER">
+			<Text>Nader de zonnegod Amon-Ra niet, noch de hemelgodin Noet! Je goddeloosheid beledigt hen! Je zult de ondergang van de wereld veroorzaken!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_GREAT_WHITE_FLEET">
+			<Text>Wie een grote marine heeft, kan zijn wil over de hele wereld laten gelden. Wij zijn de ware meesters van de zeeën.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_GREAT_WHITE_FLEET">
+			<Text>Je moet moeite doen om schepen te bouwen en je macht over de zeeën uit te dragen, anders zal geen enkele natie je respecteren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_T_ROOSEVELT_REASON_AGENDA_GREAT_WHITE_FLEET">
+			<Text>Dus je wilt onze heerschappij op zee betwisten? Geweldig! Ik geniet van de wedijver!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_T_ROOSEVELT_REASON_AGENDA_GREAT_WHITE_FLEET">
+			<Text>Geef je de strijd om de zeeën zo gemakkelijk op? Waarom zou je je soevereiniteit opzettelijk beperken? Ben je bang?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_LOW_FAVOR">
+			<Text>Het doet me genoegen dat je bereid bent mij als opperste leider van deze planeet te aanvaarden. Anderen fluisteren al dat mijn tijd is gekomen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_HIGH_FAVOR">
+			<Text>Ik doorzie je honingzoete woorden en je gevlei. Je zoekt de ultieme macht voor jezelf en wilt dat de naties je die uit vrije wil geven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_PERICLES_REASON_AGENDA_LOW_FAVOR">
+			<Text>Je zult nooit de vreugde kennen van een menigte die reageert op een goede toespraak, want je beoefent de kunst van de politiek nooit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_PERICLES_REASON_AGENDA_HIGH_FAVOR">
+			<Text>Hiervoor laat ik je verbannen! Inspelen op de emoties van het gepeupel is mijn weg naar de macht!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_LOW_TOURISM">
+			<Text>We bieden nu een pakketreis aan voor jouw burgers die een vakantie van wereldklasse willen. Zoiets bestaat in jouw beschaving blijkbaar niet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_HIGH_TOURISM">
+			<Text>Ik weet dat de hele wereld naar je toeristische trekpleisters stroomt, maar wees gewaarschuwd! Ons volk beschikt over spijkerbroeken en rockmuziek en is niet bang om ze te gebruiken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_MVEMBA_REASON_AGENDA_LOW_TOURISM">
+			<Text>Je volk heeft een eenvoudige cultuur. Het is vermakelijk en ook een beetje tragisch. Jullie zouden van de rest van de wereld kunnen leren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_MVEMBA_REASON_AGENDA_HIGH_TOURISM">
+			<Text>Levendige en unieke culturen worden bedreigd door de opkomende vloed van jouw populaire cultuur.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_INTOLERANT_SAME_RELIGION">
+			<Text>Hoe gelukkig is het land waarvan de heerser de enige ware religie volgt en de zielen van zijn volk beschermt!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_INTOLERANT_ENCROACHING_RELIGION">
+			<Text>Godslastering en ketterij stromen van de lippen van je onderdanen! Je moet de zielen van je volk redden door de ware religie te herstellen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_PEDRO_REASON_AGENDA_INTOLERANT_SAME_RELIGION">
+			<Text>Jij weet dat een goede heerser de zielen van zijn volk op het rechte pad leidt en hun zo de zegen van de hemel brengt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_PEDRO_REASON_AGENDA_INTOLERANT_ENCROACHING_RELIGION">
+			<Text>Ik vrees dat je het verspreiden van ongeloof hebt aangezien voor een levendig carnaval van ideeën.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_LOW_DIPLOVP">
+			<Text>De grootst mogelijke vrijheid ontstaat alleen als beschavingen hun eigen belangen nastreven, vind je niet?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_HIGH_DIPLOVP">
+			<Text>Met welk recht leg je mijn soevereine beschaving je politieke agenda op? Ik stem er niet mee in om tegen mijn wil te worden geregeerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_BARBAROSSA_REASON_AGENDA_LOW_DIPLOVP">
+			<Text>Het doet me genoegen dat je inziet dat deze politieke gebaren slechts spelletjes zijn, zonder echte macht en zonder respect voor het recht om te heersen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_BARBAROSSA_REASON_AGENDA_HIGH_DIPLOVP">
+			<Text>Je pogingen om deze grotere politieke unie te vormen, komen neer op diefstal van het gezag van mijn kroon. Ik heb weinig op met wie deze kroon niet respecteert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_PILLAGE">
+			<Text>Je vijanden kennen je door vuur en vrees. Ze bidden om van je toorn te worden verlost, maar de hemel zwijgt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_LOW_PILLAGE">
+			<Text>Je vijanden voeren oorlog tegen je, maar je plundert hun landen niet uit vergelding. Is het lafheid? Of een overmaat aan beleefdheid?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_HARDRADA_REASON_AGENDA_HIGH_PILLAGE">
+			<Text>Goed! Je straft je vijanden met vuur en zwaard totdat ze beven bij het horen van je naam. Jammer dat je niet als Viking bent geboren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_HARDRADA_REASON_AGENDA_LOW_PILLAGE">
+			<Text>Je mist de moed om je vijanden te straffen en je mist de kracht om van hun land een smeulende woestenij te maken. Zielig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_TURTLER">
+			<Text>Goede hekken maken goede buren, en een goede verdediging een vreedzaam koninkrijk. Het doet me genoegen dat je er tevreden mee bent je landen te beschermen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_TURTLER">
+			<Text>In je haast naar oorlog en verovering zet je gebeurtenissen in gang waarvan je het verloop niet kunt voorzien. Je kunt beter thuisblijven en beschermen dan uittrekken en veroveren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_HOJO_REASON_AGENDA_TURTLER">
+			<Text>Honger naar land is het zaad dat dynastieën te gronde richt. Het doet me genoegen dat je alleen je landen wilt verdedigen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_HOJO_REASON_AGENDA_TURTLER">
+			<Text>Ik zie je veroveringen met zorg aan, maar niet met angst. Weet dat als je Japan binnenvalt, de wind en de zee zelf ons te hulp zullen komen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_ZEALOT">
+			<Text>Zelfs na alles wat we hebben gedaan, vrees ik nog steeds dat er zielen zijn die niet gered willen worden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_ZEALOT">
+			<Text>Ik zal zorgen dat je ziel wordt gered, of je het nu wilt of niet!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_MONTEZUMA_REASON_AGENDA_ZEALOT">
+			<Text>Het is goed dat je het juiste geloof hebt gekozen. Waarschijnlijk deed je dat uit bewondering voor mij. Dat is begrijpelijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_MONTEZUMA_REASON_AGENDA_ZEALOT">
+			<Text>Ik schenk je mijn religie! Waarom neem je haar niet aan? Je zult jezelf te schande maken en in het hiernamaals vernietigd worden!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_MONEY_GRUBBER">
+			<Text>Je schatkist vult zich behoorlijk goed. Het is altijd fijn om zo'n sterk inkomen te hebben, toch?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_MONEY_GRUBBER">
+			<Text>Je rijk is op weg naar een faillissement. Hoe kun je overleven als de schulden zich zo opstapelen?</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_DIDO_ANY">
+			<Text>Ik, Dido, koningin en moeder van Carthago, begroet je namens de Feniciërs.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Welkom aan het hof van Eleanor, hertogin van Aquitanië, koningin-gemalin van Frankrijk en Engeland, rechter over de liefde. Wat voor nieuws breng je?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Welkom aan het hof van Eleanor, hertogin van Aquitanië, koningin-gemalin van Frankrijk en Engeland, rechter over de liefde. Wat voor nieuws breng je?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_KRISTINA_ANY">
+			<Text>Ik ben Kristina, koningin van Zweden, beschermvrouwe van kunst en letteren. Begroet ik een medeliefhebber van de geleerdheid?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_KUPE_ANY">
+			<Text>Ik ben Kupe de zeevaarder, en je nadert de plek van de Maori. Wil je me over jezelf vertellen?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_LAURIER_ANY">
+			<Text>Welkom, namens het volk van Canada. Ik ben premier Laurier.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_MANSA_MUSA_ANY">
+			<Text>Ik ben sultan Musa, heer van Mali, en, God zij dank, een heel, heel rijk man. Het is me een genoegen je te ontmoeten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Ik ben Matthias. Ik ben koning van Hongarije, gesel van mijn vijanden en verdediger van de gelovigen. Gegroet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_PACHACUTI_ANY">
+			<Text>Je staat voor Pachacuti Inca Yupanqui. Ik aanvaard je groet en de diensten die je de Inca's kunt bewijzen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_SULEIMAN_ANY">
+			<Text>Vanuit de pracht van Topkapi heet ik, Suleiman, Kayser-i Rum, je welkom.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_DIDO_ANY">
+			<Text>Kom de grote Fenicische steden bekijken. Vertel erover in je eigen land en in de rest van de wereld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Ik heb de bezoekers uit je landen uitgenodigd om mijn schone hof te bezoeken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Ik heb de bezoekers uit je landen uitgenodigd om mijn schone hof te bezoeken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_KRISTINA_ANY">
+			<Text>Je vertegenwoordigers zijn van harte welkom om mijn verzamelingen met eigen ogen te bekijken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_KUPE_ANY">
+			<Text>Ik heb je mensen naar mijn marae gebracht, wat een eer voor hen is. Ik hoop dat jij ook wat respect toont.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_LAURIER_ANY">
+			<Text>Kom alsjeblieft de hoofdstad van Canada bezoeken. Je bezoek zou een eer zijn voor ons volk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_MANSA_MUSA_ANY">
+			<Text>Kom alsjeblieft de hoofdstad van Mali bezoeken! Het is een plaats van grote geleerdheid, en ook van winst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Ik zal je afgevaardigden persoonlijk rondleiden in mijn hoofdstad, zodat ze de macht van Hongarije ten volle begrijpen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_PACHACUTI_ANY">
+			<Text>Kom en zie wat de Inca's onder mijn leiding hebben bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_SULEIMAN_ANY">
+			<Text>Je vertegenwoordigers zijn welkom om mijn paleis en mijn hoofdstad te aanschouwen, zodat hun pracht hen met ontzag vervult.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_DIDO_ANY">
+			<Text>Goed. Dit aanbod komt beide volkeren ten goede.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Je voorwaarden zijn goed. Laat onze kanselarijen de details uitwerken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Je voorwaarden zijn goed. Laat onze kanselarijen de details uitwerken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_KRISTINA_ANY">
+			<Text>Zweden dankt je, en ik ook.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_KUPE_ANY">
+			<Text>Ja. Maar alleen omdat ik zo'n gulle kerel ben.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_LAURIER_ANY">
+			<Text>Canada dankt je voor een eerlijke ruil.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_MANSA_MUSA_ANY">
+			<Text>Voorspoed zegent ons beiden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Ja. Namens Hongarije ga ik akkoord met je voorwaarden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_PACHACUTI_ANY">
+			<Text>Ja, de Inca's zullen je dit toestaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_SULEIMAN_ANY">
+			<Text>Groot is mijn vrijgevigheid! Het zal gebeuren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_DIDO_ANY">
+			<Text>Vertel me waar je hoofdstad ligt, zodat onze kaarten volledig zijn. In ruil daarvoor vertel ik waar de onze ligt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Ik hoor graag over verre landen. Als je me over je hoofdstad vertelt, deel ik de ligging van de mijne.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Ik hoor graag over verre landen. Als je me over je hoofdstad vertelt, deel ik de ligging van de mijne.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_KRISTINA_ANY">
+			<Text>Ik zal je afgevaardigden vertellen waar onze hoofdstad ligt, maar ik verwacht dat je ons dezelfde gunst verleent.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_KUPE_ANY">
+			<Text>Gasten van jou zijn welkom op mijn marae, maar in ruil daarvoor moet je me vertellen waar je hoofdstad ligt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_LAURIER_ANY">
+			<Text>Het zou ons een eer zijn je vertegenwoordigers te verwelkomen en onze hoofdstad te tonen. Verleen ons alsjeblieft dezelfde hoffelijkheid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_MANSA_MUSA_ANY">
+			<Text>Zullen we de lege plekken op onze kaarten vullen met de ligging van elkaars hoofdstad?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Ik nodig je volk uit om de hoofdstad van Hongarije te leren kennen, maar alleen als je mij hetzelfde recht verleent.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_PACHACUTI_ANY">
+			<Text>Als je verkenners zo hoog kunnen klimmen als mijn paleis, mogen ze weten waar het ligt. Maar in ruil daarvoor vraag ik de ligging van jouw hoofdstad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_SULEIMAN_ANY">
+			<Text>Als je me vertelt waar je hoofdstad ligt, schenk ik je de ligging van de mijne, als teken van mijn goede bedoelingen.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

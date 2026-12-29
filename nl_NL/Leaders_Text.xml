@@ -362,10 +362,10 @@
 			<Text>+4 [ICON_Gold] goud in de [ICON_Capital] hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_TRADE_TRAIT_MEDIUM_INFLUENCE_BONUS">
-			<Text>+4 [ICON_Gold] goud in elke markt.</Text>
+			<Text>+2 [ICON_Gold] goud in elke markt en vuurtoren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_TRADE_TRAIT_LARGE_INFLUENCE_BONUS">
-			<Text>+4 [ICON_Gold] goud in elke bank.</Text>
+			<Text>+2 [ICON_Gold] goud in elke bank en scheepswerf.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_CULTURAL_TRAIT_NAME">
 			<Text>Culturele stadstaat</Text>

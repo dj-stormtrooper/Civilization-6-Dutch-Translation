@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_YI_SUN_SIN_EXPANSION2_ACTIVE">
+			<Text>Creëert direct een pantserschip met 1 promotieniveau. Geeft 1 [ICON_RESOURCE_Coal] steenkool per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_FRANZ_VON_HIPPER_EXPANSION2_ACTIVE">
+			<Text>Creëert direct een slagschip met 1 promotieniveau. Geeft 1 [ICON_RESOURCE_Coal] steenkool per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_CHESTER_NIMITZ_EXPANSION2_ACTIVE">
+			<Text>Creëert direct een onderzeeër met 1 promotieniveau. Geeft 1 [ICON_RESOURCE_Oil] olie per beurt. +20% [ICON_Production] productie voor eenheden van de promotieklasse zeerovers.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ZHENG_HE_EXPANSION2_ACTIVE">
+			<Text>Verleent deze stad een gratis handelaar en verhoogt de [ICON_TradeRoute] handelsroutecapaciteit met 1. Buitenlandse [ICON_TradeRoute] handelsroutes naar deze stad leveren beide steden +2 [ICON_Gold] goud op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_RAJENDRA_CHOLA_EXPANSION2_ACTIVE">
+			<Text>+3 [ICON_Strength] gevechtskracht voor alle zeevarende eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_LEIF_ERIKSON_EXPANSION2_ACTIVE">
+			<Text>+1 zicht voor alle zeevarende eenheden. Alle zeevarende eenheden kunnen over oceaan varen zonder de normaal vereiste technologie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_CHING_SHIH_EXPANSION2_ACTIVE">
+			<Text>Verdien 500 [ICON_Gold] goud (op standaardsnelheid). Militaire eenheden krijgen +60% buit bij het plunderen van [ICON_TradeRoute] handelsroutes over zee.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_THEMISTOCLES_EXPANSION2_ACTIVE">
+			<Text>Creëert direct een quadrireem. +20% [ICON_Production] productie voor eenheden van de promotieklasse zeevarende afstandseenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_FRANCIS_DRAKE_EXPANSION2_ACTIVE">
+			<Text>Creëert direct een vrijbuiter met 1 promotieniveau. Militaire eenheden krijgen +50% buit bij het plunderen van [ICON_TradeRoute] handelsroutes over zee.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_HORATIO_NELSON_EXPANSION2_ACTIVE">
+			<Text>Bouwt direct een vuurtoren en scheepswerf in deze wijk. +50% flankeerbonus voor alle zeevarende eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRACE_HOPPER_EXPANSION2_ACTIVE">
+			<Text>Ontvang 2 willekeurig gekozen gratis technologieën.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_DOUGLAS_MACARTHUR_EXPANSION2_ACTIVE">
+			<Text>Creëert direct een tank met 1 promotieniveau. Geeft 1 [ICON_RESOURCE_Oil] olie per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_JOHN_ROCKEFELLER_EXPANSION2_ACTIVE">
+			<Text>Geeft 3 [ICON_RESOURCE_OIL] olie per beurt. Je [ICON_TradeRoute] handelsroutes leveren +2 [ICON_Gold] goud op voor elke strategische hulpbron in de stad van bestemming.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

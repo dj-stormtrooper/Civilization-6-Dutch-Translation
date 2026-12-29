@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_GODDESS_OF_FIRE_NAME">
+			<Text>Godin van het Vuur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_GODDESS_OF_FIRE_DESCRIPTION">
+			<Text>+2 [ICON_FAITH] geloof van geothermische spleten en vulkanische grond.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_GOD_OF_CRAFTSMEN_EXPANSION2_DESCRIPTION">
+			<Text>+1 [ICON_Production] productie en +1 [ICON_Faith] geloof van verbeterde strategische hulpbronnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_DIVINE_SPARK_EXPANSION2_DESCRIPTION">
+			<Text>+1 [ICON_GreatPerson] punt voor Belangrijke Personen van Heilige Plaatsen (profeet), campussen met een bibliotheek (wetenschapper) en Theaterpleinen met een amfitheater (schrijver).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_EARTH_GODDESS_EXPANSION2_DESCRIPTION">
+			<Text>+2 geloof [ICON_Faith] van gebiedsdelen met adembenemende aantrekkingskracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_GODDESS_OF_THE_HUNT_EXPANSION2_DESCRIPTION">
+			<Text>+1 [ICON_Food] voedsel en +1 [ICON_Production] productie van kampen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_GODDESS_OF_FESTIVALS_EXPANSION2_DESCRIPTION">
+			<Text>+1 [ICON_Culture] cultuur van plantages.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_FERTILITY_RITES_EXPANSION2_DESCRIPTION">
+			<Text>Ontvang bij het kiezen een bouwer in je hoofdstad. Steden groeien 10% sneller.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_RELIGIOUS_SETTLEMENTS_EXPANSION2_DESCRIPTION">
+			<Text>Ontvang bij het kiezen een kolonist in je hoofdstad. Grenzen breiden 15% sneller uit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_RIVER_GODDESS_EXPANSION2_DESCRIPTION">
+			<Text>+2 [ICON_Amenities] voorzieningen en +2 [ICON_Housing] huisvesting voor steden met een Heilige Plaats naast een rivier.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_LADY_OF_THE_REEDS_AND_MARSHES_EXPANSION2_DESCRIPTION">
+			<Text>+1 [ICON_Production] productie van moeras, oases en woestijn-overstromingsvlaktes.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

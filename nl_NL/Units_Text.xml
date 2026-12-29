@@ -239,7 +239,7 @@
 			<Text>Ondersteuningseenheid uit het moderne tijdperk. Geeft belegeringseenheden binnen 1 gebiedsdeel +1 [ICON_Range] reikwijdte.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MILITARY_ENGINEER_DESCRIPTION">
-			<Text>Ondersteuningseenheid uit de middeleeuwen. Vereist een wapenzaal om te produceren. Kan wegen, forten, landingsbanen en raketsilo's bouwen.</Text>
+			<Text>Ondersteuningseenheid uit de middeleeuwen. Vereist een wapenzaal om te produceren. Kan wegen, spoorwegen, forten, landingsbanen, raketsilo's en bergtunnels bouwen. Een bouwactie kan ook worden gebruikt om 20% van een kanaal- of damwijk te voltooien.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_ANTIAIR_GUN_DESCRIPTION">
 			<Text>Luchtafweereenheid uit het atoomtijdperk. Geeft dekking tegen luchtaanvallen tot 1 gebiedsdeel van het wapen.</Text>

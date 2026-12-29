@@ -1,0 +1,3311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_RIVER_CONCATENATION_STRING">
+			<Text>{1_BaseString}, {2_RiverName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RIVER_TOOLTIP_STRING">
+			<Text>Rivier(en): {1_BaseString}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ABUKUMA_RIVER_NAME">
+			<Text>Abukuma</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ACHELOUS_RIVER_NAME">
+			<Text>Achelous</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_AGNO_NAME">
+			<Text>Agno</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ALAZANI_RIVER_NAME">
+			<Text>Alazani</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_AMAZON_NAME">
+			<Text>Amazone</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_AMISKWASIPI_NAME">
+			<Text>Amiskwasîpi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_AMNOK_RIVER_NAME">
+			<Text>Amnok</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_AMU_DARYA_NAME">
+			<Text>Amu Darja</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_AMUR_NAME">
+			<Text>Amoer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_APURIMAQ_MAYU_NAME">
+			<Text>Apurimaq Mayu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ARAS_RIVER_NAME">
+			<Text>Aras</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ARKANSAS_NAME">
+			<Text>Arkansas</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ARNO_RIVER_NAME">
+			<Text>Arno</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ATBARAH_RIVER_NAME">
+			<Text>Atbarah</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ATHABASCA_RIVER_NAME">
+			<Text>Athabasca</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ATOYAC_RIVER_NAME">
+			<Text>Atoyac</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_AWRIQ_MAYU_NAME">
+			<Text>Awriq Mayu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_AYUNG_RIVER_NAME">
+			<Text>Ayung</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_BAHR_YUSSEF_NAME">
+			<Text>Bahr Yussef</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_BALSAS_NAME">
+			<Text>Balsas</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_BANI_RIVER_NAME">
+			<Text>Bani</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_BARADA_RIVER_NAME">
+			<Text>Barada</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_BARITO_RIVER_NAME">
+			<Text>Barito</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_BASSAC_RIVER_NAME">
+			<Text>Bassac</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_BATANGHARI_RIVER_NAME">
+			<Text>Batanghari</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_BEIRUT_RIVER_NAME">
+			<Text>Beirut</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_BENGAWAN_SOLO_RIVER_NAME">
+			<Text>Bengawan Solo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_BIO_BIO_NAME">
+			<Text>Bio-Bio</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_BRAHMAPUTRA_NAME">
+			<Text>Brahmaputra</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_BRISBANE_RIVER_NAME">
+			<Text>Brisbane</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_BUG_NAME">
+			<Text>Bug</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_BUKHAN_RIVER_NAME">
+			<Text>Bukhan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_CHINCHIPE_RIVER_NAME">
+			<Text>Chinchipe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_COATZACOALCOS_RIVER_NAME">
+			<Text>Coatzacoalcos</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_COLORADO_NAME">
+			<Text>Colorado</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_COLUMBIA_NAME">
+			<Text>Columbia</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_CONGO_NAME">
+			<Text>Congo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_COOPER_CREEK_NAME">
+			<Text>Cooper Creek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_DAL_NAME">
+			<Text>Dalälven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_DAMIETTA_RIVER_NAME">
+			<Text>Damiettetak</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_DANUBE_NAME">
+			<Text>Donau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_DARLING_NAME">
+			<Text>Darling</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_DAUGAVA_NAME">
+			<Text>Daugava</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_DELAWARE_NAME">
+			<Text>Delaware</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_DIYALA_RIVER_NAME">
+			<Text>Diyala</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_DNIEPER_NAME">
+			<Text>Dnjepr</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_DNIESTER_NAME">
+			<Text>Dnjestr</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_DON_NAME">
+			<Text>Don</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_DOURO_RIVER_NAME">
+			<Text>Douro</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_DUNAJEC_RIVER_NAME">
+			<Text>Dunajec</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_EBRO_NAME">
+			<Text>Ebro</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ELBE_NAME">
+			<Text>Elbe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ENGURI_RIVER_NAME">
+			<Text>Enguri</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_EUPHRATES_NAME">
+			<Text>Eufraat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_EUROTAS_NAME">
+			<Text>Eurotas</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_FORTH_NAME">
+			<Text>Forth</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_FRASER_RIVER_NAME">
+			<Text>Fraser</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_GAMBIA_RIVER_NAME">
+			<Text>Gambia</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_GANGES_NAME">
+			<Text>Ganges</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_GEUM_RIVER_NAME">
+			<Text>Geum</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_GLOMMA_NAME">
+			<Text>Glomma</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_GODAVARI_NAME">
+			<Text>Godavari</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_GREAT_ZAB_RIVER_NAME">
+			<Text>Grote Zab</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_GUADALQUIVIR_RIVER_NAME">
+			<Text>Guadalquivir</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_GUADIANA_RIVER_NAME">
+			<Text>Guadiana</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_GUDBRANDSDALSLAGEN_NAME">
+			<Text>Gudbrandsdalslågen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_HAI_NAME">
+			<Text>Hai</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_HALIACMON_RIVER_NAME">
+			<Text>Haliacmon</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_HAN_RIVER_NAME">
+			<Text>Han</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_HUTT_RIVER_NAME">
+			<Text>Hutt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_IJSSEL_RIVER_NAME">
+			<Text>IJssel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_IMJIN_RIVER_NAME">
+			<Text>Imjin</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_INDAL_RIVER_NAME">
+			<Text>Indal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_INDUS_NAME">
+			<Text>Indus</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_INKISI_RIVER_NAME">
+			<Text>Inkisi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_IRRAWADDY_NAME">
+			<Text>Irrawaddy</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ISHIKARI_RIVER_NAME">
+			<Text>Ishikari</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ITATA_RIVER_NAME">
+			<Text>Itata</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_JAJRUD_RIVER_NAME">
+			<Text>Jājrūd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_JORDAN_NAME">
+			<Text>Jordaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_JUCAR_RIVER_NAME">
+			<Text>Júcar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KAPUAS_NAME">
+			<Text>Kapuas</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KARKHEH_RIVER_NAME">
+			<Text>Karkheh</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KARUN_NAME">
+			<Text>Karun</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KASAI_NAME">
+			<Text>Kasai</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KATEPWEWI_SIPI_NAME">
+			<Text>Kātēpwēwi-sīpī</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KAVERI_RIVER_NAME">
+			<Text>Kaveri</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KAWARAU_RIVER_NAME">
+			<Text>Kawarau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KAWATIRI_RIVER_NAME">
+			<Text>Kawatiri</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KERULEN_RIVER_NAME">
+			<Text>Kerülen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KHABUR_RIVER_NAME">
+			<Text>Khabur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KISISKACIWANI_SIPIY_NAME">
+			<Text>Kisiskāciwani-sīpiy</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KITAKAMI_RIVER_NAME">
+			<Text>Kitakami</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KIZILIRMAK_NAME">
+			<Text>Kızılırmak</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KLARA_RIVER_NAME">
+			<Text>Klara</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KOROS_RIVER_NAME">
+			<Text>Körös</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KSHIPRA_RIVER_NAME">
+			<Text>Kshipra</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_KURA_NAME">
+			<Text>Koera</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_LEK_RIVER_NAME">
+			<Text>Lek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_LENA_NAME">
+			<Text>Lena</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_LIMPOPO_NAME">
+			<Text>Limpopo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_LITANI_NAME">
+			<Text>Litani</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_LOIRE_NAME">
+			<Text>Loire</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_LULE_RIVER_NAME">
+			<Text>Lule</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MACKENZIE_NAME">
+			<Text>Mackenzie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MADEIRA_NAME">
+			<Text>Madeira</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MAHAKAM_RIVER_NAME">
+			<Text>Mahakam</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MAIPO_RIVER_NAME">
+			<Text>Maipo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MAMBERAMO_RIVER_NAME">
+			<Text>Mamberamo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MANTO_SIPIY_NAME">
+			<Text>Mantō-sīpiy</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MAPOCHO_RIVER_NAME">
+			<Text>Mapocho</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MAREB_RIVER_NAME">
+			<Text>Mareb</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MARITSA_RIVER_NAME">
+			<Text>Maritsa</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MATA_AU_RIVER_NAME">
+			<Text>Mata-Au</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MAULE_RIVER_NAME">
+			<Text>Maule</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MEDJERDA_RIVER_NAME">
+			<Text>Medjerda</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MEKONG_NAME">
+			<Text>Mekong</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MEUSE_NAME">
+			<Text>Maas</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MISSISSIPPI_NAME">
+			<Text>Mississippi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MISSOURI_NAME">
+			<Text>Missouri</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MIXTECO_RIVER_NAME">
+			<Text>Mixteco</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MOGAMI_RIVER_NAME">
+			<Text>Mogami</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MTKVARI_RIVER_NAME">
+			<Text>Mtkvari</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MURAT_RIVER_NAME">
+			<Text>Murat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MURRAY_NAME">
+			<Text>Murray</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MURRUMBIDGEE_NAME">
+			<Text>Murrumbidgee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MUSI_RIVER_NAME">
+			<Text>Musi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_NAKDONG_NAME">
+			<Text>Nakdong</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_NAREW_RIVER_NAME">
+			<Text>Narew</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_NARMADA_RIVER_NAME">
+			<Text>Narmada</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_NESTOS_RIVER_NAME">
+			<Text>Nestos</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_NIGER_NAME">
+			<Text>Niger</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_NILE_NAME">
+			<Text>Nijl</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_NORTHERN_DVINA_NAME">
+			<Text>Noordelijke Dvina</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_NOTEC_RIVER_NAME">
+			<Text>Noteć</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_NUMEDAL_RIVER_NAME">
+			<Text>Numedal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_OB_NAME">
+			<Text>Ob</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_OCHEKWI_SIPI_NAME">
+			<Text>Ochekwi-Sipi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ODER_NAME">
+			<Text>Oder</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_OFANTO_RIVER_NAME">
+			<Text>Ofanto</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_OHIO_NAME">
+			<Text>Ohio</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_OKAVANGO_NAME">
+			<Text>Okavango</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ORANGE_NAME">
+			<Text>Oranjerivier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ORINOCO_NAME">
+			<Text>Orinoco</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ORKHON_NAME">
+			<Text>Orchon</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ORONTES_RIVER_NAME">
+			<Text>Orontes</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_OTRA_RIVER_NAME">
+			<Text>Otra</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_PAPALOAPAN_RIVER_NAME">
+			<Text>Papaloapan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_PARAGUAY_NAME">
+			<Text>Paraguay</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_PARANA_NAME">
+			<Text>Paraná</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_PAROO_RIVER_NAME">
+			<Text>Paroo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_PEARL_NAME">
+			<Text>Parelrivier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_PO_NAME">
+			<Text>Po</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_POTOMAC_NAME">
+			<Text>Potomac</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_POWINIGOW_NAME">
+			<Text>Powinigow Sipi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_PUTUMAYU_NAME">
+			<Text>Putumayu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RABA_RIVER_NAME">
+			<Text>Rába</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RAKAIA_RIVER_NAME">
+			<Text>Rakaia</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RANGATIKEI_RIVER_NAME">
+			<Text>Rangatikei</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RAUMA_RIVER_NAME">
+			<Text>Rauma</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RED_NAME">
+			<Text>Rode Rivier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RHINE_NAME">
+			<Text>Rijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RHONE_NAME">
+			<Text>Rhône</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RIO_GRANDE_NAME">
+			<Text>Rio Grande</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RIO_NEGRO_NAME">
+			<Text>Río Negro</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RIONI_RIVER_NAME">
+			<Text>Rioni</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RIVER_AVON_NAME">
+			<Text>Avon</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RIVER_CLYDE_NAME">
+			<Text>Clyde</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RIVER_DEE_NAME">
+			<Text>Dee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RIVER_EDEN_NAME">
+			<Text>Eden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RIVER_GREAT_OUSE_NAME">
+			<Text>Great Ouse</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RIVER_SEVERN_NAME">
+			<Text>Severn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RIVER_SPEY_NAME">
+			<Text>Spey</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RIVER_TAY_NAME">
+			<Text>Tay</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RIVER_TEES_NAME">
+			<Text>Tees</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RIVER_TRENT_NAME">
+			<Text>Trent</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RIVER_WELLAND_NAME">
+			<Text>Welland</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ROSETTA_RIVER_NAME">
+			<Text>Rosettatak</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_RUBICON_NAME">
+			<Text>Rubicon</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SAINT_LAWRENCE_NAME">
+			<Text>Saint Lawrencerivier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SAKARYA_RIVER_NAME">
+			<Text>Sakarya</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SALWEEN_NAME">
+			<Text>Salween</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SAN_RIVER_NAME">
+			<Text>San</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SANKARANI_RIVER_NAME">
+			<Text>Sankarani</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SANKURU_RIVER_NAME">
+			<Text>Sankuru</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SAO_FRANCISCO_NAME">
+			<Text>São Francisco</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SARASWATI_NAME">
+			<Text>Saraswati</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SCHELDT_RIVER_NAME">
+			<Text>Schelde</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SE_KONG_RIVER_NAME">
+			<Text>Se Kong</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SEFID_RIVER_NAME">
+			<Text>Sefīd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SEINE_NAME">
+			<Text>Seine</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SENEGAL_RIVER_NAME">
+			<Text>Senegal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SEOMJIN_RIVER_NAME">
+			<Text>Seomjin</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SHINANO_NAME">
+			<Text>Shinano</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SONGHUA_RIVER_NAME">
+			<Text>Songhua</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SREPOK_RIVER_NAME">
+			<Text>Srepok</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_STRUMA_RIVER_NAME">
+			<Text>Struma</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SUSQUEHANNA_NAME">
+			<Text>Susquehanna</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SYR_DARYA_NAME">
+			<Text>Syr Darja</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TAGUS_NAME">
+			<Text>Taag</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TAPISKWAN_SIPI_NAME">
+			<Text>Tapiskwan Sipi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TARIM_NAME">
+			<Text>Tarim</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TE_AWAKAIRANGI_NAME">
+			<Text>Te Awakairangi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TEHUANTEPEC_RIVER_NAME">
+			<Text>Tehuantepec</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TENRYU_RIVER_NAME">
+			<Text>Tenryu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TESHIO_RIVER_NAME">
+			<Text>Teshio</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_THAMES_NAME">
+			<Text>Theems</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TIBER_NAME">
+			<Text>Tiber</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TIGRIS_NAME">
+			<Text>Tigris</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TISZA_RIVER_NAME">
+			<Text>Tisza</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TOCANTINS_NAME">
+			<Text>Tocantins</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TOLTEN_RIVER_NAME">
+			<Text>Toltén</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TONALA_RIVER_NAME">
+			<Text>Tonalá</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TONE_RIVER_NAME">
+			<Text>Tone</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TONGARIRO_RIVER_NAME">
+			<Text>Tongariro</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TONLE_SAN_RIVER_NAME">
+			<Text>Tonlé San</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TONLE_SAP_RIVER_NAME">
+			<Text>Tonlé Sap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TORNE_RIVER_NAME">
+			<Text>Torne</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TRUFUL_TRUFUL_RIVER_NAME">
+			<Text>Truful-Truful</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TSHUAPA_RIVER_NAME">
+			<Text>Tshuapa</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TUGELA_RIVER_NAME">
+			<Text>Tugela</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_TUUL_RIVER_NAME">
+			<Text>Tuul</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_UCAYALI_NAME">
+			<Text>Ucayali</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_UMFOLOZI_RIVER_NAME">
+			<Text>Umfolozi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_UMZIMKULU_RIVER_NAME">
+			<Text>Umzimkulu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_UMZINYATHI_RIVER_NAME">
+			<Text>uMzinyathi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_URAL_NAME">
+			<Text>Oeral</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_VARDAR_NAME">
+			<Text>Vardar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_VISTULA_NAME">
+			<Text>Wisła</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_VOLGA_NAME">
+			<Text>Wolga</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WAAL_RIVER_NAME">
+			<Text>Waal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WADI_AL_BATIN_NAME">
+			<Text>Wadi Al-Batin</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WADI_AL_RUMMAH_NAME">
+			<Text>Wadi al-Rummah</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WADI_HANIFA_NAME">
+			<Text>Wadi Hanifa</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WAIAPU_RIVER_NAME">
+			<Text>Waiapu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WAIAU_RIVER_NAME">
+			<Text>Waiau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WAIKATO_NAME">
+			<Text>Waikato</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WAIMAKARIRI_RIVER_NAME">
+			<Text>Waimakariri</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WAITAKI_RIVER_NAME">
+			<Text>Waitaki</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WALLAQA_MAYU_NAME">
+			<Text>Wallaqa Mayu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WARREGO_RIVER_NAME">
+			<Text>Warrego</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WARTA_RIVER_NAME">
+			<Text>Warta</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WAZALAFKEN_RIVER_NAME">
+			<Text>Wazalafken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WEI_NAME">
+			<Text>Wei</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WESER_RIVER_NAME">
+			<Text>Weser</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WHANGANUI_RIVER_NAME">
+			<Text>Whanganui</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WILLKAMAYU_NAME">
+			<Text>Willkamayu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WISLOKA_RIVER_NAME">
+			<Text>Wisłoka</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_WUSKWI_SIPI_NAME">
+			<Text>Wuskwi Sipi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_YAMUNA_RIVER_NAME">
+			<Text>Yamuna</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_YANGTZE_NAME">
+			<Text>Jangtsekiang</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_YELLOW_NAME">
+			<Text>Gele Rivier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_YENISEI_NAME">
+			<Text>Jenisej</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_YESILIRMAK_RIVER_NAME">
+			<Text>Yeşilırmak</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_YUKON_NAME">
+			<Text>Yukon</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ZAGYVA_RIVER_NAME">
+			<Text>Zagyva</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ZAMBEZI_NAME">
+			<Text>Zambezi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ZAVKHAN_RIVER_NAME">
+			<Text>Zavkhan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ZAYANDE_RIVER_NAME">
+			<Text>Zāyandé</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_VOLCANO_TOOLTIP_STRING">
+			<Text>{1_VolcanoName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_VOLCANO_ACTIVE_STRING">
+			<Text>(actief)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_VOLCANO_ERUPTING_STRING">
+			<Text>(barst uit)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_AGRI_DAGI_NAME">
+			<Text>Ağrı Dağı</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_AGUNG_NAME">
+			<Text>Agung</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_ALLARPS_BJAR_VOLCANO_NAME">
+			<Text>Allarps Bjär</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_AMBRYM_NAME">
+			<Text>Ambrym</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_ARARAT_NAME">
+			<Text>Ararat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_ARTHURS_SEAT_NAME">
+			<Text>Arthur's Seat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_ASAMA_NAME">
+			<Text>Asama</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_ASKJA_NAME">
+			<Text>Askja</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_AVACHINSKY_NAME">
+			<Text>Avatsjinski</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_BALLS_PYRAMID_NAME">
+			<Text>Ball's Pyramid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_BARREN_NAME">
+			<Text>Barren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_BAYUDA_NAME">
+			<Text>Vulkaanveld Bayuda</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_BEERENBERG_NAME">
+			<Text>Beerenberg</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_BEZYMIANNY_NAME">
+			<Text>Bezymjanny</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_BUDJ_BIM_NAME">
+			<Text>Budj Bim</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_CATOCA_VOLCANO_NAME">
+			<Text>Catoca</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_CHHACHANI_NAME">
+			<Text>Chhachani</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_CITLALTEPETL_NAME">
+			<Text>Citlaltépetl</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_CHI_GAG_NAME">
+			<Text>Chi'gag</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_COLIMA_NAME">
+			<Text>Volcán de Colima</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_COSIGUINA_NAME">
+			<Text>Cosigüina</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_DAMAVAND_NAME">
+			<Text>Damavand</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_ELBRUS_NAME">
+			<Text>Elbroes</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_EREBUS_NAME">
+			<Text>Mount Erebus</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_ERTA_ALE_NAME">
+			<Text>Erta Ale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_ETNA_NAME">
+			<Text>Etna</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_FRUALID_VOLCANO_NAME">
+			<Text>Frualid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_FUJI_NAME">
+			<Text>Fuji</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_GALERAS_NAME">
+			<Text>Galeras</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_GALLABJER_VOLCANO_NAME">
+			<Text>Gällabjer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_GALUNGGUNG_NAME">
+			<Text>Galunggung</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_GRIMSVOTN_NAME">
+			<Text>Grímsvötn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_HAKON_MOSBY_VOLCANO_NAME">
+			<Text>Håkon Mosby</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_HALEAKALA_NAME">
+			<Text>Haleakalā</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_HALLASAN_NAME">
+			<Text>Hallasan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_HAMPATU_NAME">
+			<Text>Hamp'atu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_HARRAT_KHAYBAR_NAME">
+			<Text>Harrat Khaybar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_HUAYNAPUTINA_NAME">
+			<Text>Waynaputina</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_HUDSON_NAME">
+			<Text>Mount Hudson</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_ILOPANGO_NAME">
+			<Text>Ilopango</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_KAZBEK_NAME">
+			<Text>Kazbek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_KELUD_NAME">
+			<Text>Kelud</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_KHORGO_NAME">
+			<Text>Khorgo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_KILAUEA_NAME">
+			<Text>Kīlauea</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_KORYAKSKY_NAME">
+			<Text>Korjakski</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_KRAKATOA_NAME">
+			<Text>Krakatau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_LAACHER_SEE_NAME">
+			<Text>Laacher See</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_LARDERELLO_VOLCANO_NAME">
+			<Text>Larderello</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_LAUTARO_VOLCANO_NAME">
+			<Text>Lautaro</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_LILLO_VOLCANO_NAME">
+			<Text>Lillö</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_LLAIMA_VOLCANO_NAME">
+			<Text>Llaima</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_LONQUIMAY_VOLCANO_NAME">
+			<Text>Lonquimay</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_MAUNA_LOA_NAME">
+			<Text>Mauna Loa</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_MAWSON_PEAK_NAME">
+			<Text>Mawson Peak</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_MAYON_NAME">
+			<Text>Mayon</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_MERAPI_NAME">
+			<Text>Merapi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_METHANA_VOLCANO_NAME">
+			<Text>Methana</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_MOUNT_ERCIYES_NAME">
+			<Text>Erciyes</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_MOUNT_HASAN_NAME">
+			<Text>Hasan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_MOUNT_HYPIPAMEE_NAME">
+			<Text>Mount Hypipamee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_MOUNT_NAPIER_NAME">
+			<Text>Mount Napier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_MOUNT_SABALAN_NAME">
+			<Text>Sabalan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_MOUNT_TARANAKI_NAME">
+			<Text>Taranaki Maunga</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_MOUNT_TIBROGARGAN_NAME">
+			<Text>Mount Tibrogargan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_MOUNT_TONGARIRO_NAME">
+			<Text>Tongariro</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_NABRO_NAME">
+			<Text>Nabro</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_NEMRUT_NAME">
+			<Text>Nemrut</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_NEVADO_DEL_RUIZ_NAME">
+			<Text>Nevado del Ruiz</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_NGAURUHOE_NAME">
+			<Text>Ngauruhoe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_NISYROS_NAME">
+			<Text>Nisyros</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_NOVARUPTA_NAME">
+			<Text>Novarupta</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_NYIRAGONGO_NAME">
+			<Text>Nyiragongo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_OJOS_DEL_SALADO_NAME">
+			<Text>Ojos del Salado</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_OSTRZYCA_NAME">
+			<Text>Ostrzyca</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_PAEKTU_NAME">
+			<Text>Paektu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_PELEE_NAME">
+			<Text>Mont Pelée</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_PHANOM_RUNG_VOLCANO_NAME">
+			<Text>Phanom Rung</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_PHLEGRAEAN_FIELDS_NAME">
+			<Text>Flegreïsche Velden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_PICO_DO_CABUGI_NAME">
+			<Text>Pico do Cabugi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_PIHANGA_NAME">
+			<Text>Pihanga</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_PILLANZEGUN_NAME">
+			<Text>Pillañzegüñ</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_PINATUBO_NAME">
+			<Text>Pinatubo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_POPOCATEPETL_NAME">
+			<Text>Popōcatepētl</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_PUY_DE_DOME_NAME">
+			<Text>Puy de Dôme</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_QUIZAPU_NAME">
+			<Text>Quizapú</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_QURUPUNA_NAME">
+			<Text>Qurupuna</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_RAINIER_NAME">
+			<Text>Mount Rainier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_RALLATE_VOLCANO_NAME">
+			<Text>Rallate</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_RANGITOTO_NAME">
+			<Text>Rangitoto</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_RUAPEHU_NAME">
+			<Text>Ruapehu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_RUCAPILLAN_NAME">
+			<Text>Rucapillan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_SAHAND_NAME">
+			<Text>Sahand</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_SAINT_HELENS_NAME">
+			<Text>Mount Saint Helens</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_SAKURAJIMA_NAME">
+			<Text>Sakurajima</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_SANTA_MARIA_NAME">
+			<Text>Gagxanul</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_SAWANQAYA_NAME">
+			<Text>Sawanqaya</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_SCENERY_NAME">
+			<Text>Mount Scenery</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_SEMERU_NAME">
+			<Text>Semeru</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_SHIVELUCH_NAME">
+			<Text>Sjiveloetsj</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_SOLLIPULLI_NAME">
+			<Text>Sollipulli</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_SOUFRIERE_NAME">
+			<Text>Soufrière Hills</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_STROMBOLI_NAME">
+			<Text>Stromboli</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_TAAL_NAME">
+			<Text>Taal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_TAMBORA_NAME">
+			<Text>Tambora</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_TARAWERA_NAME">
+			<Text>Tarawera</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_TAUPO_NAME">
+			<Text>Taupo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_TEIDE_NAME">
+			<Text>Teide</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_THERA_NAME">
+			<Text>Thera</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_TSEAX_CONE_NAME">
+			<Text>Tseax Cone</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_ULAWUN_NAME">
+			<Text>Ulawun</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_UNDARA_VOLCANO_NAME">
+			<Text>Undara</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_UNZEN_NAME">
+			<Text>Unzen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_UWINAS_NAME">
+			<Text>Uwinas</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_VULSINI_NAME">
+			<Text>Vulsini</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_WHAKAARI_NAME">
+			<Text>Whakaari</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_YAK_LOUM_NAME">
+			<Text>Yeak Laom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_YELLOWSTONE_NAME">
+			<Text>Yellowstonecaldera</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_ZUIDWAL_VOLCANO_NAME">
+			<Text>Zuidwalvulkaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_AKAISHI_NAME">
+			<Text>Akaishigebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ALADAGH_MOUNTAINS_NAME">
+			<Text>Aladaghgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ALADAGLAR_MOUNTAINS_NAME">
+			<Text>Aladağlargebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ALASKAN_NAME">
+			<Text>Alaskagebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ALAY_MOUNTAINS_NAME">
+			<Text>Alaygebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ALBORZ_NAME">
+			<Text>Alborzgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ALEUTIANS_NAME">
+			<Text>Aleoetengebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ALPS_NAME">
+			<Text>Alpen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ALTAI_NAME">
+			<Text>Altaj</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ANDES_NAME">
+			<Text>Andes</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ANNAMITES_NAME">
+			<Text>Annamitisch Gebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ANTILIBANUS_MOUNTAINS_NAME">
+			<Text>Anti-Libanon</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_APENNINES_NAME">
+			<Text>Apennijnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_APPALACHIANS_NAME">
+			<Text>Appalachen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ARAKAN_NAME">
+			<Text>Arakangebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ARAVALLI_RANGE_NAME">
+			<Text>Aravalligebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ARROCHAR_ALPS_NAME">
+			<Text>Arrocharalpen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ASIR_NAME">
+			<Text>Asirgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ATLAS_NAME">
+			<Text>Atlasgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_BAEKDUDAEGAN_NAME">
+			<Text>Baekdudaegan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_BAIKAL_MOUNTAINS_NAME">
+			<Text>Baikalgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_BALKANS_NAME">
+			<Text>Balkangebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_BALELES_MOUNTAINS_NAME">
+			<Text>Balelesgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_BAMBOUK_MOUNTAINS_NAME">
+			<Text>Bamboukgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_BANDIAGARA_ESCARPMENT_NAME">
+			<Text>Klif van Bandiagara</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_BARGYLUS_MOUNTAINS_NAME">
+			<Text>Bargylusgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_BARISAN_NAME">
+			<Text>Barisangebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_BESKIDY_MOUNTAINS_NAME">
+			<Text>Beskiden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_BIESZCZADY_MOUNTAINS_NAME">
+			<Text>Bieszczadygebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_BLACK_FOREST_MOUNTAINS_NAME">
+			<Text>Zwarte Woud</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_BLUE_MOUNTAINS_NAME">
+			<Text>Blue Mountains</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_BUKK_MOUNTAINS_NAME">
+			<Text>Bükkgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CAIRNGORMS_NAME">
+			<Text>Cairngorms</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CANTABRICA_NAME">
+			<Text>Cantabrisch Gebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CARPATHIANS_NAME">
+			<Text>Karpaten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CASCADES_NAME">
+			<Text>Cascadegebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CAUCASUS_NAME">
+			<Text>Kaukasus</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CHERSKY_NAME">
+			<Text>Tsjerskigebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CHEVIOT_HILLS_NAME">
+			<Text>Cheviot Hills</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CHIANTI_MOUNTAINS_NAME">
+			<Text>Chiantigebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_COAST_NAME">
+			<Text>Coast Mountains</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CORDILLERA_DE_QUEULE_NAME">
+			<Text>Cordillera de Queule</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CORDILLERA_DEL_CONDOR_NAME">
+			<Text>Cordillera del Cóndor</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CORDILLERA_DEL_MAHUIDANCHE_NAME">
+			<Text>Cordillera del Mahuidanche</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CORDILLERAS_BETICAS_NAME">
+			<Text>Betische Cordillera</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CRYSTAL_MOUNTAINS_NAME">
+			<Text>Kristalgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CUILLIN_NAME">
+			<Text>Cuillin</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CUMBRIAN_FELLS_NAME">
+			<Text>Cumbrian Fells</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_DAMREI_MOUNTAINS_NAME">
+			<Text>Dâmreigebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_DANGREK_MOUNTAINS_NAME">
+			<Text>Dângrêkgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_DINARIDES_NAME">
+			<Text>Dinarische Alpen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_DOLOMITES_NAME">
+			<Text>Dolomieten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_DONGDAE_MOUNTAINS_NAME">
+			<Text>Dongdaegebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_DOVREFJELL_NAME">
+			<Text>Dovrefjell</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_DRAKENSBERG_NAME">
+			<Text>Drakensberg</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ESPINHACO_MOUNTAINS_NAME">
+			<Text>Espinhaçogebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_GAGRA_RANGE_NAME">
+			<Text>Gagragebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_GALICIAN_MASSIF_NAME">
+			<Text>Galicisch Massief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_GEBEL_AL_AIN_NAME">
+			<Text>Gebel al-Ain</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_GHATS_NAME">
+			<Text>Ghats</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_GISSAR_RANGE_NAME">
+			<Text>Gissargebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_GRAMPIANS_NAME">
+			<Text>Grampians</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_GREAT_DIVIDING_NAME">
+			<Text>Groot Australisch Scheidingsgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_GWAZHAL_NAME">
+			<Text>Gwazhał</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_HAMERSLEY_RANGE_NAME">
+			<Text>Hamersleygebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_HAMRIN_MOUNTAINS_NAME">
+			<Text>Hamringebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_HARDANGERVIDDA_NAME">
+			<Text>Hardangervidda</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_HARZ_NAME">
+			<Text>Harz</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_HENGDUAN_NAME">
+			<Text>Hengduangebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_HIDA_MOUNTAINS_NAME">
+			<Text>Hidagebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_HIJAZ_MOUNTAINS_NAME">
+			<Text>Hidjazgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_HIMALAYAS_NAME">
+			<Text>Himalaya</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_HINDU_KUSH_NAME">
+			<Text>Hindu Kush</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_HOGGAR_NAME">
+			<Text>Ahaggar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_HOMBORI_MOUNTAINS_NAME">
+			<Text>Homborigebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_HONDSRUG_NAME">
+			<Text>Hondsrug</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_HUIARAU_RANGE_NAME">
+			<Text>Huiaraugebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_IYANG_ARGAPURA_MOUNTAINS_NAME">
+			<Text>Iyang-Argapuragebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_JABAL_HARAZ_NAME">
+			<Text>Jabal Haraz</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_JEBEL_ABYAD_PLATEAU_NAME">
+			<Text>Jebel-Abyadplateau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_JEBEL_NAGASHUSH_NAME">
+			<Text>Jebel Nagashush</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_JOTUNHEIMEN_NAME">
+			<Text>Jotunheimen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_JURA_MOUNTAINS_NAME">
+			<Text>Jura</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KACKAR_MOUNTAINS_NAME">
+			<Text>Kaçkargebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KAIKOURA_RANGE_NAME">
+			<Text>Kaikouragebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KAIMAI_RANGE_NAME">
+			<Text>Kaimaigebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KAMIKOCHI_NAME">
+			<Text>Kamikōchi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KANANASKIS_RANGE_NAME">
+			<Text>Kananaskisgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KARAKORAM_NAME">
+			<Text>Karakoram</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KARKAS_MOUNTAINS_NAME">
+			<Text>Karkasgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KARKONOSZE_MOUNTAINS_NAME">
+			<Text>Reuzengebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KEBNEKAISE_MASSIF_NAME">
+			<Text>Kebnekaisemassief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KHANGAI_MOUNTAINS_NAME">
+			<Text>Changajgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KHENTII_MOUNTAINS_NAME">
+			<Text>Chentiigebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KHINGAN_NAME">
+			<Text>Hinggangebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KISO_MOUNTAINS_NAME">
+			<Text>Kisogebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KOPET_DAG_RANGE_NAME">
+			<Text>Kopet-Dag</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KOSZEG_MOUNTAINS_NAME">
+			<Text>Kőszeggebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KOYTENDAG_RANGE_NAME">
+			<Text>Köýtendag</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KRAVANH_MOUNTAINS_NAME">
+			<Text>Krâvanhgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_KUNLUN_NAME">
+			<Text>Kunlungebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_LEBANON_NAME">
+			<Text>Libanongebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_LEBOMBO_MOUNTAINS_NAME">
+			<Text>Lebombogebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_LEFKA_ORI_NAME">
+			<Text>Lefka Ori</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_LIKHI_RANGE_NAME">
+			<Text>Likhigebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_LOWER_RHINE_HEIGHTS_NAME">
+			<Text>Nederrijnse Heuvelrug</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_MACDONNELL_RANGE_NAME">
+			<Text>MacDonnellgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_MACKENZIE_NAME">
+			<Text>Mackenziegebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_MANDING_MOUNTAINS_NAME">
+			<Text>Mandinggebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_MANTIQUEIRA_NAME">
+			<Text>Mantiqueiragebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_MASSIF_CENTRAL_NAME">
+			<Text>Centraal Massief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_MATRA_MOUNTAINS_NAME">
+			<Text>Mátragebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_MERATUS_MOUNTAINS_NAME">
+			<Text>Meratusgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_MESKHETI_RANGE_NAME">
+			<Text>Meskhetigebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_MONADH_LIATH_NAME">
+			<Text>Monadh Liath</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_MONT_BLANC_MASSIF_NAME">
+			<Text>Mont Blancmassief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_MONTES_DE_TOLEDO_NAME">
+			<Text>Montes de Toledo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_NAHUELBUTA_RANGE_NAME">
+			<Text>Nahuelbutagebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_NEBLINA_MASSIF_NAME">
+			<Text>Neblinamassief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_NIKANASSIN_RANGE_NAME">
+			<Text>Nikanassingebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_NORRA_STORFJALLET_NAME">
+			<Text>Norra Storfjället</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_NORTH_YORK_MOORS_NAME">
+			<Text>North York Moors</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_NUBA_NAME">
+			<Text>Nubagebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_NUR_MOUNTAINS_NAME">
+			<Text>Nurgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_OWEN_STANLEY_NAME">
+			<Text>Owen Stanleygebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ORE_MOUNTAINS_NAME">
+			<Text>Ertsgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_PACARAIMA_MOUNTAINS_NAME">
+			<Text>Pacaraimagebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_PAMIRS_NAME">
+			<Text>Pamir</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_PATKAI_NAME">
+			<Text>Patkaigebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_PELION_RANGE_NAME">
+			<Text>Peliongebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_PENNINE_CHAIN_NAME">
+			<Text>Pennines</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_PINDUS_NAME">
+			<Text>Pindusgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_PIR_PANJAL_RANGE_NAME">
+			<Text>Pir Panjalgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_PONTIC_ALPS_NAME">
+			<Text>Pontisch Gebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_PURVANCHAL_RANGE_NAME">
+			<Text>Purvanchalgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_PUTORANA_PLATEAU_NAME">
+			<Text>Poetoranaplateau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_PYRENEES_NAME">
+			<Text>Pyreneeën</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_QANDIL_MOUNTAINS_NAME">
+			<Text>Qandilgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_QINLING_NAME">
+			<Text>Qinling</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_RAUKUMARA_RANGE_NAME">
+			<Text>Raukumaragebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_RED_SEA_HILLS_NAME">
+			<Text>Rode-Zeeheuvels</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_RHODOPES_NAME">
+			<Text>Rodopegebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_RIMUTAKA_RANGE_NAME">
+			<Text>Rimutakagebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ROCKIES_NAME">
+			<Text>Rocky Mountains</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_RONDANE_MASSIF_NAME">
+			<Text>Rondanemassief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_RWENZORIS_NAME">
+			<Text>Ruwenzori</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SALLANDSE_HILL_RIDGE_NAME">
+			<Text>Sallandse Heuvelrug</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SARAWAT_MOUNTAINS_NAME">
+			<Text>Sarawatgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SATPURA_RANGE_NAME">
+			<Text>Satpuragebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SAYAN_MOUNTAINS_NAME">
+			<Text>Sajangebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SCANDES_NAME">
+			<Text>Scandinavisch Hoogland</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SEMIENS_NAME">
+			<Text>Semiengebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SERRA_DA_CHELA_NAME">
+			<Text>Serra da Chela</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SERRA_DA_LEBA_NAME">
+			<Text>Serra da Leba</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SERRA_DO_MAR_NAME">
+			<Text>Serra do Mar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SERRA_DO_MOCO_NAME">
+			<Text>Serra do Môco</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SERRA_DOS_ORGAOS_NAME">
+			<Text>Serra dos Órgãos</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SERRA_LONDANUIMA_NAME">
+			<Text>Serra Londanuima</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SHROPSHIRE_HILLS_NAME">
+			<Text>Shropshire Hills</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SIBILLINI_MOUNTAINS_NAME">
+			<Text>Monti Sibillini</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SIERRA_CHICHINAUTZIN_NAME">
+			<Text>Sierra Chichinautzin</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SIERRA_DE_LOS_TUXTLAS_NAME">
+			<Text>Sierra de Los Tuxtlas</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SIERRA_DE_TAMAULIPAS_NAME">
+			<Text>Sierra de Tamaulipas</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SIERRA_MADRES_NAME">
+			<Text>Sierra Madre</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SIERRA_NEVADAS_NAME">
+			<Text>Sierra Nevada</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SINAI_HIGH_MOUNTAINS_NAME">
+			<Text>Hoge Sinaïgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SINJAR_MOUNTAINS_NAME">
+			<Text>Sinjargebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SNOWY_MOUNTAINS_NAME">
+			<Text>Snowy Mountains</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SOBAEK_MOUNTAINS_NAME">
+			<Text>Sobaekgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_STANOVOY_MOUNTAINS_NAME">
+			<Text>Stanovojgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SYLAN_NAME">
+			<Text>Sylan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_TAEBAEK_MOUNTAINS_NAME">
+			<Text>Taebaekgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_TALYSH_MOUNTAINS_NAME">
+			<Text>Talyshgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_TARARUA_RANGE_NAME">
+			<Text>Tararuagebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_TATRA_MOUNTAINS_NAME">
+			<Text>Tatra</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_TAURUS_NAME">
+			<Text>Taurusgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_TAYGETUS_MASSIF_NAME">
+			<Text>Taygetosgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_TENGGER_MASSIF_NAME">
+			<Text>Tenggermassief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_THURINGIAN_FOREST_MOUNTAINS_NAME">
+			<Text>Thüringer Woud</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_TIBESTI_NAME">
+			<Text>Tibestigebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_TIEN_SHAN_NAME">
+			<Text>Tiensjan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_TIRITIRI_O_TE_MOANA_NAME">
+			<Text>Tiritiri-o-te-moana</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_TITIWANGSA_NAME">
+			<Text>Titiwangsagebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_TRIALETI_RANGE_NAME">
+			<Text>Trialetigebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_URALS_NAME">
+			<Text>Oeral</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_URUPAMPA_RANGE_NAME">
+			<Text>Urupampagebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_UTRECHT_HILL_RIDGE_NAME">
+			<Text>Utrechtse Heuvelrug</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_VELUWE_NAME">
+			<Text>Veluwe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_VERKHOYANSK_NAME">
+			<Text>Verchojanskgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_VERMILION_RANGE_NAME">
+			<Text>Vermiliongebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_VERMIO_MOUNTAINS_NAME">
+			<Text>Vermiogebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_VINDHAYA_RANGE_NAME">
+			<Text>Vindhayagebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_VORAS_MOUNTAIN_RANGE_NAME">
+			<Text>Vorasgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_VOSGES_NAME">
+			<Text>Vogezen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_WAYTAPALLANA_WALLA_NAME">
+			<Text>Waytapallana Walla</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_WAYWASH_WALLA_NAME">
+			<Text>Waywash Walla</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_WILLKANUTA_RANGE_NAME">
+			<Text>Willkanutagebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_WILLKAPAMPA_RANGE_NAME">
+			<Text>Willkapampagebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_YANA_WALLA_NAME">
+			<Text>Yana Walla</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_YEONGNAM_ALPS_NAME">
+			<Text>Yeongnamalpen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_YURAQ_WALLA_NAME">
+			<Text>Yuraq Walla</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ZAGROS_NAME">
+			<Text>Zagrosgebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ZARAFSHAN_RANGE_NAME">
+			<Text>Zarafshangebergte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_ZEMPOALTEPETL_NAME">
+			<Text>Zempoaltépetl</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_ACCONA_DESERT_NAME">
+			<Text>Acconawoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_AL_DAHNA_DESERT_NAME">
+			<Text>Al-Dahnāwoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_AL_NAFUD_NAME">
+			<Text>Al-Nafūd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_ARABIAN_NAME">
+			<Text>Arabische Woestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_ATACAMA_NAME">
+			<Text>Atacamawoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_BAYUDA_DESERT_NAME">
+			<Text>Bayudawoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_BLEDOWSKA_DESERT_NAME">
+			<Text>Błędowskawoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_CHIHUAHUAN_NAME">
+			<Text>Chihuahuawoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_COLORADO_PLATEAU_NAME">
+			<Text>Coloradoplateau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_DANAKIL_NAME">
+			<Text>Danakilwoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_DASHT_E_MARGO_NAME">
+			<Text>Dasht-e Margo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_EL_DJOUF_NAME">
+			<Text>El Djouf</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_GIBSON_NAME">
+			<Text>Gibsonwoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_GOBI_NAME">
+			<Text>Gobiwoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_GREAT_BASIN_NAME">
+			<Text>Great Basinwoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_GREAT_SAND_SEA_NAME">
+			<Text>Grote Zandzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_GREAT_SANDY_NAME">
+			<Text>Grote Zandwoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_GREAT_VICTORIA_NAME">
+			<Text>Grote Victoriawoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_HAMAD_NAME">
+			<Text>Hamadwoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_KALAHARI_NAME">
+			<Text>Kalahari</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_KARAKUM_NAME">
+			<Text>Karakum</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_KARAPINAR_DESERT_NAME">
+			<Text>Karapınarwoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_KAVIR_NAME">
+			<Text>Dasht-e Kavir</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_KYZYLKUM_NAME">
+			<Text>Kyzylkum</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_LEMNOS_DESERT_NAME">
+			<Text>Lemnoswoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_LIBYAN_NAME">
+			<Text>Libische Woestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_LUT_NAME">
+			<Text>Dasht-e Lut</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_MANIOTOTO_NAME">
+			<Text>Maniototo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_MOJAVE_NAME">
+			<Text>Mojavewoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_NAMIB_NAME">
+			<Text>Namib</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_NUBIAN_NAME">
+			<Text>Nubische Woestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_OGADEN_NAME">
+			<Text>Ogaden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_PATAGONIAN_NAME">
+			<Text>Patagonische Woestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_QATTARA_DEPRESSION_NAME">
+			<Text>Qattaradepressie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_QOZ_ABU_DULU_NAME">
+			<Text>Qoz Abu Dulu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_RANGIPO_NAME">
+			<Text>Rangipowoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_REGISTAN_NAME">
+			<Text>Registanwoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_RUB_AL_KHALI_NAME">
+			<Text>Rub' al Khali</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_SAHARA_NAME">
+			<Text>Sahara</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_SECHURA_NAME">
+			<Text>Sechurawoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_SIMPSON_NAME">
+			<Text>Simpsonwoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_SINAI_NAME">
+			<Text>Sinaïwoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_SONORAN_NAME">
+			<Text>Sonorawoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_TABERNAS_NAME">
+			<Text>Tabernaswoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_TAKLAMAKAN_NAME">
+			<Text>Taklamakan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_TANAMI_NAME">
+			<Text>Tanamiwoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_TANEZROUFT_BASIN_NAME">
+			<Text>Tanezrouftbekken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_TENGGER_SAND_SEA_NAME">
+			<Text>Tenggerzandzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_THAL_NAME">
+			<Text>Thalwoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_THAR_NAME">
+			<Text>Tharwoestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_AGUA_VERMELHA_NAME">
+			<Text>Agua Vermelha</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_ALTYEVATNET_NAME">
+			<Text>Altyevatnet</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_AMANZAMNYAMA_NAME">
+			<Text>aManzamnyama</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_ARAL_SEA_NAME">
+			<Text>Aralmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_BAENGNOKDAM_NAME">
+			<Text>Baengnokdam</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_BAKHTEGAN_LAKE_NAME">
+			<Text>Bakhteganmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_BASSENTHWAITE_LAKE_NAME">
+			<Text>Bassenthwaitemeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_BLASJO_NAME">
+			<Text>Blåsjø</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_BOEUNG_KAK_NAME">
+			<Text>Boeung Kak</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_BOURGET_LAKE_NAME">
+			<Text>Bourgetmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_BUDI_LAKE_NAME">
+			<Text>Budimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_BUWELNO_LAKE_NAME">
+			<Text>Buwełnomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_CABURGUA_LAKE_NAME">
+			<Text>Caburguameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_CHAO_LAKE_NAME">
+			<Text>Chaomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_CHINCHAYQUCHA_NAME">
+			<Text>Chinchayqucha</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_CONISON_LAKE_NAME">
+			<Text>Conisonmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_DABIE_LAKE_NAME">
+			<Text>Dąbiemeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_DAL_LAKE_NAME">
+			<Text>Dalmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_DERWENTWATER_LAKE_NAME">
+			<Text>Derwentwater</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_DIPOR_BIL_NAME">
+			<Text>Dipor Bil</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_DOBSKIE_LAKE_NAME">
+			<Text>Dobskiemeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_DOIRAN_LAKE_NAME">
+			<Text>Doiranmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_DONGTING_LAKE_NAME">
+			<Text>Dongtingmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_EL_BRICIAL_NAME">
+			<Text>El Bricial</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_FELDGES_LAKE_NAME">
+			<Text>Feldgesmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_FEMUNDEN_NAME">
+			<Text>Femunden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_FUCINE_LAKE_NAME">
+			<Text>Fucinemeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_GALLETU_LAKE_NAME">
+			<Text>Galletuémeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_GREAT_BEAR_LAKE_NAME">
+			<Text>Grote Berenmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_GREAT_BITTER_LAKE_NAME">
+			<Text>Grote Bittermeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_GREAT_SALT_LAKE_NAME">
+			<Text>Great Salt Lake</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_GREAT_SLAVE_LAKE_NAME">
+			<Text>Grote Slavenmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_GREENLEE_LOUGH_NAME">
+			<Text>Greenlee Lough</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_GUARAPIRANGA_NAME">
+			<Text>Guarapiranga</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_HAMUN_LAKE_NAME">
+			<Text>Hamunmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_HAWR_AS_SADIYAH_NAME">
+			<Text>Hawr as Sa'diyah</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_HEAVEN_LAKE_NAME">
+			<Text>Hemelmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_HJALMAREN_NAME">
+			<Text>Hjälmaren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_HONGZE_LAKE_NAME">
+			<Text>Hongzemeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_HORNINDALSVATNET_NAME">
+			<Text>Hornindalsvatnet</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_HULUN_LAKE_NAME">
+			<Text>Hulunmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_ICHKEUL_LAKE_NAME">
+			<Text>Ichkeulmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_ILIAMNA_LAKE_NAME">
+			<Text>Iliamnameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_ISSYK_KUL_LAKE_NAME">
+			<Text>Issyk-Koelmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_KARTSAKHI_LAKE_NAME">
+			<Text>Kartsakhimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_KHAR_US_LAKE_NAME">
+			<Text>Khar-Usmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_KHOVSGOL_LAKE_NAME">
+			<Text>Khövsgölmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_KHYARGAS_LAKE_NAME">
+			<Text>Khyargasmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_KILUNDA_LAKE_NAME">
+			<Text>Kilundameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_KOLLERU_LAKE_NAME">
+			<Text>Kollerumeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_KONIGSSEE_NAME">
+			<Text>Königssee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_KOSI_LAKE_NAME">
+			<Text>Kosimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAC_DE_GRAND_LIEU_NAME">
+			<Text>Lac de Grand-Lieu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAGOA_DOS_PATOS_NAME">
+			<Text>Lagoa dos Patos</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAGUNA_DE_BAY_NAME">
+			<Text>Laguna de Baý</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ADAPASKAW_NAME">
+			<Text>Aðapaskāwmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_AIGUEBELETTE_NAME">
+			<Text>Aiguebelettemeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ALAKOL_NAME">
+			<Text>Alakolmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ALBERT_NAME">
+			<Text>Albertmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_AMADEUS_NAME">
+			<Text>Amadeusmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_AMMER_NAME">
+			<Text>Ammersee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ANNECY_NAME">
+			<Text>Annecymeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ANTOGO_NAME">
+			<Text>Antogomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_AOUGOUNDOU">
+			<Text>Aougoundoumeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ATITLAN_NAME">
+			<Text>Atitlánmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_BAIKAL_NAME">
+			<Text>Baikalmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_BALATON_NAME">
+			<Text>Balatonmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_BALKHASH_NAME">
+			<Text>Balchasjmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_BANGWEULU_NAME">
+			<Text>Bangweulumeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_BARDAWIL_NAME">
+			<Text>Bardawilmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_BENACUS_NAME">
+			<Text>Gardameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_BEYSEHIR_NAME">
+			<Text>Beyşehirmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_BIWA_NAME">
+			<Text>Biwameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_BOLSENA_NAME">
+			<Text>Bolsenameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_BRACCIANO_NAME">
+			<Text>Braccianomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_BUJO_NAME">
+			<Text>Bujonmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_BURDUR_NAME">
+			<Text>Burdurmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_CARNEGIE_NAME">
+			<Text>Carnegiemeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_CHALCO_NAME">
+			<Text>Chalcomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_CHAMPLAIN_NAME">
+			<Text>Champlainmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_CHIEMSEE_NAME">
+			<Text>Chiemsee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_CHON_NAME">
+			<Text>Chonmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_CONSTANCE_NAME">
+			<Text>Bodenmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_COPAIS_NAME">
+			<Text>Copaismeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_DEBO_NAME">
+			<Text>Débomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_DISAPPOINTMENT_NAME">
+			<Text>Lake Disappointment</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_EGIRDIR_NAME">
+			<Text>Eğirdirmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ENOL_NAME">
+			<Text>Enolmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ERCINA_NAME">
+			<Text>Ercinameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ERIE_NAME">
+			<Text>Eriemeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_EYRE_NAME">
+			<Text>Eyremeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_FAGUIBINE_NAME">
+			<Text>Faguibinemeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_FERTO_NAME">
+			<Text>Neusiedlermeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_FROME_NAME">
+			<Text>Fromemeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_GENEVA_NAME">
+			<Text>Meer van Genève</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_GOPLO_NAME">
+			<Text>Gopłomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_GREVELINGEN_NAME">
+			<Text>Grevelingenmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_HABBANIYAH_NAME">
+			<Text>Habbaniyahmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_HAMMAR_NAME">
+			<Text>Hammarmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_HAUROKO_NAME">
+			<Text>Haurokomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_HEVIZ_NAME">
+			<Text>Hévízmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_HURON_NAME">
+			<Text>Huronmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_IDKU_NAME">
+			<Text>Idkumeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_INAWASHIRO_NAME">
+			<Text>Inawashiromeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ISEO_NAME">
+			<Text>Iseomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_IZNIK_NAME">
+			<Text>Iznikmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_KARLA_NAME">
+			<Text>Karlameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_KASUMIGAURA_NAME">
+			<Text>Kasumigaurameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_KAWAGUCHI_NAME">
+			<Text>Kawaguchimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_KHANKA_NAME">
+			<Text>Khankameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_KHASAN_NAME">
+			<Text>Khasanmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_KIVU_NAME">
+			<Text>Kivumeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_KORONEIA_NAME">
+			<Text>Koroneiameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_KUMMEROW_NAME">
+			<Text>Kummerowmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_LADOGA_NAME">
+			<Text>Ladogameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_LARIUS_NAME">
+			<Text>Comomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_LOUISE_NAME">
+			<Text>Lake Louise</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_MACKAY_NAME">
+			<Text>Mackaymeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_MAI_NDOMBE_NAME">
+			<Text>Mai-Ndombemeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_MAMRY_NAME">
+			<Text>Mamrymeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_MANAPOURI_NAME">
+			<Text>Manapourimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_MANZALA_NAME">
+			<Text>Manzalameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_MARIOUT_NAME">
+			<Text>Marioutmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_MARKEN_NAME">
+			<Text>Markermeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_MATANO_NAME">
+			<Text>Matanomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_MER_WER_NAME">
+			<Text>Mer-Wermeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_MICHIGAN_NAME">
+			<Text>Michiganmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_MISTASSINI_NAME">
+			<Text>Mistassinimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_MURITZ_NAME">
+			<Text>Müritz</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_MWERU_NAME">
+			<Text>Mwerumeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_NAKAUMI_NAME">
+			<Text>Nakaumimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_NHLABANE_NAME">
+			<Text>Nhlabanemeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_NIANGAY_NAME">
+			<Text>Niangaymeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_NICARAGUA_NAME">
+			<Text>Meer van Nicaragua</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_NIEGOCIN_NAME">
+			<Text>Niegocinmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_NIPIGON_NAME">
+			<Text>Nipigonmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_NYASA_NAME">
+			<Text>Nyasameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_OF_BANYOLES_NAME">
+			<Text>Meer van Banyoles</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_OF_NAARDEN_NAME">
+			<Text>Naardermeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_OF_THE_WOODS_NAME">
+			<Text>Lake of the Woods</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_OKEECHOBEE_NAME">
+			<Text>Okeechobeemeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ONEGA_NAME">
+			<Text>Onegameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ONTARIO_NAME">
+			<Text>Ontariomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_PALIASTOMI_NAME">
+			<Text>Paliastomimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_PEIPUS_NAME">
+			<Text>Peipusmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_POSO_NAME">
+			<Text>Posomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_PRESPA_NAME">
+			<Text>Prespameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_PUKAKI_NAME">
+			<Text>Pukakimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_PUWPU_NAME">
+			<Text>Puwpumeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ROTOITI_NAME">
+			<Text>Rotoitimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ROTOMAHANA_NAME">
+			<Text>Rotomahanameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ROTORUA_NAME">
+			<Text>Rotoruameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_SAIMAA_NAME">
+			<Text>Saimaa</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_SAINT_LUCIA_NAME">
+			<Text>Saint Luciameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_SCHWERIN_NAME">
+			<Text>Schwerinmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_SENTARUM_NAME">
+			<Text>Sentarummeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_SEVAN_NAME">
+			<Text>Sevanmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_SHINJI_NAME">
+			<Text>Shinjimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_SIBHAYI_NAME">
+			<Text>Sibhayimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_STARNBERG_NAME">
+			<Text>Starnberger See</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_SUPERIOR_NAME">
+			<Text>Bovenmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_SZELID_NAME">
+			<Text>Szelidmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TAHOE_NAME">
+			<Text>Lake Tahoe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TAI_NAME">
+			<Text>Taimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TANA_NAME">
+			<Text>Tanameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TANGANYIKA_NAME">
+			<Text>Tanganyikameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TAUPO_NAME">
+			<Text>Taupōmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TAYMYR_NAME">
+			<Text>Tajmyrmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TE_ANAU_NAME">
+			<Text>Te Anaumeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TEXCOCO_NAME">
+			<Text>Texcocomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TITIQAQA_NAME">
+			<Text>Titicacameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TOBA_NAME">
+			<Text>Tobameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TORRENS_NAME">
+			<Text>Torrensmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TOWUTI_NAME">
+			<Text>Towutimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TRASIMENE_NAME">
+			<Text>Trasimeense Meer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TRICHONIDA_NAME">
+			<Text>Trichonidameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TUMBA_NAME">
+			<Text>Tumbameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TURKANA_NAME">
+			<Text>Turkanameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TUZ_NAME">
+			<Text>Tuzmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_URMIA_NAME">
+			<Text>Urmiameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_VAN_NAME">
+			<Text>Vanmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_VEGORITIDA_NAME">
+			<Text>Vegoritidameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_VELENCE_NAME">
+			<Text>Velencemeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_VERBANUS_NAME">
+			<Text>Lago Maggiore</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_VICTORIA_NAME">
+			<Text>Victoriameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_VISTONIDA_NAME">
+			<Text>Vistonidameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_VOLVI_NAME">
+			<Text>Volvimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_WAIKAREMOANA_NAME">
+			<Text>Waikaremoanameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_WAKATIPU_NAME">
+			<Text>Wakatipumeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_WALCHEN_NAME">
+			<Text>Walchensee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_WANAKA_NAME">
+			<Text>Wanakameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_WIGRY_NAME">
+			<Text>Wigrymeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_WINDERMERE_NAME">
+			<Text>Windermere</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_WINNEBAGO_NAME">
+			<Text>Winnebagomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_WINNIPEG_NAME">
+			<Text>Winnipegmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_WINNIPEGOSIS_NAME">
+			<Text>Winnipegosismeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_XALTOCAN_NAME">
+			<Text>Xaltocanmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_XOCHIMILCO_NAME">
+			<Text>Xochimilcomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_YEAK_LAOM_NAME">
+			<Text>Yeak Laommeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_ZUMPANGO_NAME">
+			<Text>Zumpangomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_IJSSEL_NAME">
+			<Text>IJsselmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAUWERS_LAKE_NAME">
+			<Text>Lauwersmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LIMINGEN_NAME">
+			<Text>Limingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LOCH_AWE_NAME">
+			<Text>Loch Awe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LOCH_CORUISK_NAME">
+			<Text>Loch Coruisk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LOCH_FINLAGGAN_NAME">
+			<Text>Loch Finlaggan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LOCH_LOMOND_NAME">
+			<Text>Loch Lomond</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LOCH_MAREE_NAME">
+			<Text>Loch Maree</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LOCH_MORAR_NAME">
+			<Text>Loch Morar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LOCH_NESS_NAME">
+			<Text>Loch Ness</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LOCH_TAY_NAME">
+			<Text>Loch Tay</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LOKTAK_LAKE_NAME">
+			<Text>Loktakmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LUKNAJNO_LAKE_NAME">
+			<Text>Łuknajnomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_MAHARLOO_LAKE_NAME">
+			<Text>Maharloomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_MALAREN_NAME">
+			<Text>Mälaren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_MALLALAFQUEN_NAME">
+			<Text>Mallalafquén</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_MJOSA_NAME">
+			<Text>Mjøsa</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_MOSVATNET_NAME">
+			<Text>Møsvatnet</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_MUNDAU_LAGOON_NAME">
+			<Text>Lagune van Mundaú</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_NAMAK_LAKE_NAME">
+			<Text>Namakmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_NISSER_NAME">
+			<Text>Nisser</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_NORSJO_NAME">
+			<Text>Norsjø</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_ORETI_LAKE_NAME">
+			<Text>Oretimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_OROS_LAKE_NAME">
+			<Text>Orosmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_OYEREN_NAME">
+			<Text>Øyeren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_PALLQAQUCHA_NAME">
+			<Text>Pallqaqucha</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_PANGONG_TSO_NAME">
+			<Text>Pangong Tso</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_PARAVANI_LAKE_NAME">
+			<Text>Paravanimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_PARIWANAQUCHA_NAME">
+			<Text>Pariwanaqucha</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_PLAUER_SEE_NAME">
+			<Text>Plauer See</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_POYANG_LAKE_NAME">
+			<Text>Poyangmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_QINGHAI_LAKE_NAME">
+			<Text>Qinghaimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_REINDEER_LAKE_NAME">
+			<Text>Rendiermeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_REPRESA_DE_ENG_SOUZA_DIAS_NAME">
+			<Text>Represa de Eng Souza Dias</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_RINIHUE_LAKE_NAME">
+			<Text>Riñihuemeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_ROSSVATNET_NAME">
+			<Text>Røssvatnet</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_SAALER_BODDEN_NAME">
+			<Text>Saaler Bodden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_SAMJI_LAKE_NAME">
+			<Text>Samjimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_SANABRIA_LAKE_NAME">
+			<Text>Sanabriameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_SARYGAMYSH_LAKE_NAME">
+			<Text>Sarygamyshmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_SCHAALSEE_NAME">
+			<Text>Schaalsee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_SEA_OF_GALILEE_NAME">
+			<Text>Meer van Galilea</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_SELBUSJOEN_NAME">
+			<Text>Selbusjøen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_SHUSWAP_LAKE_NAME">
+			<Text>Shuswapmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_SNASAVATNET_NAME">
+			<Text>Snåsavatnet</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_SNIARDWY_NAME">
+			<Text>Śniardwy</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_STEINHUDER_MEER_NAME">
+			<Text>Steinhuder Meer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_STORSJON_NAME">
+			<Text>Storsjön</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_TABATSKURI_LAKE_NAME">
+			<Text>Tabatskurimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_TE_WAIHORA_NAME">
+			<Text>Te waihora</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_TINNSJOEN_NAME">
+			<Text>Tinnsjøen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_TONLE_BATI_LAKE_NAME">
+			<Text>Tonle Batimeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_TONLE_SAP_NAME">
+			<Text>Tonlé Sap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_TYRIFJORDEN_NAME">
+			<Text>Tyrifjorden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_ULLSWATER_LAKE_NAME">
+			<Text>Ullswater</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_UTIKUMA_LAKE_NAME">
+			<Text>Utikumameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_UVS_LAKE_NAME">
+			<Text>Uvsmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_VANERN_NAME">
+			<Text>Vänern</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_VATTERN_NAME">
+			<Text>Vättern</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_VEMBANAD_LAKE_NAME">
+			<Text>Vembanadmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_WABAMUN_LAKE_NAME">
+			<Text>Wabamunmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_WAKAW_LAKE_NAME">
+			<Text>Wakawmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_WASKESIU_LAKE_NAME">
+			<Text>Waskesiumeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_WEST_LAKE_NAME">
+			<Text>Westmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_WEST_NUBIAN_LAKE_NAME">
+			<Text>West-Nubisch Meer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_WOJNOWO_LAKE_NAME">
+			<Text>Wojnowomeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_WOLLASTON_LAKE_NAME">
+			<Text>Wollastonmeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_YANAQUCHA_NAME">
+			<Text>Yanaqucha</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_ABU_QIR_BAY_NAME">
+			<Text>Baai van Abu Qir</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_ADRIATIC_SEA_NAME">
+			<Text>Adriatische Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_AEGEAN_SEA_NAME">
+			<Text>Egeïsche Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_AGO_BAY_NAME">
+			<Text>Baai van Ago</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_ALAUQUEN_NAME">
+			<Text>Alauquén</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_ALBORAN_SEA_NAME">
+			<Text>Zee van Alborán</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_ALL_SAINTS_BAY_NAME">
+			<Text>Allerheiligenbaai</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_ANDAMAN_SEA_NAME">
+			<Text>Andamanse Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_ARABIAN_SEA_NAME">
+			<Text>Arabische Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_ARAFURA_SEA_NAME">
+			<Text>Arafurazee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAFFIN_BAY_NAME">
+			<Text>Baffinbaai</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAIA_DE_SAO_JOSE_NAME">
+			<Text>Baía de São José</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAIA_DE_SAO_MARCOS_NAME">
+			<Text>Baía de São Marcos</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAIE_DE_LA_SEINE_NAME">
+			<Text>Baie de la Seine</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAIE_DE_SOMME_NAME">
+			<Text>Baie de Somme</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BALTIC_SEA_NAME">
+			<Text>Oostzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BANDA_SEA_NAME">
+			<Text>Bandazee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAY_OF_ARAUCO_NAME">
+			<Text>Baai van Arauco</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAY_OF_ARGUIN_NAME">
+			<Text>Baai van Arguin</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAY_OF_BEIRUT_NAME">
+			<Text>Baai van Beirut</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAY_OF_BENGAL_NAME">
+			<Text>Golf van Bengalen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAY_OF_BISCAY_NAME">
+			<Text>Golf van Biskaje</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAY_OF_CAMPECHE_NAME">
+			<Text>Golf van Campeche</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAY_OF_CONCEPCION_NAME">
+			<Text>Baai van Concepción</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAY_OF_FUNDY_NAME">
+			<Text>Baai van Fundy</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAY_OF_GIBRALTAR_NAME">
+			<Text>Baai van Gibraltar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAY_OF_KOMPONG_SOM_NAME">
+			<Text>Baai van Kompong Som</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAY_OF_MECKLENBURG_NAME">
+			<Text>Mecklenburger Bocht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAY_OF_POMERANIA_NAME">
+			<Text>Pommerse Bocht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAY_OF_SANTANDER_NAME">
+			<Text>Baai van Santander</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BEAUFORT_SEA_NAME">
+			<Text>Beaufortzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BERING_SEA_NAME">
+			<Text>Beringzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BISMARCK_SEA_NAME">
+			<Text>Bismarckzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BLACK_SEA_NAME">
+			<Text>Zwarte Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BO_HAI_NAME">
+			<Text>Bohaizee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BOTANY_BAY_NAME">
+			<Text>Botany Bay</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BRACKLESHAM_BAY_NAME">
+			<Text>Bracklesham Bay</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BRIDGWATER_BAY_NAME">
+			<Text>Bridgwater Bay</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BRISTOL_CHANNEL_NAME">
+			<Text>Kanaal van Bristol</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BUSAN_BAY_NAME">
+			<Text>Baai van Busan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_CARIBBEAN_SEA_NAME">
+			<Text>Caribische Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_CASPIAN_SEA_NAME">
+			<Text>Kaspische Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_CAULIN_BAY_NAME">
+			<Text>Baai van Caulín</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_CELEBES_SEA_NAME">
+			<Text>Celebeszee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_CELTIC_SEA_NAME">
+			<Text>Keltische Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_CERAM_SEA_NAME">
+			<Text>Ceramzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_CHESAPEAKE_BAY_NAME">
+			<Text>Chesapeakebaai</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_CHUKCHI_SEA_NAME">
+			<Text>Tsjoektsjenzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_CORAL_SEA_NAME">
+			<Text>Koraalzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_DOLLART_NAME">
+			<Text>Dollart</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_EAST_CHINA_SEA_NAME">
+			<Text>Oost-Chinese Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_EAST_SIBERIAN_SEA_NAME">
+			<Text>Oost-Siberische Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_EDSVIKEN_NAME">
+			<Text>Edsviken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_ENGLISH_CHANNEL_NAME">
+			<Text>Het Kanaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_FIRTH_OF_CLYDE_NAME">
+			<Text>Firth of Clyde</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_FIRTH_OF_FORTH_NAME">
+			<Text>Firth of Forth</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_FLENSBURG_FIRTH_NAME">
+			<Text>Flensburger Fjord</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_FLORES_SEA_NAME">
+			<Text>Floreszee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_FOUL_BAY_NAME">
+			<Text>Foul Bay</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_FROBISHER_BAY_NAME">
+			<Text>Frobisherbaai</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GDANSK_BAY_NAME">
+			<Text>Baai van Gdańsk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GENKAI_SEA_NAME">
+			<Text>Genkaizee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GEORGIAN_BAY_NAME">
+			<Text>Georgian Bay</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GERMAN_BIGHT_NAME">
+			<Text>Duitse Bocht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GREAT_AUSTRALIAN_BIGHT_NAME">
+			<Text>Grote Australische Bocht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GREENLAND_SEA_NAME">
+			<Text>Groenlandzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GUANABARA_BAY_NAME">
+			<Text>Baai van Guanabara</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_ADEN_NAME">
+			<Text>Golf van Aden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_ALASKA_NAME">
+			<Text>Golf van Alaska</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_AQABA_NAME">
+			<Text>Golf van Akaba</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_BOTHNIA_NAME">
+			<Text>Botnische Golf</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_CADIZ_NAME">
+			<Text>Golf van Cádiz</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_CALIFORNIA_NAME">
+			<Text>Golf van Californië</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_CARPENTARIA_NAME">
+			<Text>Golf van Carpentaria</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_CORINTH_NAME">
+			<Text>Golf van Korinthe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_FINLAND_NAME">
+			<Text>Finse Golf</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_GABES_NAME">
+			<Text>Golf van Gabès</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_GUAYAQUIL_NAME">
+			<Text>Golf van Guayaquil</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_GUINEA_NAME">
+			<Text>Golf van Guinee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_HAMMAMET_NAME">
+			<Text>Golf van Hammamet</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_IZMIR_NAME">
+			<Text>Golf van Izmir</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_LION_NAME">
+			<Text>Golfe du Lion</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_MANNAR_NAME">
+			<Text>Golf van Mannar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_MEXICO_NAME">
+			<Text>Golf van Mexico</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_MORBIHAN_NAME">
+			<Text>Golf van Morbihan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_OMAN_NAME">
+			<Text>Golf van Oman</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_PANAMA_NAME">
+			<Text>Golf van Panama</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_PAPUA_NAME">
+			<Text>Golf van Papua</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_ROSES_NAME">
+			<Text>Golf van Roses</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_SAINT_LAWRENCE_NAME">
+			<Text>Saint Lawrencegolf</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_SUEZ_NAME">
+			<Text>Golf van Suez</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_TEHUANTEPEC_NAME">
+			<Text>Golf van Tehuantepec</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_THAILAND_NAME">
+			<Text>Golf van Thailand</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_TONKIN_NAME">
+			<Text>Golf van Tonkin</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_TORONEOS_NAME">
+			<Text>Golf van Toroneos</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_TUNIS_NAME">
+			<Text>Golf van Tunis</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_VALENCIA_NAME">
+			<Text>Golf van Valencia</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GWANGPO_BAY_NAME">
+			<Text>Baai van Gwangpo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_HANN_BAY_NAME">
+			<Text>Baai van Hann</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_HANOBUKTEN_NAME">
+			<Text>Hanöbukten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_HARDANGERFJORDEN_NAME">
+			<Text>Hardangerfjorden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_HELIGOLAND_BIGHT_NAME">
+			<Text>Helgolander Bocht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_HUDSON_BAY_NAME">
+			<Text>Hudsonbaai</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_IONIAN_SEA_NAME">
+			<Text>Ionische Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_IRISH_SEA_NAME">
+			<Text>Ierse Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_JADE_BIGHT_NAME">
+			<Text>Jadeboezem</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_JAWA_SEA_NAME">
+			<Text>Javazee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_JERVIS_BAY_NAME">
+			<Text>Jervis Bay</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_JOSEPH_BONAPARTE_GULF_NAME">
+			<Text>Joseph Bonapartegolf</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_KANHOLMSFJARDEN_NAME">
+			<Text>Kanholmsfjärden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_KARA_SEA_NAME">
+			<Text>Karazee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_KOREA_BAY_NAME">
+			<Text>Baai van Korea</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_KOSI_BAY_NAME">
+			<Text>Baai van Kosi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_LABRADOR_SEA_NAME">
+			<Text>Labradorzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_LAKE_MARACAIBO_NAME">
+			<Text>Meer van Maracaibo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_LAKSHADWEEP_SEA_NAME">
+			<Text>Lakkadivenzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_LAPTEV_SEA_NAME">
+			<Text>Laptevzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_LEVANTINE_SEA_NAME">
+			<Text>Levantijnse Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_LIBYAN_SEA_NAME">
+			<Text>Libische Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_LIGURIAN_SEA_NAME">
+			<Text>Ligurische Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_LINCOLN_SEA_NAME">
+			<Text>Lincolnzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_MASSACHUSETTS_BAY_NAME">
+			<Text>Baai van Massachusetts</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_MEDITERRANEAN_SEA_NAME">
+			<Text>Middellandse Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_MOLUCCA_SEA_NAME">
+			<Text>Molukse Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_MONT_SAINT_MICHEL_BAY_NAME">
+			<Text>Baai van Mont-Saint-Michel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_MORAY_FIRTH_NAME">
+			<Text>Moray Firth</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_MORECAMBY_BAY_NAME">
+			<Text>Morecambe Bay</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_MOZAMBIQUE_CHANNEL_NAME">
+			<Text>Straat van Mozambique</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_MUTSU_BAY_NAME">
+			<Text>Baai van Mutsu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_NORDFRIESISCHES_WATTENMEER_NAME">
+			<Text>Noord-Friese Waddenzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_NORTH_SEA_NAME">
+			<Text>Noordzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_NORWEGIAN_SEA_NAME">
+			<Text>Noorse Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_PARACAS_BAY_NAME">
+			<Text>Baai van Paracas</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_PERSIAN_GULF_NAME">
+			<Text>Perzische Golf</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_PHILIPPINE_SEA_NAME">
+			<Text>Filipijnenzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_PITSUNDA_BAY_NAME">
+			<Text>Baai van Pitsunda</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_PUNIHUIL_NAME">
+			<Text>Puñihuil</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_RED_SEA_NAME">
+			<Text>Rode Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SAGAMI_BAY_NAME">
+			<Text>Baai van Sagami</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SALTSJON_NAME">
+			<Text>Saltsjön</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SAN_FRANCISCO_BAY_NAME">
+			<Text>Baai van San Francisco</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SANGAREYA_BAY_NAME">
+			<Text>Baai van Sangareya</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SARGASSO_SEA_NAME">
+			<Text>Sargassozee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SARONIC_GULF_NAME">
+			<Text>Saronische Golf</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SCOTIA_SEA_NAME">
+			<Text>Scotiazee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SEA_OF_AZOV_NAME">
+			<Text>Zee van Azov</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SEA_OF_CRETE_NAME">
+			<Text>Zee van Kreta</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SEA_OF_HYUGA_NAME">
+			<Text>Zee van Hyūga</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SEA_OF_JAPAN_NAME">
+			<Text>Japanse Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SEA_OF_MARMARA_NAME">
+			<Text>Zee van Marmara</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SEA_OF_OKHOTSK_NAME">
+			<Text>Zee van Ochotsk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SEA_OF_THE_HEBRIDES_NAME">
+			<Text>Zee van de Hebriden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SETO_SEA_NAME">
+			<Text>Seto-binnenzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SINGITIC_GULF_NAME">
+			<Text>Singitische Golf</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SODWANA_BAY_NAME">
+			<Text>Baai van Sodwana</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SOGNEFJORDEN_NAME">
+			<Text>Sognefjorden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SOLOMON_SEA_NAME">
+			<Text>Salomonszee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SOLWAY_FIRTH_NAME">
+			<Text>Solway Firth</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SOUTH_CHINA_SEA_NAME">
+			<Text>Zuid-Chinese Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_STORFJORDEN_NAME">
+			<Text>Storfjorden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_STRYMONIAN_GULF_NAME">
+			<Text>Strymonische Golf</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SUKHUMI_BAY_NAME">
+			<Text>Baai van Soechoemi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SULU_SEA_NAME">
+			<Text>Suluzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_TASMAN_SEA_NAME">
+			<Text>Tasmanzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_TE_ARA_A_KIWA_NAME">
+			<Text>Te Ara a Kiwa</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_TE_MATAU_A_MAUI_NAME">
+			<Text>Te Matau-a-Māui</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_TE_MOANA_A_TOI_NAME">
+			<Text>Te Moana-a-Toi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_TE_MOANA_O_RAUKAWA_NAME">
+			<Text>Te Moana-o-Raukawa</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_TE_TAI_O_AORERE_NAME">
+			<Text>Te Tai-o-Aorere</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_TE_TAI_O_REHUA_NAME">
+			<Text>Te Tai-o-Rehua</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_TE_WHANGANUI_A_TARA_NAME">
+			<Text>Te Whanganui-a-Tara</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_THE_MINCH_NAME">
+			<Text>The Minch</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_THE_WASH_NAME">
+			<Text>The Wash</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_THERMAIC_GULF_NAME">
+			<Text>Golf van Thessaloniki</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_THRACIAN_SEA_NAME">
+			<Text>Thracische Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_TIKAPA_MOANA_NAME">
+			<Text>Tīkapa Moana</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_TIMOR_SEA_NAME">
+			<Text>Timorzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_TRONDHEIMSFJORDEN_NAME">
+			<Text>Trondheimsfjorden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_TYRRHENIAN_SEA_NAME">
+			<Text>Tyrreense Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_UMZINTO_BAY_NAME">
+			<Text>Baai van Umzinto</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_VESTFJORDEN_NAME">
+			<Text>Vestfjorden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_WADDEN_SEA_NAME">
+			<Text>Waddenzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_WAITEMATA_NAME">
+			<Text>Waitematā</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_WHITE_SEA_NAME">
+			<Text>Witte Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_WINIPEKW_NAME">
+			<Text>Wînipekw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_YATSUSHIRO_SEA_NAME">
+			<Text>Yatsushirozee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_YELLOW_SEA_NAME">
+			<Text>Gele Zee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_YOF_BAY_NAME">
+			<Text>Baai van Yof</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_SEA_ZUIDERZEE_NAME">
+			<Text>Zuiderzee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_OCEAN_ANTARCTIC_OCEAN_NAME">
+			<Text>Zuidelijke Oceaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_OCEAN_ARCTIC_OCEAN_NAME">
+			<Text>Noordelijke IJszee</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_OCEAN_ATLANTIC_OCEAN_NAME">
+			<Text>Atlantische Oceaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_OCEAN_IAPETUS_OCEAN_NAME">
+			<Text>Iapetusoceaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_OCEAN_INDIAN_OCEAN_NAME">
+			<Text>Indische Oceaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_OCEAN_PACIFIC_OCEAN_NAME">
+			<Text>Stille Oceaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_OCEAN_PANTHALASSIC_OCEAN_NAME">
+			<Text>Panthalassa</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_OCEAN_RHEIC_OCEAN_NAME">
+			<Text>Rheïsche Oceaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAMED_OCEAN_TETHYS_OCEAN_NAME">
+			<Text>Tethysoceaan</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

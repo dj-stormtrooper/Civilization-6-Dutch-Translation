@@ -65,7 +65,7 @@
 			<Text>Alle landverbeteringen die [ICON_Culture] cultuur opleveren, leveren ook [ICON_Tourism] toerisme op. De hoeveelheid [ICON_Tourism] toerisme is gelijk aan de opbrengst aan [ICON_Culture] cultuur van de landverbetering.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_REPLACEABLE_PARTS_DESCRIPTION">
-			<Text>Verbetert boerderijen tot gemechaniseerde landbouw. +1 [ICON_Food] voedsel als nabijheidsbonus voor iedere boerderij waaraan een boerderij grenst.</Text>
+			<Text>Verbetert boerderijen tot gemechaniseerde landbouw. +1 [ICON_Food] voedsel als nabijheidsbonus voor elke boerderij waaraan een boerderij grenst. Weiden krijgen +1 [ICON_Production] productie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_STEEL_DESCRIPTION">
 			<Text>+1 [ICON_Production] productie van houtzagerijen. Ontsluit stadsverdediging: al je steden krijgen automatisch 400 vestingkracht en kunnen een afstandsaanval uitvoeren. Alle eerdere muren raken verouderd en belegeringsondersteuning werkt niet meer.</Text>
@@ -83,13 +83,13 @@
 			<Text>+1 [ICON_Food] voedsel voor vissersboten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_COMPUTERS_DESCRIPTION">
-			<Text>Geeft de mogelijkheid een extra spion op te leiden. +100% [ICON_Tourism] toerisme in je hele rijk.</Text>
+			<Text>Geeft de mogelijkheid een extra spion op te leiden. +25% [ICON_Tourism] toerisme in je hele rijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_SYNTHETIC_MATERIALS_DESCRIPTION">
-			<Text>+1 [ICON_Gold] goud voor kampen.</Text>
+			<Text>+2 [ICON_Gold] goud voor kampen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_ROBOTICS_DESCRIPTION">
-			<Text>+1 [ICON_Production] productie voor weiden.</Text>
+			<Text>Weiden krijgen +1 [ICON_Food] voedsel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_FUTURE_TECH_DESCRIPTION">
 			<Text>Kan meerdere malen worden voltooid en levert telkens extra punten op voor de score-overwinning.</Text>
@@ -161,7 +161,7 @@
 			<Text>bouw een aquaduct.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_CASTLES">
-			<Text>zorg voor een regering met 6 plaatsen voor beleidsopties.</Text>
+			<Text>voer een regering in met 6 vaste plaatsen voor beleidsopties.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_CARTOGRAPHY">
 			<Text>bouw twee havens.</Text>
@@ -248,7 +248,7 @@
 			<Text>bouw een oliebron.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_COMPUTERS">
-			<Text>heb een regering met 8 plaatsen voor beleidsopties.</Text>
+			<Text>voer een regering in met 8 vaste plaatsen voor beleidsopties.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SYNTHETIC_MATERIALS">
 			<Text>bouw twee vliegvelden.</Text>

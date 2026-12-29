@@ -50,7 +50,7 @@
 			<Text>Nabijheid: grote [ICON_Gold] goudbonus voor iedere aangrenzende havenwijk of gebiedsdeelrand met een rivier. Kleine [ICON_Gold] goudbonus voor aangrenzende wijkgebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_AQUEDUCT_DESCRIPTION">
-			<Text>Een wijk die de stad voorziet van zoet water van een aangrenzende rivier, meer, oase of berg. Steden die nog niet beschikken over zoet water ontvangen tot 6 [ICON_Housing] huisvesting. Steden met zoet water ontvangen in plaats daarvan +2 [ICON_Housing] huisvesting. Moet worden gebouwd naast het stadscentrum.</Text>
+			<Text>Een wijk die de stad voorziet van zoet water van een aangrenzende rivier, meer, oase of berg. Steden die nog niet beschikken over zoet water ontvangen tot 6 [ICON_Housing] huisvesting. Steden met zoet water ontvangen in plaats daarvan +2 [ICON_Housing] huisvesting. Geeft +1 [ICON_Amenities] voorziening als het naast een geothermische spleet wordt gebouwd. Voorkomt verlies van [ICON_Food] voedsel tijdens droogte. Moet worden gebouwd naast het stadscentrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_AERODROME_DESCRIPTION">
 			<Text>Een wijk die je de mogelijkheid geeft om vliegtuigen te bouwen en te stallen. Kan niet worden gebouwd op een heuvel.</Text>

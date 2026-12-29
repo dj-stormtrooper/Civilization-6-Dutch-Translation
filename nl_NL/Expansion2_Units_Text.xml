@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_ROCK_BAND_NAME">
+			<Text>Rockband</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_SKIRMISHER_NAME">
+			<Text>Schermutselaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_SKIRMISHER_DESCRIPTION">
+			<Text>Verkenningseenheid uit de middeleeuwen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_COURSER_NAME">
+			<Text>Renruiter</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_COURSER_DESCRIPTION">
+			<Text>Lichte cavalerie-eenheid uit de middeleeuwen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_CUIRASSIER_NAME">
+			<Text>Kurassier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_CUIRASSIER_DESCRIPTION">
+			<Text>Zware cavalerie-eenheid uit het industriële tijdperk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_GIANT_DEATH_ROBOT_NAME">
+			<Text>Gigantische Doodsrobot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_GIANT_DEATH_ROBOT_DESCRIPTION">
+			<Text>Supereenheid uit het informatietijdperk. Kan zich in water verplaatsen en er vechten. Bestand tegen massavernietigingswapens. De gevechtsvaardigheden kunnen worden verbeterd door toekomstige technologieën te onderzoeken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_MILITARY_ENGINEER_ALT_DESCRIPTION">
+			<Text>Ondersteuningseenheid uit de middeleeuwen. Vereist een wapenzaal om te produceren. Kan wegen, spoorwegen, forten, landingsbanen, raketsilo's en bergtunnels bouwen. Een van de bouwacties kan ook worden gebruikt om 20% van een kanaal-, dam- of aquaductwijk of van een waterkering te voltooien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_ROCK_BAND_DESCRIPTION">
+			<Text>Kan een rockconcert geven op een geschikte locatie, zoals bij wonderen, in een wijk met een van de vereiste gebouwen, of op een speciale plek die een promotie van de band toestaat. De albumverkoop geeft de verwachte [ICON_TOURISM] toerismekracht van het volgende concert aan. Na een concert kunnen de albumverkoop en het niveau van de rockband stijgen. Moet worden gekocht met [ICON_Faith] geloof. Kan niet twee keer op hetzelfde gebiedsdeel optreden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_LEGENDS_OF_ROCK_NAME">
+			<Text>Rocklegendes</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_HEADLINERS_NAME">
+			<Text>Hoofdact</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_RISING_STARS_NAME">
+			<Text>Rijzende sterren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_OPENING_ACT_NAME">
+			<Text>Voorprogramma</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_CREATIVE_DIFFERENCES_NAME">
+			<Text>Artistieke meningsverschillen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESULT_AGING_ROCKERS_NAME">
+			<Text>Rockers op leeftijd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_INQUISITOR_EXPANSION2_DESCRIPTION">
+			<Text>Kan de aanwezigheid van andere religies in het eigen gebied met 75% verminderen en theologische strijd aangaan met eenheden van andere religies.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_BATTERING_RAM_EXPANSION2_DESCRIPTION">
+			<Text>Ondersteuningseenheid uit de oudheid. Naast een stad doen aanvallende melee- en anti-cavalerie-eenheden volledige schade aan de stadsmuren. Heeft geen effect op steden met middeleeuwse muren of Renaissance-muren. Niet effectief tegen stedelijke verdediging.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_SIEGE_TOWER_EXPANSION2_DESCRIPTION">
+			<Text>Ondersteuningseenheid uit de middeleeuwen. Naast een stad negeren aanvallende melee- en anti-cavalerie-eenheden de muren en bestormen ze de stad direct. Heeft geen effect op steden met Renaissance-muren. Niet effectief tegen stedelijke verdediging.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -644,7 +644,7 @@
 			<Text>Je beschaving neemt als eerste ter wereld een regeringsvorm van niveau 3 aan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_3_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
-			<Text>Eeuwen van politieke filosofie bereiken hun hoogtepunt nu {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} een nieuwe regeringsvorm voor de toekomst kiest: {GovernmentType}.</Text>
+			<Text>Eeuwen van politieke filosofie komen samen in een nieuwe vorm voor de moderne tijd nu {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} een nieuwe regeringsvorm voor de toekomst kiest: {GovernmentType}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_1_FIRST_CLASSICAL_REPUBLIC_INSTANCE_DESCRIPTION">
 			<Text>Op de pleinen debatteren de burgers volop nu {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} de klassieke republiek als regeringsvorm aanneemt.</Text>
@@ -1403,7 +1403,7 @@
 			<Text>Te wapen!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_MILITARY_BONUS_GOLDEN_AGE">
-			<Text>Gouden Eeuw Te wapen!:[NEWLINE]Ontgrendelt een speciale casus belli die 75% minder straffen voor oorlogszucht geeft dan een formele oorlog en direct na het veroordelen van het doelwit kan worden gebruikt. +15% [ICON_Production] productie voor militaire eenheden.</Text>
+			<Text>Gouden Eeuw Te wapen!:[NEWLINE]Ontgrendelt een speciale casus belli die 75% minder [ICON_STAT_GRIEVANCE] grieven veroorzaakt dan een formele oorlog en direct na het veroordelen van het doelwit kan worden gebruikt. +15% [ICON_Production] productie voor militaire eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_MILITARY_BONUS_NORMAL_AGE">
 			<Text>Toewijdingsbonus Te wapen!:[NEWLINE]Krijg +1 tijdperkscore telkens als je in een gevecht een niet-barbaars korps doodt en +2 tijdperkscore telkens als je in een gevecht een niet-barbaars leger doodt.</Text>

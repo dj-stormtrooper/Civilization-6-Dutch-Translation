@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_AQUEDUCT_ALT_DESCRIPTION">
+			<Text>Een wijk die deze stad voorziet van zoet water uit een aangrenzende rivier, meer, oase of berg. Steden zonder zoet water krijgen tot 6 [ICON_Housing] huisvesting. Steden die al zoet water hebben, krijgen in plaats daarvan +2 [ICON_Housing] huisvesting. Naast een geothermische spleet +1 [ICON_Amenities] voorziening. Voorkomt [ICON_Food] voedselverlies bij droogte. Moet naast het stadscentrum worden gebouwd. Militair ingenieurs kunnen een bouwactie gebruiken om 20% van de productie van een aquaduct te voltooien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_CANAL_NAME">
+			<Text>Kanaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_CANAL_DESCRIPTION">
+			<Text>Een wijk op vlak land die twee wateren, of een water en een stadscentrum, met elkaar verbindt. [ICON_TradeRoute] Handelsroutes die erdoorheen gaan, kunnen het [ICON_Gold] goud vermenigvuldigen dat ze van wijken op hun bestemming krijgen. Kanalen lopen recht door het gebiedsdeel of maken een bocht van 60 graden. Driesprongen zijn niet mogelijk en aan beide zijden van de vaarweg moet een volledig gebiedsdeel land liggen. Militair ingenieurs kunnen een bouwactie gebruiken om 20% van de productie van een kanaal te voltooien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_DAM_NAME">
+			<Text>Dam</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_DAM_DESCRIPTION">
+			<Text>Een wijk op een overstromingsvlakte die het leven langs deze rivier aangenamer maakt. Voorkomt schade door overstroming van deze rivier (maar de opbrengst van overstromingen daalt met 50%). Voorkomt [ICON_Food] voedselverlies bij droogte. Per overstromingsvlakte van een rivier kan er maar één worden gebouwd (door de speler die hem het eerst voltooit) en de rivier moet langs minstens twee zijden van het gebiedsdeel van de dam lopen. Militair ingenieurs kunnen een bouwactie gebruiken om 20% van de productie van een dam te voltooien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_SPACEPORT_DESCRIPTION_XP2">
+			<Text>Een wijk die nodig is om de projecten voor de wetenschapsoverwinning te bouwen. Dat zijn {LOC_PROJECT_LAUNCH_EARTH_SATELLITE_NAME}, {LOC_PROJECT_LAUNCH_MOON_LANDING_NAME}, {LOC_PROJECT_LAUNCH_MARS_BASE_NAME} en {LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_NAME}. Kan niet op heuvels worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_DESERT_HILLS_FAITH">
+			<Text>+{1_num} [ICON_Faith] geloof van {1_Num : plural 1?het aangrenzende gebiedsdeel; other?de aangrenzende gebiedsdelen;} met woestijnheuvels.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_DESERT_FOOD">
+			<Text>+{1_num} [ICON_FOOD] voedsel van {1_Num : plural 1?het aangrenzende gebiedsdeel; other?de aangrenzende gebiedsdelen;} met woestijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_DESERT_HILLS_FOOD">
+			<Text>+{1_num} [ICON_FOOD] voedsel van {1_Num : plural 1?het aangrenzende gebiedsdeel; other?de aangrenzende gebiedsdelen;} met woestijnheuvels.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_MACHU_PICCHU_GOLD">
+			<Text>+{1_num} [ICON_GOLD] goud van de aangrenzende {1_Num : plural 1?berg; other?bergen;}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_MACHU_PICCHU_PRODUCTION">
+			<Text>+{1_num} [ICON_PRODUCTION] productie van de aangrenzende {1_Num : plural 1?berg; other?bergen;}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_MACHU_PICCHU_CULTURE">
+			<Text>+{1_num} [ICON_CULTURE] cultuur van de aangrenzende {1_Num : plural 1?berg; other?bergen;}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_GEOTHERMAL_SCIENCE">
+			<Text>+{1_num} [ICON_SCIENCE] wetenschap van elke aangrenzende geothermische spleet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_REEF_SCIENCE">
+			<Text>+{1_num} [ICON_SCIENCE] wetenschap van elk aangrenzend rif.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_COTHON_GOLD">
+			<Text>+{1_num} [ICON_Gold] goud van de aangrenzende Cothon.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_COTHON_DESCRIPTION_ADJACENCY">
+			<Text>Nabijheid: grote [ICON_Gold] goudbonus voor elk aangrenzend stadscentrum. Standaard [ICON_Gold] goudbonus voor elke aangrenzende hulpbron aan de kust. Kleine [ICON_Gold] goudbonus voor aangrenzende wijkgebiedsdelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_HOLY_SITE_GOLD">
+			<Text>+{1_num} [ICON_Gold] goud van de aangrenzende Heilige Plaats.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_LAVRA_GOLD">
+			<Text>+{1_num} [ICON_Gold] goud van de aangrenzende Lavra.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_SUGUBA_DESCRIPTION_ADJACENCY">
+			<Text>Nabijheid: grote [ICON_Gold] goudbonus voor elke aangrenzende Heilige Plaats. Grote [ICON_Gold] goudbonus als het gebiedsdeel aan een rivier ligt. Kleine [ICON_Gold] goudbonus voor aangrenzende wijkgebiedsdelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_MINES_HALF_PRODUCTION">
+			<Text>+{1_num} [ICON_Production] productie van de aangrenzende mijnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_LUMBER_MILL_PRODUCTION">
+			<Text>+{1_num} [ICON_Production] productie van de aangrenzende houtzagerijen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_AQUEDUCT_PRODUCTION">
+			<Text>+{1_num} [ICON_PRODUCTION] productie van {1_Num : plural 2?het aangrenzende aquaduct; other?de aangrenzende aquaducten;}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_BATH_PRODUCTION">
+			<Text>+{1_num} [ICON_PRODUCTION] productie van {1_Num : plural 2?het aangrenzende bad; other?de aangrenzende baden;}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_CANAL_PRODUCTION">
+			<Text>+{1_num} [ICON_PRODUCTION] productie van {1_Num : plural 2?het aangrenzende kanaal; other?de aangrenzende kanalen;}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_DAM_PRODUCTION">
+			<Text>+{1_num} [ICON_PRODUCTION] productie van de aangrenzende {1_Num : plural 2?dam; other?dammen;}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_STRATEGIC_PRODUCTION">
+			<Text>+{1_num} [ICON_PRODUCTION] productie van de aangrenzende strategische {1_Num : plural 1?hulpbron; other?hulpbronnen;}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_COTHON_CAPITAL_MOVE_NAME">
+			<Text>Verplaats de hoofdstad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_COTHON_CAPITAL_MOVE_SHORT_NAME">
+			<Text>Verplaats de hoofdstad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_COTHON_CAPITAL_MOVE_DESCRIPTION">
+			<Text>Uniek Fenicisch project, beschikbaar voor elke stad met een Cothon. Bij voltooiing verhuist de Fenicische [ICON_Capital] hoofdstad naar deze stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_CARBON_RECAPTURE_NAME">
+			<Text>CO2-afvang</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_CARBON_RECAPTURE_SHORT_NAME">
+			<Text>CO2-afvang</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_CARBON_RECAPTURE_DESCRIPTION">
+			<Text>Kan worden uitgevoerd in elke stad met een industriegebied. Bij voltooiing daalt de totale CO2-uitstoot van deze beschaving met 50 en verdien je 30 [ICON_FAVOR] diplomatieke gunst. Dit project kan je CO2-schuld zelfs tot nul terugbrengen en daarna de wereldwijde CO2-voetafdruk verkleinen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_CONVERT_REACTOR_TO_COAL">
+			<Text>Ombouwen tot kolencentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_CONVERT_REACTOR_TO_COAL_SHORT_NAME">
+			<Text>Ombouwen tot kolencentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_CONVERT_REACTOR_TO_COAL_DESCRIPTION">
+			<Text>Ontmantelt de huidige elektriciteitscentrale in deze stad en vervangt die door de {LOC_BUILDING_COAL_POWER_PLANT_NAME}.[NEWLINE][NEWLINE]{LOC_BUILDING_COAL_POWER_PLANT_NAME}:[NEWLINE]{LOC_BUILDING_COAL_POWER_PLANT_DESCRIPTION}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_CONVERT_REACTOR_TO_OIL">
+			<Text>Ombouwen tot oliecentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_CONVERT_REACTOR_TO_OIL_SHORT_NAME">
+			<Text>Ombouwen tot oliecentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_CONVERT_REACTOR_TO_OIL_DESCRIPTION">
+			<Text>Ontmantelt de huidige elektriciteitscentrale in deze stad en vervangt die door de {LOC_BUILDING_FOSSIL_FUEL_POWER_PLANT_NAME}.[NEWLINE][NEWLINE]{LOC_BUILDING_FOSSIL_FUEL_POWER_PLANT_NAME}:[NEWLINE]{LOC_BUILDING_FOSSIL_FUEL_POWER_PLANT_DESCRIPTION}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_CONVERT_REACTOR_TO_URANIUM">
+			<Text>Ombouwen tot kerncentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_CONVERT_REACTOR_TO_URANIUM_SHORT_NAME">
+			<Text>Ombouwen tot kerncentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_CONVERT_REACTOR_TO_URANIUM_DESCRIPTION">
+			<Text>Ontmantelt de huidige elektriciteitscentrale in deze stad en vervangt die door de {LOC_BUILDING_POWER_PLANT_EXPANSION2_NAME}.[NEWLINE][NEWLINE]{LOC_BUILDING_POWER_PLANT_EXPANSION2_NAME}:[NEWLINE]{LOC_BUILDING_POWER_PLANT_EXPANSION2_DESCRIPTION}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_MARS_BASE_NAME">
+			<Text>Lanceer Marskolonie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_MARS_BASE_SHORT_NAME">
+			<Text>Lanceer Marskolonie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_MARS_BASE_DESCRIPTION">
+			<Text>Ruimtewedloopproject dat een kleine basis voor mensen op het oppervlak van Mars sticht. De derde stap naar de wetenschapsoverwinning.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_MARS_BASE_POPUP">
+			<Text>Je hebt een kolonie op Mars gesticht! Dit is de derde stap naar de wetenschapsoverwinning.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_NAME">
+			<Text>Lanceer exoplaneetexpeditie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_SHORT_NAME">
+			<Text>Exoplaneetexpeditie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_DESCRIPTION">
+			<Text>Ruimtewedloopproject dat met 1 lichtjaar per beurt door de verre ruimte reist om de mensheid naar een ander sterrenstelsel te brengen. Levert bij aankomst de wetenschapsoverwinning op. Kan door andere projecten worden versneld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_POPUP">
+			<Text>Je zaadschip is onderweg naar een ander sterrenstelsel! Levert bij aankomst de wetenschapsoverwinning op. Reist 1 lichtjaar per beurt en kan door andere projecten worden versneld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_ORBITAL_LASER_NAME">
+			<Text>Lanceer Lagrange-laserstation</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_ORBITAL_LASER_SHORT_NAME">
+			<Text>Lagrange-laserstation</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_ORBITAL_LASER_DESCRIPTION">
+			<Text>Vereist 30 [ICON_RESOURCE_ALUMINUM] aluminium om met de bouw te beginnen. Ruimtewedloopproject dat je exoplaneetexpeditie +1 lichtjaar per beurt sneller maakt, zodat je wetenschapsoverwinning dichterbij komt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_ORBITAL_LASER_POPUP">
+			<Text>Je hebt een Lagrange-laserstation in een baan gebracht. Je exoplaneetexpeditie gaat 1 lichtjaar per beurt sneller en je wetenschapsoverwinning komt dichterbij!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_TERRESTRIAL_LASER_NAME">
+			<Text>Bouw laserstation op aarde</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_TERRESTRIAL_LASER_SHORT_NAME">
+			<Text>Laserstation op aarde</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_TERRESTRIAL_LASER_DESCRIPTION">
+			<Text>Na voltooiing heeft deze stad 5 extra [ICON_Power] stroom nodig. Ruimtewedloopproject dat je exoplaneetexpeditie +1 lichtjaar per beurt sneller maakt zolang de stad van [ICON_Power] stroom wordt voorzien, zodat je wetenschapsoverwinning dichterbij komt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_TERRESTRIAL_LASER_POPUP">
+			<Text>Je hebt in de ruimtehaven een laserstation op aarde gebouwd. Je exoplaneetexpeditie gaat 1 lichtjaar per beurt sneller en je wetenschapsoverwinning komt dichterbij!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_SEND_AID_NAME">
+			<Text>Stuur hulp</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_SEND_AID_SHORT_NAME">
+			<Text>Stuur hulp</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_SEND_AID_DESCRIPTION">
+			<Text>Project om punten te verdienen in de competities voor hulpverzoeken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_SEND_AID_POPUP">
+			<Text>Je hulppakket is bezorgd. Je score in de hulpcompetitie is gestegen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_TRAIN_ATHLETES_NAME">
+			<Text>Train atleten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_TRAIN_ATHLETES_SHORT_NAME">
+			<Text>Train atleten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_TRAIN_ATHLETES_DESCRIPTION">
+			<Text>Project om punten te verdienen in de competitie Wereldspelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_TRAIN_ATHLETES_POPUP">
+			<Text>Je atleten zijn klaar voor de spelen. Je score in de competitie Wereldspelen is gestegen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_TRAIN_ASTRONAUTS_NAME">
+			<Text>Train astronauten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_TRAIN_ASTRONAUTS_SHORT_NAME">
+			<Text>Train astronauten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_TRAIN_ASTRONAUTS_DESCRIPTION">
+			<Text>Project om punten te verdienen in de competitie Internationaal ruimtestation.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_TRAIN_ASTRONAUTS_POPUP">
+			<Text>Je astronauten zijn klaar om in het internationale ruimtestation te werken. Je score in de competitie Internationaal ruimtestation is gestegen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_ENHANCE_DISTRICT_HOLY_SITE_EXPANSION2_DESCRIPTION">
+			<Text>Wijkproject dat elke beurt [ICON_Faith] geloof en +100% religieuze druk oplevert. Levert bij voltooiing punten voor een [ICON_GreatProphet] Grote Profeet op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_ENHANCE_DISTRICT_INDUSTRIAL_ZONE_EXPANSION2_DESCRIPTION">
+			<Text>Wijkproject dat deze stad volledig van [ICON_Power] stroom voorziet zolang het loopt. Levert bij voltooiing ook punten voor een [ICON_GreatEngineer] Grote Ingenieur op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_RECOMMISSION_REACTOR_NAME">
+			<Text>Kernreactor vernieuwen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_RECOMMISSION_REACTOR_SHORT_NAME">
+			<Text>Kernreactor vernieuwen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_RECOMMISSION_REACTOR_DESCRIPTION">
+			<Text>Vernieuwt een kernreactor om de veiligheid te verhogen en de kans op een kernongeval te verkleinen.[NEWLINE][NEWLINE]Vernieuwing zet de leeftijd van de reactor terug op 0. Hoe ouder een reactor wordt, hoe groter de kans op een kernongeval.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_DECOMMISSION_COAL_POWER_PLANT_NAME">
+			<Text>Ontmantel kolencentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_DECOMMISSION_COAL_POWER_PLANT_SHORT_NAME">
+			<Text>Ontmantel kolencentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_DECOMMISSION_COAL_POWER_PLANT_DESCRIPTION">
+			<Text>Project om punten te verdienen in de competitie Klimaatakkoord. Verwijdert de kolencentrale en al haar effecten uit deze stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_DECOMMISSION_OIL_POWER_PLANT_NAME">
+			<Text>Ontmantel oliecentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_DECOMMISSION_OIL_POWER_PLANT_SHORT_NAME">
+			<Text>Ontmantel oliecentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_DECOMMISSION_OIL_POWER_PLANT_DESCRIPTION">
+			<Text>Project om punten te verdienen in de competitie Klimaatakkoord. Verwijdert de oliecentrale en al haar effecten uit deze stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_DECOMMISSION_NUCLEAR_POWER_PLANT_NAME">
+			<Text>Ontmantel kerncentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_DECOMMISSION_NUCLEAR_POWER_PLANT_SHORT_NAME">
+			<Text>Ontmantel kerncentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_DECOMMISSION_NUCLEAR_POWER_PLANT_DESCRIPTION">
+			<Text>Project om punten te verdienen in de competitie Klimaatakkoord. Verwijdert de kerncentrale en al haar effecten uit deze stad.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

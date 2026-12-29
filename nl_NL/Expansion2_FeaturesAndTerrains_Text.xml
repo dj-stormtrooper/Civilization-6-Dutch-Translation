@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_CHOCOLATEHILLS_NAME">
+			<Text>Chocolate Hills</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_DEVILSTOWER_NAME">
+			<Text>Mato Tipila</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_GOBUSTAN_NAME">
+			<Text>Gobustan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_IKKIL_NAME">
+			<Text>Ik-Kil</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_PAMUKKALE_NAME">
+			<Text>Pamukkale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_VESUVIUS_NAME">
+			<Text>Vesuvius</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_WHITEDESERT_NAME">
+			<Text>Sahara el Beyda</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_CHOCOLATEHILLS_DESCRIPTION">
+			<Text>Natuurlijk wonder van vier gebiedsdelen. Levert +1 [ICON_Food] voedsel, +2 [ICON_Production] productie en +1 [ICON_Science] wetenschap op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_DEVILSTOWER_DESCRIPTION">
+			<Text>Ontoegankelijk natuurlijk wonder van één gebiedsdeel. Geeft aangrenzende gebiedsdelen +1 [ICON_FAITH] geloof en +1 [ICON_Production] productie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_GOBUSTAN_DESCRIPTION">
+			<Text>Natuurlijk wonder van drie gebiedsdelen. Levert +3 [ICON_CULTURE] cultuur en +1 [ICON_Production] productie op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_IKKIL_DESCRIPTION">
+			<Text>Ontoegankelijk natuurlijk wonder van één gebiedsdeel. +50% [ICON_Production] productie bij de bouw van wonderen en wijken op aangrenzende gebiedsdelen. Levert zoet water.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_PAMUKKALE_DESCRIPTION">
+			<Text>Ontoegankelijk natuurlijk wonder van twee gebiedsdelen. +1 [ICON_AMENITIES] voorziening. Geeft nog een [ICON_AMENITIES] voorziening als het naast een uitgaanscentrum ligt. Grote nabijheidsbonus voor Theaterpleinen, campussen en Commerciële centra. Standaard nabijheidsbonus voor Heilige Plaatsen. Levert zoet water.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_PAMUKKALE_CULTURE">
+			<Text>+{1_num} [ICON_CULTURE] cultuur van het aangrenzende natuurlijke wonder Pamukkale.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_PAMUKKALE_FAITH">
+			<Text>+{1_num} [ICON_FAITH] geloof van het aangrenzende natuurlijke wonder Pamukkale.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_PAMUKKALE_GOLD">
+			<Text>+{1_num} [ICON_GOLD] goud van het aangrenzende natuurlijke wonder Pamukkale.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_PAMUKKALE_SCIENCE">
+			<Text>+{1_num} [ICON_SCIENCE] wetenschap van het aangrenzende natuurlijke wonder Pamukkale.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_VESUVIUS_DESCRIPTION">
+			<Text>Ontoegankelijk natuurlijk wonder van één gebiedsdeel. Verschijnt als vulkaan en geeft aangrenzende gebiedsdelen +1 [ICON_Production] productie. Een uitbarsting geeft aangrenzende gebiedsdelen een hoge opbrengst, maar kost veel [ICON_Citizen] bevolking. Is altijd actief.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_WHITEDESERT_DESCRIPTION">
+			<Text>Natuurlijk wonder van vier gebiedsdelen. Levert +1 [ICON_SCIENCE] wetenschap, +1 [ICON_Culture] cultuur en +4 [ICON_GOLD] goud op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_EYJAFJALLAJOKULL_XP2_DESCRIPTION">
+			<Text>Ontoegankelijk natuurlijk wonder van twee gebiedsdelen. Verschijnt als vulkaan en levert +1 [ICON_Culture] cultuur en +1 [ICON_Food] voedsel op. Een uitbarsting geeft een middelgrote opbrengst en beschadigt vooral gebouwen en wijken. Barst zelden uit, maar is altijd actief.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_KILIMANJARO_XP2_DESCRIPTION">
+			<Text>Ontoegankelijk natuurlijk wonder van één gebiedsdeel. Verschijnt als vulkaan en geeft aangrenzende gebiedsdelen +2 [ICON_Food] voedsel. Een uitbarsting geeft een lage opbrengst en beschadigt vooral landverbeteringen en gebouwen. Barst zelden uit, maar is altijd actief.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_FLOODPLAINS_DESERT_NAME">
+			<Text>Overstromingsvlakte (woestijn)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_FLOODPLAINS_GRASSLAND_NAME">
+			<Text>Overstromingsvlakte (grasland)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_FLOODPLAINS_PLAINS_NAME">
+			<Text>Overstromingsvlakte (vlakte)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_FLOODPLAINS_DESERT_DESCRIPTION">
+			<Text>Dit laaggelegen gebied langs een rivier is al eerder overstroomd en levert daardoor meer [ICON_Food] voedsel op dan gewone woestijn. Als de rivier opnieuw overstroomt, kunnen bouwwerken hier worden beschadigd of verwoest, maar de opbrengst van het gebiedsdeel neemt waarschijnlijk ook toe.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_FLOODPLAINS_GRASSLAND_DESCRIPTION">
+			<Text>Dit laaggelegen gebied langs een rivier is nog niet overstroomd en begint het spel dus met dezelfde opbrengst als vlak grasland. Als de rivier overstroomt, kunnen bouwwerken hier worden beschadigd of verwoest, maar de opbrengst van het gebiedsdeel neemt waarschijnlijk ook toe.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_FLOODPLAINS_PLAINS_DESCRIPTION">
+			<Text>Dit laaggelegen gebied langs een rivier is nog niet overstroomd en begint het spel dus met dezelfde opbrengst als een gewone vlakte. Als de rivier overstroomt, kunnen bouwwerken hier worden beschadigd of verwoest, maar de opbrengst van het gebiedsdeel neemt waarschijnlijk ook toe.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FLOOD_WARNING_ICON_TOOLTIP">
+			<Text>Deze plek kan overstromen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_VOLCANO_DESCRIPTION">
+			<Text>Deze berg, waarschijnlijk vlak bij de grens tussen twee continenten, begint het spel als slapende vulkaan maar kan in de loop van het spel actief worden. Wees dan op je hoede: een uitbarsting kan elk moment komen. Vulkaanuitbarstingen beschadigen landschap en bouwwerken op aangrenzende gebiedsdelen, maar laten soms ook vulkanische grond achter die de opbrengst verhoogt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_GEOTHERMAL_FISSURE_NAME">
+			<Text>Geothermische spleet</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_GEOTHERMAL_FISSURE_DESCRIPTION">
+			<Text>De grond in dit gebied, waarschijnlijk vlak bij de grens tussen twee continenten, is opengebarsten door ondergrondse geothermische activiteit. Er ontsnappen heet water en stoom, waardoor dit een ideale plek is om aquaducten, Romeinse baden en Hongaarse thermaalbaden naast te bouwen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_VOLCANIC_SOIL_NAME">
+			<Text>Vulkanische grond</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_VOLCANIC_SOIL_DESCRIPTION">
+			<Text>Dit land naast een vulkaan is door een eerdere uitbarsting getroffen. Er zijn misschien mensen en bouwwerken verloren gegaan, maar de rijke mineralen uit de vulkaan hebben de opbrengst hier waarschijnlijk verhoogd. Herbouwen kan dus de moeite waard zijn, vooral als de vulkaan weer gaat slapen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_VOLCANO_WARNING_ICON_TOOLTIP">
+			<Text>Deze plek kan worden getroffen door de uitbarsting van een nabije vulkaan.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

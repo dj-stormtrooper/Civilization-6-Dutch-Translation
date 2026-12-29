@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_NEAR_FLOODABLE_RIVER">
+			<Text>Stad bij rivier die kan overstromen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_NEAR_FLOODABLE_RIVER_DESCRIPTION">
+			<Text>Er is een stad gesticht binnen 2 gebiedsdelen van een rivier die kan overstromen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_NEAR_FLOODABLE_RIVER_INSTANCE_DESCRIPTION">
+			<Text>De burgers van {CityName} wennen aan hun nieuwe thuis en houden de nabijgelegen rivier goed in de gaten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_NEAR_VOLCANO">
+			<Text>Stad bij vulkaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_NEAR_VOLCANO_DESCRIPTION">
+			<Text>Er is een stad gesticht binnen 2 gebiedsdelen van een vulkaan die kan uitbarsten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_BUILT_NEAR_VOLCANO_INSTANCE_DESCRIPTION">
+			<Text>"Het komt wel goed", zeggen de burgers van {CityName}. "Elke berg rookt toch een beetje?"</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_POWER_GENERATED_FROM_RESOURCE_FIRST">
+			<Text>Eerste hulpbron verbruikt voor stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_POWER_GENERATED_FROM_RESOURCE_FIRST_DESCRIPTION">
+			<Text>Je beschaving verbruikt een hulpbron om [ICON_Power] stroom voor haar steden op te wekken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_POWER_GENERATED_FROM_RESOURCE_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Dreunende machines en kolkende rook luiden het begin van onze stroomopwekking in.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_POWER_GENERATED_FROM_RESOURCE_FIRST_IN_WORLD">
+			<Text>Eerste hulpbron ter wereld verbruikt voor stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_POWER_GENERATED_FROM_RESOURCE_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je beschaving verbruikt als eerste ter wereld een hulpbron om stroom voor haar steden op te wekken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CITY_POWER_GENERATED_FROM_RESOURCE_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Opstijgende rook! Zoemende machines! {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} heeft de kracht van de natuur beteugeld in dienst van macht en vooruitgang!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CLIMATE_CHANGE_PHASE">
+			<Text>Fase van klimaatverandering</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CLIMATE_CHANGE_PHASE_DESCRIPTION">
+			<Text>De CO2-uitstoot is zo sterk gestegen dat het wereldklimaat een gevaarlijker niveau heeft bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CLIMATE_CHANGE_PHASE_INSTANCE_DESCRIPTION">
+			<Text>De wereld bereikt {ClimateChangeName}, met ernstige gevolgen voor het milieu op aarde.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_CANAL">
+			<Text>Kanaal voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_CANAL_DESCRIPTION">
+			<Text>Je beschaving heeft haar eerste kanaalwijk voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DISTRICT_CONSTRUCTED_CANAL_INSTANCE_DESCRIPTION">
+			<Text>De opening van het kanaal van {CityName} brengt nieuwe handel en welvaart.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_4_FIRST">
+			<Text>Eerste regering van niveau 4</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_4_FIRST_DESCRIPTION">
+			<Text>Je beschaving voert haar eerste regering van niveau 4 in.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_4_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Ons volk blijft zijn politieke stelsel ontwikkelen en waagt zich aan een revolutionaire nieuwe regeringsvorm: {GovernmentType}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_4_FIRST_IN_WORLD">
+			<Text>Eerste regering van niveau 4 ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_4_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je beschaving voert als eerste ter wereld een regering van niveau 4 in.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_GOVERNMENT_ENACTED_TIER_4_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Het stoutmoedige volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} heeft een nieuw politiek stelsel ontwikkeld, {GovernmentType}, en luidt daarmee een nieuw bestuurstijdperk in!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_MOUNTAIN_TUNNEL_FIRST">
+			<Text>Eerste bergtunnel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_MOUNTAIN_TUNNEL_FIRST_DESCRIPTION">
+			<Text>Je beschaving bouwt haar eerste bergtunnel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_MOUNTAIN_TUNNEL_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Ga zitten, dan zing ik je de ballade over hoe John Henry de eerste bergtunnel van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} groef.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_MOUNTAIN_TUNNEL_FIRST_IN_WORLD">
+			<Text>Eerste bergtunnel ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_MOUNTAIN_TUNNEL_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je beschaving bouwt als eerste ter wereld een bergtunnel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_MOUNTAIN_TUNNEL_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Bergen zijn geen obstakel voor het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}}, dat er als eerste ter wereld een tunnel doorheen heeft gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_ON_DISASTER_YIELD_TILE_FIRST">
+			<Text>Eerste landverbetering na natuurramp</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_ON_DISASTER_YIELD_TILE_FIRST_DESCRIPTION">
+			<Text>Je beschaving bouwt haar eerste landverbetering op een gebiedsdeel dat door een natuurramp vruchtbaarder is geworden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_ON_DISASTER_YIELD_TILE_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Het vindingrijke volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} bouwt na een natuurramp en maakt gebruik van de vernieuwde grond.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_RENEWABLE_ENERGY_FIRST">
+			<Text>Eerste groene landverbetering</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_RENEWABLE_ENERGY_FIRST_DESCRIPTION">
+			<Text>Je beschaving bouwt haar eerste landverbetering die hernieuwbare [ICON_Power] stroom levert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_RENEWABLE_ENERGY_FIRST_INSTANCE_DESCRIPTION">
+			<Text>Nu we schone stroom kunnen opwekken ({ImprovementType}), trekt de smog van {CityName} misschien langzaam op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_RENEWABLE_ENERGY_FIRST_IN_WORLD">
+			<Text>Eerste groene landverbetering ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_RENEWABLE_ENERGY_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je beschaving bouwt als eerste ter wereld een landverbetering die hernieuwbare [ICON_Power] stroom levert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_RENEWABLE_ENERGY_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Terwijl de burgers van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} de opening bij {CityName} toejuichen ({ImprovementType}), breekt de zon door de wolken. De lucht lijkt nu al schoner!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_MITIGATED_COASTAL_FLOOD">
+			<Text>Kustoverstroming afgewend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_MITIGATED_COASTAL_FLOOD_DESCRIPTION">
+			<Text>Je waterkering heeft catastrofale schade door een kustoverstroming voorkomen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_MITIGATED_COASTAL_FLOOD_INSTANCE_DESCRIPTION">
+			<Text>De stijgende zee beukt tegen de waterkering van {CityName}, maar de stad is veilig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_MITIGATED_RIVER_FLOOD">
+			<Text>Rivieroverstroming afgewend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_MITIGATED_RIVER_FLOOD_DESCRIPTION">
+			<Text>Je infrastructuur heeft schade door een rivieroverstroming voorkomen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_MITIGATED_RIVER_FLOOD_INSTANCE_DESCRIPTION">
+			<Text>Het water van de {RiverName} steeg, maar dankzij onze vooruitziende blik bleef het omliggende land droog.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_EARNED_DIPLOMATIC_VICTORY_POINT">
+			<Text>Resolutie voor diplomatieke overwinning gewonnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_EARNED_DIPLOMATIC_VICTORY_POINT_DESCRIPTION">
+			<Text>Je hebt de resolutie voor de diplomatieke overwinning gewonnen en overwinningspunten verdiend.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PLAYER_EARNED_DIPLOMATIC_VICTORY_POINT_INSTANCE_DESCRIPTION">
+			<Text>We hebben het respect van de beschavingen van de wereld verdiend, en zelfs onze vijanden moeten dat toegeven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_EXOPLANET">
+			<Text>Exoplaneetexpeditie gelanceerd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_EXOPLANET_DESCRIPTION">
+			<Text>Je beschaving heeft haar expeditie naar een verre planeet gelanceerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_EXOPLANET_INSTANCE_DESCRIPTION">
+			<Text>Onze expeditie naar een verre planeet verlaat haar baan om de aarde, terwijl ons volk hoopvol en met tranen in de ogen toekijkt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_EXOPLANET_FIRST_IN_WORLD">
+			<Text>Eerste exoplaneetexpeditie ter wereld gelanceerd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_EXOPLANET_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je hebt als eerste ter wereld een expeditie naar een verre planeet gelanceerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_EXOPLANET_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Het ruimteschip van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} ontglipt aan de zwaartekracht van de aarde, onderweg om een verre wereld te koloniseren en volgepakt met mensen, voorraden en hoop.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_ROUTE_CREATED_RAILROAD_CONNECTS_TWO_CITIES">
+			<Text>Eerste spoorverbinding</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_ROUTE_CREATED_RAILROAD_CONNECTS_TWO_CITIES_DESCRIPTION">
+			<Text>Je beschaving bouwt haar eerste spoorweg die twee van je steden verbindt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_ROUTE_CREATED_RAILROAD_CONNECTS_TWO_CITIES_INSTANCE_DESCRIPTION">
+			<Text>De spoorlijn {CityName}-{OtherCityName} verbindt met succes onze steden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_ROUTE_CREATED_RAILROAD_CONNECTS_TWO_CITIES_FIRST_IN_WORLD">
+			<Text>Eerste spoorverbinding ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_ROUTE_CREATED_RAILROAD_CONNECTS_TWO_CITIES_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je beschaving bouwt als eerste ter wereld een spoorweg die twee van haar steden verbindt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_ROUTE_CREATED_RAILROAD_CONNECTS_TWO_CITIES_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>Een hamer slaat een gouden spijker in en de menigte juicht, want het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} heeft de eerste spoorweg ter wereld voltooid, tussen {CityName} en {OtherCityName}!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_TOURISM_BOMB">
+			<Text>Eerste rockconcert</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_TOURISM_BOMB_DESCRIPTION">
+			<Text>Je beschaving geeft haar eerste rockconcert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_TOURISM_BOMB_INSTANCE_DESCRIPTION">
+			<Text>De wereldberoemde band uit {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} maakt zijn debuut voor een enorme menigte uitgelaten fans.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_TOURISM_BOMB_FIRST_IN_WORLD">
+			<Text>Eerste rockconcert ter wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_TOURISM_BOMB_FIRST_IN_WORLD_DESCRIPTION">
+			<Text>Je beschaving geeft als eerste ter wereld een rockconcert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_UNIT_TOURISM_BOMB_FIRST_IN_WORLD_INSTANCE_DESCRIPTION">
+			<Text>De enorme menigte juicht als de band uit {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} het podium betreedt voor een concert dat een tijdperk zal bepalen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_WORLD_CONGRESS_RESOLUTION_BID_SUCCESSFUL">
+			<Text>Bod op resolutie in Wereldcongres gewonnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_WORLD_CONGRESS_RESOLUTION_BID_SUCCESSFUL_DESCRIPTION">
+			<Text>Je hebt het bod op een resolutie gewonnen en mag de uitkomst bepalen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_WORLD_CONGRESS_RESOLUTION_BID_SUCCESSFUL_INSTANCE_DESCRIPTION">
+			<Text>Door met succes op een resolutie te bieden, zetten we de eerste stap naar macht in het Wereldcongres: het vermogen om de prioriteiten van de wereld te bepalen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_WORLD_CONGRESS_RESOLUTION_VOTE_SUCCESSFUL_AS_ONLY_VOTER">
+			<Text>Stemming over resolutie in Wereldcongres in je eentje gewonnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_WORLD_CONGRESS_RESOLUTION_VOTE_SUCCESSFUL_AS_ONLY_VOTER_DESCRIPTION">
+			<Text>Hoewel jij er als enige op stemde, wordt de resolutie van jouw keuze in het Wereldcongres behandeld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_WORLD_CONGRESS_RESOLUTION_VOTE_SUCCESSFUL_AS_ONLY_VOTER_INSTANCE_DESCRIPTION">
+			<Text>Dat onze stem alleen genoeg was om deze resolutie in te dienen, toont aan dat onze beschaving een werkelijk onmisbaar lid van het Wereldcongres is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MARS_XP2">
+			<Text>Marskolonie gesticht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MARS_DESCRIPTION_XP2">
+			<Text>Je hebt een kolonie op Mars gesticht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MARS_INSTANCE_DESCRIPTION_XP2">
+			<Text>Natuurlijk, iedereen kan zich op Mars vestigen. Maar onze kolonie is de beste.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MARS_FIRST_IN_WORLD_XP2">
+			<Text>Eerste Marskolonie ter wereld gesticht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MARS_FIRST_IN_WORLD_DESCRIPTION_XP2">
+			<Text>Je hebt als eerste ter wereld een kolonie op Mars gesticht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_PROJECT_FOUNDED_MARS_FIRST_IN_WORLD_INSTANCE_DESCRIPTION_XP2">
+			<Text>Een ingenieur kijkt hoe een raket met donderend geraas van het lanceerplatform opstijgt en de kolonisten naar een nieuw leven brengt. "Het gebeurt echt", zegt ze. "We gaan naar Mars."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_IMPROVEMENT_CONSTRUCTED_FIRST_UNIQUE_DESCRIPTION_XP2">
+			<Text>Je bouwers hebben deze unieke landverbetering voor het eerst gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_AERONAUTICAL_BONUS_EXPANSION2_GOLDEN_AGE">
+			<Text>Gouden Eeuw van Lucht en sterren:[NEWLINE]Ontgrendelt in het informatietijdperk de [ICON_TechBoosted] Eureka's voor Satellieten, Kernfusie en Nanotechnologie. Bij keuze in het toekomsttijdperk worden de [ICON_TechBoosted] Eureka's voor Slimme materialen, Voorspellende systemen en Missie buiten de aarde ontgrendeld. Alle luchteenheden verdienen +100% XP. Aluminiummijnen leveren +2 extra hulpbronnen per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_NON_BARBARIAN_UNITS_KILLED_BY_GDR">
+			<Text>Toewijdingsbonus: niet-barbaarse eenheden gedood door Gigantische Doodsrobots (+{1_ScoreIncrement} per stuk)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GDR_KILL_OPPONENT_NOTIFICATION">
+			<Text>Je hebt een niet-barbaarse eenheid vernietigd met een Gigantische Doodsrobot.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_AUTOMATON">
+			<Text>Automatenoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_AUTOMATON_BONUS_GOLDEN_AGE">
+			<Text>Gouden Eeuw van Automatenoorlog:[NEWLINE]Krijg een Gigantische Doodsrobot in je hoofdstad. Ontvang 3 [ICON_Resource_Uranium] uranium per beurt. [ICON_Resource_Uranium] Uraniummijnen leveren +1 extra hulpbron per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_AUTOMATON_BONUS_NORMAL_AGE">
+			<Text>Toewijdingsbonus van Automatenoorlog:[NEWLINE]Krijg +1 tijdperkscore telkens wanneer je een niet-barbaarse eenheid doodt met een Gigantische Doodsrobot.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_CATEGORY_AUTOMATON_BONUS_DARK_AGE">
+			<Text>Toewijdingsbonus van Automatenoorlog:[NEWLINE]Krijg +1 tijdperkscore telkens wanneer je een niet-barbaarse eenheid doodt met een Gigantische Doodsrobot.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

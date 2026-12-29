@@ -173,7 +173,7 @@
 			<Text>(Je hebt je in een regio gevestigd die zij als de hunne beschouwen.)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_REASON_FROM_AI_LEADER_ANY_REASON_STANDARD_DIPLOMATIC_WARMONGER">
-			<Text>(Je hebt hun reden tot grieven gegeven.)</Text>
+			<Text>(Je hebt hun grieven bezorgd.)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_REASON_FROM_AI_LEADER_ANY_REASON_AGENDA_ALLY_OF_ENKIDU_DENOUNCED_FRIEND">
 			<Text>(Je hebt hun vriend veroordeeld.)</Text>

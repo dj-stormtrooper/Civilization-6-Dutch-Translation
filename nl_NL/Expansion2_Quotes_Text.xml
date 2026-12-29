@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_CHOCOLATEHILLS_QUOTE">
+			<Text>"De boze koning achtervolgde de geliefden Juan en Maria op zijn snelste paard. Toen hij hen inhaalde, wierp Maria haar ring neer, en meteen verrezen er zeven hoge heuvels, en de koning werd vertraagd."[NEWLINE]- Filipijns volksverhaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_DEVILSTOWER_QUOTE">
+			<Text>"Zeven meisjes werden achternagezeten door beren. De beren hadden hen bijna te pakken toen de meisjes op een lage rots sprongen. Een van de meisjes bad tot de rots: 'Rots, heb medelijden met ons, rots, red ons!' De rots hoorde hen, begon omhoog te groeien en duwde de meisjes steeds hoger."[NEWLINE]- Kiowalegende</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_GOBUSTAN_QUOTE">
+			<Text>"Weef dan het web van de mystieke maat;[NEWLINE]Uit de diepten van de hemel en de einden van de aarde,[NEWLINE]Kom, snelle geesten van kracht en genot,[NEWLINE]Vul de dans en de muziek van de vreugde."[NEWLINE]- Percy Bysshe Shelley</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_IKKIL_QUOTE">
+			<Text>"Zoon, heb je de regen van God gezien? Hij trok voorbij en ging onder de bergen van God binnen... Er zal een ring aan de hemel staan waar het water van God is voorbijgetrokken."[NEWLINE]- Boeken van Chilam Balam</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_PAMUKKALE_QUOTE">
+			<Text>"Bij de Mesogis, tegenover Laodicea, ligt Hierapolis, waar warme bronnen zijn en het Plutonium, die beide bijzondere eigenschappen hebben. Het water van de bronnen stolt zo gemakkelijk en wordt zo snel steen, dat er, als men het door waterlopen leidt, dammen ontstaan die uit één stuk steen bestaan."[NEWLINE]- Strabo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_VESUVIUS_QUOTE">
+			<Text>"De zee leek op zichzelf terug te rollen en door de krampachtige beweging van de aarde van haar oevers te worden verdreven; zeker is in elk geval dat de kust aanzienlijk breder was geworden en dat er verscheidene zeedieren op achterbleven. Aan de andere kant onthulde een zwarte, vreselijke wolk, doorkliefd door snelle, zigzaggende flitsen, vlammenmassa's van allerlei vorm..."[NEWLINE]- Plinius de Jongere</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_WHITEDESERT_QUOTE">
+			<Text>"Ik heb een waterzak van mijn volk gevuld en ben de woestijn in getrokken,[NEWLINE]En liep door lege vlakten terwijl de wolf huilde als een gokker wiens gezin verhongert."[NEWLINE]- Imru al-Qais</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_BUTTRESS_QUOTE_1">
+			<Text>"Een architect zou net zo weinig in steden moeten wonen als een schilder. Stuur hem naar onze heuvels en laat hem daar bestuderen wat de natuur onder een steunbeer verstaat, en wat onder een koepel."[NEWLINE]- John Ruskin</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_BUTTRESS_QUOTE_2">
+			<Text>"Wie overwint, hem zal Ik maken tot een zuil in de tempel van mijn God, en hij zal daar niet meer uitgaan."[NEWLINE]- Openbaring 3:12</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_REFINING_QUOTE_1">
+			<Text>"Techniek is de kunst om de grote krachtbronnen van de natuur te sturen ten nutte en ten gerieve van de mens."[NEWLINE]- Thomas Tredgold</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_SEASTEADS_QUOTE_1">
+			<Text>"Ik moet weer naar de zeeën toe, naar het zwervende zigeunerleven, Naar de weg van de meeuw en de weg van de walvis, waar de wind snijdt als een gewet mes;"[NEWLINE]- John Masefield</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_SEASTEADS_QUOTE_2">
+			<Text>"Dan vaar je uit naar waar de stormwolken slikken, En het geluid van je riemen, hol in hun tikken, Is al wat ons rest om de maanden te schikken."[NEWLINE]- Rudyard Kipling</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_ADVANCED_AI_QUOTE_1">
+			<Text>"Zal geen enkele smeekbede je ertoe brengen een gunstig oog te slaan op je schepsel, dat je goedheid en mededogen afsmeekt?"[NEWLINE]- Mary Shelley</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_ADVANCED_POWER_CELLS_QUOTE_1">
+			<Text>"Het onvolledige wordt volledig; het kromme wordt recht; het lege wordt vol; het versletene wordt nieuw."[NEWLINE]- Tao Te Ching, Lao Tzu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_CYBERNETICS_QUOTE_1">
+			<Text>"Als er werk is in het hiernamaals, moet jij het doen. Aanschouw mij telkens als je wordt geroepen. Wees elk moment waakzaam om daar te werken. Ploeg mijn akkers, draag water en zand naar het oosten en het westen. Aanschouw mij telkens als je wordt geroepen."[NEWLINE]- Inscriptie op een Egyptische oesjabti</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_SMART_MATERIALS_QUOTE_1">
+			<Text>"Het stijgt op van de aarde naar de hemel, en daalt weer neer naar de aarde en ontvangt de kracht van de hogere en de lagere dingen."[NEWLINE]- Hermes Trismegistus</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_PREDICTIVE_SYSTEMS_QUOTE_1">
+			<Text>"Als de vijand niet weet waar hij zal worden aangevallen, moet hij zich overal voorbereiden en is hij dus overal zwak."[NEWLINE]- Sun Tzu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_INFORMATION_WARFARE_QUOTE_2">
+			<Text>"Als de vijand niet weet waar hij zal worden aangevallen, moet hij zich overal voorbereiden en is hij dus overal zwak."[NEWLINE]- Sun Tzu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_OFFWORLD_MISSION_QUOTE_1">
+			<Text>"Nee, mijn vrienden, we zijn niet op de aarde teruggevallen; nee, en we zijn ook niet in de Golf van Mexico verzonken. Ja! We stijgen op naar de ruimte. Zie die sterren die in de nacht schitteren, en die ondoordringbare duisternis die zich ophoopt tussen de aarde en ons!"[NEWLINE]- Jules Verne</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_OFFWORLD_MISSION_QUOTE_2">
+			<Text>"Na elf dagen reizen in deze onstuimige vlucht merkte ik dat we een andere aarde (als ik die zo mag noemen) begonnen te naderen, namelijk de bol of het lichaam zelf van die ster die wij de maan noemen."[NEWLINE]- Francis Godwin</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_DIGITAL_DEMOCRACY_QUOTE_1">
+			<Text>"Menigten, menigten in het dal van de beslissing, want de dag van de Heer is nabij in het dal van de beslissing."[NEWLINE]- Joël 3:14</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_SYNTHETIC_TECHNOCRACY_QUOTE_1">
+			<Text>"Overal vinden we mannen met een geniale aanleg voor techniek, met een algemeen scherpe geest en een fijn onderscheidingsvermogen, die er niet voor terugdeinzen de Automaat uit te roepen tot een zuivere machine, waarvan de bewegingen losstaan van menselijk ingrijpen en die dus, zonder enige vergelijking, de verbazingwekkendste uitvinding van de mensheid is."[NEWLINE]- Edgar Allan Poe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_CORPORATE_LIBERTARIANISM_QUOTE_1">
+			<Text>"Over zichzelf, over zijn eigen lichaam en geest, is het individu soeverein."[NEWLINE]- John Stuart Mill</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_NEAR_FUTURE_GOVERNANCE_QUOTE_1">
+			<Text>"Rechtvaardigheid is wat mensen in staten bindt, want de rechtspraak, die bepaalt wat rechtvaardig is, is het ordenende beginsel van de politieke samenleving."[NEWLINE]- Aristoteles</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_EXODUS_IMPERATIVE_QUOTE_1">
+			<Text>"Dit, o mijn Allerliefste, is weer een verhaal uit de Hoge en Verre Tijden."[NEWLINE]- Rudyard Kipling</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_CULTURAL_HEGEMONY_QUOTE_1">
+			<Text>"Ach, mijn Geliefde, vul de beker die vandaag bevrijdt[NEWLINE]Van spijt om vroeger en van vrees voor later tijd.[NEWLINE]Morgen? Ach, morgen ben ik zelf misschien[NEWLINE]Bij gisterens zevenduizend jaren bijgezet, voor altijd."[NEWLINE]- Edward FitzGerald</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_INFORMATION_WARFARE_QUOTE_1">
+			<Text>"Vanouds is gezegd dat wie beide partijen kent, in honderd gevechten niets te vrezen heeft..."[NEWLINE]- Sun Tzu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_GLOBAL_WARMING_MITIGATION_QUOTE_1">
+			<Text>"Klink deze boosdoener vast aan de puntige rotsen[NEWLINE]In onbreekbare boeien van staal."[NEWLINE]- Aeschylus</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_SMART_POWER_DOCTRINE_QUOTE_1">
+			<Text>"De tijd zal komen, en komt onvermijdelijk, dat alle op geweld gebaseerde instellingen zullen verdwijnen doordat hun nutteloosheid, domheid en zelfs ongemak voor iedereen duidelijk wordt."[NEWLINE]- Leo Tolstoj</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_ENVIRONMENTALISM_QUOTE_1">
+			<Text>"Ik zal weer terugkeren naar het licht van de zon, om een thuis te bereiden voor je nakomelingen."[NEWLINE]- Argonautica, Apollonius van Rhodos</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOLDEN_GATE_BRIDGE_QUOTE">
+			<Text>"De gouden poorten van de slaap gaan open[NEWLINE]Waar Kracht en Schoonheid, daar tezamen,[NEWLINE]Hun beeltenis ontsteken als een ster[NEWLINE]In een zee van spiegelglad weer!"[NEWLINE]- Percy Bysshe Shelley</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GREAT_BATH_QUOTE">
+			<Text>"Toch blijf ik in deze gulzige, lekke zeef[NEWLINE]Het water van mijn liefde gieten[NEWLINE]En raak ik nooit door mijn verlies heen: zo aanbid ik,[NEWLINE]Als een Indiër, vroom in mijn dwaling,[NEWLINE]De zon, die op haar aanbidder neerkijkt,[NEWLINE]Maar verder niets van hem weet."[NEWLINE]- William Shakespeare</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_MACHU_PICCHU_QUOTE">
+			<Text>"...Adelaars vliegen Rond de torens en lijken de hemel te tarten;[NEWLINE]Ze bespieden de muren die nu tot puin vervallen,[NEWLINE]En jagen hun voorbestemde prooi op uit de stille rust."[NEWLINE]- Samuel Prout Hill</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_MEENAKSHI_TEMPLE_QUOTE">
+			<Text>"We groeten je, Devi Meenakshi, jij die straalt als duizend miljoen zonnen, getooid met armbanden en bloemenkransen... Jij die geluk brengt, jij die het bestaan belichaamt. Ik buig altijd voor jou, wier mededogen een oceaan is."[NEWLINE]- Adi Shankara</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_ORSZAGHAZ_QUOTE">
+			<Text>"Met zelfbestuur komt vrijheid, en met vrijheid komen rechtvaardigheid en vaderlandsliefde."[NEWLINE]- Lajos Kossuth</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_PANAMA_CANAL_QUOTE">
+			<Text>"Daarom zullen wij niet vrezen, al verplaatste zich de aarde, al werden de bergen verzet naar het hart van de zee; al bruisen en kolken haar wateren, al beven de bergen door haar onstuimigheid."[NEWLINE]- Psalm 46:2-3</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_UNIVERSITY_SANKORE_QUOTE">
+			<Text>"Geleerden zijn de erfgenamen van de profeten, want de profeten lieten geen rijkdom na, maar kennis."[NEWLINE]- Musnad al-Bazzar 10/68</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

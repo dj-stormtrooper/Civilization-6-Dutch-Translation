@@ -23,7 +23,7 @@
 			<Text>Beloont je met 1 [ICON_Envoy] gezant.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_FEUDALISM_DESCRIPTION">
-			<Text>Boerderijen krijgen nu +1 [ICON_Food] voedsel voor iedere 2 aangrenzende boerderijen.</Text>
+			<Text>Boerderijen krijgen nu +1 [ICON_Food] voedsel voor elke 2 aangrenzende boerderijen. Plantages krijgen +1 [ICON_Food] voedsel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_CIVIL_SERVICE_DESCRIPTION">
 			<Text>Maakt bondgenootschappen mogelijk.</Text>
@@ -44,7 +44,7 @@
 			<Text>Religieuze [ICON_Tourism] toerisme-effecten gericht tegen jouw beschaving worden gehalveerd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_COLONIALISM_DESCRIPTION">
-			<Text>Beloont je met 2 [ICON_Envoy] gezanten.</Text>
+			<Text>Vissersboten krijgen +1 [ICON_Production] productie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_CIVIL_ENGINEERING_DESCRIPTION">
 			<Text>Je kunt boerderijen bouwen op grasland- en vlakteheuvels.</Text>

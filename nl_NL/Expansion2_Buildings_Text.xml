@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_FLOOD_BARRIER_NAME">
+			<Text>Waterkering</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_FLOOD_BARRIER_DESCRIPTION">
+			<Text>Beschermt laaggelegen kustgebied in deze stad tegen overstroming. De bouwkosten en het onderhoud per beurt hangen af van de hoeveelheid laaggelegen kustgebied in deze stad en de huidige zeespiegel. Als de kering wordt gebouwd nadat er al gebiedsdelen zijn overstroomd, kunnen die volledig worden hersteld. Gebiedsdelen die onder water zijn verdwenen, zijn voorgoed verloren.[NEWLINE][NEWLINE]Moet worden gebouwd in een stad met een of meer laaggelegen kustgebiedsdelen. Wordt niet geplunderd als de stad wordt ingenomen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_FLOOD_BARRIER_ALT_DESCRIPTION">
+			<Text>Beschermt laaggelegen kustgebied in deze stad tegen overstroming. De bouwkosten en het onderhoud per beurt hangen af van de hoeveelheid laaggelegen kustgebied in deze stad en de huidige zeespiegel. Als de kering wordt gebouwd nadat er al gebiedsdelen zijn overstroomd, kunnen die volledig worden hersteld. Gebiedsdelen die onder water zijn verdwenen, zijn voorgoed verloren.[NEWLINE][NEWLINE]Moet worden gebouwd in een stad met een of meer laaggelegen kustgebiedsdelen. Wordt niet geplunderd als de stad wordt ingenomen. Militair ingenieurs kunnen een bouwactie gebruiken om 20% van de productie van een waterkering te voltooien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_HYDROELECTRIC_DAM_NAME">
+			<Text>Waterkrachtcentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_HYDROELECTRIC_DAM_DESCRIPTION">
+			<Text>Levert de stad +6 [ICON_Power] stroom uit hernieuwbare waterkracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_COAL_POWER_PLANT_NAME">
+			<Text>Kolencentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_COAL_POWER_PLANT_DESCRIPTION">
+			<Text>Zet elke beurt automatisch [ICON_RESOURCE_COAL] steenkool om in [ICON_Power] stroom voor steden binnen 6 gebiedsdelen die dat nodig hebben:[NEWLINE][ICON_Bullet]1 [ICON_RESOURCE_COAL] steenkool [ICON_PowerRight] 4 [ICON_Power] stroom[NEWLINE][ICON_Bullet]Veel CO2 in de atmosfeer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_FOSSIL_FUEL_POWER_PLANT_NAME">
+			<Text>Oliecentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_FOSSIL_FUEL_POWER_PLANT_DESCRIPTION">
+			<Text>Zet elke beurt automatisch [ICON_RESOURCE_OIL] olie om in [ICON_Power] stroom voor steden binnen 6 gebiedsdelen die dat nodig hebben:[NEWLINE][ICON_Bullet]1 [ICON_RESOURCE_OIL] olie [ICON_PowerRight] 4 [ICON_Power] stroom[NEWLINE][ICON_Bullet]Matige hoeveelheid CO2 in de atmosfeer[NEWLINE]De [ICON_Production] productiebonus geldt voor alle stadscentra binnen 6 gebiedsdelen die nog geen bonus van een elektriciteitscentrale hebben.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GREAT_BATH_NAME">
+			<Text>Groot Bad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GREAT_BATH_DESCRIPTION">
+			<Text>De overstromingsvlaktes langs de rivier met het Groot Bad zijn voortaan bestand tegen overstromingsschade (maar de bonussen op [ICON_FOOD] voedsel en [ICON_PRODUCTION] productie door overstromingen dalen met 50%). Overstromingsvlaktes van deze stad krijgen +1 [ICON_FAITH] geloof voor elke keer dat overstromingsschade wordt voorkomen.[NEWLINE][NEWLINE]Moet worden gebouwd op een overstromingsvlakte.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_MEENAKSHI_TEMPLE_NAME">
+			<Text>Meenakshitempel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_MEENAKSHI_TEMPLE_DESCRIPTION">
+			<Text>Geeft 2 goeroes. Goeroes zijn 30% goedkoper. Religieuze eenheden naast goeroes krijgen +5 [ICON_Religion] religieuze kracht in theologische strijd en +1 [ICON_Movement] verplaatsing. Moet naast een Heilige Plaats worden gebouwd en je moet een religie hebben gesticht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_UNIVERSITY_SANKORE_NAME">
+			<Text>Universiteit van Sankoré</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_UNIVERSITY_SANKORE_DESCRIPTION">
+			<Text>[ICON_TradeRoute] Handelsroutes van andere beschavingen naar deze stad leveren hun +1 [ICON_SCIENCE] wetenschap en +1 [ICON_GOLD] goud op. +2 [ICON_SCIENCE] wetenschap voor elke [ICON_TradeRoute] handelsroute naar deze stad. Binnenlandse [ICON_TradeRoute] handelsroutes geven deze stad nog eens +1 [ICON_FAITH] geloof.[NEWLINE][NEWLINE]Moet worden gebouwd op woestijn of woestijnheuvels, naast een campus met een universiteit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_MACHU_PICCHU_NAME">
+			<Text>Machu Picchu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_MACHU_PICCHU_DESCRIPTION">
+			<Text>Bergen geven een standaard nabijheidsbonus aan Commerciële centra, Theaterpleinen en Industriegebieden in alle steden.[NEWLINE][NEWLINE]Moet worden gebouwd op een berg zonder vulkaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_ORSZAGHAZ_NAME">
+			<Text>Országház</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_ORSZAGHAZ_DESCRIPTION">
+			<Text>+100% [ICON_Favor] diplomatieke gunst per beurt voor elke stadstaat waarvan je aan het begin van je beurt suzerein bent.[NEWLINE][NEWLINE]Moet aan een rivier worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_PANAMA_CANAL_NAME">
+			<Text>Panamakanaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_PANAMA_CANAL_DESCRIPTION">
+			<Text>Bij voltooiing worden automatisch 1 of 2 aangrenzende kanaalwijken gebouwd. Het gebiedsdeel van dit wonder kan voortaan door zeevarende eenheden worden overgestoken. [ICON_TradeRoute] Handelsroutes die erdoorheen gaan, kunnen het [ICON_Gold] goud vermenigvuldigen dat ze van wijken op hun bestemming krijgen.[NEWLINE][NEWLINE]Moet worden gebouwd op vlak land met aan weerszijden twee recht tegenover elkaar liggende gebiedsdelen die aan deze voorwaarden voldoen: op het ene moet een kanaalwijk mogelijk zijn die op het Panamakanaal aansluit; het andere moet een stad, water of een gebiedsdeel zijn waar ook een aansluitend kanaal mogelijk is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOLDEN_GATE_BRIDGE_NAME">
+			<Text>Golden Gate Bridge</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOLDEN_GATE_BRIDGE_DESCRIPTION">
+			<Text>Landeenheden kunnen oversteken zonder in te schepen. Werkt als moderne weg en legt aan beide uiteinden moderne wegen aan (als die er nog niet zijn). De stad krijgt +3 [ICON_Amenities] voorzieningen. Alle gebiedsdelen in deze stad krijgen +4 aantrekkingskracht. +100% [ICON_Tourism] toerisme van landverbeteringen en nationale parken in deze stad. [ICON_TradeRoute] Handelsroutes die erover gaan, kunnen het [ICON_Gold] goud vermenigvuldigen dat ze van wijken op hun bestemming krijgen.[NEWLINE][NEWLINE]Moet aan de kust op water worden gebouwd. De brug moet recht over het gebiedsdeel lopen, tussen twee landgebiedsdelen die recht tegenover elkaar liggen. Zowel links als rechts van de brug moet minstens één gebiedsdeel met water liggen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_JEBEL_BARKAL_EXPANSION2_DESCRIPTION">
+			<Text>Levert 6 [ICON_RESOURCE_IRON] ijzer per beurt op. Geeft +4 [ICON_Faith] geloof aan al je steden binnen 6 gebiedsdelen.[NEWLINE][NEWLINE]Moet worden gebouwd op woestijn (heuvels).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_MAHABODHI_TEMPLE_EXPANSION2_DESCRIPTION">
+			<Text>+2 diplomatieke overwinningspunten en 2 apostelen bij voltooiing.[NEWLINE][NEWLINE]Moet worden gebouwd op bossen naast een Heilige Plaats met een tempel, en je moet een religie hebben gesticht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_STATUE_LIBERTY_EXPANSION2_DESCRIPTION">
+			<Text>+4 diplomatieke overwinningspunten bij voltooiing. Al je steden binnen 6 gebiedsdelen zijn altijd 100% loyaal. [NEWLINE][NEWLINE]Moet aan de kust worden gebouwd, naast land en een haven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_POTALA_PALACE_EXPANSION2_DESCRIPTION">
+			<Text>+1 plaats voor diplomatiek beleid. +1 diplomatiek overwinningspunt.[NEWLINE][NEWLINE]Moet worden gebouwd op een heuvel naast een berg.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_POWER_PLANT_EXPANSION2_NAME">
+			<Text>Kerncentrale</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_POWER_PLANT_EXPANSION2_DESCRIPTION">
+			<Text>Zet elke beurt automatisch [ICON_RESOURCE_URANIUM] uranium om in [ICON_Power] stroom voor steden binnen 6 gebiedsdelen die dat nodig hebben:[NEWLINE][ICON_Bullet]1 [ICON_RESOURCE_URANIUM] uranium [ICON_PowerRight] 16 [ICON_Power] stroom[NEWLINE][ICON_Bullet]Minieme hoeveelheid CO2 in de atmosfeer[NEWLINE]Hoe ouder een kerncentrale wordt, hoe groter de kans op een kernongeval. De [ICON_Production] productie- en [ICON_Science] wetenschapsbonus geldt voor alle stadscentra binnen 6 gebiedsdelen die nog geen bonus van een elektriciteitscentrale hebben.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_BIG_BEN_EXPANSION2_DESCRIPTION">
+			<Text>+1 plaats voor economisch beleid[NEWLINE][NEWLINE]Direct na voltooiing neemt het [ICON_GOLD] goud in je schatkist met 50% toe. Moet worden gebouwd aan een rivier, naast een Commercieel centrum met een bank.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_BARRACKS_EXPANSION2_DESCRIPTION">
+			<Text>+25% gevechtservaring voor alle melee- en afstandslandeenheden die in deze stad worden getraind.[NEWLINE]Voorraadruimte voor strategische hulpbronnen +10 (op standaardsnelheid).[NEWLINE][NEWLINE]Kan niet worden gebouwd in een kampement met een stal.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_STABLE_EXPANSION2_DESCRIPTION">
+			<Text>+25% gevechtservaring voor alle cavalerie-eenheden die in deze stad worden getraind.[NEWLINE]Voorraadruimte voor strategische hulpbronnen +10 (op standaardsnelheid).[NEWLINE][NEWLINE]Kan niet worden gebouwd in een kampement met een kazerne.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_ARMORY_EXPANSION2_DESCRIPTION">
+			<Text>+25% gevechtservaring voor alle landeenheden die in deze stad worden getraind.[NEWLINE]Voorraadruimte voor strategische hulpbronnen +10 (op standaardsnelheid).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_MILITARY_ACADEMY_EXPANSION2_DESCRIPTION">
+			<Text>+25% gevechtservaring voor alle landeenheden die in deze stad worden getraind.[NEWLINE]Voorraadruimte voor strategische hulpbronnen +10 (op standaardsnelheid).[NEWLINE]Korpsen en legers kunnen direct worden getraind. De trainingskosten voor korpsen en legers zijn 25% lager.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_FACTORY_EXPANSION2_DESCRIPTION">
+			<Text>De [ICON_Production] productiebonus geldt voor alle stadscentra binnen 6 gebiedsdelen die nog geen bonus van dit type gebouw hebben.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_CASTLE_EXPANSION2_DESCRIPTION">
+			<Text>Vergroot de kracht van je buitenverdediging. Levert 2 [ICON_TOURISM] toerisme op na de ontplooiing Natuurbehoud. Stormrammen hebben geen effect op deze stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_STAR_FORT_EXPANSION2_DESCRIPTION">
+			<Text>Vergroot de kracht van je buitenverdediging tot het hoogst mogelijke niveau. Levert 3 [ICON_TOURISM] toerisme op na de ontplooiing Natuurbehoud. Belegeringstorens en stormrammen hebben geen effect op deze stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_LIGHTHOUSE_EXPANSION2_DESCRIPTION">
+			<Text>+25% gevechtservaring voor alle zeevarende eenheden die in deze stad worden getraind. +1 [ICON_FOOD] voedsel op alle kustgebiedsdelen van deze stad. +2 [ICON_HOUSING] huisvesting als deze stad aan de kust ligt. +1 [ICON_TradeRoute] handelsroutecapaciteit als deze stad nog geen markt heeft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_SHIPYARD_EXPANSION2_DESCRIPTION">
+			<Text>+25% gevechtservaring voor alle zeevarende eenheden die in deze stad worden getraind. Bonus op [ICON_Production] productie gelijk aan de nabijheidsbonus van de haven. +1 [ICON_PRODUCTION] productie op alle onverbeterde kust- en meergebiedsdelen van deze stad.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_LAURIER">
+			<Text>Je koos voor de zonnige weg, Wilfrid Laurier, en maakte opgewektheid en hoffelijkheid tot de aard van het Canadese volk. Waar anderen verdeeldheid en wantrouwen willen zaaien, wek jij samenwerking en begrip. Toon de wereld dat een verenigd volk de tand des tijds voor altijd kan doorstaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_ELEANOR_FRANCE">
+			<Text>Hertogin van Aquitanië, regentes van twee landen, beschermvrouwe van troubadours en rechter van het hof der liefde, bestijg opnieuw je troon. Raak de harten van je onderdanen, zodat ze je toejuichen en zich onder je banieren scharen, want wie je heerschappij kent, kent je mededogen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_ELEANOR_ENGLAND">
+			<Text>Hertogin van Aquitanië, regentes van twee landen, beschermvrouwe van troubadours en rechter van het hof der liefde, bestijg opnieuw je troon. Raak de harten van je onderdanen, zodat ze je toejuichen en zich onder je banieren scharen, want wie je heerschappij kent, kent je mededogen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_MATTHIAS_CORVINUS">
+			<Text>Machtige Matthias, je wapenfeiten worden alleen geëvenaard door de diepte van je kennis. Laat je machtige Zwarte Leger je sterke hand op het slagveld zijn, als zwaard tegen je vijanden en als schild voor je trouwe volk, en komende eeuwen zullen je naam vol ontzag uitspreken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_PACHACUTI">
+			<Text>Pachacuti, zoon van de zon, vader van een welvarend volk dat tussen verheven toppen woont. Laat de bergen wegen zijn voor jou en machtige muren voor je vijanden, want jij wordt sterker waar anderen zouden verhongeren. O Sapa Inca die de aarde doet beven, toon kracht en ijver, en je naam zal de hele geschiedenis door stralen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_MANSA_MUSA">
+			<Text>Mansa Musa, grote koning van Mali, je bent gezegend met onvoorstelbare rijkdom en toch blijf je onbedorven. Hef je ogen op van het marktplein naar de hemel en stil het grote verlangen van je hart naar vrede. Bescherm de welvaart van je volk, en de geschiedenis zal je naam in gouden letters schrijven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_KUPE">
+			<Text>Kupe de Zeevaarder, jij gaf het land van de lange witte wolk zijn naam, en nu word je geroepen om nieuwe landen te bevolken. Bescherm en eer het land en de zee, net zoals je Toa's je volk beschermen. De Maori zullen de natuurlijke schoonheid van de wereld bewaken voor alle eeuwen die volgen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_SULEIMAN">
+			<Text>Alle lof aan jou, Suleiman de wetgever, terecht de Prachtlievende genoemd! Meester van het verheven huis van Osman, je trouwe dienaren staan klaar om je bevelen naar de verste uithoek van je machtige land te brengen, terwijl je vijanden beven bij de aanblik van je legers. Sultan der sultans en khan der khans, leid je volk naar grootsheid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_DIDO">
+			<Text>Koningin Dido, moeder van Carthago, je hele leven stond je voor grote bedreigingen en je overwon ze met vernuft en list. Waar golven op de kust breken, daar zullen je steden verrijzen. De zeeën zijn je wegen, de verre horizon is je bestemming en je toevlucht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_KRISTINA">
+			<Text>Minerva van het Noorden, onovertroffen in geleerdheid en wijsheid, je koos een leven van cultuur boven een leven van macht. Verlicht je koninkrijk met kunst en muziek. Laat Zweden de leidster zijn die andere beschavingen volgen. Opnieuw heeft de wereld behoefte aan grote beschermers van kunst en cultuur, en ze kijkt naar jou.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

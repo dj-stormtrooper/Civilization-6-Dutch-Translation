@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_DIDO_ANY">
+			<Text>Oorlog? Ben je dwaas? Je steden zullen het lot van Epirus en Saguntum ondergaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Het spijt me dat we nu met elkaar ten strijde moeten trekken. Maar het spijt me slechts een beetje.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Het spijt me dat we nu met elkaar ten strijde moeten trekken. Maar het spijt me slechts een beetje.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_KRISTINA_ANY">
+			<Text>Zweden zal straffen wie de wereld bedreigt. Bereid je voor op oorlog.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_KUPE_ANY">
+			<Text>Kijk die grote leider daar eens met zijn oorlogsverklaring! Goed gedaan, maat. Nu weet iedereen hoe stoer je bent.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_LAURIER_ANY">
+			<Text>Nu we met jou niet tot een vreedzame oplossing kunnen komen, moet Canada met tegenzin naar de wapens grijpen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_MANSA_MUSA_ANY">
+			<Text>Genoeg! Hier eindigt mijn geduld! Laat er oorlog tussen ons zijn, in plaats van een valse vrede.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Je moet toch geweten hebben dat het ooit tot oorlog tussen ons zou komen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_PACHACUTI_ANY">
+			<Text>Nu is het tijd voor oorlog. Hoor het gestamp van onze krijgers, krijgers met het hart van de poema.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_SULEIMAN_ANY">
+			<Text>Goed. De wereld zal getuige zijn van de onbetwistbare macht van mijn legers en de glorie van het Rijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_DIDO_ANY">
+			<Text>Nu is het oorlog tussen ons. Kijk naar de zee: de horizon staat al vol met de zeilen van mijn vloten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_ELEANOR_ENGLAND_ANY">
+			<Text>Ik zie zwakke landen, geleid door een zwakke heerser. Jij ziet mijn legers samentrekken om je ten val te brengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_ELEANOR_FRANCE_ANY">
+			<Text>Ik zie zwakke landen, geleid door een zwakke heerser. Jij ziet mijn legers samentrekken om je ten val te brengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_KRISTINA_ANY">
+			<Text>Zweden zal zijn deel doen om het kwaad in de wereld terug te dringen. Kunst is één manier om dat te doen, oorlog met jou een andere.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_KUPE_ANY">
+			<Text>Je kiest de dood! Je volk weeklaagt en kermt! De pilaren van je huizen schudden, al je landen beven!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_LAURIER_ANY">
+			<Text>Nu een grenzeloze kwaadaardigheid je relatie met Canada bepaalt, rest ons niets anders dan oorlog.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_MANSA_MUSA_ANY">
+			<Text>Je zonden zijn zo diep als oceanen. O God, sta mij toe deze zondaar te straffen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_MATTHIAS_CORVINUS_ANY">
+			<Text>Je onbeschaamdheid heeft deze oorlog uitgelokt, en ik zal het Zwarte Leger met genoegen naar de overwinning op jou leiden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_PACHACUTI_ANY">
+			<Text>Laat er oorlog tussen ons zijn! Ik zal je landen afpakken en met kracht over je onderdanen heersen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_SULEIMAN_ANY">
+			<Text>Je aanhoudende onbeschaamdheid en je weigering om mijn superioriteit te erkennen, voeren ons naar oorlog.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

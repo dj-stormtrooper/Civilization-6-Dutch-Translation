@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_RESOLUTION_DIPLOVICTORY_NAME">
+			<Text>Diplomatieke overwinning</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_PROPOSAL_TYPE_EMERGENCY_NAME">
+			<Text>Noodsituaties</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_MERCENARY_COMPANIES_NAME">
+			<Text>Huurlingencompagnieën</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_LUXURY_NAME">
+			<Text>Luxebeleid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_TRADE_TREATY_NAME">
+			<Text>Handelsbeleid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_WORLD_RELIGION_NAME">
+			<Text>Wereldreligie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_POWER_RESOURCE_NAME">
+			<Text>Energiebeleid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_FAVORED_UNITS_NAME">
+			<Text>Goedgekeurde legers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_GOVERNANCE_DOCTRINE_NAME">
+			<Text>Bestuursdoctrine</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_ARMS_CONTROL_NAME">
+			<Text>Wapenbeheersing</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_LOYAL_CITIZENS_NAME">
+			<Text>Begunstigde beschaving</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_HERITAGE_ORG_NAME">
+			<Text>Erfgoedorganisatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_POLICY_TREATY_NAME">
+			<Text>Beleidsverdrag</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_WORLD_IDEOLOGY_NAME">
+			<Text>Wereldideologie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_URBAN_DEVELOPMENT_NAME">
+			<Text>Verdrag stedelijke ontwikkeling</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_BORDER_CONTROL_NAME">
+			<Text>Verdrag grenscontrole</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_PUBLIC_WORKS_NAME">
+			<Text>Programma openbare werken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_PATRONAGE_NAME">
+			<Text>Mecenaat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_TREATY_ORGANIZATION_NAME">
+			<Text>Verdragsorganisatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_GLOBAL_ENERGY_TREATY_NAME">
+			<Text>Mondiaal energieverdrag</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_SOVEREIGNTY_NAME">
+			<Text>Soevereiniteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_MIGRATION_TREATY_NAME">
+			<Text>Migratieverdrag</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_DEFORESTATION_TREATY_NAME">
+			<Text>Ontbossingsverdrag</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_PUBLIC_RELATIONS_NAME">
+			<Text>Public relations</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_ESPIONAGE_PACT_NAME">
+			<Text>Spionagepact</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_RES_MILITARY_ADVISORY_NAME">
+			<Text>Militair advies</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_ADD_DIPLOVICTORY_DESC">
+			<Text>De gekozen speler krijgt 2 diplomatieke overwinningspunten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_IMPROVE_LUXURY_DESC">
+			<Text>Extra exemplaren van de gekozen luxehulpbron geven [ICON_Amenities] voorzieningen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_IMPROVE_TRADE_WTH_PLAYER_DESC">
+			<Text>[ICON_TradeRoute] Handelsroutes naar de gekozen speler leveren de afzender +4 [ICON_Gold] goud op. De gekozen speler krijgt +1 [ICON_TradeRoute] handelsroutecapaciteit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_EMPOWER_RELIGION_DESC">
+			<Text>+10 kracht (gevechts- en religieuze kracht) voor alle eenheden van deze [ICON_Religion] religie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RELIGION_COMBAT_PREVIEW_DESCRIPTION">
+			<Text>+{1_Amount} door Wereldreligie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_IMPROVE_POWER_CONVERSION_RESOURCE_DESC">
+			<Text>[WIP] De omzetting van de gekozen energiebron is twee keer zo efficiënt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BAN_PRODUCTION_YIELD_DESC">
+			<Text>Militaire eenheden produceren of kopen met de gekozen valuta kost 100% meer tot het volgende Wereldcongres.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BUFF_PRODUCTION_YIELD_DESC">
+			<Text>Militaire eenheden produceren of kopen met de gekozen valuta kost 50% minder tot het volgende Wereldcongres.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_SUBTRACT_DIPLOVICTORY_DESC">
+			<Text>De gekozen speler verliest 2 diplomatieke overwinningspunten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BAN_LUXURY_DESC">
+			<Text>De gekozen luxehulpbron geeft geen [ICON_Amenities] voorzieningen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BAN_TRADE_WITH_PLAYER_DESC">
+			<Text>Annuleert alle internationale [ICON_TradeRoute] handelsroutes tussen andere beschavingen en de gekozen speler en verbiedt nieuwe.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BAN_RELIGION_DESC">
+			<Text>Alle spelers mogen eenheden van de gekozen religie veroordelen en krijgen daar 25 [ICON_Favor] diplomatieke gunst voor.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BAN_POWER_CONVERSION_RESOURCE_DESC">
+			<Text>[WIP] De omzetting van de gekozen energiebron is half zo efficiënt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NERF_UNITPROMOTIONCLASS_DESC">
+			<Text>[WIP] De gekozen promotieklasse krijgt -5 [ICON_Strength] gevechtskracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BUFF_ARMS_CONTROL_DESC">
+			<Text>Het aantal massavernietigingswapens van alle spelers wordt gelijk aan dat van de doelspeler.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NERF_ARMS_CONTROL_DESC">
+			<Text>De doelspeler verliest al zijn massavernietigingswapens.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BUFF_PLAYER_LOYALTY_DESC">
+			<Text>[WIP] De steden van de doelspeler zijn 100% loyaal.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NERF_PLAYER_LOYALTY_DESC">
+			<Text>[WIP] De doelspeler kan geen loyaliteitsdruk uitoefenen op steden van anderen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BUFF_WORK_TOURISM_DESC">
+			<Text>[ICON_Tourism] Toerisme van Grootse Werken van dit type wordt verdubbeld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NO_WORK_TOURISM_DESC">
+			<Text>Geen [ICON_Tourism] toerisme van Grootse Werken van dit type.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_POLICY_FAVOR_DESC">
+			<Text>Ontvang [ICON_Favor] diplomatieke gunst voor elke beurt dat dit beleid actief is in je regering.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BAN_POLICY_DESC">
+			<Text>Verbied het gebruik van dit beleid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_GAIN_WILDCARD_DESC">
+			<Text>Dit type regeringsvorm krijgt er een beleidsplaats voor vrije keuze bij.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_LOSE_WILDCARD_DESC">
+			<Text>Dit type regeringsvorm verliest een beleidsplaats voor vrije keuze.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_DISTRICT_BUILDING_PRODUCTION_DESC">
+			<Text>+100% [ICON_Production] productie voor gebouwen in deze wijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NO_DISTRICT_BUILDING_DESC">
+			<Text>In deze wijk kunnen geen gebouwen worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NO_CULTURE_BORDER_GROWTH_DESC">
+			<Text>De grenzen van deze speler breiden niet uit door [ICON_Culture] cultuur.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_DISTRICTS_CULTURE_BOMB_DESC">
+			<Text>Nieuwe wijken van deze speler werken als een [ICON_Culture] cultuurbom.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BUFF_PROJECT_PRODUCTION_DESC">
+			<Text>+100% [ICON_Production] productie voor dit project.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BAN_PROJECT_DESC">
+			<Text>-50% [ICON_Production] productie voor dit project.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BUFF_GP_POINTS_DESC">
+			<Text>Verdien dubbele punten voor [ICON_GreatPerson] Belangrijke Personen van deze klasse.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NO_GP_POINTS_DESC">
+			<Text>Geen punten voor [ICON_GreatPerson] Belangrijke Personen van deze klasse.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_DOUBLE_SUZERAIN_FAVOR_DESC">
+			<Text>Dubbele [ICON_Favor] diplomatieke gunst voor wie suzerein is van een stadstaat van dit type.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BAN_BUILDING_DESC">
+			<Text>Verbied de productie van gebouwen van dit type.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BUILDING_DISCOUNT_DESC">
+			<Text>50% korting op de productie van gebouwen van dit type.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NO_SUZERAIN_FAVOR_DESC">
+			<Text>Geen [ICON_Favor] diplomatieke gunst voor wie suzerein is van een stadstaat van dit type.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_FAVOR_FROM_TRADE_AND_ENVOYS_WITH_MINORS_DESC">
+			<Text>+100% van het opbrengsttype van de stadstaat voor [ICON_TradeRoute] handelsroutes naar een stadstaat van dit type.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NO_SUZERAIN_BONUS_DESC">
+			<Text>Stadstaten van dit type geven hun unieke suzereinbonus niet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_FAVOR_FROM_GOVERNOR_DESC">
+			<Text>Het benoemen en bevorderen van het gekozen type [ICON_Governor] gouverneur levert 15 [ICON_Favor] diplomatieke gunst op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_NEUTRALIZE_GOVERNOR_TYPE_DESC">
+			<Text>Alle actieve [ICON_Governor] gouverneurs van het gekozen type worden 6 beurten geneutraliseerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_MORE_GROWTH_LESS_LOYALTY_DESC">
+			<Text>De [ICON_Citizen] bevolking groeit 20% sneller, maar -5 loyaliteit per beurt in de steden van deze speler.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_LESS_GROWTH_MORE_LOYALTY_DESC">
+			<Text>+5 loyaliteit per beurt, maar de [ICON_Citizen] bevolking groeit 20% trager in de steden van deze speler.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_DEFORESTATION_BAN_DESC">
+			<Text>Verbiedt het kappen of verwijderen van landschapskenmerken van het gekozen type.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_DEFORESTATION_GOLD_DESC">
+			<Text>Het verwijderen van landschapskenmerken van het gekozen type levert [ICON_Gold] goud op gelijk aan de [ICON_Production] productie en het [ICON_Food] voedsel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PUBLIC_RELATIONS_MORE_GRIEVANCES_DESC">
+			<Text>De gekozen speler veroorzaakt 100% meer [ICON_STAT_GRIEVANCE] grieven, en andere spelers veroorzaken 100% meer [ICON_STAT_GRIEVANCE] grieven bij deze speler.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PUBLIC_RELATIONS_FEWER_GRIEVANCES_DESC">
+			<Text>De gekozen speler veroorzaakt 50% minder [ICON_STAT_GRIEVANCE] grieven, en andere spelers veroorzaken 50% minder [ICON_STAT_GRIEVANCE] grieven bij deze speler.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PUBLIC_ESPIONAGE_PACT_BUFF_DESC">
+			<Text>Spionnen die de gekozen operatie uitvoeren, functioneren 2 niveaus hoger.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PUBLIC_ESPIONAGE_PACT_DISABLE_DESC">
+			<Text>De gekozen operatie is niet beschikbaar.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_MILITARY_ADVISORY_BUFF_DESC">
+			<Text>Eenheden van de gekozen promotieklasse krijgen +5 gevechtskracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_MILITARY_ADVISORY_NERF_DESC">
+			<Text>Eenheden van de gekozen promotieklasse verliezen 5 gevechtskracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_MILITARY_ADVISORY_MILITARY_BUFF">
+			<Text>{1_Value: number +#;-#} door resolutie Militair advies</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_MILITARY_ADVISORY_MILITARY_DEBUFF">
+			<Text>[COLOR_RED]{1_Value: number +#;-#}[ENDCOLOR] door resolutie Militair advies</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_SELECT_AN_OUTCOME">
+			<Text>Kies een uitkomst voor deze resolutie:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_UNIT_ACCESS_BAN_PRODUCTION">
+			<Text>De productie van eenheden is verboden door een mandaat van het Wereldcongres.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_UNIT_ACCESS_BAN_GOLD">
+			<Text>De aankoop van eenheden met [ICON_Gold] goud is verboden door een mandaat van het Wereldcongres.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_UNIT_ACCESS_BAN_FAITH">
+			<Text>De aankoop van eenheden met [ICON_Faith] geloof is verboden door een mandaat van het Wereldcongres.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_PROPOSAL_TYPE_AID_REQUEST_NAME">
+			<Text>Verzoek om hulp</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_PROPOSAL_TYPE_COMPETITION_NAME">
+			<Text>Competities</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_VOTING_BLOCKER_NOT_BLOCKING_DESC">
+			<Text>Je mag voor of tegen dit bespreekpunt stemmen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_VOTING_BLOCKER_AM_TARGET_OF_HOSTILE_DESC">
+			<Text>Je mag niet voor dit bespreekpunt stemmen. Je bent zelf het doelwit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_VOTING_BLOCKER_AM_TARGET_OF_FRIENDLY_DESC">
+			<Text>Je mag niet tegen dit bespreekpunt stemmen. Je bent zelf de doelspeler.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_VOTING_BLOCKER_HAVENT_MET_TARGET_DESC">
+			<Text>Je mag niet over dit bespreekpunt stemmen. Je hebt de doelspeler nog niet ontmoet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_VOTING_BLOCKER_NOT_INVITED_TO_EMERGENCY_DESC">
+			<Text>Je mag niet over dit bespreekpunt stemmen. Je bent niet bij de noodsituatie betrokken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_PROPOSAL_BLOCKER_ALREADY_PROPOSED_DESC">
+			<Text>Je hebt dit bespreekpunt al voorgesteld voor dit Wereldcongres.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WC_PROPOSAL_BLOCKER_CONGRESS_LOCKOUT_DESC">
+			<Text>Een speciale zitting van het Wereldcongres kan niet zo snel na de vorige worden bijeengeroepen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPERATION_REMOVE_FEATURE_BANNED">
+			<Text>[COLOR_RED]Het Wereldcongres heeft het verwijderen van dit landschapskenmerk verboden.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIOUS_TOOLTIP_A_WON">
+			<Text>De vorige keer dat het Wereldcongres deze resolutie behandelde, werd optie A gekozen, met als doelwit {1_Target}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIOUS_TOOLTIP_B_WON">
+			<Text>De vorige keer dat het Wereldcongres deze resolutie behandelde, werd optie B gekozen, met als doelwit {1_Target}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIOUS_TOOLTIP_WAS_TIE">
+			<Text>[ICON_BOLT] Dit is beslist bij staking van stemmen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIOUS_TOOLTIP_A_SOLE_VOTE">
+			<Text>[ICON_BOLT] {1_PlayerName} stemde als enige voor optie A</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIOUS_TOOLTIP_B_SOLE_VOTE">
+			<Text>[ICON_BOLT] {1_PlayerName} stemde als enige voor optie B</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIOUS_TOOLTIP_TARGET_SOLE_VOTE">
+			<Text>[ICON_BOLT] {1_PlayerName} stemde als enige voor {2_Target}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIOUS_TOOLTIP_NECK_AND_NECK_A">
+			<Text>[ICON_BOLT] Optie A won nipt van optie B</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIOUS_TOOLTIP_NECK_AND_NECK_B">
+			<Text>[ICON_BOLT] Optie B won nipt van optie A</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIOUS_TOOLTIP_NECK_AND_NECK_TARGET">
+			<Text>[ICON_BOLT] {1_Target} werd nipt als doelwit gekozen boven {2_SecondPlaceTarget}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIOUS_TOOLTIP_UNANIMOUS_A">
+			<Text>[ICON_BOLT] Optie A werd unaniem gekozen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIOUS_TOOLTIP_UNANIMOUS_B">
+			<Text>[ICON_BOLT] Optie B werd unaniem gekozen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIOUS_TOOLTIP_UNANIMOUS_TARGET">
+			<Text>[ICON_BOLT] {1_Target} werd unaniem als doelwit gekozen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIOUS_TOOLTIP_MAJORITY_A">
+			<Text>[ICON_BOLT] {1_Player} nam het voortouw voor optie A</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIOUS_TOOLTIP_MAJORITY_B">
+			<Text>[ICON_BOLT] {1_Player} nam het voortouw voor optie B</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_PREVIOUS_TOOLTIP_MAJORITY_TARGET">
+			<Text>[ICON_BOLT] {1_Player} bracht de meeste stemmen uit op {2_Target}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DVP_TOOLTIP_AGREEING_RESOLUTIONS">
+			<Text>[ICON_BOLT] {1_Amount} door deelname aan het congres</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DVP_TOOLTIP_DVP_RESOLUTION">
+			<Text>[ICON_BOLT] {1_Amount} door de resolutie Diplomatieke overwinning</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DVP_TOOLTIP_SCORED_COMPETITIONS">
+			<Text>[ICON_BOLT] {1_Amount} door competities met score</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DVP_TOOLTIP_OTHER_SOURCES">
+			<Text>[ICON_BOLT] {1_Amount} door wonderen, technologieën en ontplooiingen</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

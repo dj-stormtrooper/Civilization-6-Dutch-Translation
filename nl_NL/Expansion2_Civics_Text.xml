@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_ENVIRONMENTALISM_NAME">
+			<Text>Milieubeweging</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_ENVIRONMENTALISM_DESCRIPTION">
+			<Text>+25% [ICON_Tourism] toerisme in je hele rijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_CORPORATE_LIBERTARIANISM_NAME">
+			<Text>Durfpolitiek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_DIGITAL_DEMOCRACY_NAME">
+			<Text>Gedeelde soevereiniteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_SYNTHETIC_TECHNOCRACY_NAME">
+			<Text>Optimalisatie-imperatief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_NEAR_FUTURE_GOVERNANCE_NAME">
+			<Text>Bestuur van de nabije toekomst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_GLOBAL_WARMING_MITIGATION_NAME">
+			<Text>Klimaatmaatregelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_SMART_POWER_DOCTRINE_NAME">
+			<Text>Slimmemachtdoctrine</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_INFORMATION_WARFARE_NAME">
+			<Text>Informatieoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_EXODUS_IMPERATIVE_NAME">
+			<Text>Exodus-imperatief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_CULTURAL_HEGEMONY_NAME">
+			<Text>Culturele hegemonie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_GLOBAL_WARMING_MITIGATION_DESCRIPTION">
+			<Text>Levert 1 diplomatiek overwinningspunt op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_FUTURE_CIVIC_XP2_DESCRIPTION">
+			<Text>Kan meerdere keren worden voltooid en levert telkens extra punten op voor de scoreoverwinning. Levert bij elke voltooiing ook 1 [ICON_Governor] gouverneurstitel en 50 [ICON_Favor] diplomatieke gunst op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_ENVIRONMENTALISM">
+			<Text>bouw 2 zonneparken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_ENVIRONMENTALISM">
+			<Text>Je volk bewijst dat zonne-energie meer is dan een idee: het is misschien wel de toekomst van de energievoorziening.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_CORPORATE_LIBERTARIANISM">
+			<Text>bouw een uraniummijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_CORPORATE_LIBERTARIANISM">
+			<Text>De winning van een cruciale grondstof voor defensie leidt tot een nieuwe verhouding tussen bedrijfsleven en overheid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_DIGITAL_DEMOCRACY">
+			<Text>bezit een rockband.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_DIGITAL_DEMOCRACY">
+			<Text>Je hebt het contract met de rockband ondertekend. "Boeien", zeggen ze, maar je ziet hoeveel zin ze hebben in de tournee.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SYNTHETIC_TECHNOCRACY">
+			<Text>onderzoek de technologie Robottechniek.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SYNTHETIC_TECHNOCRACY">
+			<Text>De elegante dans van robotarmen onder besturing van een computer inspireert je ingenieurs en wetenschappers.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_NEAR_FUTURE_GOVERNANCE">
+			<Text>kies een regeringsvorm met 10 eigen beleidsplaatsen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_NEAR_FUTURE_GOVERNANCE">
+			<Text>Nu je een moderne regeringsvorm hebt aangenomen, denkt je volk na over nog verdere vernieuwing van het maatschappelijk leven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_DEMOCRACY_XP2">
+			<Text>Je [ICON_TradeRoute] handelsroutes naar een stad van een bondgenoot leveren beide steden +4 [ICON_Food] voedsel en +4 [ICON_Production] productie op. Bondgenootschapspunten met alle bondgenoten stijgen met nog eens 0,25 per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_COMMUNISM_XP2">
+			<Text>+10% [ICON_Science] wetenschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNMENT_CORPORATE_LIBERTARIANISM_NAME">
+			<Text>Bedrijfslibertarisme</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_CORPORATE_LIBERTARIANISM">
+			<Text>Commerciële centra en kampementen geven steden +10% [ICON_Production] productie, en landverbeteringen op verzamelbare hulpbronnen leveren +1 per beurt op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_CORPORATE_LIBERTARIANISM">
+			<Text>-10% [ICON_Science] wetenschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNMENT_DIGITAL_DEMOCRACY_NAME">
+			<Text>Digitale democratie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_DIGITAL_DEMOCRACY">
+			<Text>+2 [ICON_Amenities] voorzieningen in alle steden en +2 [ICON_Culture] cultuur per gespecialiseerde wijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_DIGITAL_DEMOCRACY">
+			<Text>-3 [ICON_Strength] gevechtskracht voor alle eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNMENT_SYNTHETIC_TECHNOCRACY_NAME">
+			<Text>Synthetische technocratie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_SYNTHETIC_TECHNOCRACY">
+			<Text>+3 [ICON_Power] stroom in alle steden en +30% [ICON_Production] productie voor alle stadsprojecten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_SYNTHETIC_TECHNOCRACY">
+			<Text>-10% [ICON_Tourism] toerisme.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_VICTORY_SCIENCE_NAME">
+			<Text>Ruimtevaartbedrijven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_VICTORY_SCIENCE_DESCRIPTION">
+			<Text>Steden met een ruimtehaven krijgen +3 [ICON_RESOURCE_ALUMINUM] aluminium per beurt en +3 [ICON_Power] stroom.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_COUNTER_CULTURE_NAME">
+			<Text>Ruimtetoerisme</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_COUNTER_CULTURE_DESCRIPTION">
+			<Text>[ICON_Tourism] Toerisme van andere spelers heeft 20% minder effect op je beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_VICTORY_CULTURE_NAME">
+			<Text>Hallyu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_VICTORY_CULTURE_DESCRIPTION">
+			<Text>Je rockbands kunnen uit alle mogelijke promoties kiezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_COUNTER_SCIENCE_NAME">
+			<Text>Niet-statelijke actoren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_COUNTER_SCIENCE_DESCRIPTION">
+			<Text>Je spionnen kunnen uit alle mogelijke promoties kiezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_VICTORY_DOMINATION_NAME">
+			<Text>Geïntegreerde aanvalslogistiek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_VICTORY_DOMINATION_DESCRIPTION">
+			<Text>+1 verplaatsing voor eenheden die hun beurt in vijandelijk gebied beginnen. +50% [ICON_Production] productie voor Gigantische Doodsrobots.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_COUNTER_DIPLOMATIC_NAME">
+			<Text>Opruierij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_COUNTER_DIPLOMATIC_DESCRIPTION">
+			<Text>Als je in het Wereldcongres de diplomatieke overwinningspunten van een speler vermindert, krijg je 50% van je uitgegeven [ICON_Favor] diplomatieke gunst terug. +1 [ICON_Favor] diplomatieke gunst per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_VICTORY_DIPLOMATIC_NAME">
+			<Text>Diplomatiek kapitaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_VICTORY_DIPLOMATIC_DESCRIPTION">
+			<Text>+4 [ICON_Favor] diplomatieke gunst per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_COUNTER_DOMINATION_NAME">
+			<Text>Wereldwijde coalitie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FUTURE_COUNTER_DOMINATION_DESCRIPTION">
+			<Text>+7 [ICON_Strength] gevechtskracht voor eenheden in bevriend gebied.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_EQUESTRIAN_ORDERS_NAME">
+			<Text>Ridderstanden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_EQUESTRIAN_ORDERS_DESCRIPTION">
+			<Text>Alle verbeterde [ICON_RESOURCE_HORSES] paarden en [ICON_RESOURCE_IRON] ijzerbronnen leveren 1 extra hulpbron per beurt op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_DRILL_MANUALS_NAME">
+			<Text>Exercitiereglement</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_DRILL_MANUALS_DESCRIPTION">
+			<Text>Alle verbeterde [ICON_RESOURCE_NITER] salpeter- en [ICON_RESOURCE_COAL] steenkoolbronnen leveren 1 extra hulpbron per beurt op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_RETINUES_NAME">
+			<Text>Krijgsgevolg</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_RETINUES_DESCRIPTION">
+			<Text>50% korting op hulpbronnen bij alle verbeteringen van eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FORCE_MODERNIZATION_NAME">
+			<Text>Modernisering van de strijdkrachten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FORCE_MODERNIZATION_DESCRIPTION">
+			<Text>50% korting op [ICON_Gold] goud en hulpbronnen bij alle verbeteringen van eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_MUSIC_CENSORSHIP_NAME">
+			<Text>Muziekcensuur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_MUSIC_CENSORSHIP_DESCRIPTION">
+			<Text>Rockbands van andere spelers mogen je gebied niet betreden. -1 [ICON_Amenities] voorziening in al je steden met een [ICON_Citizen] bevolking van 10 of meer.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FLOWER_POWER_NAME">
+			<Text>Flowerpower</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FLOWER_POWER_DESCRIPTION">
+			<Text>Alle beschavingen die niet in oorlog zijn, ontvangen +100% [ICON_TOURISM] toerisme van je concerten.[NEWLINE]MAAR: de productie van andere eenheden dan rockbands is 100% trager en ze kosten 100% meer om te kopen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_CYBER_WARFARE_NAME">
+			<Text>Cyberoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_CYBER_WARFARE_DESCRIPTION">
+			<Text>+10 [ICON_Strength] gevechtskracht tegen eenheden uit het informatie- en toekomsttijdperk.[NEWLINE]MAAR: [ICON_STAT_GRIEVANCE] grieven tegen je nemen niet af.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_AUTOMATED_WORKFORCE_NAME">
+			<Text>Geautomatiseerde arbeid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_AUTOMATED_WORKFORCE_DESCRIPTION">
+			<Text>Je steden krijgen +20% [ICON_Production] productie voor stadsprojecten.[NEWLINE]MAAR: -1 [ICON_Amenities] voorziening en -5 loyaliteit per beurt in je steden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_DISINFORMATION_CAMPAIGN_NAME">
+			<Text>Desinformatiecampagne</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_DISINFORMATION_CAMPAIGN_DESCRIPTION">
+			<Text>+3 [ICON_Favor] diplomatieke gunst per beurt voor elk televisiestation.[NEWLINE]MAAR: -10% [ICON_SCIENCE] wetenschap en [ICON_Culture] cultuur in alle steden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_SCIENCE_FOUNDATIONS_NAME">
+			<Text>Wetenschappelijke stichtingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_PROFESSIONAL_ARMY_DESCRIPTION_XP2">
+			<Text>50% korting op [ICON_Gold] goud bij alle verbeteringen van eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_RESOURCE_MANAGEMENT_DESCRIPTION_XP2">
+			<Text>Alle verbeterde [ICON_RESOURCE_ALUMINUM] aluminium- en [ICON_RESOURCE_OIL] oliebronnen leveren 1 extra hulpbron per beurt op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FINEST_HOUR_DESCRIPTION_XP2">
+			<Text>Alle eenheden krijgen +5 [ICON_Strength] gevechtskracht bij gevechten in of naast hun eigen gebied.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_NEW_DEAL_DESCRIPTION_XP2">
+			<Text>+4 [ICON_Housing] huisvesting en +2 [ICON_Amenities] voorzieningen voor alle steden met minstens 3 gespecialiseerde wijken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_THIRD_ALTERNATIVE_DESCRIPTION_XP2">
+			<Text>+2 [ICON_Culture] cultuur en +4 [ICON_Gold] goud van elk laboratorium, elke militaire academie, kolencentrale, oliecentrale en kerncentrale.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_MARTIAL_LAW_DESCRIPTION_XP2">
+			<Text>Bouw 25% minder oorlogsmoeheid op dan gewoonlijk. Steden met een garnizoenseenheid krijgen +4 loyaliteit per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_COLLECTIVIZATION_DESCRIPTION_XP2">
+			<Text>+2 [ICON_Production] productie en +4 [ICON_Food] voedsel van binnenlandse [ICON_TradeRoute] handelsroutes.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_DEFENSE_OF_MOTHERLAND_DESCRIPTION_XP2">
+			<Text>Geen oorlogsmoeheid door gevechten in je eigen gebied. +100% [ICON_Production] productie voor ondersteuningseenheden uit de moderne tijd, het atoomtijdperk en het informatietijdperk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_VETERANCY_DESCRIPTION_XP2">
+			<Text>+30% [ICON_Production] productie voor kampementen, havens en gebouwen in deze wijken.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>
