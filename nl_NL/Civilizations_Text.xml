@@ -343,13 +343,13 @@
 			<Text>The Last Prophet</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_LAST_PROPHET_DESCRIPTION">
-			<Text>Ontvang automatisch de laatste Grote Profeet wanneer de een-na-laatste wordt geclaimd (als je er al niet een verdiend hebt). +1 [ICON_Science] wetenschap voor iedere buitenlandse stad die Arabië's religie aanhangt.</Text>
+			<Text>Ontvang automatisch de laatste [ICON_GreatProphet] Grote Profeet wanneer de een-na-laatste wordt geclaimd (als je nog geen [ICON_GreatProphet] Grote Profeet hebt verdiend). +1 [ICON_Science] wetenschap voor iedere buitenlandse stad die Arabië's religie aanhangt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_NKISI_NAME">
 			<Text>Nkisi</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_NKISI_DESCRIPTION">
-			<Text>+2 [ICON_Food] voedsel, +2 [ICON_Production] productie en +4 [ICON_goud van iedere [ICON_GreatWork_Relic] relikwie, [ICON_GreatWork_Artifact] artefact en [ICON_GreatWork_Sculpture] Groot Kunstwerk bovenop de gebruikelijke [ICON_Culture] cultuur. Ontvang dubbele [ICON_GreatWriter] Grote Schrijver-, [ICON_GreatArtist] Grote Artiest-, [ICON_GreatMusician] Grote Muzikant- en [ICON_GreatMerchant] Grote Koopmanpunten. Het paleis heeft plaats voor 5 Grootse Werken.</Text>
+			<Text>+2 [ICON_Food] voedsel, +2 [ICON_Production] productie en +4 [ICON_Gold] goud van iedere [ICON_GreatWork_Relic] relikwie, [ICON_GreatWork_Artifact] artefact en [ICON_GreatWork_Sculpture] Groot Kunstwerk bovenop de gebruikelijke [ICON_Culture] cultuur. Ontvang dubbele [ICON_GreatWriter] Grote Schrijver-, [ICON_GreatArtist] Grote Artiest-, [ICON_GreatMusician] Grote Muzikant- en [ICON_GreatMerchant] Grote Koopmanpunten. Het paleis heeft plaats voor 5 Grootse Werken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_TREASURE_FLEET_NAME">
 			<Text>Treasure Fleet</Text>

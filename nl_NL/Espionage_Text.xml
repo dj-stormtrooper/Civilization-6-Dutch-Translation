@@ -185,7 +185,7 @@
 			<Text>{1_TravelTime} {1_TravelTime : plural 1?beurt; other?beurten;} om naar stad te reizen[NEWLINE]{2_EstablishTime} {2_EstablishTime : plural 1?beurt; other?beurten;} om je in stad te vestigen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_LISTENING_POST">
-			<Text>Vergroot diplomatieke zichtbaarheid met 1 niveau.</Text>
+			<Text>Vergroot [ICON_VisLimited] diplomatieke zichtbaarheid met 1 niveau.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_GAIN_SOURCES">
 			<Text>Spionnen zullen {1_Levels} {1_Levels : plural 1?niveau; other?niveaus;} hoger opereren gedurende {2_Turns} {2_Turns : plural 1?beurt; other?beurten;}.</Text>
@@ -422,7 +422,7 @@
 			<Text>Missie in de stad {1_CityName} mislukt en de spion na ontdekking gedood.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_GOLD">
-			<Text>{1_AmountOfGold} goud</Text>
+			<Text>[ICON_Gold] {1_AmountOfGold} goud</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_KILLED">
 			<Text>Spion is gesneuveld bij een missie in de stad {1_CityName}.</Text>

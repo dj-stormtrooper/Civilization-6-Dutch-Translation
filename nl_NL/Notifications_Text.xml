@@ -308,7 +308,7 @@
 			<Text>Je contraspion {1_unitName} was van wezenlijk belang in deze overwinning van je veilgheidsdienst.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ESCAPED_CAPTURE_SUMMARY">
-			<Text>Je spion {1_unitName} is aan gevangenneming ontsnapt en zal naar je hoofdstad terugkeren in {2_turns} beurten.</Text>
+			<Text>Je spion {1_unitName} is aan gevangenneming ontsnapt en zal naar je [ICON_Capital] hoofdstad terugkeren in {2_turns} beurten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ESCAPED_CAPTURE_MESSAGE">
 			<Text>Spion ontsnapt</Text>
@@ -605,7 +605,7 @@
 			<Text>Hoofdstad ingenomen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CAPITAL_LOST_SUMMARY">
-			<Text>De hoofdstad van {1_CivName} is ingenomen door {2_CivName}!</Text>
+			<Text>De [ICON_Capital] hoofdstad van {1_CivName} is ingenomen door {2_CivName}!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CAPITAL_RECLAIMED_MESSAGE">
 			<Text>Hoofdstad teruggevorderd</Text>
@@ -824,7 +824,7 @@
 			<Text>Productie geborgen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WONDER_FAILED_SUMMARY">
-			<Text>Je bent niet in staat geweest om het wereldwonder {1_WonderName} op tijd af te ronden. {2_Productie} [ICON_Production] Productie is echter gered van de poging en toegekend aan de stad {3_CityName}.</Text>
+			<Text>Je bent niet in staat geweest om het wereldwonder {1_WonderName} op tijd af te ronden. {2_Production} [ICON_Production] Productie is echter gered van de poging en toegekend aan de stad {3_CityName}.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

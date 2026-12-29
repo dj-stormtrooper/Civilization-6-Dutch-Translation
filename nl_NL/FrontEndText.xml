@@ -207,7 +207,7 @@
 			<Plurality>1|2</Plurality>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TEAM_GENERIC_NAME">
-			<Text>Team {1_Nummer}</Text>
+			<Text>Team {1_Number}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TEAM_UNKNOWN_NAME">
 			<Text>Onbekend team</Text>
@@ -303,7 +303,7 @@
 			<Text>[COLOR:ChatMessage_Help] Type / help voor hulp bij chatopdracht. [ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CHAT_HELP_COMMAND_TEXT">
-			<Text>[COLOR:ChatMessage_Help] CHAT-COMMANDO'S[NEWLINE]/ g Stuur een bericht naar een wereldwijd kanaal[NEWLINE]/ w [Spelersnaam] Een bericht fluisteren naar een speler[NEWLINE]/ r Antwoorde fluisteren[NEWLINE]/ help Toont deze hulp bericht [ENDCOLOR]</Text>
+			<Text>[COLOR:ChatMessage_Help]CHATCOMMANDO'S[NEWLINE]/t Stuur een bericht naar een teamkanaal[NEWLINE]/g Stuur een bericht naar een algemeen kanaal[NEWLINE]/w [Spelersnaam] Fluister een bericht naar een speler[NEWLINE]/r Beantwoord een gefluisterd bericht[NEWLINE]/help Toont dit hulpbericht[ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_REFRESH_GAME_LIST">
 			<Text>REFRESH</Text>
@@ -822,7 +822,7 @@
 			<Text>Nodig deze vriend uit om te spelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PRESENCE_ONLINE">
-			<Text>[KLEUR: ButtonCS] Online [ENDCOLOR]</Text>
+			<Text>[COLOR:ButtonCS]Online[ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PRESENCE_IN_SHELL">
 			<Text>[COLOR:ConnectionStatus_Connected]Hoofdmenu[ENDCOLOR]</Text>

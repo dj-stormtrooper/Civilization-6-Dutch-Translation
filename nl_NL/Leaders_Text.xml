@@ -221,7 +221,7 @@
 			<Text>Houdt van beschavingen die religie naar de Kongo brengen. Houdt niet van beschavingen die een religie hebben gesticht maar deze niet naar een Kongolese stad hebben gebracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_GREAT_PERSON_OBSESSED_DESCRIPTION">
-			<Text>Houdt van beschavingen die niet strijden om grote mensen en zal waar mogelijk mensen aantrekken. Houdt niet van het verliezen van een groot persoon aan een andere beschaving.</Text>
+			<Text>Houdt van beschavingen die niet strijden om [ICON_GreatPerson] Belangrijke Personen en zal waar mogelijk [ICON_GreatPerson] Belangrijke Personen rekruteren. Houdt er niet van een [ICON_GreatPerson] Belangrijk Persoon te verliezen aan een andere beschaving.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_IRON_CROWN_DESCRIPTION">
 			<Text>Houdt van beschavingen die zich niet associëren met stadstaten. Houdt niet van Suzerains van stadstaten of beschavingen die stadstaten veroveren.</Text>

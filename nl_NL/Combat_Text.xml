@@ -179,7 +179,7 @@
 			<Text>Een bevrijde stad zal weer in handen komen van hun vorige eigenaren, wat hun beschaving mogelijk terugbrengt in het spel.[NEWLINE][NEWLINE]{1_WarmongerInfo}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RAZE_CITY_LIBERATE_WARMONGER_EXPLANATION">
-			<Text>Het bevrijden van een stad voorziet in een [COLOR_GREEN]FLINKE REDUCTIE[ENDCOLOR]  van eerder opgelopen straf voor oorlogszucht.</Text>
+			<Text>Het bevrijden van een stad voorziet in een [COLOR_MEDIUM_GREEN]FLINKE REDUCTIE[ENDCOLOR]  van eerder opgelopen straf voor oorlogszucht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RAZE_CITY_KEEP_EXPLANATION">
 			<Text>Houd deze stad voorlopig binnen je rijk.  Het zal een minder productieve, bezette stad zijn, totdat het naoorlogse eigendom ervan aan de vredestafel is bediscussieerd.[NEWLINE][NEWLINE]{1_WarmongerInfo}</Text>

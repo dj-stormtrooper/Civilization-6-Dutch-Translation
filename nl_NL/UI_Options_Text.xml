@@ -356,7 +356,7 @@
 			<Text>Hoogwaardige Shader</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TERRAIN_HIGH_QUALITY_SHADER_TOOLTIP">
-			<Text>Wijzig de terreinverlichting.[NEWLINE][NEWLINE]Als u [COLOR_Civ6DarkRed] uitschakelt, neemt de prestatie [ENDCOLOR] toe.</Text>
+			<Text>Wijzig de terreinverlichting.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verbetert de prestaties[ENDCOLOR] en [COLOR_Blue]verlaagt het geheugengebruik[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TERRAIN_HIGH_DETAIL_CLUTTER_TEXT">
 			<Text>High-Detail Clutter</Text>
@@ -422,7 +422,7 @@
 			<Text>Vertraging tooltips:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PLOT_TOOLTIP_DELAY_VALUE">
-			<Text>{1_Value: nummer #. ##} s</Text>
+			<Text>{1_Value : number #.##} s</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_CATEGORY_UI">
 			<Text>Gebruikersomgeving:</Text>

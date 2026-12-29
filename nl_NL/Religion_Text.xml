@@ -224,7 +224,7 @@
 			<Text>+15% [ICON_Production] productie richting wonderen uit het oude en klassieke tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_DIVINE_SPARK_DESCRIPTION">
-			<Text>+1 Belangrijk Persoon-punten van Heilige Plaats (profeet), campus (wetenschapper) en theatercomplex (schrijver).</Text>
+			<Text>+1 [ICON_GreatPerson] Belangrijk Persoon-punt van Heilige Plaats (profeet), campus (wetenschapper) en theatercomplex (schrijver).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_LADY_OF_THE_REEDS_AND_MARSHES_DESCRIPTION">
 			<Text>+1 [ICON_Production] productie van moeras, oase en watervlakten.</Text>

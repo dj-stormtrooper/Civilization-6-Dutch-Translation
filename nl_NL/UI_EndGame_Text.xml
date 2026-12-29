@@ -26,7 +26,7 @@
 			<Text>CHAT</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_NUMBERING_FORMAT">
-			<Text>1_number {}.</Text>
+			<Text>{1_number}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_POP_SCORE">
 			<Text>partituur</Text>

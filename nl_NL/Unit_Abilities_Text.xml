@@ -287,7 +287,7 @@
 			<Text>+10 [ICON_Strength] Combat Strength in Ocean combat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ROUGH_RIDER_DESCRIPTION">
-			<Text>Als je een vijandelijke eenheid verslaat, verkrijg dan [ICON_Culture] Cultuur gelijk aan 50% van die basis [ICON_Sengeste] gevechtssterkte wanneer je vecht op het continent van je [ICON_Capital] hoofdstad. +10 [ICON_Strength] Gevechtskracht bij gevechten op heuvels.</Text>
+			<Text>Als je een vijandelijke eenheid verslaat, verkrijg dan [ICON_Culture] Cultuur gelijk aan 50% van die basis [ICON_Strength] gevechtssterkte wanneer je vecht op het continent van je [ICON_Capital] hoofdstad. +10 [ICON_Strength] Gevechtskracht bij gevechten op heuvels.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_MUSTANG_DESCRIPTION">
 			<Text>Ontvangt een gevechtsbonus tegen vechters, heeft een uitgebreid aanvalsbereik en verdient meer ervaring met gevechten.</Text>

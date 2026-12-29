@@ -116,7 +116,7 @@
 			<Text>Beloof mijn artefacten niet op te graven</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ACTION_FAILURE_REASON_FRIENDLY_TEAM_MEMBERS">
-			<Text>Kan geen oorlog verklaren: een teamlid is bevriend met of bondgenoot van een teamlid van de speler.</Text>
+			<Text>Niet in staat om {1_WarActionType}[NEWLINE]Een teamlid is bevriend met of bondgenoot van een teamlid van de speler.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CASUS_BELLI_COLONIAL_WAR_DESCRIPTION">
 			<Text>De doelmacht ligt 2 technologische tijdperken achter je.</Text>
@@ -146,7 +146,7 @@
 			<Text>Niet in staat om {1_WarActionType}[NEWLINE] Je moet wachten op {2_Turns} beurten na het afwijzen (beschikbaar in {3_Remaining} beurten).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ACTION_FAILURE_REASON_INSUFFICIENT_GOLD">
-			<Text>Niet in staat om {1_ActionType}[NEWLINE] Je hebt {2_GoudRequirement} [ICON_Gold] Gold nodig.</Text>
+			<Text>Niet in staat om {1_ActionType}[NEWLINE] Je hebt {2_GoldRequirement} [ICON_Gold] goud nodig.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ACTION_FAILURE_REASON_NO_DENOUNCEMENT">
 			<Text>Niet in staat om {1_WarActionType}[NEWLINE] Je hebt deze speler niet veroordeeld.</Text>

@@ -41,7 +41,7 @@
 			<Text>Activeer naast een gebiedsdeel in jouw bezit.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_CITY_GREAT_WORK_OBJECT">
-			<Text>Activeer in een stad met een {1_GreatWorkObjectTypeName} &lt;&lt; {2_IconString}-Groots Werk.</Text>
+			<Text>Activeer in een stad met een Groots Werk van het type {2_IconString} {1_GreatWorkObjectTypeName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_ON_COMPLETED_DISTRICT">
 			<Text>Activeer in een {1_DistrictName}-wijk.</Text>
@@ -353,7 +353,7 @@
 			<Text>Je dichtsbijzijnde stad annexeert dit gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GOLD_TINY">
-			<Text>Verdien {Amount} [ICON_Gold] goud.</Text>
+			<Text>Verdien {Amount : number #} [ICON_Gold] goud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ZHANG_QIAN_ACTIVE">
 			<Text>Verhoogt [ICON_TradeRoute] handelsroutecapaciteit met 1. Buitenlandse [ICON_TradeRoute] handelsroutes naar deze stad voorzien in +2 [ICON_Gold] goud aan beide steden.</Text>
@@ -374,7 +374,7 @@
 			<Text>Verhoogt [ICON_TradeRoute] handelsroutecapaciteit met {Amount}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GOLD_SMALL">
-			<Text>Verdien {Amount} [ICON_Gold] goud.</Text>
+			<Text>Verdien {Amount : number #} [ICON_Gold] goud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_INFLUENCE_TOKENS_SMALL">
 			<Text>Verdien {Amount} [ICON_Envoy] {Amount : plural 1?gezant; other?gezanten;}.</Text>
@@ -392,7 +392,7 @@
 			<Text>Deze bank krijgt {Amount} vrije plaatsen voor Grootse Werken anders dan [ICON_GreatWork_Relic] relikwieen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GOLD_MEDIUM">
-			<Text>Verdien {Amount} [ICON_Gold] goud.</Text>
+			<Text>Verdien {Amount : number #} [ICON_Gold] goud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_INFLUENCE_TOKENS_MEDIUM">
 			<Text>Verdien {Amount} [ICON_Envoy] {Amount : plural 1?gezant; other?gezanten;}.</Text>
@@ -407,7 +407,7 @@
 			<Text>Verleent {Amount} [ICON_RESOURCE_JEANS] jeans, een unieke luxegoederenbron die je +4 [ICON_Amenities] voorzieningen biedt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GOLD_LARGE">
-			<Text>Verdien {Amount} [ICON_Gold] goud.</Text>
+			<Text>Verdien {Amount : number #} [ICON_Gold] goud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRANT_PERFUME">
 			<Text>Verleent {Amount} [ICON_RESOURCE_PERFUME] parfum, een unieke luxegoederenbron die je +6 [ICON_Amenities] voorzieningen biedt.</Text>
@@ -446,7 +446,7 @@
 			<Text>Maakt de [ICON_TechBoosted] bespoediging van wiskunde en 1 willekeurige technologie uit de middeleeuwen vrij.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_1MEDIEVALTECHBOOST">
-			<Text>Maakt de [ICON_TechBoosted] van willekeurige {Amount : plural 1?technologie; other?technologieen;} uit de middeleeuwen vrij.</Text>
+			<Text>Maakt de [ICON_TechBoosted] bespoediging van {Amount} willekeurige {Amount : plural 1?technologie; other?technologieen;} uit de middeleeuwen vrij.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_MATHTECHBOOST">
 			<Text>Maakt de [ICON_TechBoosted] bespoediging van wiskunde vrij.</Text>
@@ -479,7 +479,7 @@
 			<Text>Maakt de [ICON_TechBoosted] bespoediging van {Amount} willekeurige {Amount : plural 1?technologie; other?technologieen;} uit de Renaissance of middeleeuwen vrij.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_1MEDIEVALRENAISSANCECIVICBOOST">
-			<Text>Maakt de [ICON_TechBoosted] bespoediging van {Amount} willekeurige {Amount : plural 1?ontplooiing; other?ontplooiingen;} uit Renaissance of middeleeuwen vrij.</Text>
+			<Text>Maakt de [ICON_CivicBoosted] bespoediging van {Amount} willekeurige {Amount : plural 1?ontplooiing; other?ontplooiingen;} uit Renaissance of middeleeuwen vrij.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GALILEO_GALILEI_ACTIVE">
 			<Text>Verdien 250 [ICON_Science] wetenschap (op standaardsnelheid) voor ieder aangrenzend berggebiedsdeel.</Text>

@@ -1934,7 +1934,7 @@
 			<Text>[COLOR_Civ6Green]geen[ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WARMONGER_LEVEL_LIGHT">
-			<Text>licht</Text>
+			<Text>[COLOR_White]licht[ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WARMONGER_LEVEL_MODERATE">
 			<Text>[COLOR_Civ6Yellow]matig[ENDCOLOR]</Text>
@@ -2657,7 +2657,7 @@
 			<Text>Moet op of naast een {1_FeatureTypeName}-perceel zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_ACTIVATE_GREAT_PERSON_REQUIRES_CITY_GREAT_WORK_OBJECT_TYPE">
-			<Text>Moet in een stad zijn met een {1_GreatWorkObjectTypeName} &lt;&lt; {2_IconString} Groots Werk.</Text>
+			<Text>Moet in een stad zijn met een Groots Werk van het type {2_IconString} {1_GreatWorkObjectTypeName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_ACTIVATE_GREAT_PERSON_REQUIRES_INCOMPLETE_WONDER">
 			<Text>Moet op een wonder zijn dat onder constructie is.</Text>
@@ -2858,7 +2858,7 @@
 			<Text>Routes geupgraded naar {1_RouteName}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_ALL">
-			<Text>{diplomaticReason} {diplomaticValue}</Text>
+			<Text>{diplomaticReason}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_DIPLOMACY_UNKNOWN_REASON">
 			<Text>Onbekende reden</Text>
@@ -4316,7 +4316,7 @@
 			<Text>VOORZIET IN:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_THEMED_BONUS">
-			<Text>[ICON_ThemeBonus_Active][COLOR:ResCultureLabelCS]THEMATISCH[ENDCOLOR]</Text>
+			<Text>[ICON_ThemeBonus_Active][COLOR:72,39,111,255]THEMATISCH[ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_THEME_BONUS_PROGRESS">
 			<Text>[ICON_ThemeBonus]Thematisering({1_current}/{2_total})</Text>
@@ -4349,7 +4349,7 @@
 			<Text>{1_name} ({2_type})[NEWLINE]Gecreëerd door {3_author}[NEWLINE]Gecreëerd in {4_date}[NEWLINE]Voorziet in {5_providing} per beurt wanneer niet gethematiseerd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_TOOLTIP_DUPLICATE">
-			<Text>Voorziet in [ICON_Culture] cultuur 1 [ICON_Tourism] toerisme per beurt wanneer geschreven door een kunstenaar die hier al eens eerder kunst getoond heeft.</Text>
+			<Text>{1_name} ({2_type})[NEWLINE]Gecreëerd door {3_author}[NEWLINE]Gecreëerd in {4_date}[NEWLINE]Voorziet in 1 [ICON_Culture] cultuur en 1 [ICON_Tourism] toerisme per beurt wanneer geschreven door een kunstenaar die hier al eens eerder kunst getoond heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_ARTIFACT_TOOLTIP">
 			<Text>{1_name} ({2_type})[NEWLINE]Gecreëerd door {3_author}[NEWLINE]Gesticht in {4_date}[NEWLINE]Voorziet in {5_providing} per beurt.</Text>
@@ -4376,7 +4376,7 @@
 			<Text>{1_type} past bij het thema voor dit museum. Voeg meer werken van dit type toe om de thema-bonus te ontvangen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_ART_THEME_DUPLICATE_ARTIST">
-			<Text>{1_type} past bij het thema, maar dit museum heeft al een Groots Werk van deze kunstenaar. Voeg Grootse Werken toe met hetzelfde thema, maar van unieke kunstenaars om de bonus te ontvangen.</Text>
+			<Text>Dit museum heeft al een Groots Werk van deze kunstenaar. Voeg Grootse Werken toe met hetzelfde thema, maar van unieke kunstenaars om de bonus te ontvangen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_ART_MATCHED_THEME">
 			<Text>[COLOR:ResCultureLabelCS]{1_building} is nu gethematiseerd. [ICON_Culture] cultuur en [ICON_Tourism] toerisme worden verdubbeld.[ENDCOLOR]</Text>
