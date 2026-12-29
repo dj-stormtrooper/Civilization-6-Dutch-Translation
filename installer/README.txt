@@ -19,8 +19,9 @@ WHAT TO TEST
    and look at the governors, loyalty in a city, the era score, the alliances and
    the Civilopedia. These should all be in Dutch.
 3. Leader abilities: in Create Game, look at Poland and other DLC leaders.
-4. Most other Gathering Storm text and much DLC text is still English. That is
-   expected.
+4. Gathering Storm: start a game with those rules and look at the World Congress,
+   the climate screen, grievances, a natural disaster and the Civilopedia.
+5. Part of the Civilopedia text of the other DLC may still be English.
 
 PREFER TO DO IT BY HAND?
 Copy the "Text" folder from this package into
