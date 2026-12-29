@@ -5,7 +5,7 @@
 			<Text>Technologieën</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_TAB_CIVICS">
-			<Text>Ontplooiing</Text>
+			<Text>Ontplooiingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_TAB_CITIES">
 			<Text>Steden</Text>
@@ -32,7 +32,7 @@
 			<Text>Voeg speler toe</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_BUTTON_ADD_AI_PLAYER">
-			<Text>Voeg cpu speler toe</Text>
+			<Text>Voeg AI-speler toe</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_BUTTON_REMOVE_PLAYER">
 			<Text>Verwijder speler</Text>
@@ -53,10 +53,10 @@
 			<Text>Geloof</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ATTRIBUTE_GARRISON_DAMAGE">
-			<Text>Bezettingsschade</Text>
+			<Text>Garnizoensschade</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ATTRIBUTE_OUTER_DAMAGE">
-			<Text>Onbezette schade</Text>
+			<Text>Schade aan buitenste verdediging</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ATTRIBUTE_POPULATION">
 			<Text>Bevolking</Text>
@@ -68,13 +68,13 @@
 			<Text>Kenmerk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ATTRIBUTE_FEATURE_DIRECTION">
-			<Text>Kenmerk richting</Text>
+			<Text>Rotatie van kenmerk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ATTRIBUTE_RESOURCE">
 			<Text>Hulpbron</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ATTRIBUTE_RESOURCE_AMOUNT">
-			<Text>Hulpbron hoeveelheid</Text>
+			<Text>Hoeveelheid hulpbron</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ATTRIBUTE_IMPROVEMENT">
 			<Text>Verbetering</Text>
@@ -104,7 +104,7 @@
 			<Text>Rivieren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_CLIFFS">
-			<Text>Rotswand</Text>
+			<Text>Kliffen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_RESOURCES">
 			<Text>Hulpbronnen</Text>
@@ -128,25 +128,25 @@
 			<Text>Routes</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_START_POSITIONS">
-			<Text>Start plaatsen</Text>
+			<Text>Startposities</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_OWNER">
 			<Text>Eigenaar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_SET_VISIBILITY">
-			<Text>Terrein zichtbaarheid</Text>
+			<Text>Zichtbaarheid van terrein</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_BUILDER_MAP_EDITOR_TT">
-			<Text>Kaart bewerker</Text>
+			<Text>Kaartgegevens en tekst</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_BUILDER_PLAYER_EDITOR_TT">
-			<Text>Speler bewerker</Text>
+			<Text>Spelerbewerker</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_BUILDER_PLACEMENT_HELP">
-			<Text>Linksklik om te plaatsen. Rechtsklik om te verwijderen.</Text>
+			<Text>Klik met links om te plaatsen, met rechts om te verwijderen, sleep met rechts om te schilderen. Druk op CTRL-Z om een plaatsing ongedaan te maken en op CTRL-Y om die opnieuw uit te voeren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_BUILDER_NO_PLOT_SELECTED_HELP">
-			<Text>Geen plot geselecteerd</Text>
+			<Text>Geen gebiedsdeel geselecteerd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ATTRIBUTE_ID">
 			<Text>ID</Text>
@@ -167,22 +167,22 @@
 			<Text>Kaartscript</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ATTRIBUTE_IS_MOD">
-			<Text>Kaart is een Mod</Text>
+			<Text>Kaart als mod verpakken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ATTRIBUTE_IS_MOD_TT">
-			<Text>Indien aangevinkt, is de World Builder-kaart een op zichzelf staande Mod en kan deze als een Maptype worden gebruikt bij het starten van een game. Als dit niet is aangevinkt, wordt aangenomen dat de kaart wordt gebruikt als onderdeel van een grotere Mod.</Text>
+			<Text>Indien aangevinkt, is de World Builder-kaart een op zichzelf staande mod die bij het starten van een spel als kaarttype kan worden gekozen. Indien niet aangevinkt, wordt aangenomen dat de kaart deel uitmaakt van een grotere mod.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_DEFAULT_MAP_NAME">
-			<Text>Niet benoemde kaart</Text>
+			<Text>Naamloze kaart</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_DEFAULT_MAP_DESCRIPTION">
-			<Text>Niet benoemde kaart gemaakt door de wereldbouwer</Text>
+			<Text>Een naamloze kaart, gemaakt met World Builder</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_DEFAULT_MOD_TITLE">
-			<Text>Niet benoemde kaart Mod</Text>
+			<Text>Naamloze kaartmod</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_DEFAULT_MOD_DESCRIPTION">
-			<Text>Niet benoemde kaart gemaakt door de wereldbouwer</Text>
+			<Text>Een kaartmod, gemaakt met World Builder</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ADD_BUTTON">
 			<Text>Toevoegen</Text>

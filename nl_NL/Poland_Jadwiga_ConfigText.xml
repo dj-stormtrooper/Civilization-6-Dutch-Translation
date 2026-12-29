@@ -14,7 +14,7 @@
 			<Text>Gouden Vrijheid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_GOLDEN_LIBERTY_DESCRIPTION">
-			<Text>Cultuurbom op aangrenzende gebiedsdelen bij het voltooien van een Kampement of fort binnen eigen gebied. Eén militaire beleidsplaats in de huidige regering wordt omgezet in een plaats voor vrije keuze.</Text>
+			<Text>Cultuurbom op aangrenzende gebiedsdelen bij het voltooien van een kampement of fort binnen eigen gebied. Eén militaire beleidsplaats in de huidige regering wordt omgezet in een plaats voor vrije keuze.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_LITHUANIAN_UNION_NAME">
 			<Text>Litouwse Unie</Text>

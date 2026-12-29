@@ -47,7 +47,7 @@
 			<Text>Er kon geen verbinding met Civilization VI worden gemaakt. Civilization VI-functies zijn mogelijk niet toegankelijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MOTD">
-			<Text>Inkomende verzending</Text>
+			<Text>Inkomend bericht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_ADDITION_WELCOME_BACK_TITLE">
 			<Text>Welkom terug!</Text>
@@ -56,7 +56,7 @@
 			<Text>Ingelogd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_ADDITION_SILENT_LOGIN_FAILURE_TITLE">
-			<Text>Stille aanmeldingsmelding</Text>
+			<Text>Melding automatisch inloggen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_ADDITION_SILENT_LOGIN_FAILURE_MESSAGE">
 			<Text>Je moet je handmatig aanmelden bij my2K.</Text>
@@ -65,7 +65,7 @@
 			<Text>Verbinding hersteld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_ADDITION_LINK_TO_EXISTING">
-			<Text>Link naar bestaande account</Text>
+			<Text>Koppel aan bestaand account</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_ADDITION_ALREADY_LINKED">
 			<Text>Platformaccount is al gekoppeld aan een My2K-account.</Text>
@@ -80,10 +80,10 @@
 			<Text>Account koppelen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_ADDITION_UNLINK_ACCOUNT">
-			<Text>Weet je zeker dat je my2k wilt ontkoppelen? Je kunt je account beheren of het juridische en privacybeleid online bekijken op www.2k.com.</Text>
+			<Text>Weet je zeker dat je my2K-account wilt loskoppelen? Je kunt je account beheren of het juridische en privacybeleid online bekijken op www.2k.com.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_MODE_ANONYMOUS">
-			<Text>offline</Text>
+			<Text>Offline</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_MODE_LINKED_ONLINE">
 			<Text>Gekoppeld - online</Text>

@@ -845,7 +845,7 @@
 			<Text>Laatste glorie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_TWILIGHT_VALOR_ATTACK_BONUS_DESCRIPTION">
-			<Text>+5 [ICON_Strength] gevechtskracht voor alle melee-eenheden.</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht voor alle eenheden met een melee-aanval.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_GRANT_MOVEMENT_BONUS_DESCRIPTION">
 			<Text>Geeft +1 [ICON_Movement] verplaatsing aan eenheden die hun verplaatsing maximaal 1 gebiedsdeel verderop beginnen.</Text>

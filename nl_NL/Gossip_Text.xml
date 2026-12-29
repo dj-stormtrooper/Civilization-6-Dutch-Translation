@@ -26,19 +26,19 @@
 			<Text>Regeringswisselingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_CONQUER_CITY">
-			<Text>Stadsveroveringens</Text>
+			<Text>Stadsveroveringen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_CONSTRUCT_DISTRICT">
 			<Text>Wijken aangelegd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_CULTURVATE_CIVIC">
-			<Text>Ontplooiing voltooid</Text>
+			<Text>Ontplooiingen voltooid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_CITY_STATE_INFLUENCE">
 			<Text>Stadstaten beïnvloed</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_DENOUNCED">
-			<Text>Aanklachten</Text>
+			<Text>Veroordelingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_FOUND_CITY">
 			<Text>Gestichte steden</Text>
@@ -56,34 +56,34 @@
 			<Text>Verborgen agenda's onthuld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_RESEARCH_TECH">
-			<Text>Technologie onderzocht</Text>
+			<Text>Technologieën onderzocht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_TRADE_DEAL">
-			<Text>Handelsdeals gemaakt</Text>
+			<Text>Handelsdeals gesloten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_TRADE_RENEGE">
-			<Text>Handelsdeals teruggetrokken</Text>
+			<Text>Handelsdeals verbroken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_TRAIN_SETTLER">
-			<Text>Kolonist opgeleid</Text>
+			<Text>Kolonisten opgeleid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_WMD_BUILT">
-			<Text>Massavernietigingswapen gebouwd</Text>
+			<Text>Massavernietigingswapens gebouwd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_WMD_STRIKE">
-			<Text>Aanval massavernietigingswapen</Text>
+			<Text>Aanvallen met massavernietigingswapens</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_WONDER_STARTED">
 			<Text>Wonderen gestart</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_ATTACK_LAUNCHED">
-			<Text>Aanvallen gelanceerd</Text>
+			<Text>Aanvallen ingezet</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_PROJECT_STARTED">
 			<Text>Projecten gestart</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_SPACE_RACE_PROJECT_COMPLETED">
-			<Text>Ruimtewedloop voltooid</Text>
+			<Text>Projecten ruimtewedloop voltooid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIPDESC_VICTORY_STRATEGY_CHANGED">
 			<Text>Overwinningsstrategie gewijzigd</Text>
@@ -92,16 +92,16 @@
 			<Text>Oorlogsvoorbereidingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_AGENDA_KUDOS">
-			<Text>{1_LeaderName} heeft {2_Leadername} bedankt voor samenwerking op de agenda '{3_AgendaName}'.</Text>
+			<Text>{1_LeaderName} heeft {2_Leadername} bedankt voor het meewerken aan de agenda '{3_AgendaName}'.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_AGENDA_WARNING">
-			<Text>{1_LeaderName} heeft {2_Leadername} gewaarschuwd voor inmenging in de agenda '{3_AgendaName}'.</Text>
+			<Text>{1_LeaderName} heeft {2_Leadername} gewaarschuwd voor het dwarsbomen van de agenda '{3_AgendaName}'.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_ALLIED">
 			<Text>{1_CivName} is zojuist een bondgenootschap aangegaan met {2_CivName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_ANARCHY_BEGINS">
-			<Text>Er heeft een staatsgreep plaatsgevonden in {1_CivName} waarbij het regiem van {2_Government} is afgezet. Anarchie is begonnen.</Text>
+			<Text>Er heeft een staatsgreep plaatsgevonden in {1_CivName} waarbij het regime ({2_Government}) is afgezet. De anarchie is uitgebroken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_ARTIFACT_EXTRACTED">
 			<Text>{1_CivName} heeft een nieuw archeologisch werk opgegraven: {2_GreatWork}.</Text>
@@ -113,10 +113,10 @@
 			<Text>{1_CivName} wordt geconfronteerd met een overval van barbaren bij {2_CityName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_BEACH_RESORT_CREATED">
-			<Text>{1_CivName} heeft gehoord dat je uitstekend kunt zonnebaden in het nieuwe badplaats buiten {2_CityName}.</Text>
+			<Text>{1_CivName} heeft gehoord dat je uitstekend kunt zonnebaden in de nieuwe badplaats buiten {2_CityName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_CHANGE_GOVERNMENT">
-			<Text>{1_CivName} is van regering geswitched naar {2_Government}.</Text>
+			<Text>{1_CivName} is overgestapt op een andere regeringsvorm: {2_Government}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_CITY_BESIEGED">
 			<Text>{1_CityName} wordt belegerd.</Text>
@@ -125,10 +125,10 @@
 			<Text>{1_CivName} heeft zojuist {2_CityName} bevrijd en teruggegeven aan {3_CivName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_CITY_RAZED">
-			<Text>{1_CivName} heeft zojuist een stad platgebrand die oorspronkelijk was gesticht door {2_CivName}.</Text>
+			<Text>{1_CivName} heeft zojuist een stad platgebrand die op {2_CivName} was veroverd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_CLEAR_CAMP">
-			<Text>{1_CivName} heeft een {2_UnitName} gebruikt om een {3_ImprovementName} te zuiveren.</Text>
+			<Text>{1_CivName} heeft een {2_UnitName} gebruikt om een {3_ImprovementName} op te ruimen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_CITY_STATE_INFLUENCE">
 			<Text>{1_CivName} heeft een gezant gestuurd naar {2_CityState}.</Text>
@@ -143,13 +143,13 @@
 			<Text>{1_CivName} heeft een {2_DistrictName} aangelegd in {3_CityName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_CREATE_PANTHEON">
-			<Text>{1_CivName} is in aanbidding van een Pantheon van de goden gefocust op het geloof '{2_BeliefName}'.</Text>
+			<Text>{1_CivName} aanbidt een pantheon van goden met de geloofsovertuiging '{2_BeliefName}'.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_CULTURVATE_CIVIC">
 			<Text>{1_CivName} heeft de ontwikkeling van {2_CivicName} voltooid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_DECLARED_FRIENDSHIP">
-			<Text>{1_CivName} heeft vriendschap verklaard aan {2_CivName}.</Text>
+			<Text>{1_CivName} heeft vriendschap gesloten met {2_CivName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_DELEGATION">
 			<Text>{1_CivName} heeft onlangs een buitenlandse delegatie ontvangen. Het blijkt dat ze uit {2_CivName} kwamen.</Text>
@@ -161,7 +161,7 @@
 			<Text>Een nieuw gebouw is verschenen in de hoofdstad van {1_CivName}: een permanente ambassade van {2_CivName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_ERA_CHANGED">
-			<Text>{1_CivName} is vanuit het {2_OldEra} ingetreden in het {3_NewEra}.</Text>
+			<Text>{1_CivName} is een nieuw tijdperk ingegaan: van {2_OldEra} naar {3_NewEra}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_FIND_NATURAL_WONDER">
 			<Text>{1_CivName} is onlangs gestuit op het natuurlijke wonder {2_NWName}.</Text>
@@ -182,7 +182,7 @@
 			<Text>{1_CivName} overweegt een oorlog tegen {2_CivName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_INQUISITION_LAUNCHED">
-			<Text>{1_CivName} heeft een inquisitie gelanceerd om verkettering van {2_ReligionName} uit te roeien.</Text>
+			<Text>{1_CivName} heeft een inquisitie ingesteld om ketters die zich tegen {2_ReligionName} keren uit te roeien.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_LAND_UNIT_LEVEL">
 			<Text>{1_CivName} heeft een {2_UnitName} die onlangs de promotie '{3_PromotionName}' heeft verdiend.</Text>
@@ -191,7 +191,7 @@
 			<Text>{1_CivName} heeft zojuist de oorlog verklaard aan {2_OtherPlayer}!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_NATIONAL_PARK_CREATED">
-			<Text>{1_CivName} heeft onlangs een {2_NationalParkName} aangelegd.</Text>
+			<Text>{1_CivName} heeft zojuist {2_NationalParkName} aangelegd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_NAVAL_UNIT_LEVEL">
 			<Text>{1_CivName} heeft een {2_UnitName} die onlangs de promotie '{3_PromotionName}' heeft verdiend.</Text>
@@ -203,19 +203,19 @@
 			<Text>{1_CivName} heeft een vijandelijke {2_TargetName} geplunderd met een {3_UnitName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_POLICY_ENACTED">
-			<Text>{1_CivName} heeft de {2_SlotName}-beleidsoptie {3_PolicyName} geadopteerd.</Text>
+			<Text>{1_CivName} heeft de {2_SlotName}-beleidsoptie {3_PolicyName} aangenomen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_RECEIVE_DOW">
 			<Text>{1_CivName} is het doelwit geworden van een oorlogsverklaring van {2_OtherPlayer}!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_RELIC_RECEIVED">
-			<Text>Pelgrims in {1_CivName} stromen samen om het heilige relikwie '{2_RelicName}' te aanschouwen.</Text>
+			<Text>Pelgrims uit {1_CivName} stromen toe om de heilige relikwie '{2_RelicName}' te aanschouwen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_RESEARCH_AGREEMENT">
-			<Text>Wetenschappers van {1_CivName} en {2_CivName} hebben een partnership gevormd.</Text>
+			<Text>Wetenschappers van {1_CivName} en {2_CivName} hebben een wetenschappelijk partnerschap gesloten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_RESEARCH_TECH">
-			<Text>{1_CivName} cheeft het onderzoek naar {2_TechName} voltooid.</Text>
+			<Text>{1_CivName} heeft het onderzoek naar {2_TechName} voltooid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SPY_DISRUPT_ROCKETRY_DETECTED">
 			<Text>De ruimtehaven van {1_CivName} in {2_CityName} is gesaboteerd door een spion van {3_SpyPlayer}.</Text>
@@ -230,10 +230,10 @@
 			<Text>Een Groots Werk van {1_CivName} in {2_CityName} is gestolen door een onbekende spion.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SPY_RECRUIT_PARTISANS_DETECTED">
-			<Text>{1_CivName} probeert partizanen neer te slaan in {2_CityName}, die zijn gerekruteerd door {3_SpyPlayer}.</Text>
+			<Text>{1_CivName} probeert een opstand neer te slaan in {2_CityName} van partizanen die zijn gerekruteerd door {3_SpyPlayer}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SPY_RECRUIT_PARTISANS_UNDETECTED">
-			<Text>{1_CivName} probeert partizanen neer te slaan in {2_CityName}, die zijn gerekruteerd door een onbekende spion.</Text>
+			<Text>{1_CivName} probeert een opstand neer te slaan in {2_CityName} van partizanen die zijn gerekruteerd door een onbekende spion.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SPY_SABOTAGE_PRODUCTION_DETECTED">
 			<Text>Het industriegebied van {1_CivName} in {2_CityName} is gesaboteerd door een spion van {3_SpyPlayer}.</Text>
@@ -257,10 +257,10 @@
 			<Text>{1_CivName} drijft handel met {2_CivName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_TRADE_RENEGE">
-			<Text>{1_CivName} heeft een deal met {2_CivName} herroepen.</Text>
+			<Text>{1_CivName} heeft een deal met {2_CivName} verbroken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_TRAIN_SETTLER">
-			<Text>{1_CivName} zoekt een plaats om een stad te stichten met hun vers getrainde {2_UnitName}.</Text>
+			<Text>{1_CivName} zoekt een plaats om een stad te stichten met hun pas getrainde {2_UnitName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_TRAIN_UNIT">
 			<Text>{1_CivName} is net klaar met de training van 's werelds eerste {2_UnitName}.</Text>
@@ -275,19 +275,19 @@
 			<Text>{1_CivName} heeft in de ruimtewedloop het project {2_ProjectType} voltooid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_START_VICTORY_STRATEGY">
-			<Text>{1_CivName} streeft een {2_VictoryName} na.</Text>
+			<Text>{1_CivName} streeft naar deze overwinning: {2_VictoryName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_STOP_VICTORY_STRATEGY">
-			<Text>{1_CivName} streeft niet langer een {2_VictoryType} na.</Text>
+			<Text>{1_CivName} streeft niet langer naar deze overwinning: {2_VictoryType}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_WMD_BUILT">
-			<Text>{1_CivName} heeft onlangs {2_WMDCount} massavernietigingswapens (WMD's) gebouwd</Text>
+			<Text>{1_CivName} heeft onlangs {2_WMDCount} massavernietigingswapens (WMD's) gebouwd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_WMD_STRIKE">
-			<Text>{1_CivName} heeft zojuist een massavernietigingswapen gelanceerd! Een {2_UnitName}! Bukken en dekking zoeken!</Text>
+			<Text>{1_CivName} heeft zojuist een massavernietigingswapen ingezet! Een {2_UnitName}! Bukken en dekking zoeken!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_WONDER_STARTED">
-			<Text>{1_CivName} heeft land gezuiverd in {2_CityName} voor een {3_BuildingName}.</Text>
+			<Text>{1_CivName} heeft grond vrijgemaakt in {2_CityName} voor {3_BuildingName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SOURCE_RUMOR">
 			<Text>Het gerucht gaat:</Text>
@@ -320,28 +320,28 @@
 			<Text>Boekdrukkunst onderzocht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_TRADER">
-			<Text>Handelsroute gerealiseerd</Text>
+			<Text>Handelsroute opgezet</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_DELEGATE">
-			<Text>Gedelegeerde of ambassadeur gestuurd</Text>
+			<Text>Delegatie of ambassade gestuurd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_TRAIT">
 			<Text>Catherine's Flying Squadron</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_ALLY">
-			<Text>Bondgenootschap gereed</Text>
+			<Text>Bondgenootschap van kracht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_SPY">
 			<Text>Spion op zijn plaats</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_GREAT_PERSON_JOURNALISM">
-			<Text>Mary Katherine Goddard's Grote Koopman-effect</Text>
+			<Text>Effect van Grote Koopman Mary Katherine Goddard</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_ACTION_TECH">
-			<Text>Onderzoek boekdrukkunst.</Text>
+			<Text>Onderzoek Boekdrukkunst.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_ACTION_TRADER">
-			<Text>Realiseer een handelsroute.</Text>
+			<Text>Zet een handelsroute op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_ACTION_DELEGATE">
 			<Text>Stuur een delegatie of richt een ambassade op.</Text>
@@ -350,16 +350,16 @@
 			<Text>Speel als Catherine de Medici.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_ACTION_ALLY">
-			<Text>Word bondgenoten (vereist civiele diensten).</Text>
+			<Text>Word bondgenoten (vereist Ambtenarij).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_ACTION_SPY">
-			<Text>Stuur een spion op afluisterpostmissie.</Text>
+			<Text>Stuur een spion op de missie Afluisterpost.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_ACTION_GREAT_PERSON_JOURNALISM">
-			<Text>Gebruik het vermogen van Mary Katherine Goddard's Grote Koopman.</Text>
+			<Text>Gebruik het vermogen van Grote Koopman Mary Katherine Goddard.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_CONQUER_CAPITAL_CITY">
-			<Text>{1_CivName} heeft de oorspronkelijke {2_CivAdjective} hoofdstad van {3_CityName} veroverd.</Text>
+			<Text>{1_CivName} heeft de oorspronkelijke {2_CivAdjective} hoofdstad {3_CityName} veroverd.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

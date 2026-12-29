@@ -2,16 +2,16 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DISCUSS">
-			<Text>Discussieer</Text>
+			<Text>Vraag om belofte</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_CASUS_BELLI">
 			<Text>Casus belli</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_CASUS_BELLI_TT">
-			<Text>Casus belli geeft je een reden om ten strijde te trekken, waarbij de normale straf voor oorlogszucht is verminderd of helemaal wegvalt.</Text>
+			<Text>Een casus belli is een reden om oorlog te voeren waarbij de normale straf voor oorlogszucht voor een oorlogsverklaring of het innemen van steden wordt verminderd of vervalt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_TITLE">
-			<Text>INFORMATIERAPPORT</Text>
+			<Text>INLICHTINGENRAPPORT</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_GOSSIP_COLON">
 			<Text>Geruchten:</Text>
@@ -59,7 +59,7 @@
 			<Text>REDENEN VAN HUIDIGE RELATIE</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_RELATIONSHIP_NOTHING_ABJECT">
-			<Text>Onze relatie wordt momenteel niet beïnvloed door afkeurenswaardige zaken.</Text>
+			<Text>Er is momenteel niets dat jullie relatie noemenswaardig beïnvloedt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_INFORMATION_SHARED_HEADER">
 			<Text>Gedeelde informatie:</Text>
@@ -113,13 +113,13 @@
 			<Text>Veroordeel een beschaving die het {1_Civ} heeft veroordeeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ADVISOR_TRADE_ROUTE">
-			<Text>Verwezenlijk een [ICON_TradeRoute] handelsroute met {1_Civ}.</Text>
+			<Text>Zet een [ICON_TradeRoute] handelsroute op met het {1_Civ}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ADVISOR_OPEN_BORDERS">
-			<Text>Verleen {1_Civ} open grenzen.</Text>
+			<Text>Verleen het {1_Civ} open grenzen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ADVISOR_DELEGATION_EMBASSY">
-			<Text>Stuur een delegatie om een ambassade op te richten.</Text>
+			<Text>Stuur een delegatie of vestig een ambassade.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ADVISOR_POSITIVE_AGENDA">
 			<Text>Vervul een van hun agenda's.</Text>
@@ -137,7 +137,7 @@
 			<Text>Maak deze deal evenwichtiger.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_MAKE_DEAL_EQUITABLE_TOOLTIP">
-			<Text>Ding af bij de leider om een betere deal te vinden.[NEWLINE]Dit kan items AAN BEIDE ZIJDEN van de onderhandelingstafel wijzigen.</Text>
+			<Text>Onderhandel met de leider om tot een betere deal te komen.[NEWLINE]Dit kan items AAN BEIDE ZIJDEN van de onderhandelingstafel wijzigen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_MY_OFFER">
 			<Text>MIJN AANBOD:</Text>
@@ -158,13 +158,13 @@
 			<Text>Toon details van je relatie met deze leider, inclusief bekende redenen daarvoor. Verhoog je toegangsniveau om hier meer informatie te onthullen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_ADGENDAS_TOOLTIP">
-			<Text>Agenda's vormen de voornaamste drijfkracht in je relaties met andere leiders. Leiders hebben een historische en een geheime agenda. Onthullen van de geheime agenda is belangrijk om te weten wat de betreffende leider leuk en niet leuk vindt.</Text>
+			<Text>Agenda's vormen de voornaamste drijfkracht in je relaties met andere leiders. Leiders hebben een historische en een geheime agenda. Het onthullen van de geheime agenda is belangrijk om te weten wat de betreffende leider leuk en niet leuk vindt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_GOVERNMENT_TOOLTIP">
-			<Text>De momenteel door deze beschaving geadopteerde regering.</Text>
+			<Text>De huidige regeringsvorm van deze beschaving.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DECLARED_FRIENDSHIP_TOOLTIP">
-			<Text>{1_CivName} maakt zijn vriendschap met {2_CivName} bekend. [{3_RemainingTurns} resterende {3_RemainingTurns : plural 1?beurt; other?beurten;}]</Text>
+			<Text>{1_CivName} heeft vriendschap verklaard met {2_CivName}. [{3_RemainingTurns} resterende {3_RemainingTurns : plural 1?beurt; other?beurten;}]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DENOUNCED_TOOLTIP">
 			<Text>{1_CivName} heeft de kwaadaardige daden van {2_CivName} veroordeeld.</Text>
@@ -176,16 +176,16 @@
 			<Text>Overzicht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_REPORT_ACCESS_LEVEL">
-			<Text>Intel Report : Toegangsniveau</Text>
+			<Text>Inlichtingenrapport : Toegangsniveau</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_REPORT_GOSSIP">
-			<Text>Intel Report : Geruchten</Text>
+			<Text>Inlichtingenrapport : Geruchten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_REPORT_OVERVIEW">
-			<Text>Intel Report : Overzicht</Text>
+			<Text>Inlichtingenrapport : Overzicht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_REPORT_RELATIONSHIP">
-			<Text>Intel Report : Relaties</Text>
+			<Text>Inlichtingenrapport : Relatie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_OVERVIEW_ACCESS_LEVEL">
 			<Text>Toegangsniveau</Text>
@@ -203,10 +203,10 @@
 			<Text>Regering</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_OVERVIEW_OTHER_RELATIONSHIPS">
-			<Text>Verhoudingen</Text>
+			<Text>Relaties</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_OVERVIEW_OUR_RELATIONSHIP">
-			<Text>Onze verhouding</Text>
+			<Text>Onze relatie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNMENT_ANARCHY_TURNS">
 			<Text>Anarchie ({1_num} {1_Num : plural 1?beurt; other?beurten;})</Text>

@@ -41,10 +41,10 @@
 			<Text>Het oproepen van troepen van stadstaten kost de helft aan [ICON_Gold] goud.[NEWLINE]Eenheden van een stadstaat krijgen +4 [ICON_Strength] gevechtskracht als jij de suzerein van die stadstaat bent (ook opgeroepen eenheden).[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="GOV_CITYSTATES_LEVIED_COMBAT_STRENGTH_DESCRIPTION">
-			<Text>+4 van ministerie van Buitenlandse Zaken</Text>
+			<Text>+4 van het Ministerie van Buitenlandse Zaken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="GOV_CITYSTATES_COMBAT_STRENGTH_DESCRIPTION">
-			<Text>+4 van ministerie van Buitenlandse Zaken</Text>
+			<Text>+4 van het Ministerie van Buitenlandse Zaken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_SPIES_DESCRIPTION">
 			<Text>+1 spion en spionnencapaciteit.[NEWLINE]Alle spionageoperaties hebben een grotere kans van slagen.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
@@ -53,7 +53,7 @@
 			<Text>Maakt het mogelijk landeenheden te kopen met [ICON_Faith] geloof.[NEWLINE]Het plunderen van landverbeteringen en wijken levert extra [ICON_Faith] geloof op.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_MILITARY_DESCRIPTION">
-			<Text>Alle eenheden herstellen tot 20 gezondheidspunten als ze een eenheid uitschakelen.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
+			<Text>Alle eenheden herstellen maximaal 20 gezondheidspunten als ze een eenheid uitschakelen.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_CULTURE_DESCRIPTION">
 			<Text>Biedt 4 plaatsen voor elk soort Groots Werk.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>

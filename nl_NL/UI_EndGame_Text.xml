@@ -8,7 +8,7 @@
 			<Text>Hoofdmenu</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_EXTENDED_GAME">
-			<Text>Nog een beurt ...</Text>
+			<Text>Nog één beurt...</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_MP_PLAYER_CHANGE_CONTINUE">
 			<Text>Volgende speler</Text>
@@ -17,7 +17,7 @@
 			<Text>RESULTATEN</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING">
-			<Text>RANGNUMMER</Text>
+			<Text>RANGLIJST</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_REPLAY">
 			<Text>GRAFIEKEN</Text>
@@ -29,7 +29,7 @@
 			<Text>{1_number}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_POP_SCORE">
-			<Text>partituur</Text>
+			<Text>Score</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_LEADER_NAME">
 			<Text>Naam van de leider</Text>
@@ -41,7 +41,7 @@
 			<Text>Augustus Caesar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_1_QUOTE">
-			<Text>Ik vond Rome een bakstenen stad en liet het een stad van marmer achter.</Text>
+			<Text>Ik trof Rome aan als een stad van baksteen en liet het achter als een stad van marmer.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_2_NAME">
 			<Text>Hammurabi</Text>
@@ -53,22 +53,22 @@
 			<Text>Abraham Lincoln</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_3_QUOTE">
-			<Text>Laat morgen niets na wat vandaag kan worden gedaan.</Text>
+			<Text>Stel niets uit tot morgen wat vandaag kan worden gedaan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_4_NAME">
 			<Text>Winston Churchill</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_4_QUOTE">
-			<Text>Waar grote macht heerst, is er een grote verantwoordelijkheid; waar minder stroom is, is er minder verantwoordelijkheid; en waar geen macht is, kan er, denk ik, geen verantwoordelijkheid zijn.</Text>
+			<Text>Waar grote macht is, is grote verantwoordelijkheid; waar minder macht is, is minder verantwoordelijkheid; en waar geen macht is, kan er denk ik geen verantwoordelijkheid zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_5_NAME">
 			<Text>Nelson Mandela</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_5_QUOTE">
-			<Text>Echte leiders moeten klaar staan om alles op te offeren voor de vrijheid van hun mensen.</Text>
+			<Text>Echte leiders moeten bereid zijn alles op te offeren voor de vrijheid van hun volk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_6_NAME">
-			<Text>Catherine de Grote</Text>
+			<Text>Catharina de Grote</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_6_QUOTE">
 			<Text>Macht zonder het vertrouwen van een natie is niets.</Text>
@@ -77,25 +77,25 @@
 			<Text>Ashoka</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_7_QUOTE">
-			<Text>Het is verboden om andere secten af te wijzen; de ware gelovige geeft eer aan wat er in hen waardig is.</Text>
+			<Text>Het is verboden andere sekten te verguizen; de ware gelovige eert alles wat in hen eerbaar is.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_8_NAME">
 			<Text>Marcus Aurelius</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_8_QUOTE">
-			<Text>Het doel van het leven is niet om aan de kant van de meerderheid te staan, maar om te ontsnappen aan het vinden van jezelf in de gelederen van krankzinnigen.</Text>
+			<Text>Het doel van het leven is niet aan de kant van de meerderheid te staan, maar te voorkomen dat je je in de gelederen van de krankzinnigen bevindt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_9_NAME">
 			<Text>Lech Wałęsa</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_9_QUOTE">
-			<Text>Als natie hebben we het recht om onze eigen zaken te beslissen, om onze eigen toekomst vorm te geven.</Text>
+			<Text>Als natie hebben we het recht over onze eigen zaken te beslissen en onze eigen toekomst vorm te geven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_10_NAME">
 			<Text>Hatsjepsoet</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_10_QUOTE">
-			<Text>Hoor, alle personen! Gij mensen zoveel als gij zijt! Ik heb dingen gedaan volgens het ontwerp van mijn hart.</Text>
+			<Text>Hoort, alle mensen! Gij volk, zovelen als gij zijt! Ik heb dingen gedaan naar het voornemen van mijn hart.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_11_NAME">
 			<Text>Charles de Gaulle</Text>
@@ -104,28 +104,28 @@
 			<Text>Laten we standvastig, puur en trouw zijn; aan het einde van ons verdriet is er de grootste glorie van de wereld, die van de mannen die niet toegaven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_12_NAME">
-			<Text>Eleanor van Aquitaine</Text>
+			<Text>Lodewijk XV</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_12_QUOTE">
-			<Text>Barmhartig en medelijdend door niemand, waarom ben ik tot de schande gekomen van deze verfoeilijke ouderdom, die heerser was over twee koninkrijken, moeder van twee koningen? Mijn darmen worden van me afgescheurd, mijn familie wordt meegenomen en van me verwijderd.</Text>
+			<Text>Na mij de zondvloed.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_13_NAME">
 			<Text>Ivan de Verschrikkelijke</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_13_QUOTE">
-			<Text>De baard scheren is een zonde die het bloed van alle martelaren niet kan reinigen. Het is om het beeld van God te schenden.</Text>
+			<Text>Het scheren van de baard is een zonde die het bloed van alle martelaren niet kan uitwissen. Het is het schenden van het beeld van God.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_14_NAME">
 			<Text>Herbert Hoover</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_14_QUOTE">
-			<Text>Wat het land nodig heeft is een grote lach ... als iemand elke tien dagen een goede grap zou kunnen maken, denk ik dat onze problemen voorbij zouden zijn.</Text>
+			<Text>Wat het land nodig heeft is een flinke lachbui … als iemand elke tien dagen een goede grap kon maken, zouden onze problemen denk ik voorbij zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_15_NAME">
-			<Text>Louis XVI</Text>
+			<Text>Lodewijk XVI</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_15_QUOTE">
-			<Text>Elke keer dat ik een hoog ambt vervul, creëer ik honderd ontevreden mannen en een onbeschoft iemand.</Text>
+			<Text>Telkens als ik een hoog ambt vergeef, maak ik honderd mensen ontevreden en één ondankbaar.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_16_NAME">
 			<Text>Neville Chamberlain</Text>
@@ -137,31 +137,31 @@
 			<Text>Nero</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_17_QUOTE">
-			<Text>Een man die altijd bereid is te geloven wat hem wordt verteld, zal nooit goed doen.</Text>
+			<Text>Een man die altijd bereid is te geloven wat hem wordt verteld, zal het nooit ver brengen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_18_NAME">
 			<Text>Warren G. Harding</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_18_QUOTE">
-			<Text>Onze gevaarlijkste neiging is te veel van de overheid te verwachten, en te weinig te doen.</Text>
+			<Text>Onze gevaarlijkste neiging is te veel van de overheid te verwachten en er tegelijk te weinig voor te doen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_19_NAME">
-			<Text>Ethelred the Unready</Text>
+			<Text>Ethelred de Onberadene</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_19_QUOTE">
-			<Text>In de naam van de heilige drie-eenheid beloof ik drie dingen aan dit christelijke volk, mijn onderdanen: ten eerste, dat ik Gods kerk en alle christenen in mijn rijk in ware vrede zal houden; ten tweede, dat ik alle roof en onrecht tegen mensen van alle omstandigheden zal verbieden; ten derde, dat ik in alle oordelen rechtvaardigheid en genade beloof en gebied.</Text>
+			<Text>In de naam van de heilige drie-eenheid beloof ik drie dingen aan dit christelijke volk, mijn onderdanen: ten eerste, dat ik Gods kerk en alle christenen in mijn rijk in ware vrede zal houden; ten tweede, dat ik alle roof en onrecht tegen mensen van elke stand zal verbieden; ten derde, dat ik in alle oordelen rechtvaardigheid en genade beloof en gebied.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_20_NAME">
-			<Text>Mary Tudor I</Text>
+			<Text>Maria I Tudor</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_20_QUOTE">
-			<Text>In Je, o Heer, is mijn vertrouwen; laat mij nooit beschaamd worden: als God voor ons is, wie kan tegen ons zijn?</Text>
+			<Text>Op U, o Heer, vertrouw ik; laat mij nooit beschaamd worden: als God voor ons is, wie kan dan tegen ons zijn?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_21_NAME">
 			<Text>Dan Quayle</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_21_QUOTE">
-			<Text>We zijn klaar voor een onvoorziene gebeurtenis die zich al dan niet kan voordoen.</Text>
+			<Text>We zijn klaar voor elke onvoorziene gebeurtenis die zich al dan niet kan voordoen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_REPLAY_NOGRAPHDATA">
 			<Text>Geen grafiekgegevens</Text>
@@ -173,37 +173,37 @@
 			<Text>De hoeveelheid cultuur die per beurt is verworven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_TOTALGOLD_NAME">
-			<Text>Gouden balans</Text>
+			<Text>Goudsaldo</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_TOTALGOLD_DESC">
 			<Text>Het totale goud van de speler.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_TOTALCITIESBUILT_NAME">
-			<Text>Totaal aantal steden gesticht</Text>
+			<Text>Totaal aantal gestichte steden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_TOTALDISTRICTSBUILT_NAME">
-			<Text>Totale wijken gebouwd</Text>
+			<Text>Totaal aantal gebouwde wijken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_TOTALWONDERSBUILT_NAME">
-			<Text>Totaal wonderen geconstrueerd</Text>
+			<Text>Totaal aantal gebouwde wonderen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_TOTALBUILDINGSBUILT_NAME">
-			<Text>Totaal gebouwen gebouwd</Text>
+			<Text>Totaal aantal gebouwde gebouwen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_TOTALCITIESCAPTURED_NAME">
-			<Text>Totale steden veroverd</Text>
+			<Text>Totaal aantal veroverde steden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_TOTALCITIESLOST_NAME">
-			<Text>Totale steden verloren</Text>
+			<Text>Totaal aantal verloren steden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_TOTALCITIESDESTROYED_NAME">
-			<Text>Totale steden vernietigd</Text>
+			<Text>Totaal aantal vernietigde steden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_TOTALWARSDECLARED_NAME">
-			<Text>Totale oorlogen verklaard</Text>
+			<Text>Totaal aantal oorlogsverklaringen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_TOTALWARSWON_NAME">
-			<Text>Totale oorlogen gewonnen</Text>
+			<Text>Totaal aantal gewonnen oorlogen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_TOTALCOMBATS_NAME">
 			<Text>Totaal aantal gevechten</Text>
@@ -215,19 +215,19 @@
 			<Text>Totaal aantal verloren eenheden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_TOTALRELIGIONSFOUNDED_NAME">
-			<Text>Totaal religies opgericht</Text>
+			<Text>Totaal aantal gestichte religies</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_GREATPEOPLEEARNED_NAME">
-			<Text>Totaal geweldige verdiende mensen</Text>
+			<Text>Totaal aantal verworven Belangrijke Personen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_TOTALWARSAGAINSTPLAYER_NAME">
-			<Text>Totaal ontvangen oorlogsverklaringen</Text>
+			<Text>Totaal aantal ontvangen oorlogsverklaringen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_TOTALPANTHEONSFOUNDED_NAME">
-			<Text>Totaal pantheons opgericht</Text>
+			<Text>Totaal aantal gestichte pantheons</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_SCOREPERTURN_NAME">
-			<Text>Per draai scoren</Text>
+			<Text>Score per beurt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_SCIENCEPERTURN_NAME">
 			<Text>Wetenschap per beurt</Text>

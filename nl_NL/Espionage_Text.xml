@@ -5,7 +5,7 @@
 			<Text>{1_Name}[NEWLINE][NEWLINE]{2_Yield}[NEWLINE]{3_Header}[NEWLINE]{4_Success}[NEWLINE]{5_SuccessEscape}[NEWLINE]{6_Fail}[NEWLINE]{7_FailEscape}[NEWLINE]{8_Capture}[NEWLINE]{9_Killed}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_MISSION_HEADER">
-			<Text>MISSIE-BRIEFING[NEWLINE][NEWLINE]Je missie: {1_Mission}[NEWLINE]Duur: {2_Num} beurten</Text>
+			<Text>MISSIEBRIEFING[NEWLINE][NEWLINE]Je missie: {1_Mission}[NEWLINE]Duur: {2_Num} beurten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_OPERATION_YIELD">
 			<Text>Succes beloont je met {1_Award}.[NEWLINE]</Text>
@@ -17,13 +17,13 @@
 			<Text>{1_Num}% - Succes</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_SUCCESS_ESCAPE">
-			<Text>{1_Num}% - Succes als je uit stad ontsnapt</Text>
+			<Text>{1_Num}% - Succes als je uit de stad ontsnapt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_FAILURE">
 			<Text>{1_Num}% - Mislukking</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_FAILURE_ESCAPE">
-			<Text>{1_Num}% - Mislukking en moet uit stad ontsnappen</Text>
+			<Text>{1_Num}% - Mislukking en je moet uit de stad ontsnappen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_CAPTURED">
 			<Text>[COLOR_RED]{1_Num}%[ENDCOLOR] - Spion ingerekend</Text>
@@ -32,7 +32,7 @@
 			<Text>[COLOR_RED]{1_Num}%[ENDCOLOR] - Spion gedood</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_START_MISSION">
-			<Text>Aangenomen</Text>
+			<Text>Accepteren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_ABORT_MISSION">
 			<Text>Afbreken</Text>
@@ -41,7 +41,7 @@
 			<Text>een Groots Werk uit de wijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_PARTISAN_REWARD">
-			<Text>een opkomst van ontevreden partizanen</Text>
+			<Text>een opstand van ontevreden partizanen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_SABOTAGE_REWARD">
 			<Text>plunderen van alle gebouwen in het industriegebied</Text>
@@ -56,13 +56,13 @@
 			<Text>een Eureka</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_GAIN_SOURCES">
-			<Text>MISSION BRIEFING[NEWLINE][NEWLINE]Je missie: Verkrijg bronnen[NEWLINE]Duur: {1_Num} beurten[NEWLINE][NEWLINE]Als de spion de vereiste tijd heeft besteed aan het vinden van lokale contacten, is deze missie automatisch geslaagd. Het zal de kansen vergroten voor alle spionageactiviteiten en deze stad voor de volgende {2_Duration} beurten.</Text>
+			<Text>MISSIEBRIEFING[NEWLINE][NEWLINE]Je missie: Verkrijg bronnen[NEWLINE]Duur: {1_Num} beurten[NEWLINE][NEWLINE]Als de spion de vereiste tijd heeft besteed aan het vinden van lokale contacten, is deze missie automatisch geslaagd. De missie vergroot de kansen van alle offensieve spionageactiviteiten in deze stad gedurende de volgende {2_Duration} beurten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_LISTENING_POST">
-			<Text>MISSION BRIEFING[NEWLINE][NEWLINE]Je missie: Afluisterpost[NEWLINE]Duur: {1_Num} beurten[NEWLINE][NEWLINE]Deze missie is automatisch succesvol. Het zal je diplomatieke zichtbaarheid met 1 niveau verbeteren bij deze beschaving.</Text>
+			<Text>MISSIEBRIEFING[NEWLINE][NEWLINE]Je missie: Afluisterpost[NEWLINE]Duur: {1_Num} beurten[NEWLINE][NEWLINE]Deze missie is automatisch succesvol. Zolang de missie loopt, is je diplomatieke zichtbaarheid bij deze beschaving 1 niveau hoger.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_ESCAPE_PANEL_HEADER">
-			<Text>VOLGORDE ACHTERVOLGING</Text>
+			<Text>ACHTERVOLGING</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_ESCAPE_CITY_HEADER">
 			<Text>in {1_CityName}</Text>
@@ -110,10 +110,10 @@
 			<Text>Beurten om terug te keren: {1_Turns}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_ESCAPE_TOOLTIP">
-			<Text>Kies een ontsnappingsroute uit de stad voor je agent. Politie zal waarschijnlijk snelle uitgangen controleren zoals vliegveld of haven. Te voet ontsnappen is altijd de veiligste optie.</Text>
+			<Text>Kies een ontsnappingsroute uit de stad voor je agent. De kans is groter dat de politie snelle uitgangen bewaakt, zoals het vliegveld of de haven. Te voet ontsnappen is altijd de veiligste optie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_LEVEL_1_NAME">
-			<Text>Recruut</Text>
+			<Text>Rekruut</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_LEVEL_2_NAME">
 			<Text>Agent</Text>
@@ -128,7 +128,7 @@
 			<Text>+{1_Amount} [ICON_Gold]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_STEAL_TECH_ESTIMATE">
-			<Text>Steel {1_Amount} {1_Amount : plural 1?boost; other?boosten;} inclusief {2_TechName}.</Text>
+			<Text>Steel {1_Amount} {1_Amount : plural 1?boost; other?boosts;} inclusief {2_TechName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEPANEL_PANEL_HEADER">
 			<Text>Spionnen voor {1_CivName}</Text>
@@ -182,7 +182,7 @@
 			<Text>Geen bonus actief</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGECHOOSER_TRAVEL_TIME_TOOLTIP">
-			<Text>{1_TravelTime} {1_TravelTime : plural 1?beurt; other?beurten;} om naar stad te reizen[NEWLINE]{2_EstablishTime} {2_EstablishTime : plural 1?beurt; other?beurten;} om je in stad te vestigen</Text>
+			<Text>{1_TravelTime} {1_TravelTime : plural 1?beurt; other?beurten;} om naar de stad te reizen[NEWLINE]{2_EstablishTime} {2_EstablishTime : plural 1?beurt; other?beurten;} om je in de stad te vestigen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_LISTENING_POST">
 			<Text>Vergroot [ICON_VisLimited] diplomatieke zichtbaarheid met 1 niveau.</Text>
@@ -191,19 +191,19 @@
 			<Text>Spionnen zullen {1_Levels} {1_Levels : plural 1?niveau; other?niveaus;} hoger opereren gedurende {2_Turns} {2_Turns : plural 1?beurt; other?beurten;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_GREAT_WORK_HEIST">
-			<Text>Steel {1_GreatWorkName} van deze stad</Text>
+			<Text>Steel {1_GreatWorkName} uit deze stad</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_SABOTAGE_PRODUCTION">
 			<Text>Plunder alle gebouwen in het industriegebied.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_SIPHON_FUNDS">
-			<Text>Verkrijg de goudopbrengst van {1_CityName} gedurende de duur van de missie. ({2_GoldString})</Text>
+			<Text>Verkrijg de [ICON_Gold] goudopbrengst van {1_CityName} gedurende de duur van de missie. ({2_GoldString})</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_DISRUPT_ROCKETRY">
 			<Text>Maak de ruimtehaven in de stad onklaar.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_RECRUIT_PARTISANS">
-			<Text>Creeer rebellen binnen de stad.</Text>
+			<Text>Creëer rebelleneenheden in de stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_STEAL_TECH_BOOST">
 			<Text>Steel een Eureka.</Text>
@@ -227,7 +227,7 @@
 			<Text>SUCCES!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEPOPUP_FAILURE">
-			<Text>GEFAALD</Text>
+			<Text>MISLUKT</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEPOPUP_MISSION_DURATION">
 			<Text>MISSIEDUUR</Text>
@@ -242,7 +242,7 @@
 			<Text>MOGELIJKE UITKOMSTEN</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEPOPUP_OUTCOME_DETAILS">
-			<Text>Onze inlichtingendienst ziet als mogelijkheden:</Text>
+			<Text>Onze inlichtingendienst schat de volgende kansen in:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEPOPUP_SUCCESS_OUTCOME_CHANCE">
 			<Text>Kans op succes</Text>
@@ -254,7 +254,7 @@
 			<Text>Kans te worden opgepakt of gedood</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEPOPUP_DISCOVERED_WARNING">
-			<Text>Indien ONTDEKT zal {1_TargetName} zijn respect voor ons verliezen en een Casus Belli (reden tot oorlog) krijgen.</Text>
+			<Text>Indien ONTDEKT zal {1_TargetName} zijn respect voor ons verliezen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEPOPUP_TARGET">
 			<Text>DOEL</Text>
@@ -287,10 +287,10 @@
 			<Text>Agent is klaar voor promotie. Gebruik de actieknop om een speciale bonus te kiezen. {1_SpyName} krijgt ook een vergrote kans op succes bij alle toekomstige operaties.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEPOPUP_LOOTREWARD_TITLE">
-			<Text>Gestolen {1_LootName}</Text>
+			<Text>{1_LootName} gestolen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEPOPUP_LOOTREWARD_DESCRIPTION">
-			<Text>Gelukt {1_LootName} te verkrijgen.</Text>
+			<Text>{1_LootName} met succes bemachtigd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEPOPUP_CONSEQUENCES">
 			<Text>CONSEQUENTIES</Text>
@@ -314,13 +314,13 @@
 			<Text>{1_AgentName} is gesneuveld in de stad {2_CityName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_OPERATIVES_HEADER">
-			<Text>Operationeel</Text>
+			<Text>Agenten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_OPERATIVES_SUBHEADER">
-			<Text>OPERATIONEEL ({1_NumberOfSpies}/{2_SpyCapacity})</Text>
+			<Text>AGENTEN ({1_NumberOfSpies}/{2_SpyCapacity})</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_AWAITING_ASSIGNMENT">
-			<Text>Wachten op aanwijzing...</Text>
+			<Text>Wacht op opdracht...</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MORE_TURNS">
 			<Text>Nog {1_RemainingTurns} {1_RemainingTurns : plural 1?beurt; other?beurten;}</Text>
@@ -374,10 +374,10 @@
 			<Text>Uitkomst missie:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_TARGETACQUIRED">
-			<Text>Doel bereikt</Text>
+			<Text>Doelwit bemachtigd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_FAILURE">
-			<Text>Gefaald</Text>
+			<Text>Mislukt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_SUCCESS">
 			<Text>Succes</Text>
@@ -395,10 +395,10 @@
 			<Text>Missie in stad {1_CityName} succesvol en spion niet ontdekt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_SUCCESS_UNDETECTED_STOLELOOT">
-			<Text>Onontdekt {1_LootName} gestolen van de stad {2_CityName}.</Text>
+			<Text>Onontdekt {1_LootName} gestolen uit de stad {2_CityName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_SUCCESS_DETECTED_STOLELOOT">
-			<Text>Na ontwijken ontdekking {1_LootName} gestolen van de stad {2_CityName}.</Text>
+			<Text>{1_LootName} gestolen uit de stad {2_CityName} na aan ontdekking te zijn ontkomen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_SUCCESS_DETECTED_ESCAPED">
 			<Text>Missie in de stad {1_CityName} was succesvol en de spion heeft na ontdekking weten te ontsnappen.</Text>
@@ -410,16 +410,16 @@
 			<Text>Missie in de stad {1_CityName} was succesvol, maar de spion is na ontdekking gedood.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_FAILURE_UNDETECTED">
-			<Text>Missie in de stad {1_CityName} mislukt, naar de spion is onontdekt gebleven.</Text>
+			<Text>Missie in de stad {1_CityName} mislukt, maar de spion is onontdekt gebleven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_FAILURE_DETECTED_ESCAPED">
 			<Text>Missie in de stad {1_CityName} mislukt, maar de spion heeft na ontdekking weten te ontsnappen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_FAILURE_DETECTED_CAPTURED">
-			<Text>Missie in de stad {1_CityName} mislukt en de spion na ontdekking gevangengenomen.</Text>
+			<Text>Missie in de stad {1_CityName} mislukt en de spion is na ontdekking gevangengenomen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_FAILURE_DETECTED_KILLED">
-			<Text>Missie in de stad {1_CityName} mislukt en de spion na ontdekking gedood.</Text>
+			<Text>Missie in de stad {1_CityName} mislukt en de spion is na ontdekking gedood.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_GOLD">
 			<Text>[ICON_Gold] {1_AmountOfGold} goud</Text>
@@ -446,7 +446,7 @@
 			<Text>Nog {1_RemainingTurns} {1_RemainingTurns : plural 1?beurt; other?beurten;}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITPANEL_ESPIONAGE_AWAITING_ASSIGNMENT">
-			<Text>In afwachting van toewijzing...</Text>
+			<Text>Wacht op opdracht...</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITPANEL_ESPIONAGE_SPY_RANK">
 			<Text>{1_RankName} (niveau {2_RankLevel})</Text>
@@ -458,34 +458,34 @@
 			<Text>Kies missie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_CAPTURED_STOLELOOT">
-			<Text>Spion werd gevangen tijdens een missie om {1_Loot} te stelen in de stad {2_CityName}.</Text>
+			<Text>Spion is gevangengenomen tijdens een missie om {1_Loot} te stelen in de stad {2_CityName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_FAILURE_DETECTED_CAPTURED_STOLELOOT">
-			<Text>Missie om {1_Loot} te stelen is mislukt in de stad {2_CityName} en de spion is gevangen nadat deze is gedetecteerd.</Text>
+			<Text>Missie om {1_Loot} te stelen is mislukt in de stad {2_CityName} en de spion is na ontdekking gevangengenomen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_FAILURE_DETECTED_ESCAPED_STOLELOOT">
-			<Text>Missie om {1_Loot} te stelen is mislukt in de stad {2_CityName}, maar de spy heeft de capture met succes ontdoken nadat ze werd gedetecteerd.</Text>
+			<Text>Missie om {1_Loot} te stelen is mislukt in de stad {2_CityName}, maar de spion heeft na ontdekking weten te ontsnappen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_FAILURE_DETECTED_KILLED_STOLELOOT">
-			<Text>Missie om te stelen {1_Loot} is mislukt in de stad {2_CityName} en de spion is gedood nadat deze werd gedetecteerd.</Text>
+			<Text>Missie om {1_Loot} te stelen is mislukt in de stad {2_CityName} en de spion is na ontdekking gedood.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_FAILURE_UNDETECTED_STOLELOOT">
-			<Text>Missie om {1_Loot} te stelen is mislukt in de stad {2_CityName} maar de spion is niet gedetecteerd.</Text>
+			<Text>Missie om {1_Loot} te stelen is mislukt in de stad {2_CityName}, maar de spion is onontdekt gebleven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_KILLED_STOLELOOT">
-			<Text>Spy is gedood tijdens een missie om {1_Loot} in de stad {2_CityName} te stelen.</Text>
+			<Text>Spion is gedood tijdens een missie om {1_Loot} in de stad {2_CityName} te stelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_NO_GOLD">
 			<Text>[ICON_Gold] goud</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_SUCCESS_DETECTED_CAPTURED_STOLELOOT">
-			<Text>Missie om te stelen {1_Loot} was succesvol in de stad {2_CityName}, maar de spion werd gevangen nadat deze werd gedetecteerd.</Text>
+			<Text>Missie om {1_Loot} te stelen was succesvol in de stad {2_CityName}, maar de spion is na ontdekking gevangengenomen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_SUCCESS_DETECTED_KILLED_STOLELOOT">
-			<Text>Missie om {1_Loot} te stelen was succesvol in de stad {2_CityName}, maar de spion werd gedood nadat deze werd gedetecteerd.</Text>
+			<Text>Missie om {1_Loot} te stelen was succesvol in de stad {2_CityName}, maar de spion is na ontdekking gedood.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_SPY_TRADE_DISABLED_AT_WAR">
-			<Text>[COLOR_RED] Handelen voor {1_SpyName} is momenteel niet mogelijk. Je bent in oorlog met {2_CivName}.</Text>
+			<Text>[COLOR_RED]Onderhandelen over {1_SpyName} is momenteel niet mogelijk. Je bent in oorlog met {2_CivName}.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

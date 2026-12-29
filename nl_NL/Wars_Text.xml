@@ -23,10 +23,10 @@
 			<Text>Gezamenlijke oorlog</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SUZERAIN_WAR_NAME">
-			<Text>Suzerein oorlog</Text>
+			<Text>Suzereinoorlog</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROTECTORATE_WAR_NAME">
-			<Text>Protectoraat oorlog</Text>
+			<Text>Beschermingsoorlog</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COLONIAL_WAR_NAME">
 			<Text>Koloniale oorlog</Text>

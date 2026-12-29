@@ -38,7 +38,7 @@
 			<Text>Droogtes</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMATIC_FAVOR_NAME">
-			<Text>Diplomatieke Gunst</Text>
+			<Text>Diplomatieke gunst</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_CONGRESS_CONGRESS_BUTTON">
 			<Text>Wereldcongres</Text>

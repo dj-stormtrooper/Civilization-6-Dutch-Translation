@@ -128,7 +128,7 @@
 			<Text>{LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_VICTORIA_ANY}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_ANY_ANY">
-			<Text>Deze deal lijkt er meer op.</Text>
+			<Text>Deze deal bevalt me beter.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

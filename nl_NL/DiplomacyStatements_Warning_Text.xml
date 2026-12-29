@@ -5,7 +5,7 @@
 			<Text>Mijn oprechte verontschuldigingen! Ik had niet in de gaten dat je stad zo dichtbij was.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_RESPONSE_NEGATIVE_ANY_ANY">
-			<Text>Mijn mensen hebben land nodig. Wie ben jij om ze dat te ontzeggen?</Text>
+			<Text>Mijn volk heeft land nodig. Wie ben jij om het dat te ontzeggen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_ANY_ANY">
 			<Text>Je mensen vestigen zich te dichtbij! Je zou kunnen overwegen ergens anders land te zoeken.</Text>
@@ -14,79 +14,79 @@
 			<Text>Bedankt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_HUMAN_RESPONSE_NEGATIVE_ANY_ANY">
-			<Text>Als je geen respect voor ons land kan opbrengen, kan ik dat ook niet voor jou.</Text>
+			<Text>Als je geen respect hebt voor ons land, heb ik geen respect voor jou.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_POSITIVE_ANY_ANY">
-			<Text>Mijn verontschuldiging, we waren op zoek naar barbaren om ze een beetje lastig te vallen.</Text>
+			<Text>Mijn excuses, we waren alleen op zoek naar wat barbaren om lastig te vallen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_NEGATIVE_ANY_ANY">
 			<Text>Ik laat mijn troepen graag rondmarcheren, het toont hoe machtig ik ben, snap je.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_AI_RESPONSE_POSITIVE_ANY_ANY">
-			<Text>Ja, je hebt gelijk. Ik betreur dat ik me tot dergelijke tactieken heb moeten wenden. Het zal niet weer gebeuren.</Text>
+			<Text>Ja, je hebt gelijk. Het spijt me dat ik tot zulke tactieken heb moeten overgaan. Het zal niet meer gebeuren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_AI_RESPONSE_NEGATIVE_ANY_ANY">
 			<Text>Ha! Waarom zou ik zo'n soort belofte doen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_AI_RESPONSE_POSITIVE_ANY_ANY">
-			<Text>Ik had me niet gerealiseerd dat je een claim had op dit land. Het was een foutje.</Text>
+			<Text>Ik had niet beseft dat je aanspraak maakte op dit gebied. Het was gewoon een vergissing.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_AI_RESPONSE_NEGATIVE_ANY_ANY">
-			<Text>De mysteries van het verleden zijn gratis voor iedereen. Je kunt ze niet claimen!</Text>
+			<Text>De mysteries van het verleden zijn van iedereen. Je kunt ze niet opeisen!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_POSITIVE_ANY_ANY">
-			<Text>Hoewel ik respect heb voor je wensen, ben ik teleurgesteld dat je de fout van je handelwijze niet inziet.</Text>
+			<Text>Ik zal je wensen respecteren, maar het stelt me teleur dat je je dwaling niet inziet.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_NEGATIVE_ANY_ANY">
 			<Text>Nee, nee. Dit is echt het beste. Je zult het zien, dat verzeker ik je.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_ANY_ANY">
-			<Text>Je troepen komen te dicht bij mijn grenzen.Ik hoop dat je alleen maar ons pittoreske landschap komt bewonderen.</Text>
+			<Text>Je troepen komen te dicht bij mijn grenzen. Ik hoop dat je alleen maar ons pittoreske landschap komt bewonderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_MVEMBA_ANY">
-			<Text>Je leger staat voor mijn deur. Denk je dat we blind zijn? Verplaats het, of we zijn gedwongen tot actie.</Text>
+			<Text>Je leger staat voor onze deur. Denk je dat we blind zijn? Haal het weg, of we zijn gedwongen in te grijpen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_CATHERINE_DE_MEDICI_ANY">
-			<Text>Denk je dat je ons intimideert met je machtsvertoon? Dit loopt helemaal niet goed voor je af.</Text>
+			<Text>Denk je ons met geweld te intimideren? Dat zal slecht voor je aflopen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_CLEOPATRA_ANY">
-			<Text>Net als het Oog van Ra zie ik alles. Denk je dat ik je leger aan mijn grenzen niet heb opgemerkt? Ik stel voor dat je het verplaatst.</Text>
+			<Text>Als het Oog van Ra zie ik alles. Dacht je dat ik je leger aan mijn grenzen niet zou opmerken? Ik stel voor dat je het weghaalt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_BARBAROSSA_ANY">
-			<Text>Als je denkt dat we je leger niet zien, ben je naïef. Verplaats ze uit Duitsland of ervaar de consequenties.</Text>
+			<Text>Als je denkt dat we je leger niet zien, ben je naïef. Haal het weg bij Duitsland, of draag de gevolgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_GANDHI_ANY">
-			<Text>Vriend, verplaats je soldaten alsjeblieft van mijn grenzen. Ze maken een vredelievend man als ik nerveus.</Text>
+			<Text>Vriend, haal je soldaten alsjeblieft weg bij mijn grenzen. Ze maken een vredelievend man als ik nerveus.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_GILGAMESH_ANY">
 			<Text>Gilgamesh zal je leger met blote handen uiteenscheuren als je het niet verplaatst.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_GORGO_ANY">
-			<Text>Verplaats je leger van onze grenzen, anders doen wij het wel.</Text>
+			<Text>Haal je leger weg bij onze grenzen, of wij doen het voor je.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_HARDRADA_ANY">
-			<Text>Ik kan me een uitnodiging van je troepen niet herinneren, heb je soms zin in oorlog?</Text>
+			<Text>Ik kan me niet herinneren dat ik gevraagd heb je troepen te zien. Ben je zo belust op oorlog?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_HOJO_ANY">
-			<Text>Laat me je mes niet zien, tenzij je van plan bent me te steken. Verplaats je soldaten van mijn land.</Text>
+			<Text>Toon je zwaard niet, tenzij je wilt toeslaan. Haal je soldaten weg uit ons gebied.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_PEDRO_ANY">
 			<Text>Je troepen komen te dicht bij mijn grenzen. Ik hoop dat je alleen maar ons pittoreske landschap komt bewonderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_PERICLES_ANY">
-			<Text>Je probeert me te intimideren met je leger, maar dat werkt niet. Verplaats het of ervaar de consequenties.</Text>
+			<Text>Als je ons met je leger probeert te intimideren: het werkt niet. Haal het weg, of draag de gevolgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_PETER_GREAT_ANY">
-			<Text>Je legermacht bedreigt mijn grenzen...Verwacht je echt dat ik hier stil blijf zitten?</Text>
+			<Text>Je leger bedreigt mijn grenzen… verwacht je dat ik hier blijf zitten en niets doe?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_PHILIP_II_ANY">
-			<Text>Geloof maar niet dat je je soldaten aan mijn grenzen kunt houden. Verplaats ze onmiddellijk.</Text>
+			<Text>Denk maar niet dat je je soldaten zonder gevolgen aan mijn grenzen kunt houden. Haal ze onmiddellijk weg.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_QIN_ANY">
-			<Text>Je leger heeft het voordeel van verrassing teniet gedaan. Trek je troepen terug en bedenk een nieuwe strategie.</Text>
+			<Text>Je leger heeft elk verrassingseffect verspeeld. Trek je troepen terug en heroverweeg je strategie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_SALADIN_ANY">
-			<Text>Hoe zou ik je leger nou niet voor me kunnen zien. Verplaats het alsjeblieft van onze grenzen, tenzij je een oorlog van plan bent?</Text>
+			<Text>Ik zou blind moeten zijn om je leger niet voor me te zien staan. Haal het alsjeblieft weg bij onze grenzen, tenzij… je oorlog verwacht?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_T_ROOSEVELT_ANY">
 			<Text>Je laat je troepen zo dicht langs onze grenzen marcheren dat ik over je integriteit begin te twijfelen.</Text>
@@ -95,16 +95,16 @@
 			<Text>Je troepen komen te dicht bij mijn grenzen. Ik hoop dat je alleen maar ons pittoreske landschap komt bewonderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_TRAJAN_ANY">
-			<Text>Je soldaten zijn maar een paar stappen verwijderd van het zijn van indringers. Verplaats ze onmiddellijk!</Text>
+			<Text>Nog een paar stappen en je soldaten zijn indringers. Haal ze onmiddellijk weg bij onze grenzen!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_VICTORIA_ANY">
-			<Text>Je leger is niet welkom aan onze grenzen. Verplaats het onmiddellijk.</Text>
+			<Text>Je leger is niet welkom aan onze grenzen. Haal het onmiddellijk weg.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_HUMAN_RESPONSE_POSITIVE_ANY_ANY">
 			<Text>Bedankt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_LEADER_ANY_ANY">
-			<Text>Ik had moeten weten dat je je zou verlagen tot het bespioneren van me. Verwijder je spionnen onmiddellijk!</Text>
+			<Text>Ik had kunnen weten dat je je ertoe zou verlagen mij te bespioneren. Haal je spionnen onmiddellijk weg!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_HUMAN_RESPONSE_POSITIVE_ANY_ANY">
 			<Text>Bedankt.</Text>
@@ -113,64 +113,64 @@
 			<Text>Ik zal deze belediging niet vergeten, daar kun je zeker van zijn!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_LEADER_ANY_ANY">
-			<Text>Het is niet aan jullie om onze culturele geschiedenis te plunderen. Het is tijd voor je om uit ons land te vertrekken!</Text>
+			<Text>Onze cultuurgeschiedenis is er niet om door jou geplunderd te worden. Het wordt tijd dat je ons land verlaat!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_HUMAN_RESPONSE_POSITIVE_ANY_ANY">
 			<Text>Bedankt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_HUMAN_RESPONSE_NEGATIVE_ANY_ANY">
-			<Text>Als je ons land niet respecteert zal ik jou niet respecteren.</Text>
+			<Text>Als je geen respect hebt voor ons land, heb ik geen respect voor jou.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_LEADER_ANY_ANY">
-			<Text>Je bekeerders zijn niet welkom onder mijn volk. Ik moet je verzoeken hen onmiddellijk te verwijderen.</Text>
+			<Text>Je bekeerders zijn niet welkom bij mijn volk. Ik moet je verzoeken hen onmiddellijk terug te trekken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_HUMAN_RESPONSE_POSITIVE_ANY_ANY">
 			<Text>Bedankt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_HUMAN_RESPONSE_NEGATIVE_ANY_ANY">
-			<Text>Ik verzeker je dat dit gevolgen zal hebben - als niet nu, dan later.</Text>
+			<Text>Ik verzeker je dat dit gevolgen zal hebben - zo niet nu, dan later.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_CHOICE_NEGATIVE">
-			<Text>Mijn mensen zullen zich hier vestigen als ze daar zin in hebben!</Text>
+			<Text>Mijn volk vestigt zich waar het wil!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_CHOICE_POSITIVE">
-			<Text>Sorry, ik zal voortaan ergens anders kijken.</Text>
+			<Text>Mijn excuses, ik zal voortaan ergens anders zoeken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_CHOICE_NEGATIVE">
-			<Text>Je hebt je terecht zorgen gemaakt (verklaar oorlog)!</Text>
+			<Text>Je maakte je terecht zorgen (verklaar de oorlog)!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_CHOICE_POSITIVE">
-			<Text>Mijn troepen lopen alleen maar voorbij.</Text>
+			<Text>Mijn troepen zijn alleen maar op doortocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_CHOICE_NEGATIVE">
 			<Text>Dat kan ik niet beloven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_CHOICE_POSITIVE">
-			<Text>Sorry, ik zal deze operatie meteen stopzetten.</Text>
+			<Text>Mijn excuses, ik zal deze operaties meteen staken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_CHOICE_NEGATIVE">
-			<Text>Je kunt geen claim op de geschiedenis leggen. Ik graaf wanneer ik daar zijn in heb.</Text>
+			<Text>Je kunt de geschiedenis niet opeisen. Ik graaf waar ik wil.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_CHOICE_POSITIVE">
-			<Text>Sorry, ik stuur mijn archeologen wel ergens anders heen.</Text>
+			<Text>Mijn excuses, ik stuur mijn archeologen wel ergens anders heen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_CHOICE_NEGATIVE">
-			<Text>Als het God's wil is dat je mensen op onze manier geloven, wie ben ik dan om ze te stoppen?</Text>
+			<Text>Als het Gods wil is dat je volk ons geloof aanneemt, wie ben ik dan om dat tegen te houden?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_CHOICE_POSITIVE">
-			<Text>Sorry, ik dacht dat mijn mensen welkom waren. Ik heb me vergist.</Text>
+			<Text>Het spijt me, ik dacht dat mijn mensen welkom waren. Ik heb me vergist.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_DECLARE_WAR_FROM_UNIT_ATTACK_INFO">
-			<Text>Het zetten van deze stap zal een oorlog ontketenen met {1_CivName}!</Text>
+			<Text>Met deze zet begin je een oorlog met {1_CivName}!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STRIKE_OWN_TERRITORY">
-			<Text>Het zetten van deze stap zal terugslaan op je eigen gebied.</Text>
+			<Text>Met deze zet tref je je eigen gebied.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_STRIKE_AFFECTS_ALLY">
-			<Text>Deze aanval zal consequenties hebben voor een van je bondgenoten.</Text>
+			<Text>Deze aanval zal gevolgen hebben voor je relatie met een van je bondgenoten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_BLIND_ATTACK">
-			<Text>Deze blinde aanval kan resulteren in onbedoelde consequenties.</Text>
+			<Text>Deze blinde aanval kan onbedoelde gevolgen hebben.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_DECLARE_WAR_FROM_UNIT_ATTACK_CONFIRMATION">
 			<Text>Weet je zeker dat je dit wilt?</Text>

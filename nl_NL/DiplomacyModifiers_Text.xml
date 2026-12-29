@@ -5,7 +5,7 @@
 			<Text>Bondgenoot</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DEMAND">
-			<Text>We hebben hen een vraag gesteld</Text>
+			<Text>We hebben iets van hen geëist</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_JOINT_WAR">
 			<Text>We hebben een gezamenlijke oorlog gevochten</Text>
@@ -14,13 +14,13 @@
 			<Text>We hebben hun religieuze stad bekeerd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_CULTURE_BOMBED">
-			<Text>We hebben een van hun steden met cultuur gebombardeerd</Text>
+			<Text>We hebben een cultuurbom op een van hun steden gebruikt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_CITY_OCCUPIED">
 			<Text>We bezetten een van hun steden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_CITY_OCCUPIED_FRIEND">
-			<Text>We hebben een stad van een vriend of bondgenoot bezet</Text>
+			<Text>We bezetten een stad van hun vriend of bondgenoot</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_LIBERATED_CITY">
 			<Text>We hebben een stad bevrijd</Text>
@@ -62,7 +62,7 @@
 			<Text>Defensief pact</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DELEGATION">
-			<Text>We hebben hen een delegatie gestuurd</Text>
+			<Text>We hebben hun een delegatie gestuurd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DENOUNCED">
 			<Text>We hebben hen veroordeeld</Text>
@@ -77,7 +77,7 @@
 			<Text>We hebben ons te dicht bij hun grens gevestigd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_SHARED_RELIGION">
-			<Text>Zij zijn aanhanger van onze religie</Text>
+			<Text>Zij zijn aanhangers van onze religie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_STOP_SPYING_ON_ME_WARNING">
 			<Text>We zijn betrapt op het bespioneren van hen</Text>
@@ -86,28 +86,28 @@
 			<Text>We zijn betrapt op het uitgraven van artefacten in hun gebied</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_BROKEN_PROMISE">
-			<Text>We hebben een aan hen gedane diplomatieke belofte verbroken</Text>
+			<Text>We hebben een diplomatieke belofte aan hen verbroken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_KEPT_PROMISE">
-			<Text>We houden ons aan een aan hen gedane diplomatieke belofte</Text>
+			<Text>We hebben ons aan een diplomatieke belofte aan hen gehouden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_NO_PROMISE">
-			<Text>We hebben besloten hen geen diplomatieke belofte te doen</Text>
+			<Text>We hebben besloten hun geen diplomatieke belofte te doen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_OPEN_BORDERS">
 			<Text>Open grenzen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_RESIDENT_EMBASSY">
-			<Text>We richten daar een residente ambassade op</Text>
+			<Text>We hebben daar een residente ambassade gevestigd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_ALLY_OF_ENKIDU_DECLARED_FRIEND">
-			<Text>Gilgamesh houdt van Declared Friends</Text>
+			<Text>Gilgamesh houdt van verklaarde vrienden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_ALLY_OF_ENKIDU_DENOUNCED_FRIEND">
-			<Text>Gilgamesj haat het als je zijn vrienden veroordeelt</Text>
+			<Text>Gilgamesh haat het als je zijn vrienden veroordeelt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_BACKSTAB_AVERSE_FRIEND">
-			<Text>Tomyris vindt Declared Friend leuk</Text>
+			<Text>Tomyris houdt van verklaarde vrienden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_BACKSTAB_AVERSE_SURPRISE_WAR">
 			<Text>Tomyris heeft een hekel aan mensen die verrassingsoorlogen verklaren</Text>
@@ -116,7 +116,7 @@
 			<Text>Pedro is blij met je gebrek aan Belangrijke Personen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_GREAT_PEOPLE_OBSESSED_LEADING">
-			<Text>Pedro is boos dat je meer Belangrijke Personen hebt dan hij</Text>
+			<Text>Pedro is ontstemd dat je meer Belangrijke Personen hebt dan hij</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_WESTERNIZER_LAGGING">
 			<Text>Peter is teleurgesteld dat je weinig wetenschap en cultuur hebt</Text>
@@ -146,40 +146,40 @@
 			<Text>Gandhi is boos op je oorlogszucht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_COUNTER_REFORMER_SAME">
-			<Text>Philip is blij dat je een religie deelt</Text>
+			<Text>Philip is blij dat jullie dezelfde religie hebben</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_COUNTER_REFORMER_ENCROACHING">
-			<Text>Philip is woedend, je religie is aanwezig in zijn rijk</Text>
+			<Text>Philip is woedend dat jouw religie in zijn rijk aanwezig is</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DELIAN_NOT_COMPETING">
-			<Text>Pericles is blij dat je niet over stadsstaten concurreert</Text>
+			<Text>Pericles is blij dat je niet om stadstaten concurreert</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DELIAN_COMPETING">
 			<Text>Pericles is boos dat je zijn stadstaten aan het werven bent</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DISCIPLE_RECEIVED">
-			<Text>Mvemba is blij dat je je religie bij hem hebt gebracht</Text>
+			<Text>Mvemba is blij dat je jouw religie bij hem hebt gebracht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DISCIPLE_NOT_RECEIVED">
 			<Text>Mvemba is teleurgesteld dat jouw religie niet in zijn land is</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_IRON_CROWN_NOT_INVOLVED">
-			<Text>Barbarossa is blij dat je uit de buurt van de stad blijft</Text>
+			<Text>Barbarossa is blij dat je uit de buurt van stadstaten blijft</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_IRON_CROWN_INVOLVED">
-			<Text>Barbarossa is boos dat jij de stadstaat onder controle hebt</Text>
+			<Text>Barbarossa is boos dat je stadstaten beheerst</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_SUN_SETS_HOME_CONTINENT">
-			<Text>Victoria is blij dat je hetzelfde thuiscontinent deelt</Text>
+			<Text>Victoria is blij dat jullie hetzelfde thuiscontinent delen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_SUN_SETS_NEW_CONTINENT">
 			<Text>Victoria wil uitbreiden naar een continent dat je bezet</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_BIG_STICK_CONTINENT_ATTACKED">
-			<Text>Teddy haat aanvallen op civs op basis van zijn continent</Text>
+			<Text>Teddy haat aanvallen op beschavingen die op zijn continent gevestigd zijn</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_BIG_STICK_CONTINENT_PEACEFUL">
-			<Text>Teddy houdt van vreedzame burgers op zijn continent</Text>
+			<Text>Teddy houdt van vreedzame beschavingen op zijn continent</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_GREAT_PEOPLE_ADVOCATE_LAGGING">
 			<Text>Ze zijn blij met je gebrek aan Belangrijke Personen</Text>
@@ -194,16 +194,16 @@
 			<Text>Ze zijn boos dat je meer wonderen hebt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_CITY_STATE_NOT_COMPETING">
-			<Text>Ze zijn blij dat je niet over stadsstaten concurreert</Text>
+			<Text>Ze zijn blij dat je niet om stadstaten concurreert</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_CITY_STATE_COMPETING">
 			<Text>Ze zijn boos dat je hun stadstaten aan het werven bent</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_CULTURE">
-			<Text>Ze zijn blij een andere beschaafde beschaving te zien</Text>
+			<Text>Ze zijn blij een andere cultureel ontwikkelde beschaving te zien</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_CULTURE">
-			<Text>Ze houden niet van beschavingen met een lage cultuur</Text>
+			<Text>Ze houden niet van beschavingen met weinig cultuur</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_INDUSTRY">
 			<Text>Ze zijn blij een andere nijvere beschaving te zien</Text>
@@ -221,7 +221,7 @@
 			<Text>Ze zijn blij een andere wetenschappelijke beschaving te zien</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_SCIENCE">
-			<Text>Ze hebben een hekel aan beschavingen met een lage wetenschap</Text>
+			<Text>Ze hebben een hekel aan beschavingen met weinig wetenschap</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_HAPPINESS">
 			<Text>Ze zijn blij met een beschaving met gelukkige burgers</Text>
@@ -236,10 +236,10 @@
 			<Text>Ze hebben een hekel aan beschavingen met een laag inkomen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_POPULATION">
-			<Text>Ze zijn verheugd om een beschaving met een hoge bevolking te zien</Text>
+			<Text>Ze zijn verheugd om een beschaving met een grote bevolking te zien</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_POPULATION">
-			<Text>Ze houden niet van beschavingen met een lage bevolking</Text>
+			<Text>Ze houden niet van beschavingen met een kleine bevolking</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_ENJOYS_WAR">
 			<Text>Ze houden van degenen die vechten en winnen</Text>
@@ -248,37 +248,37 @@
 			<Text>Ze zijn blij dat je barbaarse buitenposten hebt opgeruimd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_IGNORES_BARBARIANS">
-			<Text>Ze hebben een hekel aan beschavingen die barbaren niet ophelderen</Text>
+			<Text>Ze hebben een hekel aan beschavingen die geen barbaren opruimen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_ENVIRONMENT">
 			<Text>Ze houden je behandeling van de natuurlijke wereld in de gaten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_EXPLOITATION">
-			<Text>Ze houden je voortgang bij over het verbeteren van je territorium</Text>
+			<Text>Ze volgen je voortgang bij het verbeteren van je grondgebied</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_SAME_GOVERNMENT">
-			<Text>Ze zijn blij je te zien heersen op dezelfde manier</Text>
+			<Text>Ze zijn blij dat je je volk op dezelfde manier regeert</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_DIFFERENT_GOVERNMENT">
-			<Text>Ze houden niet van je benadering van regeren</Text>
+			<Text>Ze houden niet van jouw manier van regeren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_NUKE_LOVE">
-			<Text>Ze zijn het erover eens dat er een tijd en plaats is voor nucleaire wapens</Text>
+			<Text>Ze zijn het met je eens dat er een tijd en plaats is voor kernwapens</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_NUKE_LOVE">
-			<Text>Ze hebben een hekel aan beschavingen die kernwapens prolifereren</Text>
+			<Text>Ze hebben een hekel aan beschavingen die geen kernwapens bouwen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_FAITH">
 			<Text>Ze zijn blij een andere vrome beschaving te zien</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_FAITH">
-			<Text>Ze hebben een hekel aan beschavingen met een laag geloof</Text>
+			<Text>Ze hebben een hekel aan beschavingen met weinig geloof</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_EXPLORATION">
 			<Text>Ze hebben een hekel aan beschavingen die betere ontdekkingsreizigers zijn dan zij</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_EXPLORATION">
-			<Text>Ze zijn blij dat anderen hun wereldverkenning achterlaten</Text>
+			<Text>Ze zijn blij dat anderen de verkenning van de wereld aan hen overlaten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_AIRPOWER">
 			<Text>Ze zijn blij een beschaving te zien met een sterke luchtmacht</Text>
@@ -287,16 +287,16 @@
 			<Text>Ze hebben een hekel aan beschavingen met een zwakke luchtmacht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_CITY_STATE_PROTECTION">
-			<Text>Ze zijn erg blij je vele stadsstaten te zien beschermen</Text>
+			<Text>Ze zijn erg blij dat je veel stadstaten beschermt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_MED_CITY_STATE_PROTECTION">
-			<Text>Ze zijn blij je te zien beschermen stadstaten</Text>
+			<Text>Ze zijn blij dat je stadstaten beschermt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_MED_CITY_STATE_AGGRESSION">
-			<Text>Ze houden niet van beschavingen die enigszins agressief zijn tegen stadsstaten</Text>
+			<Text>Ze houden niet van beschavingen die enigszins agressief zijn tegen stadstaten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_CITY_STATE_AGGRESSION">
-			<Text>Ze hebben een hekel aan beschavingen die erg agressief zijn tegen stadsstaten</Text>
+			<Text>Ze hebben een grote hekel aan beschavingen die erg agressief zijn tegen stadstaten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_WONDERS_COMPETING">
 			<Text>Ze zijn boos dat je meer wonderen hebt</Text>
@@ -323,16 +323,16 @@
 			<Text>We zijn vrienden met hun vijanden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_ALLIED_WITH_THEIR_FRIENDS">
-			<Text>We zijn verbonden met hun vrienden</Text>
+			<Text>We zijn bondgenoten van hun vrienden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_ALLIED_WITH_THEIR_ENEMIES">
-			<Text>We zijn verbonden met hun vijanden</Text>
+			<Text>We zijn bondgenoten van hun vijanden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DEFENSIVE_PACT_WITH_THEIR_FRIENDS">
 			<Text>We hebben een defensief pact met hun vrienden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DEFENSIVE_PACT_WITH_THEIR_ENEMIES">
-			<Text>We hebben een verdedigingspact met hun vijanden</Text>
+			<Text>We hebben een defensief pact met hun vijanden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DENOUNCED_THEIR_ENEMIES">
 			<Text>We hebben hun vijanden veroordeeld</Text>
@@ -341,16 +341,16 @@
 			<Text>We hebben hun vrienden veroordeeld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_UNWANTED_RELIGION">
-			<Text>We proberen ze om te zetten in onze religie</Text>
+			<Text>We proberen hen tot onze religie te bekeren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_ALLIANCE_BROKEN">
-			<Text>We hebben onze alliantie verbroken</Text>
+			<Text>We hebben ons bondgenootschap verbroken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_GENERIC_BIG_STICK_CONTINENT_ATTACKED">
-			<Text>Ze haten aanvallen op civs op basis van hun continent</Text>
+			<Text>Ze haten aanvallen op beschavingen die op hun continent gevestigd zijn</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_GENERIC_BIG_STICK_CONTINENT_PEACEFUL">
-			<Text>Ze houden van vreedzame burgers op hun continent</Text>
+			<Text>Ze houden van vreedzame beschavingen op hun continent</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_CLOSE_TO_VICTORY">
 			<Text>We zijn aan het winnen. Ze zijn bang voor ons.</Text>

@@ -2,22 +2,22 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_NUBIA_MOD_TITLE">
-			<Text>DLC: Nubia Civilization Pack</Text>
+			<Text>DLC: Beschavingspakket Nubië</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NUBIA_MOD_TEASER">
-			<Text>New Civilization and Leader - Queen Amanitore of Nubia</Text>
+			<Text>Nieuwe beschaving en leider - Koningin Amanitore van Nubië</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NUBIA_MOD_DESCRIPTION">
-			<Text>Contains a new civilization and leader as well as a new world wonder.</Text>
+			<Text>Bevat een nieuwe beschaving en leider en een nieuw wereldwonder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOD_NUBIA_SCENARIO_TITLE">
-			<Text>Scenario: Gifts of the Nile</Text>
+			<Text>Scenario: Geschenken van de Nijl</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOD_NUBIA_SCENARIO_TEASER">
-			<Text>Can you become the dominant empire in the Nile River valley? Lasts no more than 125 Turns.</Text>
+			<Text>Kun jij het dominante rijk in de Nijlvallei worden? Duurt maximaal 125 beurten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOD_NUBIA_SCENARIO_DESCRIPTION">
-			<Text>In this 125-turn scenario, you must expand your empire up and down the Nile River valley competing to become the people most blessed by the great god Amun.  Build 7 temples to his glory and victory is yours!</Text>
+			<Text>In dit scenario van 125 beurten moet je je rijk stroomopwaarts en stroomafwaarts in de Nijlvallei uitbreiden, in de strijd om het volk te worden dat het meest door de grote god Amon is gezegend.  Bouw 7 tempels tot zijn glorie en de overwinning is aan jou!</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

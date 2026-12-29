@@ -17,16 +17,16 @@
 			<Text>Rekruteer een {1_GreatPersonClassName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_QUEST_CONVERT_CAPITAL_TO_RELIGION_DESCRIPTION">
-			<Text>Bekeer een stadstaat tot jouw [ICON_Religion] religie.</Text>
+			<Text>Bekeer de stadstaat tot jouw [ICON_Religion] religie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_QUEST_SEND_TRADE_ROUTE_DESCRIPTION">
-			<Text>Ontwikkel een [ICON_TradeRoute] handelsroute naar de stadstaat.</Text>
+			<Text>Stuur een [ICON_TradeRoute] handelsroute naar de stadstaat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_QUEST_CLEAR_BARBARIAN_CAMP_DESCRIPTION">
 			<Text>Vernietig een [ICON_Barbarian] barbaarse buitenpost binnen 5 gebiedsdelen van de stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_QUEST_TRAIN_UNIT_TYPE_DESCRIPTION">
-			<Text>Train een willekeurig geselecteerd militair [ICON_Unit] eenheidstype.</Text>
+			<Text>Train een willekeurig gekozen type militaire [ICON_Unit] eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_QUEST_ZONE_DISTRICT_TYPE_DESCRIPTION">
 			<Text>Leg een willekeurig gekozen gespecialiseerde [ICON_District] wijk aan.</Text>
@@ -38,13 +38,13 @@
 			<Text>Activeer een willekeurig gekozen [ICON_CivicBoosted] Inspiratie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_QUEST_RECRUIT_GREAT_PERSON_CLASS_DESCRIPTION">
-			<Text>Rekruteer een willekeurig geselecteerde klasse van [ICON_GreatPerson] Belangrijk Persoon.</Text>
+			<Text>Rekruteer een [ICON_GreatPerson] Belangrijk Persoon van een willekeurig gekozen klasse.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_QUEST_TRAIN_UNIT_TYPE_INSTANCE_DESCRIPTION">
-			<Text>Train een {1_UnitName} militaire eenheid.</Text>
+			<Text>Train een militaire eenheid: {1_UnitName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_QUEST_ZONE_DISTRICT_TYPE_INSTANCE_DESCRIPTION">
-			<Text>Leg een {1_DistrictName} wijk aan.</Text>
+			<Text>Leg deze wijk aan: {1_DistrictName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_QUEST_TRIGGER_TECH_BOOST_INSTANCE_DESCRIPTION">
 			<Text>Activeer de [ICON_TechBoosted] Eureka voor de technologie {1_TechnologyName}.</Text>

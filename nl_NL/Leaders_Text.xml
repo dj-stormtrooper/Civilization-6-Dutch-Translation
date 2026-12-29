@@ -65,10 +65,10 @@
 			<Text>Bondgenoot van Enkidu</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_AYYUBID_DYNASTY_NAME">
-			<Text>Ayyubid-dynastie</Text>
+			<Text>Ajjoebiden-dynastie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_BACKSTAB_AVERSE_NAME">
-			<Text>Backstab Averse</Text>
+			<Text>Afkeer van verraad</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_BIG_STICK_POLICY_NAME">
 			<Text>Big Stick-beleid</Text>
@@ -80,13 +80,13 @@
 			<Text>Bushido</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_CITY_STATE_ALLY_NAME">
-			<Text>Bondgenoot van de stad</Text>
+			<Text>Bondgenoot van stadstaten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_COUNTER_REFORMER_NAME">
-			<Text>Teller hervormer</Text>
+			<Text>Contrareformator</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_DELIAN_LEAGUE_NAME">
-			<Text>Delian League</Text>
+			<Text>Delische Bond</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_ENTHUSIASTIC_DISCIPLE_NAME">
 			<Text>Enthousiaste discipel</Text>
@@ -95,10 +95,10 @@
 			<Text>Beschermheer van de Kunsten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_IRON_CROWN_NAME">
-			<Text>Iron Crown</Text>
+			<Text>IJzeren Kroon</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_LAST_VIKING_KING_NAME">
-			<Text>Last Viking King</Text>
+			<Text>Laatste Vikingkoning</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_OPTIMUS_PRINCEPS_NAME">
 			<Text>Optimus Princeps</Text>
@@ -113,13 +113,13 @@
 			<Text>Koningin van de Nijl</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_SUN_NEVER_SETS_NAME">
-			<Text>Sun Never Sets</Text>
+			<Text>De zon gaat nooit onder</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_TLATOANI_NAME">
 			<Text>Tlatoani</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_WESTERNIZER_NAME">
-			<Text>Westernizer</Text>
+			<Text>Verwesteraar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_WITH_YOUR_SHIELD_OR_ON_IT_NAME">
 			<Text>Met je schild of erop</Text>
@@ -128,13 +128,13 @@
 			<Text>Muur van 10.000 Li</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_AIRPOWER_NAME">
-			<Text>Lucht kracht</Text>
+			<Text>Luchtmacht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_BARBARIAN_LOVER_NAME">
 			<Text>Barbaarse bondgenoot</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_CITY_STATE_PROTECTOR_NAME">
-			<Text>City State Protector</Text>
+			<Text>Beschermer van stadstaten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_CIVILIZED_NAME">
 			<Text>Beschaafd</Text>
@@ -152,16 +152,16 @@
 			<Text>Milieuactivist</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_EXPLOITATIVE_NAME">
-			<Text>Uitbuitende</Text>
+			<Text>Uitbuiter</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_EXPLORER_NAME">
 			<Text>Ontdekkingsreiziger</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_FUN_LOVING_NAME">
-			<Text>Houdend van plezier</Text>
+			<Text>Levensgenieter</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_GREAT_PERSON_ADVOCATE_NAME">
-			<Text>Belangrijk Persoon Advocate</Text>
+			<Text>Pleitbezorger van Belangrijke Personen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_IDEOLOGUE_NAME">
 			<Text>Ideoloog</Text>
@@ -170,13 +170,13 @@
 			<Text>Zware industrie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_MONEY_GRUBBER_NAME">
-			<Text>Geld Grubber</Text>
+			<Text>Geldwolf</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_NATURALIST_NAME">
-			<Text>Naturalist</Text>
+			<Text>Natuurliefhebber</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_NUKE_LOVER_NAME">
-			<Text>Nuke Happy</Text>
+			<Text>Dol op kernwapens</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_POPULOUS_NAME">
 			<Text>Volkrijk</Text>
@@ -191,40 +191,40 @@
 			<Text>Geobsedeerd door wonderen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_ALLY_OF_ENKIDU_DESCRIPTION">
-			<Text>Houdt van beschavingen die bereid zijn om een langetermijnalliantie te vormen. Houdt niet van iemand die zijn vrienden en bondgenoten veroordeelt of aanvalt.</Text>
+			<Text>Houdt van beschavingen die een langdurig bondgenootschap willen sluiten. Houdt niet van wie zijn vrienden en bondgenoten veroordeelt of aanvalt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_AYYUBID_DYNASTY_DESCRIPTION">
-			<Text>Hij wil zijn aanbiddingsgebouw hebben in veel steden en houdt van een beschaving ermee. Houdt niet van beschavingen die volgen op andere religies, of beschavingen die oorlog voeren tegen volgelingen van zijn religie.</Text>
+			<Text>Wil dat zijn aanbiddingsgebouw in veel steden staat en houdt van beschavingen die het hebben. Houdt niet van beschavingen die andere religies aanhangen of oorlog voeren tegen aanhangers van zijn religie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_BACKSTAB_AVERSE_DESCRIPTION">
-			<Text>Houdt van beschavingen die hun verklaarde vriend zijn. Haat beschavingen die achtersteven en verrassingsoorlogen verklaren.</Text>
+			<Text>Houdt van beschavingen die officieel vriendschap hebben gesloten. Haat beschavingen die verraad plegen en verrassingsoorlogen verklaren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_BIG_STICK_POLICY_DESCRIPTION">
-			<Text>Houdt van vreedzame beschavingen met een stad op zijn thuiscontinent. Haat beschavingen die oorlogen beginnen tegen een stadstaat of beschaving gebaseerd op zijn continent.</Text>
+			<Text>Houdt van vreedzame beschavingen met een stad op zijn thuiscontinent. Haat beschavingen die oorlogen beginnen tegen een stadstaat of beschaving op zijn continent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_BLACK_QUEEN_DESCRIPTION">
-			<Text>Krijgt zoveel Spionnen en zoveel mogelijk diplomatieke toegang. Houdt niet van beschavingen die deze spionageactiviteiten negeren.</Text>
+			<Text>Vergaart zoveel mogelijk spionnen en diplomatieke zichtbaarheid. Houdt niet van beschavingen die deze spionageactiviteiten negeren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_BUSHIDO_DESCRIPTION">
-			<Text>Houdt van beschavingen met een sterk militair en [ICON_Faith] geloof en [ICON_Culture] cultuuroutput. Houdt niet van beschavingen die sterk zijn in militair, maar zwak in [ICON_Faith] geloof en [ICON_Culture] Cultuuroutput.</Text>
+			<Text>Houdt van beschavingen met een sterk leger en een hoge opbrengst aan [ICON_Faith] geloof en [ICON_Culture] cultuur. Houdt niet van beschavingen met een sterk leger maar een lage opbrengst aan [ICON_Faith] geloof en [ICON_Culture] cultuur.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_CITY_STATE_ALLY_DESCRIPTION">
-			<Text>Houdt van beschavingen die niet strijden om dezelfde trouw van de stadstaat. Houdt niet van beschavingen die direct concurreren om loyaliteit van de stadstaat.</Text>
+			<Text>Houdt van beschavingen die niet met hem wedijveren om de gunst van dezelfde stadstaten. Houdt niet van beschavingen die daar rechtstreeks om wedijveren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_COUNTER_REFORMER_DESCRIPTION">
-			<Text>Houdt van beschavingen die dezelfde religie volgen en wil dat zijn steden allemaal dezelfde religie volgen. Heeft een hekel aan iemand die zijn religie probeert te verspreiden in zijn rijk.</Text>
+			<Text>Houdt van beschavingen die dezelfde religie aanhangen en wil dat al zijn steden dezelfde religie aanhangen. Haat iedereen die een andere religie in zijn rijk probeert te verspreiden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_DELIAN_LEAGUE_DESCRIPTION">
-			<Text>Houdt van beschavingen die niet strijden om dezelfde trouw van de stadstaat. Houdt niet van beschavingen die direct concurreren om loyaliteit van de stadstaat.</Text>
+			<Text>Houdt van beschavingen die niet met hem wedijveren om de gunst van dezelfde stadstaten. Houdt niet van beschavingen die daar rechtstreeks om wedijveren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_ENTHUSIASTIC_DISCIPLE_DESCRIPTION">
-			<Text>Houdt van beschavingen die religie naar de Kongo brengen. Houdt niet van beschavingen die een religie hebben gesticht maar deze niet naar een Kongolese stad hebben gebracht.</Text>
+			<Text>Houdt van beschavingen die religie naar Kongo brengen. Houdt niet van beschavingen die een religie hebben gesticht maar die niet naar een Kongolese stad hebben gebracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_GREAT_PERSON_OBSESSED_DESCRIPTION">
-			<Text>Houdt van beschavingen die niet strijden om [ICON_GreatPerson] Belangrijke Personen en zal waar mogelijk [ICON_GreatPerson] Belangrijke Personen rekruteren. Houdt er niet van een [ICON_GreatPerson] Belangrijk Persoon te verliezen aan een andere beschaving.</Text>
+			<Text>Houdt van beschavingen die niet wedijveren om [ICON_GreatPerson] Belangrijke Personen en rekruteert zelf [ICON_GreatPerson] Belangrijke Personen waar mogelijk. Heeft er een hekel aan een [ICON_GreatPerson] Belangrijk Persoon te verliezen aan een andere beschaving.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_IRON_CROWN_DESCRIPTION">
-			<Text>Houdt van beschavingen die zich niet associëren met stadstaten. Houdt niet van Suzerains van stadstaten of beschavingen die stadstaten veroveren.</Text>
+			<Text>Houdt van beschavingen die zich niet met stadstaten inlaten. Houdt niet van suzereinen van stadstaten of beschavingen die stadstaten hebben veroverd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_LAST_VIKING_KING_DESCRIPTION">
 			<Text>Bouwt een grote marine en respecteert beschavingen die zijn voorbeeld volgen. Houdt niet van beschavingen met een zwakke marine.</Text>
@@ -233,94 +233,94 @@
 			<Text>Probeert zoveel mogelijk territorium op te nemen in zijn rijk. Houdt niet van beschavingen die weinig grondgebied beheersen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_PARANOID_DESCRIPTION">
-			<Text>Houdt van beschavingen die geen bedreiging vormen. Houdt niet van beschavingen met sterke militairen of met beschavingen in nabijgelegen steden.</Text>
+			<Text>Houdt van beschavingen die geen bedreiging vormen. Houdt niet van beschavingen met een sterk leger of met steden in de buurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_QUEEN_OF_THE_NILE_DESCRIPTION">
-			<Text>Houdt van beschavingen met machtige militairen en zal proberen hen te verenigen om militaire conflicten te voorkomen. Houdt niet van beschavingen met zwakke legers.</Text>
+			<Text>Houdt van beschavingen met een machtig leger en probeert met hen een bondgenootschap te sluiten om schadelijke militaire conflicten te vermijden. Houdt niet van beschavingen met een zwak leger.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_PEACEKEEPER_DESCRIPTION">
-			<Text>Verklaar nooit oorlogen waarvoor hij een oorlogsstoker kan worden gebrandmerkt en zal proberen vrienden te worden met degenen die de vrede bewaren. Heeft oorlogsstokers gehaat.</Text>
+			<Text>Verklaart nooit een oorlog waardoor hij als oorlogszuchtig kan worden gebrandmerkt en probeert bevriend te raken met wie de vrede bewaart. Haat oorlogsstokers.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_SUN_NEVER_SETS_DESCRIPTION">
 			<Text>Houdt van beschavingen van haar thuiscontinent en wil uitbreiden naar alle continenten. Houdt niet van beschavingen op continenten waar Engeland geen stad heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_TLATOANI_DESCRIPTION">
-			<Text>Houdt van beschavingen die dezelfde Luxury-bronnen hebben als hij, en zal proberen alle beschikbare Luxury-bronnen te verzamelen. Houdt niet van beschavingen die een nieuwe Luxury-bron hebben die hij nog niet heeft verzameld.</Text>
+			<Text>Houdt van beschavingen die dezelfde luxe hulpbronnen hebben als hij en probeert elke beschikbare luxe hulpbron te verzamelen. Houdt niet van beschavingen die een nieuwe luxe hulpbron hebben die hij nog niet heeft verzameld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_WESTERNIZER_DESCRIPTION">
-			<Text>Vriendelijk voor die beschavingen die voor hem liggen in [ICON_Science] Science en [ICON_Culture] Culture. Houdt niet van achtergestelde beschavingen die ontbreken in [ICON_Science] Science en [ICON_Culture] Culture.</Text>
+			<Text>Vriendelijk tegen beschavingen die op hem voorlopen in [ICON_Science] wetenschap en [ICON_Culture] cultuur. Houdt niet van achtergebleven beschavingen die tekortschieten in [ICON_Science] wetenschap en [ICON_Culture] cultuur.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_WITH_YOUR_SHIELD_OR_ON_IT_DESCRIPTION">
-			<Text>Geef nooit punten op in een vredesovereenkomst en geniet van beschavingen die bij die benadering passen. Houdt niet van beschavingen die hebben gecapituleerd of die nog nooit ten oorlog zijn getrokken.</Text>
+			<Text>Geeft nooit iets op in een vredesakkoord en houdt van beschavingen die dat ook niet doen. Houdt niet van beschavingen die hebben gecapituleerd of nog nooit oorlog hebben gevoerd. Grieven tegen deze leider nemen twee keer zo snel af als normaal.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_WONDER_OBSESSED_DESCRIPTION">
-			<Text>Houdt van beschavingen die niet strijden om wonderen en bouwt waar mogelijk wonderen op. Houdt niet van het verliezen van een wonder voor een andere beschaving.</Text>
+			<Text>Houdt van beschavingen die niet wedijveren om wonderen en bouwt zelf wonderen waar mogelijk. Heeft er een hekel aan een wonder te verliezen aan een andere beschaving.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_BARBARIAN_LOVER_DESCRIPTION">
-			<Text>Sympathiseert met de barbaren. Houdt niet van beschavingen die barbaarse buitenposten verlaten.</Text>
+			<Text>Sympathiseert met de barbaren. Houdt niet van beschavingen die barbaarse buitenposten vernietigen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_CIVILIZED_DESCRIPTION">
-			<Text>Haat barbaren. Houdt van beschavingen die barbaarse buitenposten ontruimen. Houdt niet van beschavingen die barbaarse buitenposten negeren.</Text>
+			<Text>Haat barbaren. Houdt van beschavingen die barbaarse buitenposten uitschakelen. Houdt niet van beschavingen die barbaarse buitenposten negeren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_CULTURED_DESCRIPTION">
-			<Text>Probeert een [ICON_Culture] -cultuur op te bouwen en houdt van beschavingen die zich ook richten op [ICON_Culture] Culture.</Text>
+			<Text>Probeert [ICON_Culture] cultuur op te bouwen en houdt van beschavingen die zich ook op [ICON_Culture] cultuur richten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_DARWINIST_DESCRIPTION">
-			<Text>Graag beschavingen in oorlog zien komen en gelooft in voortdurende strijd.</Text>
+			<Text>Ziet beschavingen graag oorlog voeren en gelooft in voortdurende strijd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_FUN_LOVING_DESCRIPTION">
 			<Text>Probeert de burgers in elke stad zo gelukkig mogelijk te maken. Houdt van beschavingen die zich ook op deze manier ontwikkelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_INDUSTRIALIST_DESCRIPTION">
-			<Text>Probeert industrie op te bouwen en houdt van beschavingen die zich ook richten op productie van [ICON_Production].</Text>
+			<Text>Probeert industrie op te bouwen en houdt van beschavingen die zich ook op [ICON_Production] productie richten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_MONEY_GRUBBER_DESCRIPTION">
-			<Text>Probeert het hoogst mogelijke [ICON_Gold] goud per beurt te hebben. Respecteert andere beschavingen met hoog inkomen.</Text>
+			<Text>Probeert een zo hoog mogelijk inkomen aan [ICON_Gold] goud per beurt te hebben. Respecteert andere beschavingen met een hoog inkomen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_NATURALIST_DESCRIPTION">
-			<Text>Probeert alle natuurlijke wonderen te vinden. Houdt van beschavingen die bos en regenwoud ongeknipt houden, en degenen die nationale parken vestigen.</Text>
+			<Text>Probeert alle natuurlijke wonderen te vinden. Houdt van beschavingen die hun bossen en regenwoud niet kappen en van beschavingen die nationale parken stichten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_NUKE_LOVER_DESCRIPTION">
-			<Text>Heeft geen aarzeling om kernwapens te gebruiken. Respect voor andere cilizations die kracht uitstralen met kernwapens.</Text>
+			<Text>Aarzelt niet om kernwapens te gebruiken. Respecteert andere beschavingen die met kernwapens kracht uitstralen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_POPULOUS_DESCRIPTION">
-			<Text>Probeert de hoogste algemene bevolking te hebben. Respect voor andere hoogbevolkte beschavingen.</Text>
+			<Text>Probeert de grootste totale bevolking te hebben. Respecteert andere beschavingen met een grote bevolking.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_STANDING_ARMY_DESCRIPTION">
-			<Text>Probeert altijd een groot staand leger te houden. Respect voor andere beschavingen met grote legers.</Text>
+			<Text>Probeert altijd een groot staand leger te onderhouden. Respecteert andere beschavingen met grote legers.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_TECHNOPHILE_DESCRIPTION">
-			<Text>Probeert de [ICON_Science] -wetenschap op te bouwen en houdt van beschavingen die zich ook richten op [ICON_Science] -wetenschap.</Text>
+			<Text>Probeert [ICON_Science] wetenschap op te bouwen en houdt van beschavingen die zich ook op [ICON_Science] wetenschap richten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_AIRPOWER_DESCRIPTION">
-			<Text>Probeert luchtmacht op te bouwen. Bewonder beschavingen met meer luchtkracht. Houdt niet van beschavingen met zwakker luchtvermogen.</Text>
+			<Text>Probeert een luchtmacht op te bouwen. Bewondert beschavingen met een sterkere luchtmacht. Houdt niet van beschavingen met een zwakkere luchtmacht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_CITY_STATE_PROTECTOR_DESCRIPTION">
-			<Text>Benadrukt protectoraat oorlogen. Bewonder beschavingen die protectoraatoorlogen beginnen. Houdt niet van beschavingen die stadstaten aanvallen.</Text>
+			<Text>Legt de nadruk op beschermingsoorlogen. Bewondert beschavingen die beschermingsoorlogen beginnen. Houdt niet van beschavingen die stadstaten aanvallen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_EXPLOITATIVE_DESCRIPTION">
-			<Text>Wist alle functies en verbetert alle mogelijke gebiedsdelen. Houdt van beschavingen met een hoog percentage verbeterde gebiedsdelen. Houdt niet van beschavingen met een laag percentage verbeterde gebiedsdelen of die nationale parken hebben gevonden.</Text>
+			<Text>Verwijdert alle terreinkenmerken en verbetert alle mogelijke gebiedsdelen. Houdt van beschavingen met een hoog percentage verbeterde gebiedsdelen. Houdt niet van beschavingen met een laag percentage verbeterde gebiedsdelen of die nationale parken stichten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_ENVIRONMENTALIST_DESCRIPTION">
-			<Text>Bouwt Nationale Parken, maakt geen inzichten, plant bossen. Houdt van beschavingen die bossen planten of nationale parken vinden. Houdt niet van beschavingen die kenmerken wissen.</Text>
+			<Text>Sticht nationale parken, verwijdert geen terreinkenmerken en plant bossen. Houdt van beschavingen die bossen planten of nationale parken stichten. Houdt niet van beschavingen die terreinkenmerken verwijderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_IDEOLOGUE_DESCRIPTION">
-			<Text>Gunst voor beschavingen met hetzelfde type regering, houdt niet van beschavingen met verschillende regeringen, en houdt niet van beschavingen met verschillende beloftes uit hetzelfde tijdperk als het zijne.</Text>
+			<Text>Geeft de voorkeur aan beschavingen met dezelfde regeringsvorm, houdt niet van beschavingen met een andere regeringsvorm en heeft een grote hekel aan beschavingen met een andere regeringsvorm uit hetzelfde tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_DEVOUT_DESCRIPTION">
-			<Text>Tracht [ICON_Faith] geloof op te bouwen en houdt van beschavingen die zich ook richten op [ICON_Faith] Geloof.</Text>
+			<Text>Probeert [ICON_Faith] geloof op te bouwen en houdt van beschavingen die zich ook op [ICON_Faith] geloof richten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_EXPLORER_DESCRIPTION">
-			<Text>Probeert de kaart te verkennen en houdt van beschavingen die minder van de kaart hebben geproefd dan zichzelf en niet van beschavingen die meer van de kaart hebben onderzocht dan zichzelf.</Text>
+			<Text>Probeert de kaart te verkennen. Houdt van beschavingen die minder van de kaart hebben verkend dan hijzelf en niet van beschavingen die meer hebben verkend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SMALL_INFLUENCE_ENVOYS">
-			<Text>1 [ICON_Envoy] Gezant:</Text>
+			<Text>1 [ICON_Envoy] gezant:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_MEDIUM_INFLUENCE_ENVOYS">
-			<Text>3 [ICON_Envoy] Gezanten:</Text>
+			<Text>3 [ICON_Envoy] gezanten:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_LARGE_INFLUENCE_ENVOYS">
-			<Text>6 [ICON_Envoy] Gezanten:</Text>
+			<Text>6 [ICON_Envoy] gezanten:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCIENTIFIC_TRAIT_NAME">
 			<Text>Wetenschappelijke stadstaat</Text>
@@ -413,148 +413,148 @@
 			<Text>+2 [ICON_Production] productie bij het bouwen van wonderen, gebouwen en wijken in elke stad met een fabriek.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_AMSTERDAM_NAME">
-			<Text>Amsterdam-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Amsterdam</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_AMSTERDAM_DESCRIPTION">
-			<Text>Je [ICON_TradeRoute] handelsroutes naar buitenlandse steden verdienen +1 [ICON_Gold] goud voor iedere luxegoederenbron bij de bestemming.</Text>
+			<Text>Je [ICON_TradeRoute] handelsroutes naar buitenlandse steden leveren +1 [ICON_Gold] goud op voor iedere luxe hulpbron op de bestemming.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_BRUSSELS_NAME">
-			<Text>Brussel-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Brussel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_BRUSSELS_DESCRIPTION">
-			<Text>Je steden krijgen +15% [ICON_Production] productie richting wonderen.</Text>
+			<Text>Je steden krijgen +15% [ICON_Production] productie voor wonderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_BUENOS_AIRES_NAME">
-			<Text>Buenos Aires-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Buenos Aires</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_BUENOS_AIRES_DESCRIPTION">
-			<Text>Je bonus-hulpbronnen gedragen zich als luxegoederenbronnen en leveren 1 [ICON_Amenities] voorziening per type op.</Text>
+			<Text>Je bonus-hulpbronnen gedragen zich als luxe hulpbronnen en leveren 1 [ICON_Amenities] voorziening per type op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_CARTHAGE_NAME">
-			<Text>Carthago-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Carthago</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_CARTHAGE_DESCRIPTION">
 			<Text>Landgevechtseenheden zijn 20% goedkoper om met [ICON_GOLD] goud te kopen voor elk gebouw in het kampement van die stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_GENEVA_NAME">
-			<Text>Geneve-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Genève</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_GENEVA_DESCRIPTION">
-			<Text>Je steden verdienen +15% [ICON_Science] wetenschap wanneer je niet oorlog voert tegen een andere beschaving.</Text>
+			<Text>Je steden verdienen +15% [ICON_Science] wetenschap wanneer je met geen enkele beschaving in oorlog bent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_HATTUSA_NAME">
-			<Text>Hattusa-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Hattusa</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_HATTUSA_DESCRIPTION">
-			<Text>Voorziet je van 1 exemplaar van iedere strategische hulpbron die je hebt onthuld maar niet jouw eigendom is.</Text>
+			<Text>Voorziet je van 1 exemplaar van elke strategische hulpbron die je hebt onthuld maar nog niet bezit.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_HONG_KONG_NAME">
-			<Text>Hong Kong-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Hong Kong</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_HONG_KONG_DESCRIPTION">
-			<Text>Je steden krijgen +20% [ICON_Production] productie richting stadsprojecten.</Text>
+			<Text>Je steden krijgen +20% [ICON_Production] productie voor stadsprojecten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_JAKARTA_NAME">
-			<Text>Jakarta-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Jakarta</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_JAKARTA_DESCRIPTION">
-			<Text>Je [ICON_TradingPost] handelsposten in buitenlandse steden voorzien in +1 [ICON_Gold] goud voor je doorgaande [ICON_TradeRoute] handelsroutes.</Text>
+			<Text>Je [ICON_TradingPost] handelsposten in buitenlandse steden leveren +1 [ICON_Gold] goud op voor je [ICON_TradeRoute] handelsroutes die door de stad lopen of erheen gaan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_JERUSALEM_NAME">
-			<Text>Jeruzalem-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Jeruzalem</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_JERUSALEM_DESCRIPTION">
-			<Text>Bekeert automatisch naar door jou gestichte religie en voert pressie uit voor die religie als ware het een Heilige Stad.</Text>
+			<Text>Bekeert zich automatisch tot de religie die je hebt gesticht en oefent druk uit voor die religie alsof het een Heilige Stad is.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_KABUL_NAME">
-			<Text>Kabul suzerein-bonus</Text>
+			<Text>Suzereinbonus van Kabul</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_KABUL_DESCRIPTION">
-			<Text>Je eenheden ontvangen dubbele ervaring voor door hen begonnen gevechten.</Text>
+			<Text>Je eenheden ontvangen dubbele ervaring uit gevechten die ze zelf beginnen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_KANDY_NAME">
-			<Text>Kandy-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Kandy</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_KANDY_DESCRIPTION">
-			<Text>Ontvang iedere keer een [ICON_GreatWork_Relic] relikwie wanneer je een nieuw natuurlijk wonder ontdekt en verdien +50% [ICON_Faith] geloof van alle [ICON_GreatWork_Relic] relikwieën.</Text>
+			<Text>Ontvang een [ICON_GreatWork_Relic] relikwie telkens wanneer je een nieuw natuurlijk wonder ontdekt en verdien +50% [ICON_Faith] geloof van alle [ICON_GreatWork_Relic] relikwieën.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_KUMASI_NAME">
-			<Text>Kumasi-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Kumasi</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_KUMASI_DESCRIPTION">
-			<Text>Je [ICON_TradeRoute] handelsroutes naar stadstaten voorzien in +2 [ICON_Culture] cultuur en +1 [ICON_Gold] goud voor iedere gespecialiseerde wijk in de stad van oorsprong.</Text>
+			<Text>Je [ICON_TradeRoute] handelsroutes naar stadstaten leveren +2 [ICON_Culture] cultuur en +1 [ICON_Gold] goud op voor iedere gespecialiseerde wijk in de stad van vertrek.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_LA_VENTA_NAME">
-			<Text>La Venta-suzerein-bonus</Text>
+			<Text>Suzereinbonus van La Venta</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_LA_VENTA_DESCRIPTION">
-			<Text>Je bouwers kunnen nu de verbetering Groot Hoofd maken.</Text>
+			<Text>Je bouwers kunnen nu de landverbetering Groot Hoofd bouwen.[NEWLINE][NEWLINE]Een Groot Hoofd levert +2 [ICON_Faith] geloof op. +1 [ICON_Faith] geloof voor elke 2 aangrenzende gebiedsdelen met regenwoud. +1 [ICON_Faith] geloof voor elke 2 aangrenzende gebiedsdelen met bossen. Kan niet worden gebouwd op sneeuw of sneeuw (heuvels).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_LISBON_NAME">
-			<Text>Lissabon-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Lissabon</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_LISBON_DESCRIPTION">
-			<Text>Je handelseenheden worden immuun voor plundering in watergebiedsdelen.</Text>
+			<Text>Je handelaren zijn op watergebiedsdelen immuun voor plundering.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_MOHENJO_DARO_NAME">
-			<Text>Mohenjo-Daro-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Mohenjo-Daro</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_MOHENJO_DARO_DESCRIPTION">
 			<Text>Je steden hebben volledige [ICON_Housing] huisvesting van water, als lagen zij aan een rivier.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_NAN_MADOL_NAME">
-			<Text>Nan Madol-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Nan Madol</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_NAN_MADOL_DESCRIPTION">
-			<Text>Je wijken op of naast kustgebiedsdelen voorzien in +2 [ICON_Culture] cultuur.</Text>
+			<Text>Je wijken op of naast kust- of meergebiedsdelen leveren +2 [ICON_Culture] cultuur op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_PRESLAV_NAME">
-			<Text>Preslav-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Preslav</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_PRESLAV_DESCRIPTION">
 			<Text>Je steden krijgen +2 loyaliteit per beurt voor elk gebouw in hun kampement.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_SEOUL_NAME">
-			<Text>Seoul-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Seoul</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_SEOUL_DESCRIPTION">
 			<Text>Als je een nieuw tijdperk betreedt, verdien je 1 willekeurige [ICON_TechBoosted] Eureka uit dat tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_STOCKHOLM_NAME">
-			<Text>Stockholm-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Stockholm</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_STOCKHOLM_DESCRIPTION">
 			<Text>Je wijken met een gebouw geven +1 [ICON_GreatPerson] Belangrijk Persoon-punt van hun type ([ICON_GreatWriter] Grote Schrijver, [ICON_GreatArtist] Grote Kunstenaar en [ICON_GreatMusician] Grote Muzikant voor theaterpleinen met een gebouw).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_TORONTO_NAME">
-			<Text>Toronto-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Toronto</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_TORONTO_DESCRIPTION">
-			<Text>Regionale effecten van je industrie- en uitgaanscentra reiken 3 gebiedsdelen verder.</Text>
+			<Text>Regionale effecten van je industriegebieden en uitgaanscentra reiken 3 gebiedsdelen verder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_VALLETTA_NAME">
-			<Text>Valletta-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Valletta</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_VALLETTA_DESCRIPTION">
-			<Text>Gebouwen in stadscentrum en kampementen kunnen worden gekocht met [ICON_Faith] geloof. Kosten van oude, middeleeuwse en Renaissancemuren zijn gereduceerd, maar kunnen alleen worden gekocht met [ICON_Faith] geloof.</Text>
+			<Text>Gebouwen in het stadscentrum en in kampementen kunnen worden gekocht met [ICON_Faith] geloof. De aankoopprijs van stadsmuren, middeleeuwse muren en Renaissance-muren is lager, maar ze kunnen alleen met [ICON_Faith] geloof worden gekocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_VILNIUS_NAME">
-			<Text>Vilnius-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Vilnius</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_VILNIUS_DESCRIPTION">
 			<Text>Voor het hoogste actieve bondgenootschapsniveau krijgen al je theaterpleinen +50% nabijheidsbonus.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_YEREVAN_NAME">
-			<Text>Yerevan-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Yerevan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_YEREVAN_DESCRIPTION">
 			<Text>Je apostelen kunnen kiezen uit iedere mogelijke promotie in plaats van een willekeurige te ontvangen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_ZANZIBAR_NAME">
-			<Text>Zanzibar-suzerein-bonus</Text>
+			<Text>Suzereinbonus van Zanzibar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_ZANZIBAR_DESCRIPTION">
-			<Text>Ontvang de luxegoederenbronnen [ICON_RESOURCE_CINNAMON] kaneel en [ICON_RESOURCE_CLOVES] kruidnagel. Deze kunnen niet op een andere manier worden verdiend in het spel en voorzien in 6 [ICON_Amenities] voorzieningen ieder.</Text>
+			<Text>Ontvang de luxe hulpbronnen [ICON_RESOURCE_CINNAMON] kaneel en [ICON_RESOURCE_CLOVES] kruidnagel. Deze zijn op geen enkele andere manier in het spel te krijgen en leveren elk 6 [ICON_Amenities] voorzieningen op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_THERMOPYLAE_NAME">
 			<Text>Thermopylae</Text>
@@ -563,7 +563,7 @@
 			<Text>Avonturen van Enkidu</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_MEDITERRANEAN_NAME">
-			<Text>Mediterrane bruid</Text>
+			<Text>Bruid van de Middellandse Zee</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_DIVINE_WIND_NAME">
 			<Text>Goddelijke wind</Text>
@@ -575,13 +575,13 @@
 			<Text>De grote ambassade</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_HOLY_ROMAN_EMPEROR_NAME">
-			<Text>heilige Romeinse keizer</Text>
+			<Text>Heilige Roomse keizer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_PAX_BRITANNICA_NAME">
 			<Text>Pax Britannica</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_RIGHTEOUSNESS_OF_FAITH_NAME">
-			<Text>Gerechtigheid van het geloof</Text>
+			<Text>Rechtschapenheid van het geloof</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_RELIGIOUS_CONVERT_NAME">
 			<Text>Religieuze bekeerling</Text>
@@ -599,10 +599,10 @@
 			<Text>De eerste keizer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_FLYING_SQUADRON_NAME">
-			<Text>Catherine's vliegende eskader</Text>
+			<Text>Het vliegende eskader van Catherine</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_TRAJANS_COLUMN_NAME">
-			<Text>Kolom van Trajanus</Text>
+			<Text>Zuil van Trajanus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_KILLER_OF_CYRUS_NAME">
 			<Text>Moordenaar van Cyrus</Text>
@@ -614,10 +614,10 @@
 			<Text>Omringd door glorie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_UNIT_ENGLISH_REDCOAT_NAME">
-			<Text>Victoria's unieke eenheid: Redcoat</Text>
+			<Text>Unieke eenheid van Victoria: Roodrok</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_UNIT_NORWEGIAN_LONGSHIP_NAME">
-			<Text>Harald Hardrada's unieke eenheid: Vikingschip</Text>
+			<Text>Unieke eenheid van Harald Hardrada: Vikingschip</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_UNIT_AMERICAN_ROUGH_RIDER_NAME">
 			<Text>Theodore Roosevelts unieke eenheid: Rough Rider</Text>
@@ -626,61 +626,61 @@
 			<Text>Overwinningen voorzien in [ICON_Culture] cultuur gelijk aan 50% van de [ICON_Strength] gevechtskracht van de verslagen eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_ADVENTURES_ENKIDU_DESCRIPTION">
-			<Text>Kan zonder straf voor oorlogszucht iedereen oorlog verklaren die mee in oorlog verbonden is. Wanneer in oorlog met een gezamenlijke vijand worden beloningen voor plundering en gevechtservaring gedeeld als binnen 5 gebiedsdelen.</Text>
+			<Text>Kan zonder straf voor oorlogszucht de oorlog verklaren aan iedereen die in oorlog is met een van zijn bondgenoten. Als ze een gezamenlijke vijand hebben, delen hij en zijn bondgenoten plunderbeloningen en gevechtservaring binnen een afstand van 5 gebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_MEDITERRANEAN_DESCRIPTION">
 			<Text>Je [ICON_TradeRoute] handelsroutes naar andere beschavingen voorzien in +4 [ICON_Gold] goud voor Egypte. [ICON_TradeRoute] Handelsroutes van andere beschavingen naar Egypte voorzien in +2 [ICON_Food] voedsel voor hen en +2 [ICON_Gold] goud voor Egypte.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_DIVINE_WIND_DESCRIPTION">
-			<Text>Landeenheden ontvangen +5 [ICON_Strength] gevechtskracht in landgebiedsdelen grenzend aan de kust; zeevarende eenheden ontvangen +5 [ICON_Strength] gevechtskracht in ondiepe watergebiedsdelen. Bouwt kampementen, Heilige Stad en theaterpleinen in de helft van de tijd.</Text>
+			<Text>Landeenheden ontvangen +5 [ICON_Strength] gevechtskracht op landgebiedsdelen die aan de kust grenzen; zeevarende eenheden ontvangen +5 [ICON_Strength] gevechtskracht op ondiepe watergebiedsdelen. Bouwt kampementen, Heilige Plaatsen en theaterpleinen in de helft van de tijd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_EL_ESCORIAL_DESCRIPTION">
-			<Text>Inquisiteurs kunnen een extra keer ketterij uitbannen. Gevechtseenheden hebben een bonus van +4 [ICON_Strength] gevechtskracht tegen spelers die een andere religie aanhangen.</Text>
+			<Text>Inquisiteurs kunnen een extra keer ketterij uitbannen. Gevechtseenheden en religieuze eenheden hebben een bonus van +5 [ICON_Strength] gevechtskracht tegen spelers die een andere religie aanhangen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_GRAND_EMBASSY_DESCRIPTION">
-			<Text>Ontvangt [ICON_Science] wetenschap of [ICON_Culture] cultuur van [ICON_TradeRoute] handelsroutes naar beschavingen die voor liggen op Rusland (+1 per 3 technologieën of ontplooiingen voor liggend).</Text>
+			<Text>Ontvangt [ICON_Science] wetenschap of [ICON_Culture] cultuur van [ICON_TradeRoute] handelsroutes naar beschavingen die voorlopen op Rusland (+1 per 3 technologieën of ontplooiingen voorsprong).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_HOLY_ROMAN_EMPEROR_DESCRIPTION">
 			<Text>Extra plaats voor militaire beleidsoptie. +7 [ICON_Strength] Gevechtskracht bij het aanvallen van stadstaten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_PAX_BRITANNICA_DESCRIPTION">
-			<Text>Alle gestichte of veroverde steden op een continent anders dan je thuiscontinent ontvangen een gratis melee-eenheid. Verwerf de unieke eenheid Redcoat wanneer militaire wetenschap is onderzocht.</Text>
+			<Text>Alle steden die je sticht op een ander continent dan je thuiscontinent ontvangen een gratis melee-eenheid. Als je in zo'n stad een Royal Navy Dockyard bouwt, krijg je nog een gratis melee-eenheid. Verwerf de unieke eenheid Roodrok wanneer de technologie Militaire wetenschap is onderzocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_RIGHTEOUSNESS_OF_FAITH_DESCRIPTION">
-			<Text>Het aanbiddingsgebouw van hun religie kan door elke speler worden gekocht voor slechts een tiende van de gebruikelijke  [ICON_Faith] geloofskosten.  Dit gebouw is uitgebreid om 10% toe te voegen aan de output van [ICON_Science] wetenschap, [ICON_Faith] geloof en [ICON_Culture] cultuur van Arabische steden.</Text>
+			<Text>Het aanbiddingsgebouw van hun religie kan door elke speler worden gekocht voor slechts een tiende van de gebruikelijke kosten aan [ICON_Faith] geloof. Dit aanbiddingsgebouw voegt bovendien 10% toe aan de opbrengst van [ICON_Science] wetenschap, [ICON_Faith] geloof en [ICON_Culture] cultuur van Arabische steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_RELIGIOUS_CONVERT_DESCRIPTION">
-			<Text>Kan geen Heilige Plaats-wijken bouwen, Grote Profeten verwerven of religies stichten. Verdient alle geloofsrichtingen van iedere religie die zichzelf heeft bewerkstelligd in de meerderheid van zijn steden. Ontvangt iedere keer een apostel bij het voltooien van een M'banza of theaterplein (van de overwegende religie van die stad).</Text>
+			<Text>Kan geen Heilige Plaatsen bouwen, Grote Profeten verwerven of religies stichten. Krijgt alle geloofsovertuigingen van iedere religie die in de meerderheid van zijn steden is gevestigd. Ontvangt telkens een apostel (van de meerderheidsreligie van die stad) wanneer hij een Mbanza of theaterplein voltooit.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_ROOSEVELT_COROLLARY_DESCRIPTION">
-			<Text>Eenheden ontvangen +5 [ICON_Strength] gevechtskracht op hun thuiscontinent. +1 Aantrekkingskracht voor alle gebiedsdelen in een stad met een nationaal park. Verwerf de unieke eenheid Rough Rider bij het bereiken van de technologie getrokken loop.</Text>
+			<Text>Eenheden ontvangen +5 [ICON_Strength] gevechtskracht op hun thuiscontinent. +1 aantrekkingskracht voor alle gebiedsdelen in een stad met een nationaal park. Verwerf de unieke eenheid Rough Rider wanneer de technologie Getrokken loop is onderzocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SATYAGRAHA_DESCRIPTION">
-			<Text>+5 [ICON_Faith] Geloof voor iedere ontmoette beschaving (inclusief India) die een religie heeft gesticht en momenteel geen oorlog voert. Tegenstanders lijden dubbel aan oorlogsmoeheid wanneer ze vechten tegen Gandhi.</Text>
+			<Text>+5 [ICON_Faith] geloof voor iedere ontmoete beschaving (inclusief India) die een religie heeft gesticht en momenteel geen oorlog voert. Tegenstanders lijden dubbel aan oorlogsmoeheid wanneer ze tegen Gandhi vechten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_THUNDERBOLT_DESCRIPTION">
-			<Text>Staat kustovervallen aan alle zeevarende melee-eenheden toe.</Text>
+			<Text>Alle zeevarende melee-eenheden kunnen kustovervallen uitvoeren en +50% [ICON_PRODUCTION] productie voor alle zeevarende melee-eenheden. Verwerf de unieke eenheid Vikingschip met Zeilkunst.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_FIRST_EMPEROR_DESCRIPTION">
-			<Text>Bij het bouwen van oude en klassieke wonderen kun je bouwer-ladingen uitgeven om 15% van de oorspronkelijke kosten van het wonder te voltooien. Bouwers ontvangen een extra lading.</Text>
+			<Text>Bij het bouwen van wonderen uit de Oudheid en de klassieke oudheid kun je ladingen van bouwers uitgeven om 15% van de oorspronkelijke kosten van het wonder te voltooien. Bouwers ontvangen een extra lading.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_FLYING_SQUADRON_DESCRIPTION">
-			<Text>Heeft 1 niveau van [ICON_VisLimited] diplomatieke zichtbaarheid meer dan normaal bij iedere beschaving die wordt ontmoet. Ontvangt capaciteit om een extra spion op te leiden met de technologie kastelen.</Text>
+			<Text>Heeft bij iedere beschaving die ze heeft ontmoet 1 niveau meer [ICON_VisLimited] diplomatieke zichtbaarheid dan normaal. Ontvangt een gratis spion (en extra spioncapaciteit) met de technologie Kastelen. Alle spionnen beginnen als agent met een gratis promotie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_TRAJANS_COLUMN_DESCRIPTION">
-			<Text>Alle steden starten met een extra stadscentrumgebouw. (Begint met een monument in oude tijdperk).</Text>
+			<Text>Alle steden beginnen met een extra stadscentrumgebouw. (Begint met een monument in de Oudheid.)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_KILLER_OF_CYRUS_DESCRIPTION">
-			<Text>Alle eenheden ontvangen +5 [ICON_Strength] gevechtskracht bij het aanvallen van gewonde eenheden. Wanneer ze een eenheid uitschakelen genezen ze tot 50 HP.</Text>
+			<Text>Alle eenheden ontvangen +5 [ICON_Strength] gevechtskracht bij het aanvallen van gewonde eenheden. Wanneer ze een eenheid uitschakelen genezen ze tot 30 HP.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_MAGNANIMOUS_DESCRIPTION">
-			<Text>Na rekrutering of bescherming van een [ICON_GreatPerson] Belangrijk Persoon wordt 20% van de kosten aan [ICON_GreatPerson] Belangrijk Persoon-punten teruggestort.</Text>
+			<Text>Na het rekruteren van een [ICON_GreatPerson] Belangrijk Persoon (ook via mecenaat) wordt 20% van de kosten aan [ICON_GreatPerson] punten voor Belangrijke Personen terugbetaald.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SURROUNDED_BY_GLORY_DESCRIPTION">
 			<Text>+5% [ICON_Culture] cultuur per stadstaat waarvan je suzerein bent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_BANDAR_BRUNEI_NAME">
-			<Text>Bandar Seri Begawan suzereiniteits bonus</Text>
+			<Text>Suzereinbonus van Bandar Brunei</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

@@ -50,7 +50,7 @@
 			<Text>Zhangye Danxia</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_ZHANGYE_DANXIA_DESCRIPTION">
-			<Text>Onbegaanbaar natuurwonder van drie gebiedsdelen. Verschijnt als berg en geeft 2 [ICON_GREATGENERAL] punten voor Grote Generaals en 2 [ICON_GREATMERCHANT] punten voor Grote Koopmannen als je ten minste één van deze gebiedsdelen bezit.</Text>
+			<Text>Onbegaanbaar natuurwonder van drie gebiedsdelen. Verschijnt als berg en geeft 2 [ICON_GREATGENERAL] punten voor Grote Generaals en 2 [ICON_GREATMERCHANT] punten voor Grote Kooplieden als je ten minste één van deze gebiedsdelen bezit.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_ZHANGYE_DANXIA_QUOTE">
 			<Text>"Met de zon die helder schijnt en dan de vallende schemernevel verandert het landschap bij elke bocht als bij toverslag."[NEWLINE]–Fan Zhongyan</Text>

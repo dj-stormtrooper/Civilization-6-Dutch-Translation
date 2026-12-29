@@ -2,7 +2,7 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_AZTEC_MONTEZUMA_MOD_TITLE">
-			<Text>DLC: Aztec Civilization Pack</Text>
+			<Text>DLC: Azteken-beschavingspakket</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AZTEC_MONTEZUMA_MOD_TEASER">
 			<Text>Nieuwe beschaving en leider - Montezuma van de Azteken</Text>

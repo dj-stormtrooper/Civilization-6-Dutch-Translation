@@ -101,7 +101,7 @@
 			<Text>Kan een oorlog van territoriale expansie verklaren na het verkrijgen van de ontplooiing Militaire training. +2 [ICON_Movement] verplaatsing en +5 [ICON_Strength] gevechtskracht gedurende de eerste 10 beurten na het verklaren van een oorlog van territoriale expansie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ROYAL_NAVY_DOCKYARD_EXPANSION1_DESCRIPTION">
-			<Text>Een wijk die uniek is voor Engeland, voor zeevaartactiviteiten in je stad. Vervangt de haven. Heft ook de [ICON_Movement] verplaatsingsstraf op voor het in- en ontschepen op dit gebiedsdeel. Moet worden gebouwd op kust of meer grenzend aan land.[NEWLINE][NEWLINE]+1 [ICON_Movement] verplaatsing voor alle zeevarende eenheden die in de marinewerf zijn gebouwd[NEWLINE]+2 [ICON_Gold] goud en +4 loyaliteit per beurt indien gebouwd op een vreemd continent. Kan niet op een rif worden gebouwd</Text>
+			<Text>Een wijk die uniek is voor Engeland, voor zeevaartactiviteiten in je stad. Vervangt de haven. Heft ook de [ICON_Movement] verplaatsingsstraf op voor het in- en ontschepen op dit gebiedsdeel. Moet worden gebouwd op kust of meer grenzend aan land.[NEWLINE][NEWLINE]+1 [ICON_Movement] verplaatsing voor alle zeevarende eenheden die in de Royal Navy Dockyard zijn gebouwd[NEWLINE]+2 [ICON_Gold] goud en +4 loyaliteit per beurt indien gebouwd op een vreemd continent. Kan niet op een rif worden gebouwd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MAPUCHE_NAME">
 			<Text>Mapuche</Text>
@@ -173,7 +173,7 @@
 			<Text>Mekewap</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MEKEWAP_DESCRIPTION">
-			<Text>Stelt bouwers in staat een Mekewap te bouwen, uniek voor de Cree.[NEWLINE][NEWLINE]Geeft +1 [ICON_PRODUCTION] productie en +1 [ICON_Housing] huisvesting. +1 [ICON_GOLD] goud als deze grenst aan een luxegoederenbron. +1 [ICON_FOOD] voedsel voor elke 2 aangrenzende bonushulpbronnen. Extra [ICON_PRODUCTION] productie, [ICON_GOLD] goud, [ICON_FOOD] voedsel en [ICON_HOUSING] huisvesting naarmate je vordert in de ontplooiingen- en technologieboom. Moet grenzen aan een bonushulpbron of luxegoederenbron. Kan niet naast een andere Mekewap worden gebouwd.</Text>
+			<Text>Stelt bouwers in staat een Mekewap te bouwen, uniek voor de Cree.[NEWLINE][NEWLINE]Geeft +1 [ICON_PRODUCTION] productie en +1 [ICON_Housing] huisvesting. +1 [ICON_GOLD] goud als deze grenst aan een luxe hulpbron. +1 [ICON_FOOD] voedsel voor elke 2 aangrenzende bonushulpbronnen. Extra [ICON_PRODUCTION] productie, [ICON_GOLD] goud, [ICON_FOOD] voedsel en [ICON_HOUSING] huisvesting naarmate je vordert in de ontplooiingen- en technologieboom. Moet grenzen aan een bonushulpbron of luxe hulpbron. Kan niet naast een andere Mekewap worden gebouwd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCOTLAND_NAME">
 			<Text>Schotland</Text>
@@ -257,7 +257,7 @@
 			<Text>Örtöö</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_MONGOLIAN_ORTOO_DESCRIPTION">
-			<Text>Als je een [ICON_TradeRoute] handelsroute begint, ontstaat er direct een [ICON_TradingPost] handelspost in de stad van bestemming. Krijg een extra niveau [ICON_VisLimited] diplomatiek zicht als je een [ICON_TradingPost] handelspost hebt in een stad van een beschaving. Alle Mongoolse eenheden krijgen het dubbele van de gebruikelijke [ICON_Strength] gevechtsbonus voor een hoger niveau [ICON_VisLimited] diplomatiek zicht dan de tegenstander.</Text>
+			<Text>Als je een [ICON_TradeRoute] handelsroute begint, ontstaat er direct een [ICON_TradingPost] handelspost in de stad van bestemming. Krijg een extra niveau [ICON_VisLimited] diplomatieke zichtbaarheid als je een [ICON_TradingPost] handelspost hebt in een stad van een beschaving. Alle Mongoolse eenheden krijgen het dubbele van de gebruikelijke [ICON_Strength] gevechtsbonus voor een hoger niveau [ICON_VisLimited] diplomatieke zichtbaarheid dan de tegenstander.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_GENGHIS_KHAN_NAME">
 			<Text>Genghis Khan</Text>
@@ -311,7 +311,7 @@
 			<Text>Een wijk die uniek is voor de Zoeloes en het kampement vervangt. Geeft +1 [ICON_Housing] huisvesting. Zodra aan de vereiste ontplooiing of technologie is voldaan, kunnen korpsen en legers direct worden gebouwd. Snellere vorming van korpsen en legers.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_TREASURE_FLEET_EXPANSION1_DESCRIPTION">
-			<Text>Kan eerder dan normaal vloten en armada's vormen (Mercantilisme). [ICON_TradeRoute] Handelsroutes tussen meerdere continenten krijgen extra [ICON_Gold] goud voor routes naar andere beschavingen, en extra [ICON_Food] voedsel en [ICON_Production] productie voor routes tussen je eigen steden. +2 loyaliteit per beurt voor steden met een missie naast het stadscentrum die niet op het continent van je oorspronkelijke [ICON_Capital] hoofdstad liggen.</Text>
+			<Text>Kan eerder dan normaal vloten en armada's vormen (Mercantilisme). [ICON_TradeRoute] Handelsroutes tussen meerdere continenten krijgen extra [ICON_Gold] goud voor routes naar andere beschavingen, en extra [ICON_Food] voedsel en [ICON_Production] productie voor routes tussen je eigen steden. +2 loyaliteit per beurt voor steden met een missiepost naast het stadscentrum die niet op het continent van je oorspronkelijke [ICON_Capital] hoofdstad liggen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GEORGIA_NAME">
 			<Text>Georgië</Text>

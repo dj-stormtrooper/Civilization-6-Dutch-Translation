@@ -23,7 +23,7 @@
 			<Text>IJzer- en kolenmijnen verzamelen 2 extra hulpbronnen per beurt. +100% [ICON_PRODUCTION] productie voor militair ingenieurs. Militair ingenieurs krijgen +2 bouwacties. Gebouwen die extra opbrengst geven als ze van [ICON_POWER] stroom zijn voorzien, krijgen +4 van die opbrengst. +20% [ICON_PRODUCTION] productie voor gebouwen in industriegebieden. Havengebouwen verhogen de voorraad strategische hulpbronnen met +10 op standaardsnelheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_PAX_BRITANNICA_EXPANSION2_DESCRIPTION">
-			<Text>Telkens als je je eerste stad sticht op een ander continent dan je thuiscontinent, krijg je een gratis melee-eenheid en +1 capaciteit voor [ICON_TradeRoute] handelsroutes. Voor elke Royal Navy Dockyard die je bouwt, krijg je een exemplaar van de sterkste marine-eenheid die je kunt bouwen. Je krijgt de unieke eenheid Roodrok als de technologie Militaire wetenschap is onderzocht.</Text>
+			<Text>Telkens als je je eerste stad sticht op een ander continent dan je thuiscontinent, krijg je een gratis melee-eenheid en +1 capaciteit voor [ICON_TradeRoute] handelsroutes. Voor elke Royal Navy Dockyard die je bouwt, krijg je een exemplaar van de sterkste zeevarende eenheid die je kunt bouwen. Je krijgt de unieke eenheid Roodrok als de technologie Militaire wetenschap is onderzocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_ITERU_EXPANSION2_DESCRIPTION">
 			<Text>+15% [ICON_Production] productie voor wijken en wonderen die naast een rivier worden geplaatst. Loopt geen schade op door overstromingen.</Text>
@@ -113,10 +113,10 @@
 			<Text>Kan de oorspronkelijke [ICON_Capital] hoofdstad verplaatsen naar elke zelf gestichte stad met een Cothon door in die stad een uniek project te voltooien. +1 capaciteit voor [ICON_TradeRoute] handelsroutes voor elk gebouw op het regeringsplein en voor de wijk Regeringsplein zelf. +50% [ICON_Production] productie voor wijken in de stad met het regeringsplein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DHARMA_EXPANSION2_DESCRIPTION">
-			<Text>Krijgt in een stad de bonussen van het volgelingengeloof van elke religie met minstens 1 volgeling. Steden krijgen een [ICON_Amenities] voorziening voor elke religie met minstens 1 volgeling. Missionarissen kunnen hun religie +2 keer verspreiden. +100% religieuze druk van je [ICON_TradeRoute] handelsroutes.</Text>
+			<Text>Krijgt in een stad de bonussen van het aanhangersgeloof van elke religie met minstens 1 aanhanger. Steden krijgen een [ICON_Amenities] voorziening voor elke religie met minstens 1 aanhanger. Missionarissen kunnen hun religie +2 keer verspreiden. +100% religieuze druk van je [ICON_TradeRoute] handelsroutes.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_DIVINE_WIND_EXPANSION2_DESCRIPTION">
-			<Text>Landeenheden krijgen +5 [ICON_Strength] gevechtskracht op landgebiedsdelen naast de kust; marine-eenheden krijgen +5 [ICON_Strength] gevechtskracht op gebiedsdelen met ondiep water. Bouwt Kampementen, Heilige Plaatsen en theaterpleinen in de helft van de tijd. Eenheden lopen geen schade op door orkanen. Eenheden van beschavingen die in oorlog zijn met Japan lopen +100% schade op door orkanen in Japans gebied.</Text>
+			<Text>Landeenheden krijgen +5 [ICON_Strength] gevechtskracht op landgebiedsdelen naast de kust; zeevarende eenheden krijgen +5 [ICON_Strength] gevechtskracht op gebiedsdelen met ondiep water. Bouwt kampementen, Heilige Plaatsen en theaterpleinen in de helft van de tijd. Eenheden lopen geen schade op door orkanen. Eenheden van beschavingen die in oorlog zijn met Japan lopen +100% schade op door orkanen in Japans gebied.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SATYAGRAHA_EXPANSION2_DESCRIPTION">
 			<Text>+5 [ICON_Faith] geloof en +1 [ICON_Favor] diplomatieke gunst per beurt voor elke beschaving (inclusief India) die je hebt ontmoet, die een religie heeft gesticht en die op dat moment niet in oorlog is. Vijandige beschavingen krijgen dubbele oorlogsmoeheid als ze tegen Gandhi vechten.</Text>
@@ -149,7 +149,7 @@
 			<Text>In een oorlog tegen een gemeenschappelijke vijand delen Gilgamesh en zijn bondgenoten de opbrengst van plunderingen, en ook gevechtservaring als ze binnen 5 gebiedsdelen van elkaar zijn. Hun bondgenootschappen krijgen bondgenootschapspunten als ze in oorlog zijn met een gemeenschappelijke vijand.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_THUNDERBOLT_EXPANSION2_DESCRIPTION">
-			<Text>Alle melee-marine-eenheden kunnen kusten plunderen en krijgen +50% [ICON_PRODUCTION] productie. Plunder mijnen, ook vanaf de kust, voor [ICON_SCIENCE] wetenschap naast [ICON_GOLD] goud. Plunder steengroeven, weilanden, plantages en kampen, ook vanaf de kust, voor [ICON_CULTURE] cultuur naast [ICON_FAITH] geloof. Je krijgt de unieke eenheid Vikingschip met Zeilkunst.</Text>
+			<Text>Alle zeevarende melee-eenheden kunnen kusten plunderen en krijgen +50% [ICON_PRODUCTION] productie. Het plunderen van mijnen, ook vanaf zee, levert naast [ICON_GOLD] goud ook [ICON_SCIENCE] wetenschap op. Het plunderen van steengroeven, weiden, plantages en kampen, ook vanaf zee, levert naast [ICON_FAITH] geloof ook [ICON_CULTURE] cultuur op. Je krijgt de unieke eenheid Vikingschip met Zeilkunst.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_TREASURE_FLEET_EXPANSION2_DESCRIPTION">
 			<Text>Kan eerder dan gebruikelijk vloten en armada's vormen (Mercantilisme). [ICON_TradeRoute] Handelsroutes tussen verschillende continenten krijgen extra [ICON_Gold] goud als ze naar andere beschavingen gaan, en extra [ICON_Food] voedsel en [ICON_Production] productie als ze tussen je eigen steden lopen. +2 loyaliteit per beurt voor steden met een missiepost naast het stadscentrum die niet op het continent van je oorspronkelijke [ICON_Capital] hoofdstad liggen.</Text>
@@ -161,16 +161,16 @@
 			<Text>Land Down Under</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_LAND_DOWN_UNDER_DESCRIPTION">
-			<Text>+3 [ICON_Housing] huisvesting in kuststeden. Weilanden veroorzaken een cultuurbom. Campussen, commerciële centra, Heilige Plaatsen en theaterpleinen geven +1 opbrengst op gebiedsdelen met charmante aantrekkingskracht en +3 op adembenemende.</Text>
+			<Text>+3 [ICON_Housing] huisvesting in kuststeden. Weiden veroorzaken een cultuurbom. Campussen, commerciële centra, Heilige Plaatsen en theaterpleinen geven +1 opbrengst op gebiedsdelen met charmante aantrekkingskracht en +3 bij adembenemende aantrekkingskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_CITADEL_CIVILIZATION_NAME">
 			<Text>Citadel van de beschaving</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_CITADEL_CIVILIZATION_DESCRIPTION">
-			<Text>+100% [ICON_Production] productie als Australië in de afgelopen 10 beurten de oorlog is verklaard of in de afgelopen 20 beurten een stad heeft bevrijd.</Text>
+			<Text>+100% [ICON_Production] productie als aan Australië in de afgelopen 10 beurten de oorlog is verklaard of als het in de afgelopen 20 beurten een stad heeft bevrijd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_CITADEL_CIVILIZATION_EXPANSION2_DESCRIPTION">
-			<Text>+100% [ICON_PRODUCTION] productie als Australië in de afgelopen 10 beurten de oorlog is verklaard of een stad heeft bevrijd.</Text>
+			<Text>+100% [ICON_PRODUCTION] productie als in de afgelopen 10 beurten aan Australië de oorlog is verklaard of Australië een stad heeft bevrijd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_IMPROVEMENT_OUTBACK_STATION_NAME">
 			<Text>Unieke Australische verbetering: Outback Station</Text>
@@ -185,10 +185,10 @@
 			<Text>Ninu Ilu Sirum</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_HAMMURABI_DESCRIPTION">
-			<Text>Als je een specialistische wijk voor het eerst bouwt, krijg je het gebouw met de laagste [ICON_PRODUCTION] productiekosten dat op dat moment in die wijk kan worden gebouwd. Als je een andere wijk voor het eerst bouwt, krijg je een [ICON_ENVOY] gezant.</Text>
+			<Text>Als je een gespecialiseerde wijk voor het eerst bouwt, krijg je het gebouw met de laagste [ICON_PRODUCTION] productiekosten dat op dat moment in die wijk kan worden gebouwd. Als je een andere wijk voor het eerst bouwt, krijg je een [ICON_ENVOY] gezant.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_HAMMURABI_XP1_DESCRIPTION">
-			<Text>Als je een type specialistische wijk (behalve het regeringsplein) voor het eerst bouwt, krijg je het gebouw met de laagste [ICON_PRODUCTION] productiekosten dat op dat moment in die wijk kan worden gebouwd. Als je een andere wijk voor het eerst bouwt, krijg je een [ICON_ENVOY] gezant.</Text>
+			<Text>Als je een type gespecialiseerde wijk (behalve het regeringsplein) voor het eerst bouwt, krijg je het gebouw met de laagste [ICON_PRODUCTION] productiekosten dat op dat moment in die wijk kan worden gebouwd. Als je een andere wijk voor het eerst bouwt, krijg je een [ICON_ENVOY] gezant.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_GILGAMESH_HEROES_NAME">
 			<Text>Nalatenschap van Enkidu</Text>
@@ -197,7 +197,7 @@
 			<Text>25% meer [ICON_Production] productie bij het opeisen van helden, en helden hebben een 20% langere [ICON_Lifespan] levensduur.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_NKISI_HEROES_DESCRIPTION">
-			<Text>+2 [ICON_Food] voedsel, +2 [ICON_Production] productie, +1 [ICON_FAITH] geloof en +4 [ICON_Gold] goud van elk [ICON_GreatWork_Relic] relikwie, [ICON_GreatWork_HeroRelic] heroïsch relikwie, [ICON_GreatWork_Artifact] artefact en Groots Kunstwerk van het type [ICON_GreatWork_Sculpture] beeldhouwwerk, naast de gebruikelijke [ICON_Culture] cultuur. Krijg 50% meer punten voor [ICON_GreatArtist] Grote Kunstenaars, [ICON_GreatMusician] Grote Muzikanten en [ICON_GreatMerchant] Grote Kooplieden. Het paleis heeft plaats voor 5 Grootse Werken.</Text>
+			<Text>+2 [ICON_Food] voedsel, +2 [ICON_Production] productie, +1 [ICON_FAITH] geloof en +4 [ICON_Gold] goud van elke [ICON_GreatWork_Relic] relikwie en [ICON_GreatWork_HeroRelic] heroïsche relikwie, en van elk [ICON_GreatWork_Artifact] artefact en Groots Kunstwerk van het type [ICON_GreatWork_Sculpture] beeldhouwwerk, naast de gebruikelijke [ICON_Culture] cultuur. Krijg 50% meer punten voor [ICON_GreatArtist] Grote Kunstenaars, [ICON_GreatMusician] Grote Muzikanten en [ICON_GreatMerchant] Grote Kooplieden. Het paleis heeft plaats voor 5 Grootse Werken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_FIRST_CIVILIZATION_CLANS_MODE_DESCRIPTION">
 			<Text>Als je een barbaarse buitenpost verdrijft, krijg je naast de gebruikelijke ervaringspunten ook een beloning van een stamdorp. Het oproepen van eenheden van stadstaten kost de helft van de gebruikelijke prijs.</Text>
@@ -221,7 +221,7 @@
 			<Text>Hallstattcultuur</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_GAUL_DESCRIPTION">
-			<Text>Mijnen geven alle wijken een kleine nabijheidsbonus, veroorzaken een cultuurbom op gebied zonder eigenaar en krijgen +1 [ICON_CULTURE] cultuur. Specialistische wijken krijgen geen kleine nabijheidsbonus van een andere aangrenzende wijk en kunnen niet naast het stadscentrum worden gebouwd.</Text>
+			<Text>Mijnen geven alle wijken een kleine nabijheidsbonus, veroorzaken een cultuurbom op gebied zonder eigenaar en krijgen +1 [ICON_CULTURE] cultuur. Gespecialiseerde wijken krijgen geen kleine nabijheidsbonus van een andere aangrenzende wijk en kunnen niet naast het stadscentrum worden gebouwd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_AMBIORIX_NAME">
 			<Text>Koning van de Eburonen</Text>
@@ -230,7 +230,7 @@
 			<Text>Als je een eenheid opleidt die geen burgereenheid is, krijgt je beschaving [ICON_CULTURE] cultuur ter waarde van 20% van de kosten van die eenheid. Melee-, anticavalerie- en afstandseenheden krijgen +2 [ICON_Strength] gevechtskracht voor elke aangrenzende eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_MAGNIFICENCES_NAME">
-			<Text>Catherine’s Magnificences</Text>
+			<Text>Catherines pracht en praal</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_MAGNIFICENCES_DESCRIPTION">
 			<Text>Verbeterde luxegoederen naast theaterpleinen of châteaus krijgen +2 [ICON_CULTURE] cultuur. Kan in elke stad met een theaterplein het project Hoffeest starten.</Text>
@@ -317,10 +317,10 @@
 			<Text>Bakuhan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_TOKUGAWA_DESCRIPTION">
-			<Text>Internationale [ICON_TradeRoute] handelsroutes krijgen -25% opbrengst en [ICON_Tourism] toerisme, maar binnenlandse [ICON_TradeRoute] handelsroutes geven +1 [ICON_Culture] cultuur, +1 [ICON_Science] wetenschap en +2 [ICON_Gold] goud voor elke specialistische wijk op de bestemming. Steden binnen 6 gebiedsdelen van de Japanse [ICON_Capital] hoofdstad krijgen +4 [ICON_Amenities] voorzieningen en na het onderzoeken van Luchtvaart +1 [ICON_Tourism] toerisme voor elke wijk.</Text>
+			<Text>Internationale [ICON_TradeRoute] handelsroutes krijgen -25% opbrengst en [ICON_Tourism] toerisme, maar binnenlandse [ICON_TradeRoute] handelsroutes geven +1 [ICON_Culture] cultuur, +1 [ICON_Science] wetenschap en +2 [ICON_Gold] goud voor elke gespecialiseerde wijk op de bestemming. Steden binnen 6 gebiedsdelen van de Japanse [ICON_Capital] hoofdstad krijgen +4 [ICON_Amenities] voorzieningen en na het onderzoeken van Luchtvaart +1 [ICON_Tourism] toerisme voor elke wijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_TOKUGAWA_XP_DESCRIPTION">
-			<Text>Internationale [ICON_TradeRoute] handelsroutes krijgen -25% opbrengst en [ICON_Tourism] toerisme, maar binnenlandse [ICON_TradeRoute] handelsroutes geven +1 [ICON_Culture] cultuur, +1 [ICON_Science] wetenschap en +2 [ICON_Gold] goud voor elke specialistische wijk op de bestemming. Steden binnen 6 gebiedsdelen van de Japanse [ICON_Capital] hoofdstad zijn 100% loyaal en krijgen na het onderzoeken van Luchtvaart +1 [ICON_Tourism] toerisme voor elke wijk.</Text>
+			<Text>Internationale [ICON_TradeRoute] handelsroutes krijgen -25% opbrengst en [ICON_Tourism] toerisme, maar binnenlandse [ICON_TradeRoute] handelsroutes geven +1 [ICON_Culture] cultuur, +1 [ICON_Science] wetenschap en +2 [ICON_Gold] goud voor elke gespecialiseerde wijk op de bestemming. Steden binnen 6 gebiedsdelen van de Japanse [ICON_Capital] hoofdstad zijn 100% loyaal en krijgen na het onderzoeken van Luchtvaart +1 [ICON_Tourism] toerisme voor elke wijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_NADER_SHAH_NAME">
 			<Text>Zwaard van Perzië</Text>
@@ -341,7 +341,7 @@
 			<Text>Groot Nusantara</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_INDONESIA_NUSANTARA_DESCRIPTION">
-			<Text>Kust- en meergebiedsdelen geven een kleine nabijheidsbonus aan Heilige Plaatsen, campussen, industriegebieden en theaterpleinen. +1 [ICON_AMENITIES] voorziening door vermaak voor elk Uitgaanscentrum naast een kust- of meergebiedsdeel.</Text>
+			<Text>Kust- en meergebiedsdelen geven een kleine nabijheidsbonus aan Heilige Plaatsen, campussen, industriegebieden en theaterpleinen. +1 [ICON_AMENITIES] voorziening door vermaak voor elk uitgaanscentrum naast een kust- of meergebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_UNIT_INDONESIAN_JONG_NAME">
 			<Text>Unieke Indonesische eenheid: Jong</Text>
@@ -350,7 +350,7 @@
 			<Text>Verheven godin van de drie werelden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_EXALTED_GODDESS_DESCRIPTION">
-			<Text>Marine-eenheden kunnen met [ICON_FAITH] geloof worden gekocht. In- en ontschepen kost religieuze eenheden geen verplaatsing. +2 [ICON_FAITH] geloof voor stadscentra naast een kust- of meergebiedsdeel.</Text>
+			<Text>Zeevarende eenheden kunnen met [ICON_FAITH] geloof worden gekocht. In- en ontschepen kost religieuze eenheden geen verplaatsing. +2 [ICON_FAITH] geloof voor stadscentra naast een kust- of meergebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_BUILDING_PRASAT_NAME">
 			<Text>Uniek Khmergebouw: Prasat</Text>
@@ -362,10 +362,10 @@
 			<Text>+3 [ICON_FAITH] geloof en +1 [ICON_AMENITIES] voorziening door vermaak voor elke stad met een aquaduct. Boerderijen geven +2 [ICON_FOOD] voedsel naast een aquaduct.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_KHMER_BARAYS_EXPANSION1_DESCRIPTION">
-			<Text>Steden met een aquaduct krijgen +1 [ICON_AMENITIES] voorziening door vermaak en +1 [ICON_FAITH] geloof voor elke [ICON_CITIZEN] bevolking. Boerderijen geven +2 [ICON_FOOD] voedsel naast een aquaduct en +1 [ICON_FAITH] geloof naast een Heilige Plaats.</Text>
+			<Text>Steden met een aquaduct krijgen +1 [ICON_AMENITIES] voorziening door vermaak en +1 [ICON_FAITH] geloof voor elke [ICON_CITIZEN] burger. Boerderijen geven +2 [ICON_FOOD] voedsel naast een aquaduct en +1 [ICON_FAITH] geloof naast een Heilige Plaats.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_KHMER_BARAYS_EXPANSION2_DESCRIPTION">
-			<Text>Steden met een aquaduct krijgen +1 [ICON_AMENITIES] voorziening door vermaak en +1 [ICON_FAITH] geloof voor elke [ICON_CITIZEN] bevolking. Boerderijen geven +2 [ICON_FOOD] voedsel naast een aquaduct en +1 [ICON_FAITH] geloof naast een Heilige Plaats.</Text>
+			<Text>Steden met een aquaduct krijgen +1 [ICON_AMENITIES] voorziening door vermaak en +1 [ICON_FAITH] geloof voor elke [ICON_CITIZEN] burger. Boerderijen geven +2 [ICON_FOOD] voedsel naast een aquaduct en +1 [ICON_FAITH] geloof naast een Heilige Plaats.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_UNIT_KHMER_DOMREY_NAME">
 			<Text>Unieke Khmereenheid: Domrey</Text>
@@ -386,7 +386,7 @@
 			<Text>Veni, vidi, vici</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_CAESAR_DESCRIPTION">
-			<Text>+300 [ICON_GOLD] goud als je een stad voor het eerst verovert of als je [ICON_GOLD] goud van een barbaarse buitenpost krijgt. Dit wordt 500 [ICON_GOLD] goud na het onderzoeken van Metaalbewerking en 700 na Staal (op standaardsnelheid). Tegen barbaren krijg je +5 [ICON_Strength] gevechtskracht en altijd de normale XP.</Text>
+			<Text>+300 [ICON_GOLD] goud als je een stad voor het eerst verovert of als je [ICON_GOLD] goud van een barbaarse buitenpost krijgt. Dit wordt 500 [ICON_GOLD] goud na het onderzoeken van Metaalbewerking en 700 na Staal (op standaardsnelheid). Tegen barbaren krijg je +5 [ICON_Strength] gevechtskracht en altijd de normale ervaring.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_KUBLAI_NAME">
 			<Text>Gerege</Text>
@@ -398,7 +398,7 @@
 			<Text>Delta van de Negendrakenrivier</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_VIETNAM_DESCRIPTION">
-			<Text>Alle specialistische wijken op land kunnen alleen op regenwoud, moeras of bos worden gebouwd. Je krijgt de volgende opbrengsten voor elk gebouw op dit terrein: +1 [ICON_CULTURE] cultuur in bos, +1 [ICON_SCIENCE] wetenschap in regenwoud en +1 [ICON_PRODUCTION] productie in moeras. Met de ontplooiing Middeleeuwse markten kan bos worden geplant.</Text>
+			<Text>Alle gespecialiseerde wijken op land kunnen alleen op regenwoud, moeras of bos worden gebouwd. Je krijgt de volgende opbrengsten voor elk gebouw op dit terrein: +1 [ICON_CULTURE] cultuur in bos, +1 [ICON_SCIENCE] wetenschap in regenwoud en +1 [ICON_PRODUCTION] productie in moeras. Met de ontplooiing Middeleeuwse markten kan bos worden geplant.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_TRIEU_NAME">
 			<Text>Verdrijf de agressors</Text>
@@ -410,7 +410,7 @@
 			<Text>Hellenistische versmelting</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_HELLENISTIC_FUSION_DESCRIPTION">
-			<Text>Als je een stad verovert, krijg je boosts: een [ICON_TechBoosted] Eureka voor elk Kampement en elke campus in de veroverde stad en een [ICON_CivicBoosted] inspiratie voor elke Heilige Plaats en elk theaterplein.</Text>
+			<Text>Als je een stad verovert, krijg je boosts: een [ICON_TechBoosted] Eureka voor elk kampement en elke campus in de veroverde stad en een [ICON_CivicBoosted] inspiratie voor elke Heilige Plaats en elk theaterplein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_SATRAPIES_NAME">
 			<Text>Satrapieën</Text>
@@ -434,7 +434,7 @@
 			<Text>+2 [ICON_Movement] verplaatsing in de eerste 10 beurten na het verklaren van een verrassingsoorlog aan een grote beschaving. +5 loyaliteit per beurt in bezette steden met een eenheid in garnizoen. Een verrassingsoorlog verklaren telt voor oorlogszucht en oorlogsmoeheid maar als een formele oorlog.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_HELLENISTIC_FUSION_EXPANSION1_DESCRIPTION">
-			<Text>Als je een stad verovert die geen Vrije Stad is, krijg je een [ICON_TechBoosted] Eureka voor elk Kampement en elke campus in de veroverde stad en een [ICON_CivicBoosted] inspiratie voor elke Heilige Plaats en elk theaterplein.</Text>
+			<Text>Als je een stad verovert die geen Vrije Stad is, krijg je een [ICON_TechBoosted] Eureka voor elk kampement en elke campus in de veroverde stad en een [ICON_CivicBoosted] inspiratie voor elke Heilige Plaats en elk theaterplein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_FALL_BABYLON_EXPANSION2_DESCRIPTION">
 			<Text>+2 [ICON_Movement] verplaatsing in de eerste 10 beurten na het verklaren van een verrassingsoorlog aan een grote beschaving. +5 loyaliteit per beurt in bezette steden met een eenheid in garnizoen. Een verrassingsoorlog verklaren telt voor [ICON_STAT_GRIEVANCE] grieven en oorlogszucht maar als een formele oorlog.</Text>
@@ -485,7 +485,7 @@
 			<Text>Alle steden krijgen projecten waarmee ze 50% van hun [Icon_Production] productie kunnen omzetten in [Icon_Food] voedsel of [Icon_Faith] geloof, of 100% in [Icon_GOLD] goud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_YONGLE_XP_DESCRIPTION">
-			<Text>Alle steden krijgen projecten waarmee ze 50% van hun [Icon_Production] productie kunnen omzetten in [Icon_Food] voedsel of [Icon_Faith] geloof, of 100% in [Icon_GOLD] goud. Steden met een bevolking van 10 of meer krijgen per beurt +2 [Icon_Gold] goud, +1 [Icon_Science] wetenschap en +1 [Icon_Culture] cultuur voor elke bevolking in de stad.</Text>
+			<Text>Alle steden krijgen projecten waarmee ze 50% van hun [Icon_Production] productie kunnen omzetten in [Icon_Food] voedsel of [Icon_Faith] geloof, of 100% in [Icon_GOLD] goud. Steden met een bevolking van 10 of meer krijgen per beurt +2 [Icon_Gold] goud, +1 [Icon_Science] wetenschap en +1 [Icon_Culture] cultuur voor elke burger in de stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_QIN_ALT_NAME">
 			<Text>Zesendertig krijgslisten</Text>
@@ -503,7 +503,7 @@
 			<Text>Drakes nalatenschap</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_ELIZABETH_DESCRIPTION">
-			<Text>De capaciteit voor [ICON_TradeRoute] handelsroutes van Engeland stijgt met 2 als je je eerste [ICON_GreatAdmiral] Grote Admiraal krijgt. [ICON_TradeRoute] Handelsroutes naar een stadstaat geven +3 [ICON_GOLD] goud voor elke specialistische wijk in de stad van herkomst. +100% opbrengst als je [ICON_TradeRoute] handelsroutes met marine-eenheden plundert.</Text>
+			<Text>De capaciteit voor [ICON_TradeRoute] handelsroutes van Engeland stijgt met 2 als je je eerste [ICON_GreatAdmiral] Grote Admiraal krijgt. [ICON_TradeRoute] Handelsroutes naar een stadstaat geven +3 [ICON_GOLD] goud voor elke gespecialiseerde wijk in de stad van herkomst. +100% opbrengst als je [ICON_TradeRoute] handelsroutes met zeevarende eenheden plundert.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_HARALD_ALT_NAME">
 			<Text>Varjagengarde</Text>
@@ -536,7 +536,7 @@
 			<Text>Sogolon</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SUNDIATA_KEITA_DESCRIPTION">
-			<Text>Het rekruteren van Belangrijke Personen kost 20% minder [ICON_GOLD] goud, en de markt krijgt 2 plaatsen voor [ICON_GreatWork_WRITING] grootse geschriften in steden die door Mali zijn gesticht. [ICON_GreatWork_WRITING] Grootse geschriften krijgen +4 [ICON_GOLD] goud en +2 [ICON_PRODUCTION] productie.</Text>
+			<Text>Het rekruteren van Belangrijke Personen kost 20% minder [ICON_GOLD] goud, en de markt krijgt 2 plaatsen voor [ICON_GreatWork_WRITING] Grootse Werken van literatuur in steden die door Mali zijn gesticht. [ICON_GreatWork_WRITING] Grootse Werken van literatuur krijgen +4 [ICON_GOLD] goud en +2 [ICON_PRODUCTION] productie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_ANTIQUES_AND_PARKS_NAME">
 			<Text>Oudheden en parken</Text>

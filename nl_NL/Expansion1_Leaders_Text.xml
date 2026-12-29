@@ -14,7 +14,7 @@
 			<Text>Suzereinbonus van Antiochië</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_ANTIOCH_DESCRIPTION">
-			<Text>Je [ICON_TradeRoute] handelsroutes naar buitenlandse steden leveren +1 [ICON_Gold] goud op voor elke luxegoederenbron op de bestemming.</Text>
+			<Text>Je [ICON_TradeRoute] handelsroutes naar buitenlandse steden leveren +1 [ICON_Gold] goud op voor elke luxe hulpbron op de bestemming.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ANTIOCH_ADJECTIVE">
 			<Text>Antiocheense</Text>

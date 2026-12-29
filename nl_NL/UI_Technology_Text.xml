@@ -11,7 +11,7 @@
 			<Text>ONTPLOOIING VOLTOOID</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_CIVIC_PROGRESS_COMPLETE_BLURB">
-			<Text>Met je mensen enthousiast om {1_CivicName} te proberen, zijn wijzigingen in het overheidsbeleid en het sociale beleid deze beurt GRATIS.</Text>
+			<Text>Omdat je volk staat te popelen om {1_CivicName} uit te proberen, zijn wijzigingen van regering en beleid deze beurt GRATIS.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

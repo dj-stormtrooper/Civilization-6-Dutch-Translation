@@ -5,7 +5,7 @@
 			<Text>Wees gezegend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_CATHERINE_DE_MEDICI_ANY">
-			<Text>Een groot plezier, zoals altijd.</Text>
+			<Text>Een genoegen, zoals altijd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_CLEOPATRA_ANY">
 			<Text>Je wenst mij te spreken?</Text>
@@ -47,13 +47,13 @@
 			<Text>Alles goed?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_T_ROOSEVELT_ANY">
-			<Text>Ga verder.</Text>
+			<Text>Zeg het maar.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_TOMYRIS_ANY">
 			<Text>Wat wil je van mij?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_TRAJAN_ANY">
-			<Text>Gezondheid!.</Text>
+			<Text>Het ga je goed.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_VICTORIA_ANY">
 			<Text>We ontvangen je graag.</Text>

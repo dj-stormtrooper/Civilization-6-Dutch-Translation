@@ -8,7 +8,7 @@
 			<Text>We zullen graag onze grenzen voor je eenheden openen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_CATHERINE_DE_MEDICI_ANY">
-			<Text>Oh, goed hoor. Je mag verder.</Text>
+			<Text>O, vooruit dan maar. Je mag verder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_CLEOPATRA_ANY">
 			<Text>Je mag Egypte binnen, mits je ons cultureel erfgoed respecteert.</Text>
@@ -20,7 +20,7 @@
 			<Text>We zullen graag onze grenzen voor je eenheden openen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_GILGAMESH_ANY">
-			<Text>Je mag door Sumer, mijn vriend. Naar stoor mijn volk niet.</Text>
+			<Text>Je mag door Sumerië trekken, mijn vriend. Maar stoor mijn volk niet.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_GORGO_ANY">
 			<Text>Ik zal de grens voor je open, maar blijf niet treuzelen in Sparta.</Text>
@@ -29,25 +29,25 @@
 			<Text>Ja, kijk maar rond. De wereld is te groot om op een plaats te blijven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_HOJO_ANY">
-			<Text>Je mensen mogen onze grens over, maar dienen wel onze manieren te respecteren.</Text>
+			<Text>Je volk mag onze grenzen over, maar moet onze gebruiken eerbiedigen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_PEDRO_ANY">
 			<Text>We zullen graag onze grenzen voor je eenheden openen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_PERICLES_ANY">
-			<Text>Ja, we zullen je toestaan onze democratie te betreden. Misschien kun je iets van ons leren en wij van jullie.</Text>
+			<Text>Ja, we staan je toe door de democratie te trekken. Misschien steek je iets van ons op, en wij van jou.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_PETER_GREAT_ANY">
 			<Text>Goed. Ik verleen je hierbij toestemming om mijn land door te trekken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_PHILIP_II_ANY">
-			<Text>Ja, je mag mijn land betreden. Het zou niet juist zijn dat te verbieden in een zo uitgebreid koninkrijk.</Text>
+			<Text>Ja, je mag door mijn landen trekken. Het zou niet rechtvaardig zijn de doorgang door zo'n uitgestrekt koninkrijk te verbieden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_QIN_ANY">
-			<Text>Natuurlijk mag je passeren. Welke bedreiging zou je kunnen vormen voor het Middle Kingdom?</Text>
+			<Text>Natuurlijk mag je erdoor. Welke bedreiging zou jij nu kunnen vormen voor het Middenrijk?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_SALADIN_ANY">
-			<Text>Ja, je mag mijn land doorgaan, mits het ons land blijft. Ik zal dit koopje altijd prefereren boven oorlogvoering.</Text>
+			<Text>Ja, je mag door ons land trekken, mits het ons land blijft. Ik zal zo'n afspraak altijd verkiezen boven oorlog.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_T_ROOSEVELT_ANY">
 			<Text>We zullen graag onze grenzen voor je eenheden openen.</Text>
@@ -59,7 +59,7 @@
 			<Text>We zullen graag onze grenzen voor je eenheden openen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_VICTORIA_ANY">
-			<Text>In onze dankbare erkenning van een gedeelde wens tot vrede accepteren we jullie troepen temidden van de onze.</Text>
+			<Text>In dankbare erkenning van onze gedeelde wens tot vrede ontvangen we jouw troepen te midden van de onze.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_ANY_ANY">
 			<Text>We hebben momenteel geen belangstelling.</Text>
@@ -74,40 +74,40 @@
 			<Text>Je mag Egypte niet binnen. Toegang is alleen voor degenen die het waard zijn deze grond te betreden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_BARBAROSSA_ANY">
-			<Text>Ik ben niet zo'n dwaas die zijn vijanden gewoon toestaat door zijn land te trekken.</Text>
+			<Text>Ik ben niet zo dwaas dat ik mijn vijanden door mijn land laat trekken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_GANDHI_ANY">
 			<Text>We hebben momenteel geen belangstelling.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_GILGAMESH_ANY">
-			<Text>Nee, je mag Sumer niet door. Alleen ware bondgenoten is dat toegestaan.</Text>
+			<Text>Nee, je mag niet door Sumerië trekken. Alleen mijn ware bondgenoten mogen erin.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_GORGO_ANY">
-			<Text>Jij, die niet heeft gebaad in de Eurotas-- die niets weet van de agoge-- mag Sparta niet door.</Text>
+			<Text>Jij, die niet in de Eurotas hebt gebaad en niets weet van de agoge, mag niet door Sparta trekken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_HARDRADA_ANY">
-			<Text>Ik heb mijn koninkrijk al eens verloren op deze wijze...ik wil dat niet nog eens.</Text>
+			<Text>Ik heb mijn koninkrijk al eens door zulk verraad verloren… dat laat ik niet nog eens gebeuren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_HOJO_ANY">
-			<Text>Het Pure Land staat voor jou niet open. Je mag raden waarom.</Text>
+			<Text>Het Reine Land blijft voor jou gesloten. Vraag jezelf eens af: "Waarom?"</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_PEDRO_ANY">
 			<Text>We hebben momenteel geen belangstelling.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_PERICLES_ANY">
-			<Text>De democratie heeft helaas tegen je doorgang gestemd voor dit moment.</Text>
+			<Text>Helaas heeft de democratie ertegen gestemd je nu door te laten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_PETER_GREAT_ANY">
 			<Text>Ik kan geen potentiële bedreiging in mijn vaderland toelaten. Ik hoop dat je dat begrijpt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_PHILIP_II_ANY">
-			<Text>Ik zal je niet toestaan mijn onderdanen te corrumperen met je verdorven manieren.</Text>
+			<Text>Ik sta niet toe dat je mijn onderdanen bederft met je verdorven gebruiken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_QIN_ANY">
-			<Text>Nee, ik laat vreemdelingen niet toe ons buitengewone rijk te bederven.</Text>
+			<Text>Nee, ik sta niet toe dat vreemdelingen ons wonderbaarlijke rijk bederven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_SALADIN_ANY">
-			<Text>Bij de gratie en genade van de enige ware God kan ik buitenlanders niet toestaan dit heilige land te bederven.</Text>
+			<Text>Bij de gratie en genade van de enige ware God: ik kan niet toestaan dat vreemdelingen zijn heilige land bederven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_T_ROOSEVELT_ANY">
 			<Text>We hebben momenteel geen belangstelling.</Text>
@@ -128,10 +128,10 @@
 			<Text>Sta je onze eenheden toe door je land te trekken?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_CATHERINE_DE_MEDICI_ANY">
-			<Text>MIjn militairen willen graag toestemming om je land door te trekken. Vreedzaam, uiteraard.</Text>
+			<Text>Mijn leger zou graag toestemming krijgen om door je land te trekken. In vrede, uiteraard.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_CLEOPATRA_ANY">
-			<Text>Laat mijn volk door je land trekken. Het zal de moeite waard blijken.</Text>
+			<Text>Laat mijn volk door je land trekken. Ik zal zorgen dat je er geen spijt van krijgt…</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_BARBAROSSA_ANY">
 			<Text>Ik moet mijn leger door je land verplaatsen. Sta je dat toe?</Text>
@@ -140,16 +140,16 @@
 			<Text>Sta je onze eenheden toe door je land te trekken?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_GILGAMESH_ANY">
-			<Text>Gilgamesh trekt door je land om vijanden te vermorzelen, goed?</Text>
+			<Text>Gilgamesh trekt door je land om zijn vijanden te verpletteren, goed?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_GORGO_ANY">
-			<Text>Mijn Spartanen wensen je land te doorkruisen; wil je hen een kans op roem ontnemen?</Text>
+			<Text>Mijn Spartanen willen door je land trekken. Wil je hun de kans ontnemen hun moed te tonen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_HARDRADA_ANY">
-			<Text>Laat je mijn Vikingen passeren? Ze zijn onhandelbaar als ze rusteloos worden.</Text>
+			<Text>Laat je mijn Vikingen door? Ze worden onhandelbaar als ze zich vervelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_HOJO_ANY">
-			<Text>Ik verzoek je nederig toestemming om je grens te passeren.We zullen het vredig houden.</Text>
+			<Text>Ik verzoek je nederig om toestemming je grenzen over te steken. We zullen de vrede bewaren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_PEDRO_ANY">
 			<Text>Sta je onze eenheden toe door je land te trekken?</Text>
@@ -158,16 +158,16 @@
 			<Text>Athene wil graag je land doortrekken. Sta je dat toe?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_PETER_GREAT_ANY">
-			<Text>Mijn volk wil graag door je land trekken. Sta je dat toe?</Text>
+			<Text>Mijn volk wil graag door je land trekken om meer van deze wereld te zien. Sta je dat toe?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_PHILIP_II_ANY">
-			<Text>Het Spaanse koninkrijk verzoekt vriendelijk door je land te mogen trekken. We doen geen kwaad.</Text>
+			<Text>Het Spaanse koninkrijk verzoekt je vriendelijk door je land te mogen trekken. We hebben geen kwaad in de zin.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_QIN_ANY">
-			<Text>We moeten door jouw land en verzoeken nedering toestemming daartoe.</Text>
+			<Text>We moeten door jouw gebied en verzoeken nederig om toestemming je domein te betreden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_SALADIN_ANY">
-			<Text>Sta je onze eenheden toe door je land te trekken? Ik verzeker je dat ze vreedzaam zullen zijn.</Text>
+			<Text>Sta je mijn volk toe door je land te trekken? Ik verzeker je dat het vreedzaam zal zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_T_ROOSEVELT_ANY">
 			<Text>Sta je onze eenheden toe door je land te trekken?</Text>
@@ -179,7 +179,7 @@
 			<Text>Sta je onze eenheden toe door je land te trekken?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_VICTORIA_ANY">
-			<Text>We verzoeken nederig toestemming voor onze soldaten om door je gebied te trekken. Wat is daarop je antwoord?</Text>
+			<Text>We verzoeken nederig om toestemming voor onze soldaten om door je gebied te trekken. Wat zeg je daarvan?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_AI_ANY_ANY">
 			<Text>Uitstekend!</Text>
@@ -188,10 +188,10 @@
 			<Text>Dat is jammer.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_CHOICE_NEGATIVE">
-			<Text>We gaan jullie militairen momenteel niet toelaten binnen onze grenzen.</Text>
+			<Text>We laten je leger momenteel niet toe binnen onze grenzen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_CHOICE_POSITIVE">
-			<Text>Het is je eenheden toegestaan om door ons land te trekken.</Text>
+			<Text>Je eenheden zijn welkom om door ons land te trekken.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

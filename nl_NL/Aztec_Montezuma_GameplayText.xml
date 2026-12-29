@@ -2,7 +2,7 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_MONTEZUMA">
-			<Text>Tlatoani Montezuma, houd je adelaarsstrijders blij en gevoed, en ze zullen voor altijd vechten voor jouw zaak. Terwijl je Azteekse rijk zich over het land ontplooit, zul je nooit willen dat mensen je muren verheffen, want je zult gezegend zijn met nieuwe, loyale werkers terwijl je de mensen om je heen overwint. Ga heen; Huitzilopochtli roept.</Text>
+			<Text>Tlatoani Montezuma, houd je adelaarskrijgers tevreden en goed gevoed, en ze zullen eeuwig voor je zaak strijden. Terwijl je Azteekse rijk zich over het land uitstrekt, zul je nooit gebrek hebben aan mensen om je muren op te trekken, want met elke verovering op je buren word je gezegend met nieuwe, trouwe arbeiders. Trek eropuit; Huitzilopochtli roept.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITIZEN_AZTEC_MALE_1">
 			<Text>Acamapichtli</Text>
@@ -140,7 +140,7 @@
 			<Text>Tlacopan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_NAME_XOCHICALCO">
-			<Text>xochicalco</Text>
+			<Text>Xochicalco</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_NAME_MALINALCO">
 			<Text>Malinalco</Text>
@@ -182,7 +182,7 @@
 			<Text>Teloloapan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_NAME_MITLA">
-			<Text>Mitla</Text>
+			<Text>Mixquic</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_NAME_TLATELOLCO">
 			<Text>Tlatelolco</Text>
@@ -215,80 +215,80 @@
 			<Text>Acatitlan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AZTEC_DESCRIPTION">
-			<Text>Azteekse rijk</Text>
+			<Text>Azteekse Rijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AZTEC_ADJECTIVE">
-			<Text>Aztec</Text>
+			<Text>Azteeks</Text>
 			<Gender>Masculine:an</Gender>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_AZTEC_LOCATION">
-			<Text>Noord Amerika</Text>
+			<Text>Noord-Amerika</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_AZTEC_SIZE">
-			<Text>Est. 117.5 duizend vierkante mijl (304 duizend vierkante km)</Text>
+			<Text>Ca. 304 duizend vierkante km (117,5 duizend vierkante mijl)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_AZTEC_POPULATION">
-			<Text>Est. 5,1 miljoen in de grootste mate</Text>
+			<Text>Ca. 5,1 miljoen op het hoogtepunt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVINFO_AZTEC_CAPITAL">
 			<Text>Tenochtitlan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_BUILDING_TLACHTLI_NAME">
-			<Text>Azteken uniek gebouw: Tlachtli</Text>
+			<Text>Azteeks uniek gebouw: Tlachtli</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_UNIT_AZTEC_EAGLE_WARRIOR_NAME">
 			<Text>Azteekse unieke eenheid: Eagle Warrior</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_1">
-			<Text>Toen Hernando Cortes en zijn groep ne'er-do-wells arriveerden, bevond het Azteekse rijk zich nog in zijn kindertijd, rond 1428 na Christus ontstaan (min of meer). Hoewel de Excan Tlahtoloyan (Azteekse rijk) slechts honderd jaar duurde, was het een bewogen honderd jaar.</Text>
+			<Text>Toen Hernando Cortés en zijn bende nietsnutten arriveerden, stond het Azteekse Rijk nog in de kinderschoenen; het was (min of meer) rond 1428 n.Chr. ontstaan. Hoewel de Excan Tlahtoloyan (het Azteekse Rijk) slechts honderd jaar bestond, waren het honderd bewogen jaren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_2">
-			<Text>In het begin ... waren er een aantal kleine altepetl (stadstaten) verspreid over de vallei van Mexico langs de oevers van de samengevoegde meren Zumpango, Xaltocan, Texcoco, Xochimilco en Chalco. De regio had overvloedige regenval en een gematigd klimaat, en het land was vruchtbaar. Dus de Nahua (ook bekend als de Mexihcati) volkeren probeerden zich daar te vestigen, nadat ze rond 1250 vanuit Aztlan (het "Witte Land" - vandaar "Azteken") naar het zuiden waren gemigreerd.</Text>
+			<Text>In het begin… lag er een aantal kleine altepetl (stadstaten) verspreid over de Vallei van Mexico, langs de oevers van de onderling verbonden meren Zumpango, Xaltocan, Texcoco, Xochimilco en Chalco. In de streek viel overvloedig regen, het klimaat was gematigd en de grond was vruchtbaar. Dus wilden de Nahua-volkeren (ook wel Mexihcati genoemd) zich er vestigen, nadat ze rond 1250 vanuit Aztlan (het "Witte Land" - vandaar "Azteken") naar het zuiden waren getrokken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_3">
-			<Text>Helaas waren er al verschillende andere stammen, met name de Azcapotzalco en de Culhuacan. De machtige Azcapotzalco gaf de rondtrekkende Azteken in 1325 toestemming om zich te vestigen op een klein eiland in het Texcoco-meer, waar zij hun stad Tenochtitlan stichtten; volgens de legende werd de plek gekozen omdat een priester een arend zag nestelen in een nopal cactus - een teken dat dit de gekozen locatie was. Toch was Tenochtitlan perfect gelegen om te groeien - gemakkelijk verdedigd (op een eiland zijn), met overvloedig water en vissen, en nabijgelegen bronnen van bouwmaterialen. Het lijkt erop dat de Azteken tevreden waren om hulde te brengen aan de Azcapotzalcos om voorlopig alleen gelaten te worden ... Voorlopig.</Text>
+			<Text>Helaas zaten er al verschillende andere stammen, met name de Azcapotzalco en de Culhuacan. In 1325 gaven de machtige Azcapotzalco de rondzwervende Azteken toestemming om zich te vestigen op een eilandje in het Texcocomeer, waar ze hun stad Tenochtitlan stichtten; volgens de legende werd die plek gekozen omdat een priester een adelaar zag nestelen in een nopalcactus - een teken dat dit de uitverkoren plaats was. Toch lag Tenochtitlan perfect om te groeien: gemakkelijk te verdedigen (op een eiland), met volop water en vis, en met bouwmaterialen in de buurt. De Azteken lijken er vrede mee te hebben gehad om schatting te betalen aan de Azcapotzalco om met rust gelaten te worden… voorlopig althans.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_4">
-			<Text>De Azteken bleven een eeuw lang onderhevig aan de Azcapotzalcos. Ondertussen werd een andere nabijgelegen altepetl rusteloos. De Alcohua-stadstaat Texcoco, gelegen aan de zuidkant van het merenbekken, groeide rijk aan handel, tot het punt waarop het de Azcapotzalcos uitdaagde voor dominantie. In de daaropvolgende oorlog bleef Tenochtitlan trouw aan de Azcapotzalcos en speelde een cruciale rol in de verovering van Texcoco. Als gevolg hiervan werden de Azteken beloond voor hun loyaliteit door de verslagen stad te ontvangen als een zijrivier.</Text>
+			<Text>De Azteken bleven een eeuw lang onderworpen aan de Azcapotzalco. Intussen werd een andere altepetl in de buurt onrustig. De stadstaat Texcoco van de Alcohua, aan de zuidkant van het merenbekken, werd rijk van de handel en daagde uiteindelijk de Azcapotzalco uit om de heerschappij. In de oorlog die volgde, bleef Tenochtitlan trouw aan de Azcapotzalco en speelde het een cruciale rol bij de verovering van Texcoco. Als beloning voor hun trouw kregen de Azteken de verslagen stad als schatplichtige provincie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_5">
-			<Text>Dingen waren aangenaam genoeg totdat de Azcapotzalco-koning Tezozomoc plotseling stierf in 1426. In de daaropvolgende korte burgeroorlog steunden de Azteken van Tenochtitlan de preferente erfgenaam van de oude koning, één Tayahuah - niet de beste keus zoals later bleek. Zijn broer Maxtla won en stelde zich prompt in voor het straffen van degenen die Tayahuah hadden gesteund. In het midden hiervan stierf de Azteekse koning onder verdachte omstandigheden, waarschijnlijk vermoord op last van Maxtla. Maar de nieuwe koning Itzcoatl bleef uitdagend, en dus omsingelde Maxtla de stad, blokkeerde het eiland en eiste totale overgave.</Text>
+			<Text>Alles ging redelijk goed, totdat Tezozomoc, de koning van de Azcapotzalco, in 1426 plotseling stierf. In de korte burgeroorlog die volgde, steunden de Azteken van Tenochtitlan de favoriete erfgenaam van de oude koning, een zekere Tayahuah - niet de beste keus, zo bleek. Zijn broer Maxtla won en begon meteen iedereen te straffen die Tayahuah had gesteund. Te midden daarvan stierf de Azteekse koning onder verdachte omstandigheden, waarschijnlijk vermoord in opdracht van Maxtla. Maar de nieuwe koning Itzcoatl bleef zich verzetten, en dus omsingelde Maxtla de stad, blokkeerde het eiland en eiste totale overgave.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_6">
-			<Text>Tegelijkertijd zette Maztla de Alcohua in Texcoco aan, voor wie hij ook geen grote liefde had. De Texcoco-heerser Nezahualcoyotl vluchtte in ballingschap en maakte zijn weg naar Itzcoatl. En de dissidente stad Azcapotzalco, Tlacopan, steunde Itzcoatl. Zo ontstond de beroemde Triple Alliance: drie stadstaten met een gemeenschappelijk doel, de omverwerping van Maxtla, die tegen het einde van 1427 tot stand kwam. Nadat de Azcapotzalco volledig was verslagen, kwamen de drie koningen overeen om "in overeenstemming" te leven. handeling was om het land van de verslagene te verdelen; op de een of andere manier kreeg Tenochtitlan het leeuwendeel. Zo blij waren ze allemaal door dit succes dat de drie steden hun alliantie formaliseerden. Volgens de bepalingen ervan moest alle eerbetoon verdeeld worden en alle drie zouden deelnemen aan toekomstige veroveringsoorlogen met allen die de buit delen. De koningen namen elk de titel huetlatoani ("oudere spreker") in rotatie, feitelijk dienend als keizer van het geallieerde rijk.</Text>
+			<Text>Tegelijkertijd keerde Maxtla zich tegen de Alcohua in Texcoco, die hij ook al niet kon luchten. Nezahualcoyotl, de heerser van Texcoco, vluchtte in ballingschap en voegde zich bij Itzcoatl. En de dissidente Azcapotzalcostad Tlacopan schaarde zich achter Itzcoatl. Zo ontstond het beroemde Drievoudig Verbond: drie stadstaten met één gemeenschappelijk doel, Maxtla ten val brengen, wat eind 1427 was gelukt. Nadat de Azcapotzalco volledig waren verpletterd, spraken de drie koningen af om "in eendracht" te leven. Hun eerste daad was het verdelen van het land van de verslagenen; op de een of andere manier kreeg Tenochtitlan het leeuwendeel. Ze waren allemaal zo blij met dit succes dat de drie steden hun bondgenootschap formaliseerden. Volgens de bepalingen werd alle schatting verdeeld en zouden ze alle drie deelnemen aan toekomstige veroveringsoorlogen en de buit delen. De koningen droegen bij toerbeurt de titel huetlatoani ("oudere spreker") en waren daarmee in feite keizer van het verbonden rijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_7">
-			<Text>In de loop van de volgende eeuw zou de Azteekse Alliantie, onder een reeks bekwame oudere sprekers, het goed doen, voornamelijk door op de buren te stampen totdat het van de Atlantische Oceaan naar de Stille Oceaan over Meso-Amerika reikte. In feite bestond dit 'rijk' in een bijna constante staat van oorlog, hetzij voor sociale of misschien religieuze noodzaak. In de Azteekse Weltanschaung (om tongen te mengen) was de dood van groot belang voor het voortbestaan van het leven, en in de natuurlijke volgorde van dingen moesten zowel goden als mensen offeren om de schepping in balans te houden. En bloed - menselijk, alsof dierlijk bloed niet leek te werken - zorgde ervoor dat de zon niet viel. Omdat de burgers er niet happig op waren om te bloeden, was het normaal om de mindere volksgevangenen (vandaar de noodzaak van veel gevechten), slaven, dienaren en de armen te gebruiken. De schaal van de offers was duizelingwekkend; bij de inwijding van de Templo Mayor (Grote Piramide) in Tenochtitlan in 1487 bijvoorbeeld, schatten historici dat tussen de 10 en 80 duizend werden gedood, meestal door onthoofding.</Text>
+			<Text>In de eeuw daarna bloeide het Azteekse verbond onder een reeks bekwame oudere sprekers, vooral door de buren onder de voet te lopen, totdat het zich dwars door Meso-Amerika uitstrekte van de Atlantische tot de Stille Oceaan. Dit "rijk" verkeerde zelfs vrijwel voortdurend in staat van oorlog, uit sociale of misschien religieuze noodzaak. In de Azteekse Weltanschauung (om de talen maar eens te mengen) was de dood onmisbaar voor het voortbestaan van het leven, en in de natuurlijke orde der dingen moesten zowel goden als mensen offers brengen om de schepping in evenwicht te houden. En bloed - menselijk bloed, want dierenbloed leek niet te werken - voorkwam dat de zon neerstortte. Omdat de burgers er niet happig op waren om zelf te bloeden, lag het voor de hand om mindere lieden te gebruiken: gevangenen (vandaar de behoefte aan veel strijd), slaven, bedienden en armen. De schaal van de offers was duizelingwekkend; bij de inwijding van de Templo Mayor (Grote Piramide) in Tenochtitlan in 1487 werden er volgens schattingen van historici tussen de 10 en 80 duizend mensen gedood, meestal door onthoofding.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_8">
-			<Text>Toen de Azteken niet vierden met bloederige rituelen, ontwikkelden ze een cultuur en wetenschap die ongeëvenaard waren in Amerika. De gesofisticeerde Azteekse kalender bijvoorbeeld was gelijk aan elke geëvolueerde in Europa of Azië. De tonalpohualli ("dagtelling") bestond uit een cyclus van 260 dagen, elke dag aangeduid met een nummer één tot en met dertien en één van 20 dagen tekens; de xiuhpohualli of "jaartelling" verdeelden het jaar in 18 perioden van 20 dagen elk. Zo bestond een jaar uit 360 genoemde dagen en vijf niet-benoemde; deze onbenoemde dagen werden ongelukkig gedacht (zeker voor hen die werden opgeofferd om het slechte karma tegen te gaan). Men denkt dat deze kalender is ontstaan uit hun intense studie van de hemel, want zij ontwikkelden astronomie tot een kunstvorm. En de Azteken schreven het allemaal op amate, een blafpapier, in hun onderscheidende ideografische systeem.</Text>
+			<Text>Als de Azteken niet bezig waren met bloedige rituelen, ontwikkelden ze een cultuur en wetenschap die in Amerika hun gelijke niet kenden. Zo deed de verfijnde Azteekse kalender niet onder voor welke kalender uit Europa of Azië dan ook. De tonalpohualli ("dagtelling") bestond uit een cyclus van 260 dagen, waarbij elke dag werd aangeduid met een getal van één tot en met dertien en een van de 20 dagtekens; de xiuhpohualli of "jaartelling" verdeelde het jaar in 18 perioden van elk 20 dagen. Een jaar bestond dus uit 360 dagen met een naam en vijf zonder; die naamloze dagen golden als ongeluksdagen (zeker voor degenen die erop werden geofferd om het slechte karma tegen te gaan). Men denkt dat deze kalender voortkwam uit hun intensieve studie van de hemel, want ze verhieven de astronomie tot een kunstvorm. En de Azteken schreven alles op amate, een soort boomschorspapier, in hun kenmerkende ideografische schrift.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_9">
-			<Text>Toen Itzcoatl in 1440 stierf, werd hij vervangen door zijn neef Montezuma (de eerste, niet te verwarren met de minder capabele seconde). Montezuma's oudere halfbroer, Tlacaelel, werd Cihuacoatl gemaakt, ongeveer het equivalent van een Europese premier. De twee gingen vervolgens over tot het maken van Tenochtitlan de dominante partner in de alliantie, in feite het formaliseren van een Azteekse rijk. Montezuma handelde over het overwinningsdeel - de Huastecs, de Totonacs, de Mixteken, de Cosamaloapans, de Orizabas en de Cotaxtlas. Tlacaelel behandelde de hervorming van de Azteekse beschaving naar zijn eigen visie.</Text>
+			<Text>Toen Itzcoatl in 1440 stierf, werd hij opgevolgd door zijn neef Montezuma (de eerste, niet te verwarren met de minder bekwame tweede). Montezuma's oudere halfbroer Tlacaelel werd benoemd tot Cihuacoatl, ongeveer het equivalent van een Europese premier. Samen maakten ze Tenochtitlan vervolgens tot de dominante partner in het bondgenootschap, waarmee ze in feite een Azteeks Rijk vestigden. Montezuma nam het veroveren voor zijn rekening en liep de Huaxteken, de Totonaken, de Mixteken, de Cosamaloapans, de Orizabas en de Cotaxtlas onder de voet. Tlacaelel hervormde de Azteekse beschaving naar zijn eigen visie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_10">
-			<Text>Terwijl Montezuma druk bezig was oorlog te voeren, herschreef Tlacaelel letterlijk het verleden en de toekomst van de Azteken, volgens sommige bronnen die het branden van honderden teksten bevolen vanwege "historische onnauwkeurigheden." Onder Tlacaelel, de vernieuwde Azteekse religie, stelde dat de Azteken een uitverkoren volk waren, bestemd om boven alle anderen te zijn. Tlacaelel benadrukte ook het belang van militarisme en ritueel offer in de "nieuwe" Azteekse theologie. En hij hield toezicht op de bouw van een groot aantal tempels en religieuze gebouwen, waaronder de Templo Mayor in Tenochtitlan, gewijd (met veel offers) aan de nieuw belangrijke godheid Huitzilopochtli.</Text>
+			<Text>Terwijl Montezuma druk was met oorlog voeren, herschreef Tlacaelel letterlijk het verleden en de toekomst van de Azteken; volgens sommige bronnen liet hij honderden teksten verbranden vanwege "historische onnauwkeurigheden". In de vernieuwde Azteekse religie van Tlacaelel waren de Azteken een uitverkoren volk, voorbestemd om boven alle andere te staan. Tlacaelel benadrukte ook het belang van militarisme en rituele offers in de "nieuwe" Azteekse theologie. En hij hield toezicht op de bouw van een groot aantal tempels en religieuze gebouwen, waaronder de Templo Mayor in Tenochtitlan, gewijd (met een heleboel offers) aan de nieuwe oppergod Huitzilopochtli.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_11">
-			<Text>De Azteken floreerden gedurende drie decennia onder de broers. Met Montezuma besloeg het rijk een gebied van honderdduizend vierkante kilometer, en ongeveer vijf miljoen proefpersonen waren onderworpen aan de heerschappij. Met Tlacaelel werden de onderwerpstammen grotendeels aan hun lot overgelaten, zolang de vereiste eerbetoon (inclusief offergeschenken natuurlijk) en militaire troepen op afroep werden geleverd. Tenochtitlan werd het centrum van een groot handelsnetwerk en Azteekse handelaars deden graag zaken met bondgenoten en vijanden. Bij gebrek aan valuta was handel gebaseerd op ruilhandel. Tlacaelel, die geen trekdieren of roltransporten heeft, hield toezicht op de bouw van een uitgebreid wegenstelsel dat ontworpen was voor voetgangers, omdat alles door mensen van de ene plaats naar de andere moest worden vervoerd. De wegen waren constant in gebruik, bewaakt door het Azteekse leger, waardoor ze veilig genoeg waren voor zelfs vrouwen om alleen te reizen. Hij liet ook door de overheid gefinancierde telpochcalli (scholen) bouwen in elke buurt waar jongens religieuze lessen en militaire training kregen.</Text>
+			<Text>Onder de broers bloeiden de Azteken drie decennia lang. Dankzij Montezuma besloeg het rijk ruim 250 duizend vierkante kilometer en telde het zo'n vijf miljoen onderdanen. Onder Tlacaelel werden de onderworpen stammen grotendeels met rust gelaten, zolang ze op verzoek de vereiste schatting (inclusief mensenoffers natuurlijk) en troepen leverden. Tenochtitlan werd het middelpunt van een groot handelsnetwerk en Azteekse kooplieden deden met plezier zaken met zowel bondgenoten als vijanden. Omdat er geen geld bestond, was de handel gebaseerd op ruil. Trekdieren en wagens waren er ook niet, dus liet Tlacaelel een uitgebreid wegennet voor voetgangers aanleggen; alles moest immers door mensen van de ene naar de andere plaats worden gedragen. De wegen waren voortdurend in gebruik en werden bewaakt door het Azteekse leger, zodat zelfs vrouwen er veilig alleen konden reizen. Ook liet hij in elke buurt telpochcalli (scholen) bouwen op kosten van de staat, waar jongens religieus onderwijs en een militaire opleiding kregen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_12">
-			<Text>Montezuma Ik stierf in 1468 na Christus en werd opgevolgd door zijn zoon Axayacatl, die zijn 13 jaar doorbracht met het consolideren van de veroveringen van zijn vader, het neerzetten van verschillende opstanden en het afstoten van het laffe Taraskische rijk. (Tlacaelel stierf in 1487, tot grote opluchting van velen, zonder twijfel.) Toen Axayacatl stierf, werd hij vervangen door zijn broer, de monumentaal incompetente Tizoc, die na slechts vijf jaar door zijn edelen werd vermoord. Hij werd gevolgd door een andere broer - Ahuitzotl - in 1486, die beter bleek; hij veroverde de stadstaat Otzoma, wiens bevolking verdween (massaal gedood of opgeofferd), en begon aan een reeks verdedigingslinies langs verschillende betwiste grensgebieden. Ahuitzotl stierf in het jaar 10 konijn (om gebruik te maken van de ingewikkelde Azteekse kalender). Zijn neef, Montezuma II, werd tot de troon verheven.</Text>
+			<Text>Montezuma I overleed in 1468 n.Chr. en werd opgevolgd door zijn zoon Axayacatl, die zijn 13 regeringsjaren besteedde aan het consolideren van de veroveringen van zijn vader, het neerslaan van verschillende opstanden en het afweren van het brutale Taraskische Rijk. (Tlacaelel stierf in 1487, ongetwijfeld tot grote opluchting van velen.) Toen Axayacatl stierf, werd hij opgevolgd door zijn broer, de monumentaal onbekwame Tizoc, die al na vijf jaar door zijn edelen werd vermoord. Hij werd in 1486 opgevolgd door nog een broer, Ahuitzotl, die het beter deed; hij veroverde de stadstaat Otzoma, waarvan de bevolking verdween (massaal gedood of geofferd), en begon een reeks forten te bouwen langs verschillende omstreden grensgebieden. Ahuitzotl stierf in het jaar 10 Konijn (om de ingewikkelde Azteekse kalender maar eens te gebruiken). Zijn neef, Montezuma II, besteeg de troon.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_13">
-			<Text>De regeerperiode van de nieuwe Montezuma begon ongunstig ... en ging toen bergafwaarts. Hij heeft de meer bekwame adviseurs van Ahuitzotl verwijderd en de meeste van hen terechtgesteld. Vervolgens schafte hij de quauhpilli-klasse af - een soort semi-nobele fase - in de Azteekse samenleving, waardoor elke kans voor gewone mensen om hun familie te bevorderen werd vernietigd. De ongewassen massa's hadden dus geen enkele reden om het rijk militair of op een andere manier te dienen. Nadat hij de machtigste adellijke families kwaad had gemaakt en de gewone mensen had vervreemd, was Montezuma, onnodig om te zeggen, niet voorbereid op de uitdaging van hebzuchtige Spanjaarden, die in februari 1519 op de drempel van de Azteken verschenen.</Text>
+			<Text>De regering van de nieuwe Montezuma begon weinig belovend… en daarna ging het bergafwaarts. Hij verwijderde de bekwaamste adviseurs van Ahuitzotl en liet de meesten van hen terechtstellen. Vervolgens schafte hij in de Azteekse samenleving de klasse van de quauhpilli af, een soort halfadel, waardoor gewone mensen geen enkele kans meer hadden om hun familie vooruit te helpen. Het gepeupel had dus geen reden meer om het rijk te dienen, militair of anderszins. Nadat hij de machtigste adellijke families kwaad had gemaakt en het gewone volk van zich had vervreemd, was Montezuma uiteraard slecht voorbereid op de hebzuchtige Spanjaarden, die in februari 1519 bij de Azteken op de stoep stonden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_14">
-			<Text>Eerder dat jaar landde een expeditie onder het commando van Hernando Cortes - bestaande uit zo'n 11 schepen, 630 mannen, 13 paarden en een paar kleine kanonnen - in de Yucatan, een deel van het Maya-rijk. In feite was het handvest voor de expeditie van Cortes door de Spaanse gouverneur van Cuba ingetrokken vóór zijn vertrek uit de haven, maar Cortes negeerde zijn bevelen in een daad van open muiterij en zeilde hoe dan ook (denk dat het geluk echt "de voorkeur geeft aan de dwaas- hartige”). Na een paar avonturen eindigden de conquistadores naar de kleine inheemse nederzetting bij Veracruz, waar ze een paar Azteekse gouverneurs van zijrivieren ontmoetten. Deze twee kwamen overeen een ontmoeting tussen Cortes en Montezuma II op te zetten.</Text>
+			<Text>Eerder dat jaar landde een expeditie onder bevel van Hernando Cortés - zo'n 11 schepen, 630 man, 13 paarden en een paar kleine kanonnen - op Yucatán, een deel van het Mayarijk. De Spaanse gouverneur van Cuba had de vergunning voor de expeditie eigenlijk nog voor het vertrek ingetrokken, maar Cortés negeerde in een daad van openlijke muiterij zijn bevelen en voer toch uit (het geluk is kennelijk echt "met de dommen"). Na een paar avonturen belandden de conquistadores bij de kleine inheemse nederzetting Veracruz, die ze innamen en waar ze een paar Azteekse gouverneurs van schatplichtige staten ontmoetten. Die twee stemden ermee in een ontmoeting tussen Cortés en Montezuma II te regelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_15">
-			<Text>Montezuma weigerde echter koppig de Spaanse "gezant" te accepteren, dus Cortes ging onverwacht naar Tenochtitlan. Zoals de meeste onwelkome gasten, vertrokken de Spanjaarden in hun kielzog. Met zijn leger inheemse krijgers op weg naar de hoofdstad - op zoek naar avontuur, buit of wraak - kwam Cortes bij zijn gezelschap en arriveerde in de grote stad Cholula. Daar vermoordde zijn vrolijke band duizenden ongewapende leden van de plaatselijke Azteekse adel bijeen op het plein voor de Grote Piramide daar (de grootste piramide naar volume in de wereld). Toen hebben de Spanjaarden de stad in goede aarde verbrand. Zo onder de indruk van al het bloedvergieten waren de onderdrukte Azteekse vazallen die meer deelnamen aan de expeditie. Tegen de tijd dat Cortes Tenochtitlan bereikte, had hij nogal wat volgers.</Text>
+			<Text>Montezuma weigerde echter koppig de Spaanse "gezant" te ontvangen, dus trok Cortés onuitgenodigd naar Tenochtitlan. Zoals de meeste ongewenste gasten lieten de Spanjaarden een spoor van chaos achter. Op weg naar de hoofdstad sloten talloze inheemse krijgers - op zoek naar avontuur, buit of wraak - zich bij zijn troep aan, en zo arriveerde Cortés in de grote stad Cholula. Daar slachtte zijn vrolijke bende duizenden ongewapende leden van de plaatselijke Azteekse adel af die bijeen waren op het plein voor de Grote Piramide (de grootste piramide ter wereld qua inhoud). Om het af te maken brandden de Spanjaarden de stad plat. De onderdrukte Azteekse vazallen waren zo onder de indruk van al het bloedvergieten dat nog meer van hen zich bij de expeditie aansloten. Tegen de tijd dat Cortés Tenochtitlan bereikte, had hij een flinke aanhang.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_16">
-			<Text>Buigend voor het onvermijdelijke, verwelkomde Montezuma II de Spanjaarden vreedzaam de stad in om elkaar te ontmoeten en te praten. Waarop Cortes hem gevangen heeft gemaakt. Om een lang verhaal kort te maken, stenigden de Azteken uiteindelijk Montezuma tot de dood en dreven de Spanjaarden uit hun hoofdstad. Maar Cortes kwam terug met versterkingen en belegerde Tenochtitlan. Wat met alle vuurwapens en kanonnen en paarden (waar de Azteken het meest van onder de indruk waren), de stad viel snel in en werd verwoest ... en in augustus 1521 werd Cuauhtémoc, de laatste heerser van de Azteken, gevangen genomen en later geëxecuteerd.</Text>
+			<Text>Montezuma II legde zich neer bij het onvermijdelijke en ontving de Spanjaarden vreedzaam in de stad voor overleg. Waarop Cortés hem gevangennam. Om een lang verhaal kort te maken: uiteindelijk stenigden de Azteken Montezuma en verdreven ze de Spanjaarden uit hun hoofdstad. Maar Cortés keerde terug met versterkingen en belegerde Tenochtitlan. Met al die vuurwapens, kanonnen en paarden (waar de Azteken diep van onder de indruk waren) viel de stad al snel en werd ze met de grond gelijkgemaakt… en in augustus 1521 werd Cuauhtémoc, de laatste heerser van de Azteken, gevangengenomen en later terechtgesteld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_AZTEC_CHAPTER_HISTORY_PARA_17">
-			<Text>De bloedige Azteekse overheersers waren weg en het rijk viel opnieuw uiteen in afzonderlijke stadstaten, nu onder Spaanse suzereiniteit.</Text>
+			<Text>De bloeddorstige Azteekse overheersers waren verdwenen en het rijk viel weer uiteen in afzonderlijke stadstaten, nu onder Spaanse suzereiniteit.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MONTEZUMA_TITLE">
 			<Text>Montezuma I</Text>
@@ -297,52 +297,52 @@
 			<Text>Huetlatoani van Tenochtitlan, vijfde Tlatoani van de Azteken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MONTEZUMA_QUOTE">
-			<Text>De zon is niet heet als hij op is; nadat het een tijdje heeft gereisd, wordt het heet.</Text>
+			<Text>De zon is niet heet wanneer hij net is opgekomen; pas als hij een tijd zijn baan heeft gevolgd, wordt hij heet.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MONTEZUMA_CHAPTER_HISTORY_PARA_1">
-			<Text>Motecuhzoma Ilhuicamina (een mondvol in elke taal) was de vijfde tlatoani ("keizer gekozen") van de Azteken. Tijdens zijn 29-jarige bewind, maakte hij van zijn stad Tenochtitlan de dominante macht in de regio, door het onderhouden van de gunstige alliantie met het nabijgelegen Tlacopan en Texcoco. Samen zouden de drie overgaan tot het in elkaar slaan van al hun buren - in willekeurige volgorde: de Huastecs, de Totonacs, de Mixteken, de Cosamaloapans, de Orizabas en de Cotaxtlas. Door de voorwaarden van de drievoudige alliantie, ontving Tenochtitlan 40% of zo van de veroverde landen; tegen het einde van Montezuma's leven was het Azteekse rijk uitgebreid tot ver buiten de vallei van Mexico helemaal tot aan de Gulf Coast.</Text>
+			<Text>Motecuhzoma Ilhuicamina (een hele mondvol in elke taal) was de vijfde tlatoani ("gekozen keizer") van de Azteken. Tijdens zijn 29-jarige bewind maakte hij zijn stad Tenochtitlan tot de dominante macht in de regio, dankzij het gunstige bondgenootschap met het nabijgelegen Tlacopan en Texcoco. Samen gaven de drie al hun buren ervan langs - in willekeurige volgorde: de Huaxteken, de Totonaken, de Mixteken, de Cosamaloapans, de Orizabas en de Cotaxtlas. Volgens de voorwaarden van het Drievoudig Verbond kreeg Tenochtitlan zo'n 40% van het veroverde land; aan het eind van Montezuma's leven was het Azteekse Rijk uitgegroeid tot ver buiten de Vallei van Mexico, helemaal tot aan de Golfkust.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MONTEZUMA_CHAPTER_HISTORY_PARA_2">
-			<Text>Montezuma (wiens naam enigszins betekent "hij fronst als een heer") kwam uit goede stam. Zijn vader Huitzilihuitl was de koning van Tenochtitlan en zijn moeder Miahuaxihuitl was de dochter van de heerser van de stad Cuauhnahuac. Hij was een van de vier broers, waaronder zijn oudste Tlacaelel I. Na de dood van zijn vader in 1417 na Christus werd Montezuma's oom Itzcoatl tot tlatoani gekozen; Tlacaelel Ik werd een van de adviseurs van Itzcoatl - in feite Nahuati of 'eerste adviseur' - terwijl Montezuma als generaal in het Azteekse leger diende.</Text>
+			<Text>Montezuma (wiens naam zoiets betekent als "hij fronst als een heer") was van goede komaf. Zijn vader Huitzilihuitl was koning van Tenochtitlan en zijn moeder Miahuaxihuitl was de dochter van de heerser van de stad Cuauhnahuac. Hij was een van vier broers, onder wie de oudere Tlacaelel I. Na de dood van zijn vader in 1417 n.Chr. werd Montezuma's oom Itzcoatl tot tlatoani gekozen; Tlacaelel I werd een van Itzcoatls adviseurs - Nahuati zelfs, oftewel "Eerste Adviseur" - terwijl Montezuma als generaal in het Azteekse leger diende.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MONTEZUMA_CHAPTER_HISTORY_PARA_3">
-			<Text>Na de dood van Itzcoatl in 1440 werd Montezuma tot keizer verkozen. Tlacaelel Ik leek helemaal niet ontevreden over het feit dat ik werd omzeild (misschien dacht hij dat hij langer zou leven als hij de kroon niet droeg), en in alle opzichten diende hij zijn broer trouw. Trouwens, Tlacaelel Ik had het te druk met religieuze aangelegenheden. Hij haalde onder andere de legenden van de Azteken om als uitverkoren volk, verhief de minder belangrijke godheid Huitzilopochtli (god van de oorlog en de zon, en spoedig de beschermheer van Tenochtitlan) en koppelde het militarisme aan het geloof. O ja, en hij verhoogde het bereik en de frequentie van menselijk offer aan de goden - vooral in tijden van problemen (die meestal leken te zijn).</Text>
+			<Text>Na de dood van Itzcoatl in 1440 werd Montezuma tot keizer gekozen. Tlacaelel I leek het helemaal niet erg te vinden dat hij was gepasseerd (misschien dacht hij dat hij langer zou leven als hij de kroon niet droeg), en naar verluidt diende hij zijn broer trouw. Bovendien had Tlacaelel I het te druk met religieuze zaken. Zo herschreef hij de legenden over de Azteken als uitverkoren volk, verhief hij de minder belangrijke god Huitzilopochtli (god van de oorlog en de zon, en al snel beschermheer van Tenochtitlan) en koppelde hij militarisme aan geloof. O ja, en hij breidde de omvang en frequentie van mensenoffers aan de goden uit - vooral in moeilijke tijden (en dat was het blijkbaar meestal).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MONTEZUMA_CHAPTER_HISTORY_PARA_4">
-			<Text>Montezuma leefde ondertussen relatief bescheiden, ondanks het feit dat hij een keizer was. Hij leefde, volgens de Codex Mendoza, die slechts 14 jaar na de Spaanse verovering van de Azteken werd gecreëerd, in een "eenvoudig" paleis met "maar een paar vrouwen." In feite is opgetekend dat hij uiteindelijk tien harems had, drie geërfd van zijn broer Huehue Zaca. Zijn eerste vrouw, althans in rang en prestige, was de knappe Chichimecacihuatzin, zijn neef en moeder van misschien drie van zijn kinderen, waaronder twee prinsen, hoewel het een beetje wazig is over wie de nakomelingen van Montezuma droeg. Wanneer hij zich niet bezighield met religieuze plichten of voortplanting of staatszaken, zou hij naar verluidt lange gesprekken voeren met zijn vrienden en adviseurs.</Text>
+			<Text>Montezuma leefde intussen vrij bescheiden, ook al was hij keizer. Volgens de Codex Mendoza, slechts 14 jaar na de Spaanse verovering van de Azteken gemaakt, woonde hij in een "eenvoudig" paleis met "maar een paar vrouwen". Er staat zelfs opgetekend dat hij uiteindelijk tien harems had, waarvan er drie geërfd waren van zijn broer Huehue Zaca. Zijn eerste vrouw, althans in rang en aanzien, was de bevallige Chichimecacihuatzin, zijn nicht en de moeder van misschien drie van zijn kinderen, onder wie twee prinsen, al is niet helemaal duidelijk wie welke nakomeling van Montezuma ter wereld bracht. Als hij niet bezig was met religieuze plichten, voortplanting of staatszaken, voerde hij naar verluidt graag lange gesprekken met zijn vrienden en adviseurs.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MONTEZUMA_CHAPTER_HISTORY_PARA_5">
-			<Text>Veel van deze toespraak lijkt te zijn gericht op het verbeteren van de Azteekse stad en nieuw veroverde landen. Een daarvan, de bouw van een dubbel aquaduct om Tenochtitlan te voorzien van overvloedig zoet water, wordt beschouwd als de grootste technische prestatie van het Azteekse rijk. Natuurlijk, terwijl de uitgestrekte stad groeide, had het ook steeds grotere hoeveelheden voedsel nodig om zijn hongerige bevolking te onderhouden. Omdat Midden-Amerika niet te maken had met tamme trekdieren, moest elke stuk land op iemands rug naar de stad worden vervoerd (de last van hun vele slaven - die niet ritueel werden geofferd). De overheid van Montezuma stelde staatsinspecteurs in om ervoor te zorgen dat elk stuk bouwland op loopafstand efficiënt werd gecultiveerd. En de keizer beval de aanleg van dijken om de overstromingen te verlichten en nog meer landbouwgrond van het moerasland terug te winnen.</Text>
+			<Text>Veel van die gesprekken lijken te zijn gegaan over het verbeteren van de Azteekse stad en de pas veroverde gebieden. Een van die verbeteringen, de bouw van een dubbel aquaduct om Tenochtitlan van volop zoet water te voorzien, geldt als de grootste bouwkundige prestatie van het Azteekse Rijk. Naarmate de uitdijende stad groeide, was er natuurlijk ook steeds meer voedsel nodig voor de hongerige bevolking. Omdat Midden-Amerika geen tamme trekdieren kende, moest elke hap op iemands rug naar de stad worden gedragen (de last van hun vele slaven - degenen die niet ritueel werden geofferd, dan). Montezuma's regering had staatsinspecteurs in dienst die erop toezagen dat elk stukje bouwland op loopafstand efficiënt werd bebouwd. En de keizer liet dijken aanleggen om overstromingen te beperken en nog meer landbouwgrond op het moeras te winnen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MONTEZUMA_CHAPTER_HISTORY_PARA_6">
-			<Text>Op aandringen van zijn broer Tlacaelel I stelde Montezuma sumptuariewetten in - van oudsher voorschriften die bedoeld waren om extravagantie te beperken bij het gebruik van goederen, met name luxeartikelen - die het al gestratificeerde Azteekse klasse-systeem codificeerde en versterkte. Een Azteekse station in het leven bepaalde wat hij of zij kon dragen en hoe hij of zij kon spreken. Onder de nieuwe wetten van Montezuma mochten de armen bijvoorbeeld geen katoenen stoffen, sandalen of kleding dragen die zich tot onder de knie uitstrekte. Alleen de adel kon wonen in huizen van meer dan één verhaal. Misdaden werden bestraft met slavernij of door te worden opgeofferd, dus therapietrouw was bijna universeel.</Text>
+			<Text>Op aandringen van zijn broer Tlacaelel I voerde Montezuma weeldewetten in - van oudsher regels om verkwisting in te perken, met name van luxegoederen - die het toch al gelaagde Azteekse klassenstelsel vastlegden en versterkten. De maatschappelijke positie van een Azteek bepaalde wat hij of zij mocht dragen en hoe hij of zij mocht spreken. Onder Montezuma's nieuwe wetten mochten armen bijvoorbeeld geen katoen, sandalen of kleding tot onder de knie dragen. Alleen de adel mocht wonen in huizen met meer dan één verdieping. Overtredingen werden bestraft met slavernij of offerdood, dus vrijwel iedereen hield zich eraan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MONTEZUMA_CHAPTER_HISTORY_PARA_7">
-			<Text>Montezuma en zijn vrome oudere broer begonnen met het bouwen van veel tempels over het platteland, waaronder een nieuwe tempel voor Huitzilopochtli. De tempel van Huitzilopochtli werd in 1455 n.Chr. Ingewijd met het offer van honderden Huaxtec-krijgsgevangenen (sommige historici hebben betoogd dat de noodzaak van te offeren gevangenen een van de hoofdthema's van de Aztekse buitenlandse politiek werd). Tlacaele raakte ook bezig met het herschrijven van Azteekse religieuze traktaten, en ordening van de vernietiging van voorgaande die niet overeenstemden met zijn eigen interpretaties van geschiedenis en geloof.</Text>
+			<Text>Montezuma en zijn vrome oudere broer lieten overal in het land tempels bouwen, waaronder een nieuwe tempel voor Huitzilopochtli. Die werd in 1455 n.Chr. "ingewijd" met het offeren van honderden Huaxteekse krijgsgevangenen (sommige historici stellen dat de behoefte aan gevangenen om te offeren een van de rode draden in de Azteekse buitenlandse politiek werd). Tlacaelel ging ook aan de slag met het herschrijven van Azteekse religieuze geschriften en liet eerdere versies vernietigen die niet strookten met zijn eigen interpretatie van geschiedenis en geloof.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MONTEZUMA_CHAPTER_HISTORY_PARA_8">
-			<Text>Maar het groeiende rijk van Montezuma staat vooral bekend om zijn bijna constante en succesvolle staat van oorlog. Sommige historici theoretiseren dat hij naburige stammen overwon voor eerbetoon, in de hoop een continue voedselvoorziening voor Tenochtitlan te verzekeren die, ondanks zijn beste inspanningen, bleef lijden aan periodieke hongersnood. Een andere, meer pessimistische, theorie is dat het rijk veelvuldige oorlogen voerde om de chronische behoefte van de bloederige staatsreligie aan iemand om te offeren op de overvloed van veranderingen, te voeden. Nog een andere theorie is dat Montezuma veel oorlog voerde omdat dat precies was wat Azteken deden ... dingen veroveren. Zoals met veel van de geschiedenis, weet niemand echt waarom dingen zijn gebeurd.</Text>
+			<Text>Maar het groeiende rijk van Montezuma staat vooral bekend om zijn vrijwel voortdurende, succesvolle oorlogen. Volgens sommige historici veroverde hij naburige stammen vanwege de schatting, in de hoop Tenochtitlan van een constante voedselvoorziening te verzekeren; ondanks al zijn inspanningen bleef de stad geplaagd door hongersnoden. Een andere, pessimistischere theorie is dat het rijk zo vaak oorlog voerde omdat de bloedige staatsreligie een chronisch gebrek had aan mensen om op de vele altaren te offeren. En weer een andere theorie is dat Montezuma vaak oorlog voerde omdat Azteken dat nu eenmaal deden… dingen veroveren. Zoals zo vaak in de geschiedenis weet niemand echt waarom de dingen gebeurden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MONTEZUMA_CHAPTER_HISTORY_PARA_9">
-			<Text>Montezuma Ik stierf in 1469 na Christus, de onbekende oorzaak begraven onder het afval van de geschiedenis. Hij werd opgevolgd door zijn 19-jarige zoon Axayacatl, later vader van de ongelukkige Montezuma II, die in slechts twee jaar tijd alles wist te verliezen aan Cortes en een stel loshangende conquistadores.</Text>
+			<Text>Montezuma I stierf in 1469 n.Chr.; de oorzaak ligt begraven onder het puin van de geschiedenis. Hij werd opgevolgd door zijn 19-jarige zoon Axayacatl, later de vader van de onfortuinlijke Montezuma II, die in slechts twee jaar tijd alles wist te verliezen aan Cortés en een samengeraapt stel conquistadores.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MONTEZUMA_CHAPTER_CAPSULE_BODY">
-			<Text>Montezuma is een agressieve expansionist die zijn imperium uitdaagt om alle luxe die hij kan verzamelen te verzamelen.</Text>
+			<Text>Montezuma is een agressieve expansionist die zijn rijk uitbreidt om zo veel mogelijk luxegoederen te verzamelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MONTEZUMA_CHAPTER_DETAILED_BODY">
-			<Text>De Azteken zullen tijdens het spel een oorlogszuiger zijn, maar ze moeten over voldoende [ICON_Amenities] Voorzieningen beschikken om oorlogsverslapping die zich ontwikkelt te behandelen. Hun eerste poging is om vijanden met hun Eagle Warriors te verslaan, waardoor deze vijandelijke eenheden in Aztec Bouwers kunnen veranderen. Deze bouwers dienen dan als brandstof voor een snelle expansie van Azteekse steden, gebruikmakend van hun unieke vermogen om bouwerslasten te gebruiken voor districtsbouw. Uiteindelijk willen ze een zo groot mogelijk imperium omdat eventuele extra luxe die ze kunnen vangen hun [ICON_Amenities] -benodigdheden verder zal vergroten en een sterkere aanvalsboost zal bieden.</Text>
+			<Text>De Azteken zijn het hele spel door oorlogszuchtig, maar ze hebben als het goed is genoeg [ICON_Amenities] voorzieningen om eventuele oorlogsmoeheid op te vangen. In het begin proberen ze vijanden te verslaan met hun Eagle Warriors, die de verslagen eenheden in Azteekse Bouwers kunnen veranderen. Deze Bouwers zorgen vervolgens voor een snelle uitbreiding van de Azteekse steden, dankzij hun unieke vermogen om bouwacties te gebruiken voor de bouw van wijken. Uiteindelijk willen ze een zo uitgestrekt mogelijk rijk, want alle extra luxegoederen die ze veroveren, leveren nog meer [ICON_Amenities] voorzieningen en sterkere aanvalsbonussen op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_AZTEC_EAGLE_WARRIOR_CHAPTER_HISTORY_PARA_1">
-			<Text>Een van de twee elite klasse van infanterie (de andere zijnde de Jaguar Warriors) in het Azteekse leger, de Eagle Warriors waren de moedigste jonge mannen van adellijke afkomst en / of degenen die de meeste gevangenen in de strijd hadden genomen. Net als de Jaguars gebruikten de Eagles de slagtand, boog, speer en macuahuitl (houten zwaarden met obsidiaan scherven); in tegenstelling tot de Jaguars versierden de Eagles hun wapenrusting met adelaarsveren en droeg een hoofdtooi in de vorm van een adelaarskop met de bek wijd open. En ze hadden een tempel op een heuvel in Malinalco. Na het nemen van 20 gevangenen - intact genoeg om te dienen als menselijk offer - kwam een jonge krijger in aanmerking om een adelaarskrijger te worden, ongetwijfeld zijn gezin erg trots op zijn. Totdat de Spanjaarden aankwamen met hun kanonnen, musketten en paarden, waren de adelaar en Jaguar krijgers de zwaarste pestkoppen op het Meso-Amerikaanse blok.</Text>
+			<Text>De Eagle Warriors vormden samen met de Jaguar Warriors de elite-infanterie van het Azteekse leger. Het waren de dapperste jongemannen van adellijke afkomst en/of degenen die in de strijd de meeste gevangenen hadden gemaakt. Net als de Jaguars gebruikten de Eagles de atlatl (speerwerper), boog, speer en macuahuitl (een houten zwaard bezet met obsidiaanscherven); anders dan de Jaguars versierden ze hun wapenrusting met adelaarsveren en droegen ze een hoofdtooi in de vorm van een adelaarskop met wijd open snavel. En ze hadden een tempel op een heuveltop in Malinalco. Na het maken van 20 gevangenen - intact genoeg om als mensenoffer te dienen - kon een jonge krijger Eagle Warrior worden, waarmee hij zijn familie ongetwijfeld erg trots maakte. Totdat de Spanjaarden kwamen met hun kanonnen, musketten en paarden, waren de Eagle en Jaguar Warriors de grootste vechtersbazen van Meso-Amerika.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_MONTEZUMA_ANY">
 			<Text>Je bent geen vriend van de Azteken. Je moet deze eer verdienen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_TLATOANI_HAS_DESIRED_LUXURY">
-			<Text>Montezuma ziet je luxe die hij niet heeft als rijp doelwit voor een aanval</Text>
+			<Text>Montezuma ziet je luxegoederen die hij zelf niet heeft als een aantrekkelijk doelwit</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_TLATOANI_HAS_NO_DESIRED_LUXURY">
-			<Text>Montezuma is blij dat je dezelfde luxe beheert die hij heeft</Text>
+			<Text>Montezuma is blij dat je dezelfde luxegoederen bezit als hij</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_MONTEZUMA_ANY">
 			<Text>Mijn hart wordt wit van je aanbod. Laten we onze vriendschap vieren.</Text>
@@ -354,16 +354,16 @@
 			<Text>Dank je.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_MONTEZUMA_ANY">
-			<Text>Je test mijn geduld ...</Text>
+			<Text>Je stelt mijn geduld op de proef…</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_MONTEZUMA_ANY">
-			<Text>Je soldaten zullen op het slagveld of op een altaar sterven. Het maakt geen verschil voor Huitzilopochtli.</Text>
+			<Text>Je soldaten zullen sneuvelen op het slagveld of sterven op een altaar. Huitzilopochtli maakt het niet uit.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_MONTEZUMA_ANY">
-			<Text>Nu zullen we zien of je lafaards of krijgers bent!</Text>
+			<Text>Nu zullen we zien of jullie lafaards of krijgers zijn!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_MONTEZUMA_ANY">
-			<Text>Huitzilopochtli vergeef onze zwakheid ... mijn zwakheid. Ik was niet sterk genoeg om je te dienen.</Text>
+			<Text>Huitzilopochtli, vergeef ons onze zwakte… mijn zwakte. Ik was niet sterk genoeg om je te dienen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_MONTEZUMA_ANY">
 			<Text>We zullen je delegatie huisvesten op een ereplaats. Je geschenken zijn een vriendelijk eerbetoon.</Text>
@@ -372,19 +372,19 @@
 			<Text>Niet vandaag.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_MONTEZUMA_ANY">
-			<Text>Geschenken van maïs en chocolade worden je aangeboden door mijn delegatie. Wij bieden ze aan jou.</Text>
+			<Text>Mijn delegatie brengt je maïs en chocolade. Een geschenk van ons aan jou.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_MONTEZUMA_ANY">
 			<Text>Degenen die bang zijn, spreken het hardst. Je bent bang voor ons.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_MONTEZUMA_ANY">
-			<Text>Je bent een gif voor deze wereld. Jij bent slecht! (Je wordt veroordeeld).</Text>
+			<Text>Je bent een vergif voor deze wereld. Je bent slecht! (Veroordeelt je).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_MONTEZUMA_ANY">
-			<Text>Ik ben de explosieve heer van Tenochtitlan. De tlatoani. Wie komt er voor mij? Een krijger of een lafaard?</Text>
+			<Text>Ik ben de grimmig kijkende heer van Tenochtitlan. De tlatoani. Wie verschijnt daar voor mij? Een krijger of een lafaard?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_MONTEZUMA_ANY">
-			<Text>Het is een eer om je te ontmoeten. Ik nodig je uit in onze nabijgelegen stad, je kunt je vaardigheden bij Ollamaliztli testen.</Text>
+			<Text>Het is een eer je te ontmoeten. Ik nodig je uit in onze stad hier vlakbij; daar kun je je kunnen tonen bij het ollamaliztli.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_MONTEZUMA_ANY">
 			<Text>Het is geregeld.</Text>
@@ -396,43 +396,43 @@
 			<Text>Wat wil je???</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_MONTEZUMA_ANY">
-			<Text>We hebben meer gemeen, dan niet. Je volgt de woorden van Tlacaelel.</Text>
+			<Text>We hebben meer gemeen dan je denkt. Je volgt de woorden van Tlacaelel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_MONTEZUMA_REASON_ANY">
-			<Text>(Je hebt geen Luxuries die hij wil)</Text>
+			<Text>(Je hebt geen luxegoederen die hij wil)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_MONTEZUMA_ANY">
-			<Text>Je hebt veel dat ik niet doe! Wil je je mensen als slaven laten nemen?</Text>
+			<Text>Je hebt veel dat ik niet heb! Wil je soms dat je volk als slaven wordt weggevoerd?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_MONTEZUMA_REASON_ANY">
-			<Text>(Je hebt een luxe die hij wil.)</Text>
+			<Text>(Je hebt een luxegoed dat hij wil.)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_MONTEZUMA_ANY">
-			<Text>Wil je een alliantie vormen?</Text>
+			<Text>Wil je een bondgenootschap sluiten?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_MONTEZUMA_ANY">
 			<Text>Deze oorlog heeft de goden enorm behaagd. Laten we het nu vieren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_MONTEZUMA_ANY">
-			<Text>Ik accepteer het niet.</Text>
+			<Text>Dat accepteer ik niet.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_MONTEZUMA_ANY">
 			<Text>Kom, laten we terugkeren naar onze huizen en onze krachten verzamelen voor het volgende conflict.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_MONTEZUMA_ANY">
-			<Text>We hebben niets te vrezen van je leger. Je mag slagen.</Text>
+			<Text>We hebben niets te vrezen van je leger. Je mag erdoor.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_MONTEZUMA_ANY">
-			<Text>Je mag het rijk van Huitzilopochtli niet passeren. Het is voor jou gesloten.</Text>
+			<Text>Je mag niet door het rijk van Huitzilopochtli trekken. Het is voor jou gesloten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_MONTEZUMA_ANY">
-			<Text>Laat ons door je landen gaan! Huitzilopochtli beveelt het!</Text>
+			<Text>Laat ons door je gebied trekken! Huitzilopochtli beveelt het!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_MONTEZUMA_ANY">
 			<Text>Je kunt het rijk niet verrassen. We zien je aanval. We zullen als eerste toeslaan als je ze niet wegtrekt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_TLACHTLI_CHAPTER_HISTORY_PARA_1">
-			<Text>Al meer dan 2700 jaar speelden de Meso-Amerikanen hun traditionele "ballgame" - Ollamaliztli in Nahuatl - in (niet verrassend) "ball courts". Iets soortgelijks qua team-racquetball hadden deze "sportevenementen" significante rituele boventonen, aangezien de verliezers ( en soms de winnaars) werden vaak na de wedstrijd opgeofferd, meestal door onthoofding. Expliciete afbeeldingen van mensenoffers na een spel zijn te vinden in veel Maya-balvelden zoals die in El Tajin en in Chichen Itza. Hoewel de sport op verschillende plaatsen en in verschillende tijden enigszins verschillende regels had, verspreidde deze zich over Meso-Amerika, zo ver naar het zuiden als Nicaragua en noord als Arizona. Gebouwd in een patroon dat iets meer dan twee en een halve millennia veranderde, waren de ballenbanen stenen constructies van een lang, smal speelveld tussen hoog hellende muren met open (later ingesloten) bredere doelgebieden. Geschilderd en gedecoreerd waren deze stadions de belichaming van de Meso-Amerikaanse beschaving ... totdat de Spanjaarden verschenen en de inboorlingen kennismaakten met andere spellen.</Text>
+			<Text>Meer dan 2700 jaar lang speelden de Meso-Amerikanen hun traditionele "balspel" - ollamaliztli in het Nahuatl - op (hoe kan het ook anders) "balspeelplaatsen". Het spel leek een beetje op racquetball in teamverband, maar deze "sportevenementen" hadden een sterk rituele lading: de verliezers (en soms de winnaars) werden na afloop vaak geofferd, meestal door onthoofding. Expliciete afbeeldingen van mensenoffers na een wedstrijd zijn te vinden op veel Mayabalspeelplaatsen, zoals die in El Tajín en Chichén Itzá. Hoewel de regels per plaats en tijd wat verschilden, verspreidde de sport zich door heel Meso-Amerika, tot in Nicaragua in het zuiden en Arizona in het noorden. De balspeelplaatsen werden gebouwd volgens een patroon dat in ruim tweeënhalf millennium nauwelijks veranderde: een lang, smal speelveld van steen tussen hoge, schuine muren, met open (later afgesloten) bredere doelzones. Beschilderd en versierd waren deze stadions het toppunt van de Meso-Amerikaanse beschaving… totdat de Spanjaarden kwamen en de inheemse bevolking met andere spelletjes kennis liet maken.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

@@ -2,7 +2,7 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_AUSTRALIA_MOD_TITLE">
-			<Text>DLC: Australia Civilization Pack</Text>
+			<Text>DLC: Australië-beschavingspakket</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AUSTRALIA_MOD_TEASER">
 			<Text>Nieuwe beschaving en leider - John Curtin van Australië</Text>
@@ -17,7 +17,7 @@
 			<Text>Welke kolonie zal het beste uit de natuurlijke rijkdommen van Australië halen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MOD_AUSTRALIA_SCENARIO_DESCRIPTION">
-			<Text>In dit scenario met 60 beurten race je om Australië te verkennen, zijn natuurlijke bronnen te vinden en ze te gebruiken om je kolonie te verrijken. Dit competitieve economische scenario kent geen gevechten. Het benadrukt de exploratie en territoriale expansie om je netto-inkomsten per goud te verhogen, wat je score is.[NEWLINE][NEWLINE]Singleplayer: elke moeilijkheid heeft een drempelwaarde van goud per draai. Overschrijd dat aantal vóór het einde van het spel om te winnen.[NEWLINE][NEWLINE]Multiplayer: de speler met de hoogste Gold Per Turn aan het einde van het spel is de winnaar.</Text>
+			<Text>In dit scenario van 60 beurten doe je mee aan een race om Australië te verkennen, de natuurlijke hulpbronnen te vinden en daarmee je kolonie te verrijken. Dit competitieve economische scenario kent geen gevechten. De nadruk ligt op verkenning en uitbreiding van je grondgebied om je netto-inkomen in goud per beurt te verhogen. Dat inkomen is je score.[NEWLINE][NEWLINE]Singleplayer: elke moeilijkheidsgraad heeft een drempelwaarde voor goud per beurt. Overschrijd die waarde vóór het einde van het spel om te winnen.[NEWLINE][NEWLINE]Multiplayer: de speler met het meeste goud per beurt aan het einde van het spel wint.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

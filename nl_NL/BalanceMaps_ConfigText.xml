@@ -20,13 +20,13 @@
 			<Text>Beschavingen beginnen in vier gebalanceerde regio's. De kaart dwingt spelers naar het midden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BALANCEDMAPS_MAP_OPTION2_NAME">
-			<Text>6-gewapende sneeuwvlok</Text>
+			<Text>Zesarmige sneeuwvlok</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BALANCEDMAPS_MAP_OPTION2_DESCRIPTION">
 			<Text>Beschavingen beginnen in zes gebalanceerde regio's, met stadstaten op nabijgelegen eilanden. De kaart dwingt spelers naar het midden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BALANCEDMAPS_MAP_OPTION3_NAME">
-			<Text>Beloofde land</Text>
+			<Text>Het beloofde land</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BALANCEDMAPS_MAP_OPTION3_DESCRIPTION">
 			<Text>Beschavingen beginnen met gebalanceerde startlocaties en strijden om waardevol grondgebied in het centrum van de kaart.</Text>

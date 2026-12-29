@@ -59,7 +59,7 @@
 			<Text>Carnaval (kust)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_WATER_CARNIVAL_DESCRIPTION">
-			<Text>Uniek Braziliaans project dat +1 [ICON_Amenities] voorziening geeft zolang het actief is. Na voltooiing levert het punten voor [ICON_GreatPerson] Belangrijke Personen op: [ICON_GreatEngineer] Grote Ingenieurs, [ICON_GreatMerchant] Grote Koopmannen, [ICON_GreatWriter] Grote Schrijvers, [ICON_GreatArtist] Grote Kunstenaars en [ICON_GreatMusician] Grote Muzikanten.</Text>
+			<Text>Uniek Braziliaans project dat +1 [ICON_Amenities] voorziening geeft zolang het actief is. Na voltooiing levert het punten voor [ICON_GreatPerson] Belangrijke Personen op: [ICON_GreatEngineer] Grote Ingenieurs, [ICON_GreatMerchant] Grote Kooplieden, [ICON_GreatWriter] Grote Schrijvers, [ICON_GreatArtist] Grote Kunstenaars en [ICON_GreatMusician] Grote Muzikanten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_BREAD_AND_CIRCUSES_NAME">
 			<Text>Brood en spelen</Text>

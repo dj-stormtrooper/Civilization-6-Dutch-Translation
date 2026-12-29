@@ -5,7 +5,7 @@
 			<Text>Geactiveerd effect</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_NAME_CREATE_GREAT_WORK">
-			<Text>Creeer Groots Werk</Text>
+			<Text>Creëer Groots Werk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_NAME_FOUND_RELIGION">
 			<Text>Sticht religie</Text>
@@ -17,7 +17,7 @@
 			<Text>{1_ChargeAmount} {1_ChargeAmount : plural 1?lading; other?ladingen;}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_FOUND_RELIGION">
-			<Text>Activeer in Heilige Stad-wijk of Stonehenge.</Text>
+			<Text>Activeer in een Heilige Plaats of bij Stonehenge.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_CREATE_GREAT_WORK">
 			<Text>Activeer in een wijk of wonder met een lege plaats voor een Groots Werk.</Text>
@@ -26,10 +26,10 @@
 			<Text>Activeer in een gebiedsdeel zonder eigenaar.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_DOES_NOT_NEED_OWNED_TILE">
-			<Text>Activeerbaar in gebiedsdelen die je niet bezit.</Text>
+			<Text>Ook te activeren in gebiedsdelen die je niet bezit.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_ON_OWNED_TILE">
-			<Text>Activeerbaar in een gebiedsdeel dat jouw eigendom is.</Text>
+			<Text>Activeer in een gebiedsdeel dat jouw eigendom is.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_ADJACENT_BARBARIAN_UNIT">
 			<Text>Activeer naast barbaarse eenheden.</Text>
@@ -47,10 +47,10 @@
 			<Text>Activeer in een {1_DistrictName}-wijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_ON_INCOMPLETE_SPACE_RACE_PROJECT">
-			<Text>Activeer bij een ruimteraceproject in constructie.</Text>
+			<Text>Activeer bij een project van de ruimtewedloop in aanbouw.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_ON_INCOMPLETE_WONDER">
-			<Text>Activeer bij een wonder in constructie.</Text>
+			<Text>Activeer bij een wonder in aanbouw.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_ON_MILITARY_LAND_UNIT">
 			<Text>Activeer bij een militaire landeenheid.</Text>
@@ -59,7 +59,7 @@
 			<Text>Activeer bij een militaire zeevarende eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_ON_MILITARY_AIR_UNIT">
-			<Text>Actieer bij een militaire luchteenheid.</Text>
+			<Text>Activeer bij een militaire luchteenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_NO_MILITARY_UNIT">
 			<Text>Activeer in een gebiedsdeel zonder militaire eenheid.</Text>
@@ -80,16 +80,16 @@
 			<Text>Activeer bij een leger.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_ON_LUXURY_RESOURCE">
-			<Text>Activeer bij een luxegoederenbron.</Text>
+			<Text>Activeer bij een luxe hulpbron.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_ANYWHERE">
 			<Text>Activeer in een willekeurig gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_OPEN_PLAYER_RELIC_SLOT">
-			<Text>Je moet een lege plaats voor een [ICON_GreatWork_Relic]-relikwie hebben in een van je steden.</Text>
+			<Text>Je moet een lege plaats voor een [ICON_GreatWork_Relic] relikwie hebben in een van je steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_ON_MISSING_BUILDING">
-			<Text>De stad mag niet al het {1_BuildingName}-gebouw hebben.</Text>
+			<Text>De stad mag het gebouw {1_BuildingName} nog niet hebben.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_GOLD_COST">
 			<Text>Actie kost {1_GoldAmount} [ICON_Gold] goud.</Text>
@@ -101,13 +101,13 @@
 			<Text>{1_GreatWorkName} ({2_GreatWorkObjectIconString} {3_GreatWorkObjectName}).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_PASSIVE_NAME_DEFAULT">
-			<Text>Passieve effecten</Text>
+			<Text>Passief effect</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GOLD">
 			<Text>Verwerf onmiddellijk {Amount} {YieldType}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_COMPUTERSTECHBOOST">
-			<Text>Activeert de [ICON_TechBoosted] Eureka voor computertechnologie.</Text>
+			<Text>Activeert de [ICON_TechBoosted] Eureka voor de technologie Computers.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_1MODERNTECHBOOST">
 			<Text>Activeert [ICON_TechBoosted] Eureka's voor {Amount} willekeurige {Amount : plural 1?technologie; other?technologieën;} uit het moderne tijdperk.</Text>
@@ -140,7 +140,7 @@
 			<Text>+5 [ICON_Strength] gevechtskracht en +1 [ICON_Movement] verplaatsing aan landeenheden uit het informatietijdperk binnen twee gebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_BOUDICA_ACTIVE">
-			<Text>Brengt nabije barbaarse eenheden onder jouw controle.</Text>
+			<Text>Brengt aangrenzende barbaarse eenheden onder jouw controle.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_HANNIBAL_BARCA_ACTIVE">
 			<Text>Verleent 1 promotieniveau aan een militaire landeenheid.</Text>
@@ -155,7 +155,7 @@
 			<Text>Verleent 1 promotieniveau en +25% gevechtservaring aan een militaire landeenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GUSTAVUS_ADOLPHUS_ACTIVE">
-			<Text>Produceert onmiddellijk een bombardeereenheid met 1 promotieniveau.</Text>
+			<Text>Produceert onmiddellijk een Bombarde met 1 promotieniveau.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_JOAN_OF_ARC_ACTIVE">
 			<Text>Produceert een [ICON_GreatWork_Relic] relikwie.</Text>
@@ -176,13 +176,13 @@
 			<Text>Verleent 1 promotieniveau en +75% gevechtservaring aan een militaire landeenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_MARINA_RASKOVA_ACTIVE">
-			<Text>De wijk in dit gebiedsdeel verwerft +1 luchteenheidplaatsen.</Text>
+			<Text>De wijk in dit gebiedsdeel krijgt +1 plaats voor luchteenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_SAMORI_TURE_ACTIVE">
 			<Text>Produceert onmiddellijk een speciale eenheid met 1 promotieniveau.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_DWIGHT_EISENHOWER_ACTIVE">
-			<Text>+5% [ICON_Production] productie richting militaire eenheden.</Text>
+			<Text>+5% [ICON_Production] productie voor militaire eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GEORGY_ZHUKOV_ACTIVE">
 			<Text>+50% flankeerbonus voor alle landeenheden.</Text>
@@ -230,16 +230,16 @@
 			<Text>Geeft deze stad +2 loyaliteit per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_LEIF_ERIKSON_ACTIVE">
-			<Text>Maakt het alle zeevarende eenheden mogelijk zich te verplaatsen over oceaangebiedsdelen zonder de daarvoor normaliter vereiste technologie.</Text>
+			<Text>Alle zeevarende eenheden kunnen over oceaangebiedsdelen varen zonder de normaal vereiste technologie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_RAJENDRA_CHOLA_ACTIVE">
-			<Text>Verdien 50 [ICON_Gold] goud (op standaardsnelheid). Militaire eenheden krijgen +40% voor het plunderen van [ICON_TradeRoute] handelsroutes over zee.</Text>
+			<Text>Verdien 50 [ICON_Gold] goud (op standaardsnelheid). Militaire eenheden krijgen +40% beloning voor het plunderen van [ICON_TradeRoute] handelsroutes over zee.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ZHENG_HE_ACTIVE">
-			<Text>Verdien {Amount} [ICON_Envoy] {Amount : plural 1?gezant; other?gezanten;}.</Text>
+			<Text>Ontvang {Amount} [ICON_Envoy] {Amount : plural 1?gezant; other?gezanten;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_FRANCIS_DRAKE_ACTIVE">
-			<Text>Verdien 75 [ICON_Gold] goud (op standaardsnelheid). Militaire eenheden krijgen +50% voor het plunderen van [ICON_TradeRoute] handelsroutes over zee.</Text>
+			<Text>Verdien 75 [ICON_Gold] goud (op standaardsnelheid). Militaire eenheden krijgen +50% beloning voor het plunderen van [ICON_TradeRoute] handelsroutes over zee.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_SANTA_CRUZ_ACTIVE">
 			<Text>Vormt een armada uit een militaire zeevarende eenheid.</Text>
@@ -248,7 +248,7 @@
 			<Text>Produceert onmiddellijk een pantserschip met 1 promotieniveau.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_CHING_SHIH_ACTIVE">
-			<Text>Verdien 100 [ICON_Gold] goud (op standaardsnelheid). Militaire eenheden krijgen +60% voor het plunderen van [ICON_TradeRoute] handelsroutes over zee.</Text>
+			<Text>Verdien 100 [ICON_Gold] goud (op standaardsnelheid). Militaire eenheden krijgen +60% beloning voor het plunderen van [ICON_TradeRoute] handelsroutes over zee.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_HORATIO_NELSON_ACTIVE">
 			<Text>+50% flankeerbonus voor alle zeevarende eenheden.</Text>
@@ -266,7 +266,7 @@
 			<Text>Geeft deze stad +6 loyaliteit per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_CHESTER_NIMITZ_ACTIVE">
-			<Text>+20% [ICON_Production] productie richting eenheden van de Naval Raider promotieklasse.</Text>
+			<Text>+20% [ICON_Production] productie voor eenheden van de promotieklasse Kaperschip.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRACE_HOPPER_ACTIVE">
 			<Text>Activeert [ICON_TechBoosted] Eureka's voor {Amount} willekeurige {Amount : plural 1?technologie; other?technologieën;} uit het atoom- of informatietijdperk.</Text>
@@ -278,19 +278,19 @@
 			<Text>Verleent 1 promotieniveau en +200% gevechtservaring aan een militaire zeevarende eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_EXTRA_DISTRICT_CAPACITY">
-			<Text>Laat deze stad 1 wijk meer aanleggen dan de bevolkingsgrootte toelaat.</Text>
+			<Text>Laat deze stad één wijk meer bouwen dan de bevolkingslimiet van [ICON_Citizen] burgers toestaat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_PRINTINGTECHBOOST">
-			<Text>Activeert de [ICON_TechBoosted] Eureka voor boekdrukkunst.</Text>
+			<Text>Activeert de [ICON_TechBoosted] Eureka voor de technologie Boekdrukkunst.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRANT_PRODUCTION_IN_CITY_MEDIEVAL">
-			<Text>Verleent {Amount} [ICON_Production] productie richting constructie van een wonder.</Text>
+			<Text>Verleent {Amount} [ICON_Production] productie voor de bouw van een wonder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_JAMES_OF_ST_GEORGE_ACTIVE">
-			<Text>Bouwt onmiddellijk oude en middeleeuwse muren in deze stad en voorziet in genoeg [ICON_Gold] goud per beurt om hun onderhoud te betalen.</Text>
+			<Text>Bouwt onmiddellijk oude en middeleeuwse muren in deze stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRANT_PRODUCTION_IN_CITY_RENAISSANCE">
-			<Text>Verleent {Amount} [ICON_Production] productie richting constructie van een wonder.</Text>
+			<Text>Verleent {Amount} [ICON_Production] productie voor de bouw van een wonder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_WORKSHOP_CULTURE">
 			<Text>Werkplaatsen voorzien in +{Amount} [ICON_Culture] cultuur.</Text>
@@ -302,7 +302,7 @@
 			<Text>+{Amount} [ICON_Amenities] {Amount : plural 1?voorziening; other?voorzieningen;} voor deze stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRANT_PRODUCTION_IN_CITY_INDUSTRIAL">
-			<Text>Verleent {Amount} [ICON_Production] productie richting constructie van een wonder.</Text>
+			<Text>Verleent {Amount} [ICON_Production] productie voor de bouw van een wonder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_JAMES_WATT_ACTIVE">
 			<Text>Bouwt onmiddellijk een fabriek en een werkplaats in deze wijk. Fabrieken voorzien in +2 [ICON_Production] productie.</Text>
@@ -317,10 +317,10 @@
 			<Text>De regionale gebouwen in deze wijk voorzien in +{Amount} [ICON_Production] productie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_SPACE_RACE_PRODUCTION_RATE_SMALL">
-			<Text>+{Amount}% [ICON_Production] productie richting ruimteraceprojecten.</Text>
+			<Text>+{Amount}% [ICON_Production] productie voor projecten van de ruimtewedloop.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ROCKETRYTECHBOOST">
-			<Text>Activeert de [ICON_TechBoosted] Eureka voor rakettechnologie.</Text>
+			<Text>Activeert de [ICON_TechBoosted] Eureka voor de technologie Rakettechniek.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_CITY_HOUSING_MEDIUM">
 			<Text>+{Amount} [ICON_Housing] huisvesting voor deze stad.</Text>
@@ -332,7 +332,7 @@
 			<Text>+{Amount} [ICON_Amenities] {Amount : plural 1?voorziening; other?voorzieningen;} voor deze stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRANT_PRODUCTION_IN_CITY_EARLY_SPACE_RACE">
-			<Text>Verleent {Amount} [ICON_Production] productie zichting constructie ruimteraceproject.</Text>
+			<Text>Verleent {Amount} [ICON_Production] productie voor de bouw van projecten van de ruimtewedloop.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_CITY_APPEAL_LARGE">
 			<Text>Deze stad voorziet in +{Amount} aantrekkingskracht voor elk gebiedsdeel in bezit.</Text>
@@ -341,25 +341,25 @@
 			<Text>De regionale gebouwen in deze wijk voorzien in +{Amount} [ICON_Amenities] {Amount : plural 1?voorziening; other?voorzieningen;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRANT_PRODUCTION_IN_CITY_INFORMATION">
-			<Text>Verleent {Amount} [ICON_Production] productie richting constructie van een wonder.</Text>
+			<Text>Verleent {Amount} [ICON_Production] productie voor de bouw van een wonder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRANT_PLOT_RESOURCE">
-			<Text>Verleent {Amount} gratis {Amount : plural 1?kopie; other?kopieen;} van de luxegoederenbron in dit gebiedsdeel aan je [ICON_Capital] hoofdstad.</Text>
+			<Text>Verleent {Amount} gratis {Amount : plural 1?exemplaar; other?exemplaren;} van de luxe hulpbron in dit gebiedsdeel aan je [ICON_Capital] hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_FAITH_SMALL">
-			<Text>Verdien {Amount} [ICON_Faith] geloof.</Text>
+			<Text>Ontvang {Amount} [ICON_Faith] geloof.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRANT_PLOT">
 			<Text>Je dichtstbijzijnde stad annexeert dit gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GOLD_TINY">
-			<Text>Verdien {Amount : number #} [ICON_Gold] goud.</Text>
+			<Text>Ontvang {Amount : number #} [ICON_Gold] goud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ZHANG_QIAN_ACTIVE">
 			<Text>Verhoogt [ICON_TradeRoute] handelsroutecapaciteit met 1. Buitenlandse [ICON_TradeRoute] handelsroutes naar deze stad voorzien in +2 [ICON_Gold] goud aan beide steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_MARCO_POLO_ACTIVE">
-			<Text>Verleent deze stad een gratis handelseenheid en verhoogt [ICON_TradeRoute] handelsroutecapaciteit met 1. Buitenlandse [ICON_TradeRoute] handelsroutes naar deze stad voorzien in +2 [ICON_Gold] goud aan beide steden.</Text>
+			<Text>Geeft deze stad een gratis handelaar en verhoogt [ICON_TradeRoute] handelsroutecapaciteit met 1. Buitenlandse [ICON_TradeRoute] handelsroutes naar deze stad voorzien in +2 [ICON_Gold] goud aan beide steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GOLD_TO_INCOMING_FOREIGN_ROUTES">
 			<Text>Deze stad voorziet in +{Amount} [ICON_Gold] goud voor buitenlandse [ICON_TradeRoute] handelsroutes.</Text>
@@ -368,19 +368,19 @@
 			<Text>Deze stad ontvangt +{Amount} [ICON_Gold] goud van buitenlandse [ICON_TradeRoute] handelsroutes.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_FREE_TRADER_UNIT">
-			<Text>Verdien een gratis handelseenheid in deze stad.</Text>
+			<Text>Krijg een gratis handelaar in deze stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_EXTRA_TRADE_ROUTE_CAPACITY">
 			<Text>Verhoogt [ICON_TradeRoute] handelsroutecapaciteit met {Amount}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GOLD_SMALL">
-			<Text>Verdien {Amount : number #} [ICON_Gold] goud.</Text>
+			<Text>Ontvang {Amount : number #} [ICON_Gold] goud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_INFLUENCE_TOKENS_SMALL">
-			<Text>Verdien {Amount} [ICON_Envoy] {Amount : plural 1?gezant; other?gezanten;}.</Text>
+			<Text>Ontvang {Amount} [ICON_Envoy] {Amount : plural 1?gezant; other?gezanten;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GIOVANNI_DE_MEDICI_ACTIVE">
-			<Text>Bouwt onmiddellijk een bank en een markt in deze wijk. De bank krijgt twee vrije plaatsen voor welk Groots Werk dan ook.</Text>
+			<Text>Bouwt onmiddellijk een bank en een markt in deze wijk. De bank krijgt 2 plaatsen voor Grootse Werken van elke soort.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_MARKET">
 			<Text>Bouwt onmiddellijk een markt in deze wijk.</Text>
@@ -389,52 +389,52 @@
 			<Text>Bouwt onmiddellijk een bank in deze wijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_BANK_GREAT_WORK_SLOTS">
-			<Text>Deze bank krijgt {Amount} vrije plaatsen voor Grootse Werken anders dan [ICON_GreatWork_Relic] relikwieen.</Text>
+			<Text>Deze bank krijgt {Amount} vrije plaatsen voor alle soorten Grootse Werken behalve [ICON_GreatWork_Relic] relikwieën.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GOLD_MEDIUM">
-			<Text>Verdien {Amount : number #} [ICON_Gold] goud.</Text>
+			<Text>Ontvang {Amount : number #} [ICON_Gold] goud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_INFLUENCE_TOKENS_MEDIUM">
-			<Text>Verdien {Amount} [ICON_Envoy] {Amount : plural 1?gezant; other?gezanten;}.</Text>
+			<Text>Ontvang {Amount} [ICON_Envoy] {Amount : plural 1?gezant; other?gezanten;}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_DOMESTIC_ROUTE_GOLD_PER_SPECIALTY_DISTRICT">
-			<Text>Je [ICON_TradeRoute] handelsroutes naar je eigen steden verdienen +{Amount} [ICON_Gold] goud voor iedere gespecialiseerde wijk bij de bestemming.</Text>
+			<Text>Je [ICON_TradeRoute] handelsroutes naar je eigen steden krijgen +{Amount} [ICON_Gold] goud voor iedere gespecialiseerde wijk op de bestemming.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ECONOMIC_POLICY_SLOT">
-			<Text>+1 lege plaats voor economische beleidsoptie in iedere regering.</Text>
+			<Text>+1 economische beleidsplaats in elke regering.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRANT_JEANS">
-			<Text>Verleent {Amount} [ICON_RESOURCE_JEANS] jeans, een unieke luxegoederenbron die je +4 [ICON_Amenities] voorzieningen biedt.</Text>
+			<Text>Verleent {Amount} [ICON_RESOURCE_JEANS] jeans, een unieke luxe hulpbron die je +4 [ICON_Amenities] voorzieningen biedt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GOLD_LARGE">
-			<Text>Verdien {Amount : number #} [ICON_Gold] goud.</Text>
+			<Text>Ontvang {Amount : number #} [ICON_Gold] goud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRANT_PERFUME">
-			<Text>Verleent {Amount} [ICON_RESOURCE_PERFUME] parfum, een unieke luxegoederenbron die je +6 [ICON_Amenities] voorzieningen biedt.</Text>
+			<Text>Verleent {Amount} [ICON_RESOURCE_PERFUME] parfum, een unieke luxe hulpbron die je +6 [ICON_Amenities] voorzieningen biedt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_JOHN_ROCKEFELLER_ACTIVE">
-			<Text>Verleent 1 [ICON_RESOURCE_OIL] olie, een strategische hulpbron. Je [ICON_TradeRoute] handelsroutes verdienen +2 [ICON_Gold] goud voor iedere strategische hulpbron verbeterd door de stad van bestemming.</Text>
+			<Text>Verleent 1 [ICON_RESOURCE_OIL] olie, een strategische hulpbron. Je [ICON_TradeRoute] handelsroutes krijgen +2 [ICON_Gold] goud voor iedere strategische hulpbron in de stad van bestemming.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRANT_OIL">
 			<Text>Verleent {Amount} [ICON_RESOURCE_OIL] olie, een strategische hulpbron.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_DOMESTIC_ROUTE_GOLD_PER_STRATEGIC">
-			<Text>Je [ICON_TradeRoute] handelsroutes verdienen +{Amount} [ICON_Gold] goud voor iedere strategische hulpbron verbeterd door de stad van bestemming.</Text>
+			<Text>Je [ICON_TradeRoute] handelsroutes krijgen +{Amount} [ICON_Gold] goud voor iedere strategische hulpbron die de stad van bestemming heeft verbeterd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_TRADE_ROUTE_TOURISM_MODIFIER">
-			<Text>+{Amount}% [ICON_Tourism] toerisme-ratio richting andere beschavingen waarnaar je een [ICON_TradeRoute] handelsroute hebt</Text>
+			<Text>+{Amount}% [ICON_Tourism] toerisme bij andere beschavingen waarmee je een [ICON_TradeRoute] handelsroute hebt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRANT_COSMETICS">
-			<Text>Verleent {Amount} [ICON_RESOURCE_COSMETICS] cosmetica, een unieke luxegoederenbron die je +4 [ICON_Amenities] voorzieningen biedt.</Text>
+			<Text>Verleent {Amount} [ICON_RESOURCE_COSMETICS] cosmetica, een unieke luxe hulpbron die je +4 [ICON_Amenities] voorzieningen biedt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_DIPLO_VISIBILITY">
 			<Text>+{Amount} {Amount : plural 1?niveau; other?niveaus;} van diplomatieke zichtbaarheid bij alle andere beschavingen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRANT_TOYS">
-			<Text>Verleent {Amount} [ICON_RESOURCE_TOYS] speelgoed, een unieke luxegoederenbron die je +4 [ICON_Amenities] voorzieningen biedt.</Text>
+			<Text>Verleent {Amount} [ICON_RESOURCE_TOYS] speelgoed, een unieke luxe hulpbron die je +4 [ICON_Amenities] voorzieningen biedt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_INDUSTRIAL_ZONE_TOURISM">
-			<Text>Industriële wijken voorzien in +{Amount} [ICON_Tourism] toerisme.</Text>
+			<Text>Industriegebieden voorzien in +{Amount} [ICON_Tourism] toerisme.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_CAMPUS_TOURISM">
 			<Text>Campuswijken voorzien in +{Amount} [ICON_Tourism] toerisme.</Text>
@@ -449,7 +449,7 @@
 			<Text>Activeert de [ICON_TechBoosted] Eureka voor {Amount} willekeurige {Amount : plural 1?technologie; other?technologieën;} uit de middeleeuwen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_MATHTECHBOOST">
-			<Text>Activeert de [ICON_TechBoosted] Eureka voor wiskunde.</Text>
+			<Text>Activeert de [ICON_TechBoosted] Eureka voor de technologie Wiskunde.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_LIBRARY">
 			<Text>Bouwt onmiddellijk een bibliotheek in deze wijk.</Text>
@@ -467,10 +467,10 @@
 			<Text>Activeert de [ICON_TechBoosted] Eureka voor {Amount} willekeurige {Amount : plural 1?technologie; other?technologieën;} uit Renaissance of middeleeuwen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_HOLY_SITE_ADJACENCY_AS_SCIENCE">
-			<Text>De nabijheids- [ICON_Faith] geloofsbonus van deze Heilige plaats voorziet ook in een [ICON_Science] wetenschapsbonus.</Text>
+			<Text>De nabijheidsbonus voor [ICON_Faith] geloof van deze Heilige Plaats levert ook [ICON_Science] wetenschap op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_FAITH">
-			<Text>Verdien {Amount} [ICON_Faith] geloof.</Text>
+			<Text>Ontvang {Amount} [ICON_Faith] geloof.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_OMAR_KHAYYAM_ACTIVE">
 			<Text>Activeert de [ICON_TechBoosted] Eureka voor 2 willekeurige technologieën en de [ICON_CivicBoosted] Inspiratie voor 1 willekeurige ontplooiing uit de middeleeuwen of de Renaissance.</Text>
@@ -482,7 +482,7 @@
 			<Text>Activeert de [ICON_CivicBoosted] Inspiratie voor {Amount} willekeurige {Amount : plural 1?ontplooiing; other?ontplooiingen;} uit Renaissance of middeleeuwen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GALILEO_GALILEI_ACTIVE">
-			<Text>Verdien 250 [ICON_Science] wetenschap (op standaardsnelheid) voor ieder aangrenzend berggebiedsdeel.</Text>
+			<Text>Ontvang 250 [ICON_Science] wetenschap (op standaardsnelheid) voor ieder aangrenzend berggebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_RESEARCH_LAB">
 			<Text>Bouwt onmiddellijk een onderzoekslaboratorium in deze wijk.</Text>
@@ -497,10 +497,10 @@
 			<Text>Activeert de [ICON_TechBoosted] Eureka voor {Amount} willekeurige {Amount : plural 1?technologie; other?technologieën;} uit de Renaissance of het industriële tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GREAT_PERSON_FREE_POINTS">
-			<Text>Voegt {Amount} gratis [ICON_GreatPerson] Belangrijk Persoon-punten toe aan recrutering van alle huidige en toekomstige Belangrijke Personen.</Text>
+			<Text>Geeft {Amount} gratis [ICON_GreatPerson] punten voor Belangrijke Personen, te gebruiken voor het rekruteren van alle huidige en toekomstige Belangrijke Personen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_CHARLES_DARWIN_ACTIVE">
-			<Text>Verdien 500 [ICON_Science] wetenschap (op standaardsnelheid) voor ieder gebiedsdeel hier of aangrenzend met een natuurlijk wonder.</Text>
+			<Text>Ontvang 500 [ICON_Science] wetenschap (op standaardsnelheid) voor ieder gebiedsdeel hier of aangrenzend met een natuurlijk wonder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_DMITRI_MENDELEEV_ACTIVE">
 			<Text>Activeert de [ICON_TechBoosted] Eureka voor chemie en 1 willekeurige technologie uit het industriële tijdperk.</Text>
@@ -512,7 +512,7 @@
 			<Text>Activeert de [ICON_TechBoosted] Eureka voor {Amount} willekeurige {Amount : plural 1?technologie; other?technologieën;} uit het industriële tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_CHEMISTRYTECHBOOST">
-			<Text>Activeert de [ICON_TechBoosted] Eureka voor chemie.</Text>
+			<Text>Activeert de [ICON_TechBoosted] Eureka voor de technologie Chemie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_LIBRARIES_SCIENCE">
 			<Text>Bibliotheken voorzien in +{Amount} [ICON_Science] wetenschap.</Text>
@@ -533,13 +533,13 @@
 			<Text>Activeert de [ICON_TechBoosted] Eureka voor {Amount} willekeurige {Amount : plural 1?technologie; other?technologieën;} uit het industriële of moderne tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ADJACENT_RAINFOREST_SCIENCE">
-			<Text>Verdien {Amount} [ICON_Science] wetenschap voor ieder regenwoudgebiedsdeel hier of aangrenzend.</Text>
+			<Text>Ontvang {Amount} [ICON_Science] wetenschap voor ieder regenwoudgebiedsdeel hier of aangrenzend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ARTIFACT_TOURISM_MODIFIER">
 			<Text>[ICON_GreatWork_Artifact] artefacten in al je steden genereren {ScalingFactor}% van hun normale [ICON_Tourism] toerisme.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ARTIFACT_SCIENCE">
-			<Text>Verdien {Amount} [ICON_Science] wetenschap voor ieder [ICON_GreatWork_Artifact] artefact in deze stad.</Text>
+			<Text>Ontvang {Amount} [ICON_Science] wetenschap voor ieder [ICON_GreatWork_Artifact] artefact in deze stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_3ATOMICINFORMATIONTECHBOOSTS">
 			<Text>Activeert de [ICON_TechBoosted] Eureka voor {Amount} willekeurige {Amount : plural 1?technologie; other?technologieën;} uit het atoom- of informatietijdperk.</Text>
@@ -548,13 +548,13 @@
 			<Text>Activeert de [ICON_TechBoosted] Eureka voor alle technologieën uit het informatietijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GRANT_PRODUCTION_IN_CITY_LATE_SPACE_RACE">
-			<Text>Verleent {Amount} [ICON_Production] productie richting constructie van ruimteraceprojecten.</Text>
+			<Text>Verleent {Amount} [ICON_Production] productie voor de bouw van projecten van de ruimtewedloop.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_SPACE_RACE_PRODUCTION_RATE_LARGE">
-			<Text>+{Amount}% [ICON_Production] productie richting ruimteraceprojecten.</Text>
+			<Text>+{Amount}% [ICON_Production] productie voor projecten van de ruimtewedloop.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ABU_AL_QASIM_AL_ZAHRAWI_ACTIVE">
-			<Text>Gewonde eenheden genezen iedere beurt +5 HP.</Text>
+			<Text>Gewonde landeenheden genezen iedere beurt +5 HP.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_ON_UNIT_ARMY_MILITARY_FORMATION_SEA">
 			<Text>Activeer op een armada.</Text>
@@ -563,7 +563,7 @@
 			<Text>Activeer op een vloot.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_ON_UNIT_STANDARD_MILITARY_FORMATION_SEA">
-			<Text>Activeer op militaire eenheid die geen armada of vloot is.</Text>
+			<Text>Activeer op een militaire eenheid die geen armada of vloot is.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

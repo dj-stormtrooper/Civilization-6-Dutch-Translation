@@ -5,13 +5,13 @@
 			<Text>Spel aan de gang</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOBBY_GAME_LOADING_SAVE_TOOLTIP">
-			<Text>Game laden opslaan</Text>
+			<Text>Spel laadt een opgeslagen spel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOBBY_GAME_VERSION_MISMATCH_TOOLTIP">
 			<Text>Deze game gebruikt een andere versie van het spel.[NEWLINE]Game: {1_GameVersion} Local: {2_GameVersion}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LOBBY_JOIN_DISABLED_VERSION_MISMATCH_TOOLTIP">
-			<Text>Kan geen spellen met een andere versie deelnemen.</Text>
+			<Text>Je kunt niet deelnemen aan spellen met een andere versie.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

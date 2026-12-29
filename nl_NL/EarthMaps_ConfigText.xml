@@ -2,16 +2,16 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_TSLEARTH_NAME">
-			<Text>Ware startlocatie aarde</Text>
+			<Text>Aarde met historische startlocaties</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TSLEARTH_DESCRIPTION">
-			<Text>Beschavingen beginnen op de locatie van hun historische hoofdstad op de Earth-kaart.</Text>
+			<Text>Beschavingen beginnen op de locatie van hun historische hoofdstad op de aardekaart.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_EARTH_MAP_STANDARD_NAME">
 			<Text>Aarde</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_EARTH_MAP_STANDARD_DESCRIPTION">
-			<Text>Een weergave van de aarde met middelen, terrein en kenmerken die hun historische locaties weerspiegelen.</Text>
+			<Text>Een weergave van de aarde met hulpbronnen, terrein en landschapskenmerken op hun historische locaties.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

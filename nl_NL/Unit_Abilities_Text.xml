@@ -11,10 +11,10 @@
 			<Text>Negeer terreinkosten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_IGNORE_CROSSING_RIVERS_COST_NAME">
-			<Text>De kosten van Overstekende rivieren negeren</Text>
+			<Text>Negeer kosten van rivieren oversteken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_IGNORE_ZOC_NAME">
-			<Text>Negeer ZOC</Text>
+			<Text>Negeer controlezone</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_LIGHT_CHARIOT_NAME">
 			<Text>Lichte strijdwagen</Text>
@@ -29,25 +29,25 @@
 			<Text>Kan niet aanvallen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_FRIENDLY_TERRITORY_COMBAT">
-			<Text>Friendly Territory Bonus</Text>
+			<Text>Bonus bevriend gebied</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ENABLE_WALL_ATTACK_NAME">
 			<Text>Maakt muuraanval mogelijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BYPASS_WALLS_NAME">
-			<Text>Bypass Walls</Text>
+			<Text>Omzeil muren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ANTI_SPEAR_NAME">
-			<Text>Anti-Spear</Text>
+			<Text>Tegen speerdragers</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_GRANT_RANGE_BONUS_NAME">
-			<Text>Target Spotting</Text>
+			<Text>Doelen aanwijzen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_UNOBSTRUCTED_VIEW_NAME">
 			<Text>Onbelemmerd zicht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_OLIGARCHY_MELEE_BUFF_NAME">
-			<Text>Oligarchie melee</Text>
+			<Text>Melee (oligarchie)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_THEOCRACY_RELIGIOUS_BUFF_NAME">
 			<Text>Theocratie</Text>
@@ -56,13 +56,13 @@
 			<Text>Religieuze ordes</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_FASCISM_ATTACK_BUFF_NAME">
-			<Text>Fascisme Aanval</Text>
+			<Text>Aanval (fascisme)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_COMMUNISM_DEFENSE_BUFF_NAME">
-			<Text>Communisme Land Defensie</Text>
+			<Text>Landverdediging (communisme)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_MEDIC_HEAL_NAME">
-			<Text>Medic genezing</Text>
+			<Text>Genezing door hospik</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_STEALTH_NAME">
 			<Text>Stealth</Text>
@@ -71,43 +71,43 @@
 			<Text>Onthul Stealth</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_COASTAL_RAID_NAME">
-			<Text>Kustplundering</Text>
+			<Text>Kustoverval</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_MELEE_COASTAL_RAID_NAME">
-			<Text>Thunderbolt Kustplundering</Text>
+			<Text>Kustoverval (Blikseminslag van het noorden)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BYPASS_COMBAT_UNIT_NAME">
 			<Text>Gerichte aanval</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_HEAL_NEUTRAL_TERRITORY_NAME">
-			<Text>Genees Neutraal Grondgebied</Text>
+			<Text>Genezen in neutraal gebied</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_TRADE_ROUTE_PLUNDER_IMMUNITY_SEA_NAME">
-			<Text>Plunder immuniteit op zee</Text>
+			<Text>Immuun voor plundering op zee</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BERSERKER_RAGE_NAME">
-			<Text>Berserker woede</Text>
+			<Text>Berserkerwoede</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BERSERKER_MOVEMENT_NAME">
 			<Text>Berserker-verplaatsing</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_LONGSHIP_MOVEMENT_NAME">
-			<Text>Longship-verplaatsing</Text>
+			<Text>Vikingschip-verplaatsing</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_PRIZE_SHIPS_NAME">
-			<Text>Prijzen schepen</Text>
+			<Text>Buitgemaakte schepen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_CAPTIVE_WORKERS_NAME">
-			<Text>Gevangenen</Text>
+			<Text>Gevangen arbeiders</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BALKAN_CAVALRY_NAME">
-			<Text>Balkan cavalerie</Text>
+			<Text>Balkancavalerie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ALTITUDE_TRAINING_NAME">
 			<Text>Hoogtetraining</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_COSSACK_NAME">
-			<Text>En Quiet Flows de Don</Text>
+			<Text>En stil stroomt de Don</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_REDCOAT_NAME">
 			<Text>Wereldwijd leger</Text>
@@ -116,16 +116,16 @@
 			<Text>Angst</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_NAGAO_NAME">
-			<Text>Forest Fighter</Text>
+			<Text>Woudstrijder</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_CONQUISTADOR_NAME">
-			<Text>Geforceerde conversie</Text>
+			<Text>Gedwongen bekering</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_GARDE_NAME">
-			<Text>Napoleon's Elite</Text>
+			<Text>Elite van Napoleon</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_HOPLITE_NAME">
-			<Text>vingerkootje</Text>
+			<Text>Falanx</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_UBOAT_NAME">
 			<Text>Wolfsrudel</Text>
@@ -140,31 +140,31 @@
 			<Text>Furusiyya</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_SAMURAI_NAME">
-			<Text>samoerai</Text>
+			<Text>Samoerai</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_NO_FOREIGN_SPREAD_NAME">
 			<Text>Binnenlandse verspreiding</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ARCHAEOLOGIST_ENTER_FOREIGN_LANDS_NAME">
-			<Text>Voer buitenlandse landen in</Text>
+			<Text>Betreed buitenlands gebied</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_RELIGIOUS_CANNOT_ATTACK_NAME">
 			<Text>Vredestichter</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_FRIENDLY_TERRITORY_RELIGIOUS_NAME">
-			<Text>Voordeel vriendelijk territorium </Text>
+			<Text>Voordeel in bevriend gebied</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_RELIGIOUS_ENTER_FOREIGN_LANDS_NAME">
-			<Text>Negeert randen</Text>
+			<Text>Negeert grenzen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_RELIGIOUS_IGNORE_TERRAIN_COST_NAME">
-			<Text>Walk on Air</Text>
+			<Text>Lopen op lucht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ANTI_CAVALRY_DESCRIPTION">
-			<Text>+14 [ICON_Strength] Gevechtskracht tegen lichte cavalerie en zware cavalerie-eenheden.</Text>
+			<Text>+10 [ICON_Strength] gevechtskracht tegen lichte en zware cavalerie-eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ANTI_SPEAR_DESCRIPTION">
-			<Text>+10 [ICON_Strength] Gevechtskracht tegen eenheden tegen cavalerie.</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht tegen anticavalerie-eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_HEAVY_CHARIOT_DESCRIPTION">
 			<Text>+1 [ICON_Movement] verplaatsing bij een start in woestijn, vlakte, grasland of toendra.</Text>
@@ -173,7 +173,7 @@
 			<Text>Bos, regenwoud, heuvels en moeras kosten slechts 1 [ICON_Movement] verplaatsing. Ontgrendeld door de geloofsovertuiging Missionary Zeal.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_IGNORE_ZOC_DESCRIPTION">
-			<Text>Niet beïnvloed door vijandige controlezone.</Text>
+			<Text>Wordt niet beïnvloed door vijandelijke controlezones.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_LIGHT_CHARIOT_DESCRIPTION">
 			<Text>+2 [ICON_Movement] verplaatsing bij een start in woestijn, vlakte, grasland of toendra.</Text>
@@ -182,67 +182,67 @@
 			<Text>Kan niet in dezelfde beurt bewegen en aanvallen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_NO_OCEAN_DESCRIPTION">
-			<Text>Kan geen oceaanplaatsen betreden.</Text>
+			<Text>Kan geen oceaangebiedsdelen betreden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_CANNOT_ATTACK_DESCRIPTION">
 			<Text>Mag geen vijanden aanvallen; kan alleen verdedigen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_FRIENDLY_TERRITORY_COMBAT_DESCRIPTION">
-			<Text>Gevechtsbonus in vriendelijk gebied.</Text>
+			<Text>Gevechtsbonus in bevriend gebied.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ENABLE_WALL_ATTACK_DESCRIPTION">
-			<Text>Wanneer ze naast een vijandige stad liggen, raken de eenheden van de vijand de muren van de stad volledig beschadigd.</Text>
+			<Text>Naast een vijandelijke stad brengen melee-eenheden volledige schade toe aan de stadsmuren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BYPASS_WALLS_DESCRIPTION">
-			<Text>Wanneer ze naast een vijandelijke stad liggen, kunnen vriendelijke eenheden de stadsmuren omzeilen en de stad rechtstreeks aanvallen.</Text>
+			<Text>Naast een vijandelijke stad kunnen bevriende melee-eenheden de stadsmuren omzeilen en de stad rechtstreeks aanvallen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ANIT_SPEAR_DESCRIPTION">
-			<Text>+5 [ICON_Strength] Combat Strength vs. Spearmen and Pikemen.</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht tegen speerdragers en piekeniers.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_GRANT_RANGE_BONUS_DESCRIPTION">
-			<Text>+1 [ICON_Range] Bereik naar nabijgelegen ranged belegeringseenheden.</Text>
+			<Text>+1 [ICON_Range] reikwijdte voor nabijgelegen belegeringseenheden met afstandsaanval.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_UNOBSTRUCTED_VIEW_DESCRIPTION">
-			<Text>Kijkbereik onbelemmerd door het terrein.</Text>
+			<Text>Zicht wordt niet belemmerd door terrein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_OLIGARCHY_MELEE_BUFF_DESCRIPTION">
-			<Text>+4 [ICON_Strength] Gevechtskracht van de regering van de Oligarchie.</Text>
+			<Text>+4 [ICON_Strength] gevechtskracht door de regeringsvorm Oligarchie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_THEOCRACY_RELIGIOUS_BUFF_DESCRIPTION">
-			<Text>+5 [ICON_Religion] Religieuze kracht van de regering van de Theocratie.</Text>
+			<Text>+5 [ICON_Religion] religieuze kracht door de regeringsvorm Theocratie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_RELIGIOUS_ORDERS_BUFF_DESCRIPTION">
-			<Text>+5 [ICON_Religion] Religieuze kracht van het beleid voor religieuze orders.</Text>
+			<Text>+5 [ICON_Religion] religieuze kracht door het beleid Religieuze ordes.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_FASCISM_ATTACK_BUFF_DESCRIPTION">
-			<Text>+5 [ICON_Strength] Gevechtskracht bij aanvallen vanuit de fascistische regering.</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht bij aanvallen door de regeringsvorm Fascisme.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_COMMUNISM_DEFENSE_BUFF_DESCRIPTION">
-			<Text>+6 [ICON_Strength] Gevechtskracht bij het verdedigen van de communistische regering.</Text>
+			<Text>+6 [ICON_Strength] gevechtskracht bij verdedigen door de regeringsvorm Communisme.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_MEDIC_HEAL_DESCRIPTION">
-			<Text>+20 HP healing voor de eenheden van de speler binnen 1 gebiedsdeel.</Text>
+			<Text>+20 HP genezing voor de eenheden van de speler binnen 1 gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_STEALTH_DESCRIPTION">
-			<Text>Blijft verborgen van eenheden die zich op meer dan één afstand van elkaar bevinden.</Text>
+			<Text>Blijft verborgen voor eenheden die meer dan 1 gebiedsdeel verwijderd zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_SEE_HIDDEN_DESCRIPTION">
-			<Text>Onthul stealth-eenheden op de kaart wanneer dit toestel op een aangrenzend gebiedsdeel staat.</Text>
+			<Text>Onthult stealth-eenheden op de kaart binnen zichtbereik.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_COASTAL_RAID_DESCRIPTION">
-			<Text>De zeevarende eenheden van Harald Hardrada kunnen gebouwen en verbeteringen plunderen en civiele eenheden op kustgebieden veroveren.</Text>
+			<Text>Kan gebouwen en verbeteringen plunderen en burgereenheden gevangennemen in kustgebied.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BYPASS_COMBAT_UNIT_DESCRIPTION">
-			<Text>Aanvallen ondersteuningseenheden direct, zelfs als ze zich in een formatie met een gevechtseenheid bevinden.</Text>
+			<Text>Valt ondersteuningseenheden rechtstreeks aan, zelfs als ze in formatie zijn met een gevechtseenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_HEAL_NEUTRAL_TERRITORY_DESCRIPTION">
 			<Text>Kan genezen op neutraal terrein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_TRADE_ROUTE_PLUNDER_IMMUNITY_SEA_DESCRIPTION">
-			<Text>Op een watergebiedsdeel kan zijn [ICON_TradeRoute] handelsroute niet worden geplunderd door vijandelijke eenheden. Verkregen wanneer Suzerain van de stadstaat van Lissabon.</Text>
+			<Text>Op een watergebiedsdeel kan zijn [ICON_TradeRoute] handelsroute niet worden geplunderd door vijandelijke eenheden. Verkregen als suzerein van de stadstaat Lissabon.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BERSERKER_RAGE_DESCRIPTION">
-			<Text>+7 [ICON_Strength] aanvalskracht bij aanvallen, en -7 [ICON_Strength] aanvalskracht bij verdedigen.</Text>
+			<Text>+10 [ICON_Strength] gevechtskracht bij aanvallen.[NEWLINE][ICON_Bullet]-5 [ICON_Strength] gevechtskracht bij verdedigen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BERSERKER_MOVEMENT_DESCRIPTION">
 			<Text>+2 [ICON_Movement] verplaatsing als deze eenheid in vijandelijk gebied begint.</Text>
@@ -251,55 +251,55 @@
 			<Text>+1 [ICON_Movement] verplaatsing in kustwateren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_PRIZE_SHIPS_DESCRIPTION">
-			<Text>Kan verslagen vijandelijke zeevarende schepen vangen.</Text>
+			<Text>Kan verslagen vijandelijke schepen buitmaken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_CAPTIVE_WORKERS_DESCRIPTION">
-			<Text>Kan verslagen gevechtseenheden van vijandelijke beschavingen vangen en ze omzetten in bouwers.</Text>
+			<Text>Kan verslagen gevechtseenheden van vijandelijke beschavingen gevangennemen en in bouwers veranderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BALKAN_CAVALRY_DESCRIPTION">
-			<Text>+5 [ICON_Strength] Gevechtskracht voor zware en lichte cavalerie op heuvels als Suzerain van de stadstaat Preslav.</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht voor zware en lichte cavalerie op heuvels als suzerein van de stadstaat Preslav.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ALTITUDE_TRAINING_DESCRIPTION">
-			<Text>Zendelingen, inquisiteurs en apostelen kunnen sneller heuvels oversteken nadat ze naast het natuurlijke wonder van Mount Everest zijn gaan wonen.</Text>
+			<Text>Missionarissen, inquisiteurs en apostelen kunnen zich sneller over heuvels verplaatsen nadat ze naast het natuurlijk wonder Mount Everest zijn gekomen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_COSSACK_DESCRIPTION">
-			<Text>Kan bewegen na aanvallen. +5 [ICON_Strength] Gevechtskracht in je territorium of grenzend aan je territorium.</Text>
+			<Text>Kan zich verplaatsen na aanvallen.[NEWLINE][ICON_Bullet]+5 [ICON_Strength] gevechtskracht in of grenzend aan je gebied.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_REDCOAT_DESCRIPTION">
-			<Text>+10 [ICON_Strength] Gevechtskracht wanneer je vecht op een ander continent dan dat van je [ICON_Capital] Capital's. Geen uitstapkosten.</Text>
+			<Text>+10 [ICON_Strength] gevechtskracht op een ander continent dan dat van je [ICON_Capital] hoofdstad.[NEWLINE][ICON_Bullet]Ontschepen kost geen [ICON_Movement] verplaatsing.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_VARU_DESCRIPTION">
-			<Text>-5 [ICON_Strength] Gevechtskracht aan aangrenzende vijandelijke eenheden.</Text>
+			<Text>-5 [ICON_Strength] gevechtskracht voor aangrenzende vijandelijke eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_NAGAO_DESCRIPTION">
-			<Text>+10 [ICON_Strength] gevechtskracht wanneer je verdedigt tegen afstands-eenheden, door functies heen kunt kijken en door bos en regenwoud kunt bewegen zonder extra [ICON_Movement] verplaatsing.</Text>
+			<Text>+10 [ICON_Strength] gevechtskracht bij verdediging tegen afstandseenheden.[NEWLINE][ICON_Bullet]Kan door terreinkenmerken heen zien.[NEWLINE][ICON_Bullet]Kan zonder extra [ICON_Movement] verplaatsingskosten door bos en regenwoud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_CONQUISTADOR_DESCRIPTION">
-			<Text>+10 [ICON_Strength] Gevechtskracht als er een religieuze eenheid in dezelfde hex is. Als deze eenheid een stad vangt of grenst aan een stad wanneer deze wordt vastgelegd, zal de stad automatisch converteren naar de meerderheidsreligie van de Conquistador-speler.</Text>
+			<Text>+10 [ICON_Strength] gevechtskracht als er een religieuze eenheid op hetzelfde gebiedsdeel staat.[NEWLINE][ICON_Bullet]Als deze eenheid een stad verovert of naast een stad staat wanneer die wordt veroverd, wordt de stad automatisch bekeerd tot de meerderheidsreligie van de Conquistador-speler.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_GARDE_DESCRIPTION">
-			<Text>+10 [ICON_Strength] Gevechtskracht op hetzelfde continent als de [ICON_Capital] hoofdstad. +10 Grote algemene punten voor moorden.</Text>
+			<Text>+10 [ICON_Strength] gevechtskracht op hetzelfde continent als de [ICON_Capital] hoofdstad.[NEWLINE][ICON_Bullet]+10 [ICON_GreatGeneral] punten voor Grote Generaals voor gedode eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_HOPLITE_DESCRIPTION">
-			<Text>+10 [ICON_Strength] Gevechtskracht als er ten minste één Hoplite naast ligt.</Text>
+			<Text>+10 [ICON_Strength] gevechtskracht als er ten minste één andere hopliet naast staat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_UBOAT_DESCRIPTION">
-			<Text>+10 [ICON_Strength] Combat Strength in Ocean combat.</Text>
+			<Text>+10 [ICON_Strength] gevechtskracht in gevechten op de oceaan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ROUGH_RIDER_DESCRIPTION">
-			<Text>Als je een vijandelijke eenheid verslaat, verkrijg dan [ICON_Culture] Cultuur gelijk aan 50% van die basis [ICON_Strength] gevechtskracht wanneer je vecht op het continent van je [ICON_Capital] hoofdstad. +10 [ICON_Strength] Gevechtskracht bij gevechten op heuvels.</Text>
+			<Text>Als je een vijandelijke eenheid verslaat op het continent van je [ICON_Capital] hoofdstad, krijg je [ICON_Culture] cultuur gelijk aan 50% van de basis-[ICON_Strength] gevechtskracht van die eenheid.[NEWLINE][ICON_Bullet]+10 [ICON_Strength] gevechtskracht bij gevechten op heuvels.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_MUSTANG_DESCRIPTION">
-			<Text>Ontvangt een gevechtsbonus tegen vechters, heeft een uitgebreid aanvalsbereik en verdient meer ervaring met gevechten.</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht tegen jachtvliegtuigen.[NEWLINE][ICON_Bullet]+50% ervaring uit gevechten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_MAMLUK_DESCRIPTION">
 			<Text>Deze eenheid geneest elke beurt, zelfs na verplaatsing of een gevecht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_SAMURAI_DESCRIPTION">
-			<Text>Deze eenheid heeft geen last van vechtsancties als deze beschadigd is.</Text>
+			<Text>Deze eenheid heeft geen verminderde gevechtskracht als ze beschadigd is.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COMBAT_DIFFICULTY_SCALING">
-			<Text>+{Amount} bonus vanwege moeilijkheidsgraad.</Text>
+			<Text>+{Amount} [ICON_Strength] gevechtskracht vanwege de moeilijkheidsgraad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ANTI_CAVALRY_MODIFIER_DESCRIPTION">
 			<Text>+10 tegen cavalerie</Text>
@@ -308,142 +308,142 @@
 			<Text>+5 tegen jachtvliegtuigen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_HEAVY_CHARIOT_MODIFIER_DESCRIPTION">
-			<Text>+1 MP wanneer starten op open terrein.</Text>
+			<Text>+1 [ICON_Movement] verplaatsing bij een start op open terrein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_IGNORE_TERRAIN_COST_MODIFIER_DESCRIPTION">
 			<Text>Elk terrein kost 1 [ICON_Movement] verplaatsing.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_IGNORE_ZOC_MODIFIER_DESCRIPTION">
-			<Text>Niet beïnvloed door ZOC.</Text>
+			<Text>Wordt niet beïnvloed door controlezones.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_LIGHT_CHARIOT_MODIFIER_DESCRIPTION">
-			<Text>+2 MP wanneer starten op open terrein.</Text>
+			<Text>+2 [ICON_Movement] verplaatsing bij een start op open terrein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_NO_MOVE_AND_SHOOT_MODIFIER_DESCRIPTION">
-			<Text>Kan niet bewegen en aanvallen.</Text>
+			<Text>Kan niet aanvallen na verplaatsing.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_NO_OCEAN_MODIFIER_DESCRIPTION">
-			<Text>Kan geen oceaanstenen betreden.</Text>
+			<Text>Kan geen oceaangebiedsdelen betreden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_CANNOT_ATTACK_MODIFIER_DESCRIPTION">
 			<Text>Voorkomt dat de eenheid aanvalt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_FRIENDLY_TERRITORY_COMBAT_MODIFIER_DESCRIPTION">
-			<Text>Bonus in gevechten in vriendelijk gebied.</Text>
+			<Text>Bonus op [ICON_Strength] gevechtskracht in bevriend gebied.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ENABLE_WALL_ATTACK_MODIFIER_DESCRIPTION">
-			<Text>Hiermee kunnen gevechtseenheden muren aanvallen.</Text>
+			<Text>Hiermee kunnen melee-eenheden muren aanvallen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BYPASS_WALLS_MODIFIER_DESCRIPTION">
-			<Text>Staat melee eenheden toe om muren te mijden.</Text>
+			<Text>Hiermee kunnen melee-eenheden muren omzeilen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ANIT_SPEAR_MODIFIER_DESCRIPTION">
-			<Text>+10 Combat versus anti-cavalerie eenheden.</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht tegen anticavalerie-eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_GRANT_RANGE_BONUS_MODIFIER_DESCRIPTION">
-			<Text>+1 Aanvalsbereik voor nabijgelegen belegeringsartillerie.</Text>
+			<Text>+1 [ICON_Ranged] reikwijdte voor nabijgelegen belegeringsartillerie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_UNOBSTRUCTED_VIEW_MODIFIER_DESCRIPTION">
 			<Text>Onbelemmerd zicht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_OLIGARCHY_MELEE_BUFF_MODIFIER_DESCRIPTION">
-			<Text>+4 Vechten tegen Oligarchie</Text>
+			<Text>+4 [ICON_Strength] gevechtskracht door Oligarchie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_THEOCRACY_RELIGIOUS_BUFF_MODIFIER_DESCRIPTION">
-			<Text>+5 Combat from Theocracy</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht door Theocratie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_RELIGIOUS_ORDERS_BUFF_MODIFIER_DESCRIPTION">
-			<Text>+5 Gevechten tegen religieuze ordes</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht door Religieuze ordes</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_FASCISM_ATTACK_BUFF_MODIFIER_DESCRIPTION">
-			<Text>+5 Aanval van fascisme</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht bij aanvallen door Fascisme</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_COMMUNISM_DEFENSE_BUFF_MODIFIER_DESCRIPTION">
-			<Text>+4 Verdediging van het communisme</Text>
+			<Text>+4 [ICON_Strength] gevechtskracht bij verdedigen door Communisme</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_COMBAT_OTHER_RELIGION_DESCRIPTION">
-			<Text>+4 versus beschavingen na een andere religie.</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht tegen beschavingen die een andere religie volgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_COMBAT_WARS_OF_RELIGION">
-			<Text>Godsdienstoorlogen: +4 versus beschavingen na een andere religie.</Text>
+			<Text>Godsdienstoorlogen: +4 [ICON_Strength] gevechtskracht tegen beschavingen die een andere religie volgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_COMBAT_HOME_CONTINENT_DESCRIPTION">
-			<Text>+5 Vechten op het thuiscontinent.</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht op het thuiscontinent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_COMBAT_VS_CITY_STATES_DESCRIPTION">
-			<Text>+7 Combat versus stadstaten.</Text>
+			<Text>+7 [ICON_Strength] gevechtskracht tegen stadstaten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_COMBAT_LAND_ON_COAST_DESCRIPTION">
-			<Text>+5 Bestrijding van kustgrond</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht op kustgebied</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_COMBAT_SHALLOW_WATER_DESCRIPTION">
-			<Text>+5 Vecht in ondiepe wateren</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht in ondiep water</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_MEDIC_HEAL_MODIFIER_DESCRIPTION">
-			<Text>+ {1_Amount} HP-healing voor eenheden binnen 1 gebiedsdeel</Text>
+			<Text>+{1_Amount} HP genezing voor eenheden binnen 1 gebiedsdeel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_STRONG_WHEN_ATTACKING_DESCRIPTION">
-			<Text>+ {1_Amount} kracht bij aanvallen</Text>
+			<Text>+{1_Amount} [ICON_Strength] gevechtskracht bij aanvallen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_WEAK_WHEN_DEFENDING_DESCRIPTION">
 			<Text>{1_Amount} Gevechtskracht bij verdedigen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_PRIZE_SHIPS_MODIFIER_DESCRIPTION">
-			<Text>{1_Amount}% kans om vijand te veroveren.</Text>
+			<Text>{1_Amount}% kans om vijandelijk schip buit te maken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_CAPTIVE_WORKERS_MODIFIER_DESCRIPTION">
-			<Text>{1_Amount}% kans om vijand te veroveren</Text>
+			<Text>{1_Amount}% kans om vijand gevangen te nemen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BALKAN_CAVALRY_COMBAT_HILLS_MODIFIER_DESCRIPTION">
-			<Text>+ {1_Amount} Gevechtskracht tijdens gevechten in Hills</Text>
+			<Text>+{1_Amount} [ICON_Strength] gevechtskracht bij gevechten op heuvels</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_COSSACK_LOCAL_COMBAT_MODIFIER_DESCRIPTION">
-			<Text>+ {1_Amount} Gevechtskracht in je territorium of naast je territorium</Text>
+			<Text>+{1_Amount} [ICON_Strength] gevechtskracht in of naast je gebied</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_REDCOAT_FOREIGN_COMBAT_MODIFIER_DESCRIPTION">
-			<Text>+ {1_Amount} Gevechtskracht bij gevechten op een ander continent dan dat van je hoofdstad</Text>
+			<Text>+{1_Amount} [ICON_Strength] gevechtskracht bij gevechten op een ander continent dan dat van je hoofdstad</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_VARU_NEGATIVE_COMBAT_MODIFIER_DESCRIPTION">
-			<Text>{1_Amount} Gevechtskracht wanneer deze grenst aan een vijand Varu</Text>
+			<Text>{1_Amount} [ICON_Strength] gevechtskracht naast een vijandelijke Varu</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_NAGAO_RANGED_DEFENSE_MODIFIER_DESCRIPTION">
-			<Text>+ {1_Amount} Gevechtskracht bij het verdedigen van Ranged</Text>
+			<Text>+{1_Amount} [ICON_Strength] gevechtskracht bij verdediging tegen afstandsaanvallen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_CONQUISTADOR_SPECIFIC_UNIT_COMBAT_MODIFIER_DESCRIPTION">
-			<Text>+ {1_Amount} Gevechtskracht wanneer er een religieuze eenheid in dezelfde hex is</Text>
+			<Text>+{1_Amount} [ICON_Strength] gevechtskracht als er een religieuze eenheid op hetzelfde gebiedsdeel staat</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_GARDE_CONTINENT_COMBAT_MODIFIER_DESCRIPTION">
-			<Text>+ {1_Amount} Gevechtskracht op hetzelfde continent als je hoofdstad</Text>
+			<Text>+{1_Amount} [ICON_Strength] gevechtskracht op hetzelfde continent als je hoofdstad</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_HOPLITE_NEIGHBOR_COMBAT_MODIFIER_DESCRIPTION">
-			<Text>+ {1_Amount} Gevechtskracht naast een andere Hoplite</Text>
+			<Text>+{1_Amount} [ICON_Strength] gevechtskracht naast een andere hopliet</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_UBOAT_OCEAN_COMBAT_MODIFIER_DESCRIPTION">
-			<Text>+ {1_Amount} Gevechtskracht wanneer het gevecht op Ocean Terrain plaatsvindt</Text>
+			<Text>+{1_Amount} [ICON_Strength] gevechtskracht op oceaanterrein</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ROUGH_RIDER_BONUS_IN_HILLS_DESCRIPTION">
-			<Text>+ {1_Amount} om te vechten op heuvelachtig terrein</Text>
+			<Text>+{1_Amount} [ICON_Strength] gevechtskracht op heuvelterrein</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_NO_FOREIGN_SPREAD_DESCRIPTION">
-			<Text>Kunnen hun religie alleen verspreiden naar steden binnen hun rijk.</Text>
+			<Text>Kan de eigen religie alleen verspreiden naar steden binnen het eigen rijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_RELIGIOUS_CANNOT_ATTACK_DESCRIPTION">
-			<Text>Kan theologische strijd niet initiëren.</Text>
+			<Text>Kan geen theologische strijd beginnen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_FRIENDLY_TERRITORY_RELIGIOUS_DESCRIPTION">
-			<Text>Aanzienlijk voordeel van theologische strijd in hun rijk.</Text>
+			<Text>Aanzienlijk voordeel bij theologische strijd in het eigen rijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_RELIGIOUS_ENTER_FOREIGN_LANDS_DESCRIPTION">
-			<Text>Zelfs zonder Open Borders kan dit toestel een vreemd territorium betreden.</Text>
+			<Text>Zelfs zonder open grenzen kan deze eenheid buitenlands gebied betreden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_IGNORE_TERRAIN_COST_DESCRIPTION">
 			<Text>Bos, regenwoud, heuvels en moeras kosten slechts 1 [ICON_Movement] verplaatsing.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_IGNORE_CROSSING_RIVERS_COST_DESCRIPTION">
-			<Text>Negeer verplaatsingskosten voor rivierovergang.</Text>
+			<Text>Negeert de verplaatsingskosten voor het oversteken van rivieren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ARCHAEOLOGIST_ENTER_FOREIGN_LANDS_DESCRIPTION">
-			<Text>Zelfs zonder Open Borders kan dit toestel een vreemd territorium betreden.</Text>
+			<Text>Zelfs zonder open grenzen kan deze eenheid buitenlands gebied betreden.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>
