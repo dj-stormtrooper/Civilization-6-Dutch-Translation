@@ -1,0 +1,785 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SLOOP_NAME">
+      <Text>Sloep</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_BRIGANTINE_NAME">
+      <Text>Brigantijn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_GALLEON_NAME">
+      <Text>Galjoen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_TREASURE_FLEET_GOLD_SHIP_NAME">
+      <Text>Schatschip</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_TREASURE_FLEET_GUARD_SHIP_NAME">
+      <Text>Schatescorte</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_PIRATES_SCENARIO">
+      <Text>{LOC_PIRATES_MOD_DESCRIPTION_TUTORIAL}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_VICTORY_WIN_BLURB">
+      <Text>De dag is aan jou!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCORE_CATEGORY_TREASURE_NAME">
+      <Text>Schat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCORE_CATEGORY_INFAMOUS_PIRATES_NAME">
+      <Text>Beruchte piraten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCORE_CATEGORY_FIGHTING_NAME">
+      <Text>Vechten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCORE_CATEGORY_TREASURE_WORLDTEXT">
+      <Text>{1_Points} Schat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCORE_CATEGORY_INFAMOUS_PIRATES_WORLDTEXT">
+      <Text>{1_Points} Beruchte piraten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCORE_CATEGORY_FIGHTING_WORLDTEXT">
+      <Text>{1_Points} Vechten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HUD_RIBBON_SCORE">
+      <Text>Totale beruchtheid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HUD_UNIT_PANEL_CREW">
+      <Text>Bemanning</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_BRIGANTINE_NAME">
+      <Text>Brigantijn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_PIRATES_SILENT_RUNNING_NAME">
+      <Text>Koperen romp</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_PIRATES_WOLFPACK_NAME">
+      <Text>Piratencode</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_PIRATES_BOARDING_NAME">
+      <Text>Draaibas</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_PIRATES_HOMING_TORPEDOES_NAME">
+      <Text>Ontploffende kogels</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_PIRATES_OBSERVATION_NAME">
+      <Text>Venetiaanse kijker</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_PIRATES_LOOT_NAME">
+      <Text>Vuursteenmusketten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_ABILITY_NOT_ENOUGH_MOVEMENT">
+      <Text>[COLOR:Red]Niet genoeg [ICON_Movement] verplaatsingspunten beschikbaar.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VISIT_TAVERN_TOOLTIP">
+      <Text>Taveerne bezoeken[NEWLINE][NEWLINE]Bezoek een taveerne in de haven om bemanning te werven en een nieuwe opdracht te ontdekken. Kan alleen naast een koloniaal stadscentrum</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VISIT_TAVERN_WORLDTEXT">
+      <Text>+1 bemanning</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VISIT_TAVERN_NOT_ADJACENT_TT">
+      <Text>[COLOR:Red]Niet naast een koloniaal stadscentrum.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CAREENING_TOOLTIP">
+      <Text>Krengen[NEWLINE][NEWLINE]Voer noodreparaties uit in ondiep water. Verbruik [ICON_Movement] verplaatsing in ruil voor snel herstel. De hoeveelheid herstel hangt af van de verbruikte [ICON_Movement] verplaatsing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CAREENING_WORLDTEXT">
+      <Text>Zet je schouders eronder! We kunnen haar redden!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CAREENING_NO_DAMAGE_TOOLTIP">
+      <Text>[COLOR:Red]Kan niet krengen zonder schade.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CAREENING_NO_MOVEMENT_TOOLTIP">
+      <Text>[COLOR:Red]Krengen kost [ICON_Movement] verplaatsingspunten.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CAREENING_ENEMY_TERRITORY_TOOLTIP">
+      <Text>[COLOR:Red]Kan niet krengen in vijandelijk gebied.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CAREENING_DEEP_WATER_TOOLTIP">
+      <Text>[COLOR:Red]Krengen kan alleen in ondiep water.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CAPTURE_BOAT_TOOLTIP">
+      <Text>Schip buitmaken[NEWLINE][NEWLINE]Gebruik een bemanning om een beschadigd vijandelijk schip buit te maken en aan je vloot toe te voegen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CAPTURE_BOAT_WORLDTEXT">
+      <Text>Ze is van ons!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SHORE_PARTY_TOOLTIP">
+      <Text>Landingsploeg[NEWLINE][NEWLINE]Zet een bemanning aan land.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SHORE_PARTY_WORLDTEXT">
+      <Text>In de boten, smerige bilgeratten!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SHORE_PARTY_NO_LAND_TOOLTIP">
+      <Text>[COLOR:Red]Niet naast land.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SHORE_PARTY_EMBARK_TOOLTIP">
+      <Text>Inschepen[NEWLINE][NEWLINE]Laat de landingsploeg terugkeren naar de bemanning van een aangrenzend marineschip.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SHORE_PARTY_EMBARK_WORLDTEXT">
+      <Text>Klaar om te vertrekken, kapitein!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SHORE_PARTY_EMBARK_NO_SHIP_TOOLTIP">
+      <Text>[COLOR:Red]Niet naast een marineschip.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BURY_TREASURE_TOOLTIP">
+      <Text>Schat begraven[NEWLINE][NEWLINE]Begraaf 600 goud voor 30 [ICON_TreasureScore] schatpunten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BURY_TREASURE_TREASURE_IN_WAY_TOOLTIP">
+      <Text>[COLOR:Red]Je kunt geen schat boven op een andere schatkist begraven.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BURY_TREASURE_NOT_HERE_TOOLTIP">
+      <Text>[COLOR:Red]Je kunt hier geen schat begraven.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BURY_TREASURE_WORLDTEXT">
+      <Text>Hier vinden ze 'm nooit!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAVAL_FIELD_REPAIRS_NAME">
+      <Text>Veldreparaties</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAVAL_FIELD_REPAIRS_DESCRIPTION">
+      <Text>Veldreparaties herstellen zeevarende eenheden op zee voortdurend.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DREAD_PIRATE_PASSIVE_NAME">
+      <Text>Gebaad in bloed en ijzer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DREAD_PIRATE_PASSIVE_DESCRIPTION">
+      <Text>+10 [ICON_Gold] goud telkens als de eenheid een gevecht aangaat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DREAD_PIRATE_PASSIVE_COMBAT_GOLD">
+      <Text>+{1_Amount} [ICON_Gold]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_DREAD_PIRATE_UNIT_ACTIVE_NAME">
+      <Text>Over de plank</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_DREAD_PIRATE_UNIT_ACTIVE_DESCRIPTION">
+      <Text>De bemanning is geïnspireerd doordat ze vijanden over de plank zag lopen.[NEWLINE]+3 [ICON_Movement] verplaatsing. +5 [ICON_Strength] gevechtskracht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DREAD_PIRATE_UNIT_ACTIVE_TOOLTIP">
+      <Text>Over de plank[NEWLINE][NEWLINE]Inspireer je bemanning door de bemanning van een schip dat je kunt buitmaken over de plank te laten lopen. Over de plank geeft 5 beurten lang +3 [ICON_Movement] verplaatsing en +5 [ICON_Strength] gevechtskracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DREAD_PIRATE_ACTIVE_ACTIVATED_WORLDTEXT">
+      <Text>Naar de plank! En door naar de afgrond.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DREAD_PIRATE_ACTIVE_DEACTIVATED_WORLDTEXT">
+      <Text>De bemanning ziet er verveeld en onbetrouwbaar uit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DREAD_PIRATE_ACTIVE_ACTIVATED_TT">
+      <Text>Over de plank is actief. Resterende beurten: {1_turnsRemaining}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DREAD_PIRATE_ACTIVE_RECHARGING_TT">
+      <Text>[COLOR:Red]Over de plank laadt op. Resterende beurten: {1_turnsRemaining}[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PRIVATEER_UNIT_ACTIVE_TOOLTIP">
+      <Text>Breng haar thuis[NEWLINE][NEWLINE]Maak een vijandelijk schip buit en draag het over aan je beschermheer voor +5 [ICON_PirateScore] punten voor beruchte piraat en +100 [ICON_Gold] goud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PRIVATEER_ACTIVE_ACTIVATED_WORLDTEXT">
+      <Text>Weer een voor de Kroon!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PRIVATEER_ACTIVE_ACTIVATED_TT">
+      <Text>Breng haar thuis is actief. Resterende beurten: {1_turnsRemaining}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PRIVATEER_ACTIVE_RECHARGING_TT">
+      <Text>[COLOR:Red]Breng haar thuis laadt op. Resterende beurten: {1_turnsRemaining}[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SWASHBUCKLER_UNIT_ACTIVE_NAME">
+      <Text>Tegen de wind in kruisen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SWASHBUCKLER_UNIT_ACTIVE_DESCRIPTION">
+      <Text>2x [ICON_Movement] verplaatsing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SWASHBUCKLER_UNIT_ACTIVE_TOOLTIP">
+      <Text>Tegen de wind in kruisen[NEWLINE][NEWLINE]2x [ICON_Movement] verplaatsing in deze en de volgende beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SWASHBUCKLER_ACTIVE_ACTIVATED_WORLDTEXT">
+      <Text>Klaar om te wenden, roer aan lij! Zet je schrap!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SWASHBUCKLER_ACTIVE_DEACTIVATED_WORLDTEXT">
+      <Text>Aye, wenden maar. Gun haar even rust.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SWASHBUCKLER_ACTIVE_ACTIVATED_TT">
+      <Text>Kruist tegen de wind in. Resterende beurten: {1_turnsRemaining}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SWASHBUCKLER_ACTIVE_RECHARGING_TT">
+      <Text>[COLOR:Red]Tegen de wind in kruisen laadt op. Resterende beurten: {1_turnsRemaining}[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOARDER_UNIT_ACTIVE_TOOLTIP">
+      <Text>Kettingkogel[NEWLINE][NEWLINE]Zet een vijandelijke zeevarende eenheid één beurt vast.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOARDER_ACTIVE_RECHARGING_TT">
+      <Text>[COLOR:Red]Kettingkogel laadt op. Resterende beurten: {1_turnsRemaining}[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOARDER_ACTIVE_ACTIVATED_WORLDTEXT">
+      <Text>Richt op hun zeilen! Vuur de kettingkogel af!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_CHAINSHOT_MOVE_LOCKED_NAME">
+      <Text>Verlamd door kettingkogel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_CHAINSHOT_MOVE_LOCKED_DESCRIPTION">
+      <Text>Kan door een kettingkogel niet bewegen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITOPERATION_PILLAGE_DISABLED_TT_OWN_TREASURE">
+      <Text>[COLOR:Red]Je kunt je eigen schat niet plunderen![ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITOPERATION_VISIT_TAVERN_RECHARGING_TT">
+      <Text>[COLOR:Red]De taveerne is nog niet hersteld van je vorige bezoek. Resterende beurten: {1_turnsRemaining}[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITOPERATION_CAPTURE_BOAT_NO_CREW_TT">
+      <Text>[COLOR:Red]Niet genoeg bemanning beschikbaar![ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITOPERATION_CAPTURE_BOAT_NO_DAMAGE_TT">
+      <Text>[COLOR:Red]Het vijandelijke schip moet zwaarder beschadigd zijn![ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITOPERATION_CAPTURE_BOAT_FLAGSHIP_TT">
+      <Text>[COLOR:Red]Vlaggenschepen en beruchte piraten kunnen niet worden buitgemaakt.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITOPERATION_SHORE_PARTY_NO_CREW_TT">
+      <Text>[COLOR:Red]Niet genoeg bemanning beschikbaar![ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITOPERATION_EMBARK_NO_SHIP_TT">
+      <Text>[COLOR:Red]Niet naast een schip.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITOPERATION_BURY_TREASURE_NO_GOLD_TT">
+      <Text>[COLOR:Red]Niet genoeg goud.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITOPERATION_BURY_TREASURE_NO_LAND_TT">
+      <Text>[COLOR:Red]Je kunt een schat alleen op land begraven.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITOPERATION_BURY_TREASURE_ALREADY_IMPROVED_TT">
+      <Text>[COLOR:Red]Je kunt een schat alleen op een leeg gebiedsdeel begraven.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITOPERATION_BURY_TREASURE_OWNED_PLOT_TT">
+      <Text>[COLOR:Red]Je kunt een schat alleen begraven op een gebiedsdeel zonder eigenaar.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FLAGSHIP_NAME">
+      <Text>Vlaggenschip</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FLAGSHIP_DESCRIPTION">
+      <Text>Dit schip is het vlaggenschip van je vloot.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_PIRATES_NAME">
+      <Text>Landingsploeg</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_PIRATES_DESCRIPTION">
+      <Text>Rondzwervende bende piraten aan land.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DREAD_PIRATE_UNIT_ACTIVE_COMBAT_BONUS_MODIFIER">
+      <Text>+{1_Amount} Over de plank</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_KRAKANNONS_COMBAT_BONUS_MODIFIER">
+      <Text>+{1_Amount} Krakanonnen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SKULL_FIRESHOT_MODIFIER">
+      <Text>+{1_Amount} Krijsende schedelvuurkogel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATE_HENRY_MORGAN">
+      <Text>Henry Morgan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATE_BLACKBEARD">
+      <Text>Zwartbaard</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATE_CAPTAIN_KIDD">
+      <Text>Kapitein Kidd</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATE_JEAN_LAFITTE">
+      <Text>Jean Lafitte</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATE_STEDE_BONNET">
+      <Text>Stede Bonnet</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATE_LOLONNAIS">
+      <Text>l'Olonnais</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATE_ROC_BRASILIANO">
+      <Text>Rock Brasiliano</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATE_BART_ROBERTS">
+      <Text>Bart Roberts</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATE_JACK_RACKHAM">
+      <Text>Jack Rackham</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_BURIED_TREASURE_NAME">
+      <Text>Begraven schat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_FLOATING_TREASURE_NAME">
+      <Text>Drijvende schat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NEW_BURIED_TREASURE_MESSAGE">
+      <Text>Schatkaart van {1_playerName} gevonden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NEW_BURIED_TREASURE_SUMMARY">
+      <Text>Je hebt een kaart ontdekt naar de schat van {1_playerName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TREASURE_LOCATED_MESSAGE">
+      <Text>Schat gevonden!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TREASURE_LOCATED_SUMMARY">
+      <Text>Je hebt de schat gevonden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NEW_INFAMOUS_PIRATE_MESSAGE">
+      <Text>Beruchte piraat gezien!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NEW_INFAMOUS_PIRATE_SUMMARY">
+      <Text>Je hebt geruchten gehoord over een beruchte piraat die in dit gebied vaart.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_INFAMOUS_PIRATE_DEFEATED_MESSAGE">
+      <Text>{1_InfamousPirateName} gezonken!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_INFAMOUS_PIRATE_DEFEATED_SUMMARY">
+      <Text>Het nieuws gaat rond dat {1_InfamousPirateName} is verslagen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NEW_TREASURE_FLEET_MESSAGE">
+      <Text>Nieuwe schatvloot</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NEW_TREASURE_FLEET_SUMMARY">
+      <Text>Er is een nieuwe schatvloot naar Europa vertrokken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TREASURE_MAP_PILLAGED_MESSAGE">
+      <Text>Schat geplunderd!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TREASURE_MAP_PILLAGED_SUMMARY">
+      <Text>Iemand was ons bij deze schat voor!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_YOUR_TREASURE_PILLAGED_MESSAGE">
+      <Text>Schat gestolen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_YOUR_TREASURE_PILLAGED_SUMMARY">
+      <Text>Een andere piraat heeft je begraven schat opgegraven en meegenomen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_LETTER_OF_MARQUE_MESSAGE">
+      <Text>{1_CivAdjective} kaperbrief</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_LETTER_OF_MARQUE_SUMMARY">
+      <Text>Onze majesteit heeft besloten ons een kaperbrief te verlenen. We plunderen de zeeën nu in naam van {1_CivShortName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NEW_RELIC_MESSAGE">
+      <Text>{1_relicName} verkregen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NEW_RELIC_SUMMARY">
+      <Text>Je hebt op je reizen een krachtig relikwie ontdekt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVERNMENT_PIRATE_KING_NAME">
+      <Text>Piratenkoning</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_SINGING_TOPMEN_NAME">
+      <Text>Zingende marsgasten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_SINGING_TOPMEN_DESCRIPTION">
+      <Text>Marsgasten, de mannen die hoog boven het dek in het want werken, staan bekend om hun liederen, en jij hebt een paar uitstekende zangers ingehuurd. Shanty's verdrijven de somberheid van de mist, verzachten de angst op stormachtige zeeën en laten windstille dagen sneller voorbijgaan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_SINGING_TOPMEN_NAME">
+      <Text>Zingende marsgasten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_SINGING_TOPMEN_DESCRIPTION">
+      <Text>Verlaagt de onderhoudskosten met 3 per eenheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_CURSED_PIECES_OF_EIGHT_NAME">
+      <Text>Vervloekte gelukszilverstukken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_CURSED_PIECES_OF_EIGHT_DESCRIPTION">
+      <Text>Ze zeggen dat ene kapitein Cleveland deze uit het ruim van een Spaans galjoen haalde, maar ze in een duel verloor. De winnaar was een tijdje rijk, maar werd vergiftigd door een versmade geliefde, die een taveerne in Tortuga had tot ze de pokken kreeg, enzovoort. Deze munten brachten geluk, en ongeluk, en nu zijn ze van jou.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_CURSED_PIECES_OF_EIGHT_NAME">
+      <Text>Vervloekte gelukszilverstukken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_CURSED_PIECES_OF_EIGHT_DESCRIPTION">
+      <Text>+3 goud onderhoud per eenheid (grotere kans op muiterij); elke beurt 3% rente op de goudreserve.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_CRATES_OF_RUM_NAME">
+      <Text>Kratten rum</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_CRATES_OF_RUM_DESCRIPTION">
+      <Text>Een heel okshoofd matrozentroost! Dit levert in de havens die we aandoen aardig wat centen op.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_CRATES_OF_RUM_NAME">
+      <Text>Kratten rum</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_CRATES_OF_RUM_DESCRIPTION">
+      <Text>+10 [ICON_Gold] goud per beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_CAPTAIN_KIDD_JOURNAL_NAME">
+      <Text>Dagboek van kapitein William Kidd</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_CAPTAIN_KIDD_JOURNAL_DESCRIPTION">
+      <Text>Het dagboek van de legendarische kapitein! Met misschien wel de plekken van zijn begraven voorraden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_CAPTAIN_KIDD_JOURNAL_NAME">
+      <Text>Dagboek van kapitein William Kidd</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_CAPTAIN_KIDD_JOURNAL_DESCRIPTION">
+      <Text>50% kans om bij een bezoek aan een taveerne een extra schatkaart te vinden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_LOLONNAIS_CUTLERY_NAME">
+      <Text>Bestek van l'Olonnais</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_LOLONNAIS_CUTLERY_DESCRIPTION">
+      <Text>Een fraai eetservies dat de gevreesde piraat bij zijn feestmalen gebruikte. Rond het heft van het mes zit een roestige vlek die er niet uit gaat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_LOLONNAIS_CUTLERY_NAME">
+      <Text>Bestek van l'Olonnais</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_LOLONNAIS_CUTLERY_DESCRIPTION">
+      <Text>Ontvang [ICON_gold] goud op basis van de [ICON_Strength] gevechtskracht van verslagen eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_KRAKANNONS_NAME">
+      <Text>Krakanonnen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_KRAKANNONS_DESCRIPTION">
+      <Text>Kronkelende ijzeren lopen en alle razernij van het zeebeest! Kanonnen gesmeed door Davy Jones zelf!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_KRAKANNONS_NAME">
+      <Text>Krakanonnen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_KRAKANNONS_DESCRIPTION">
+      <Text>+1 [ICON_range] bereik voor sloepen en brigantijnen. +5 [ICON_Strength] gevechtskracht voor zeevarende eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_JOLLY_ROGERS_NAME">
+      <Text>Jolly Rogers van Jack Rackham</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_JOLLY_ROGERS_DESCRIPTION">
+      <Text>De zwarte vlag van de verschrikking zelf. De meeste toonden een doodshoofd, of een bloedend hart met een pijl erdoor. De naam komt misschien van het Franse "rouge", naar een rode vlag, of van een bijnaam van de duivel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_JOLLY_ROGERS_NAME">
+      <Text>Jolly Rogers van Jack Rackham</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_JOLLY_ROGERS_DESCRIPTION">
+      <Text>Ontvang 50 [ICON_Gold] goud extra bij het plunderen van een handelsschip. Laat de vlaggen op je schepen er rafeliger uitzien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_BLACKBEARD_FUSE_NAME">
+      <Text>Kort lontje van Zwartbaard</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_BLACKBEARD_FUSE_DESCRIPTION">
+      <Text>De gevreesde piraat stopte deze in zijn baard en stak ze aan om zijn vijanden bang te maken. Misschien was dat niet eens nodig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_BLACKBEARD_FUSE_NAME">
+      <Text>Kort lontje van Zwartbaard</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_BLACKBEARD_FUSE_DESCRIPTION">
+      <Text>Aanvallen van zeevarende eenheden geven vijandelijke schepen de volgende beurt -2 [ICON_Movement] verplaatsing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_BONNY_PISTOLS_NAME">
+      <Text>Bonny's paar pistolen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_BONNY_PISTOLS_DESCRIPTION">
+      <Text>Anne Bonny, geboren als Anne Fulford, was de minnares van de piraat Calico Jack. Maar toen ze zich met Mary Read verenigde, dumpten ze Jack en voeren ze samen uit. Dit zijn haar pistolen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_BONNY_PISTOLS_NAME">
+      <Text>Bonny's paar pistolen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_BONNY_PISTOLS_DESCRIPTION">
+      <Text>+1 extra aanval voor alle eenheden. Alle eenheden kunnen zich na een aanval nog verplaatsen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_SKULL_FIRESHOT_NAME">
+      <Text>Krijsende schedelvuurkogel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_SKULL_FIRESHOT_DESCRIPTION">
+      <Text>Geen echte schedel, maar een slim gemaakte ijzeren kanonskogel. Maar vertel dat maar eens aan je bange, bijgelovige vijanden op zee als ze deze dingen op zich af zien vliegen, met vuur uit oogkassen en mond en een krijsend gefluit …</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_SKULL_FIRESHOT_NAME">
+      <Text>Krijsende schedelvuurkogel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_SKULL_FIRESHOT_DESCRIPTION">
+      <Text>+3 [ICON_Strength] gevechtskracht voor marineschepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_FISHING_FLOATS_NAME">
+      <Text>Windvisdrijvers van de Noordzee</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_FISHING_FLOATS_DESCRIPTION">
+      <Text>Een snoer van kleurige glazen visdrijvers, bijeengehouden met netwerk. Deze "heksenbollen" worden al zo lang op de handelsroutes van de Noordzee gebruikt dat ze de winden van die zee bevatten en erdoor betoverd zijn. Hang ze aan de ra's van een schip en ze gloeien, en vullen de zeilen zelfs op de windstilste dagen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_FISHING_FLOATS_NAME">
+      <Text>Windvisdrijvers van de Noordzee</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_FISHING_FLOATS_DESCRIPTION">
+      <Text>+2 [ICON_Movement] verplaatsing voor marineschepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_ENGLISH_POINTER_NAME">
+      <Text>Boegbeeld Engelse pointer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_ENGLISH_POINTER_DESCRIPTION">
+      <Text>De hond wijst en houdt een lantaarn vast die uit zijn bek hangt. De lantaarn gloeit op mysterieuze wijze feller naarmate het boegbeeld meer in de richting van het dichtstbijzijnde schip wijst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_ENGLISH_POINTER_NAME">
+      <Text>Boegbeeld Engelse pointer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_ENGLISH_POINTER_DESCRIPTION">
+      <Text>Elk schip voelt het dichtstbijzijnde ongeziene schip binnen 20 gebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_BLACK_SPOT_NAME">
+      <Text>Brandijzer Zwarte Vlek</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_BLACK_SPOT_DESCRIPTION">
+      <Text>Met dit ijzer kun je je vijanden merken met een vloek die hen over de zeeën achtervolgt. Zolang de vloek duurt, is hij er niet af te wassen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_BLACK_SPOT_NAME">
+      <Text>Brandijzer Zwarte Vlek</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_BLACK_SPOT_DESCRIPTION">
+      <Text>+10 [ICON_Strength] gevechtskracht in gevechten tegen boekaniers of beruchte piraten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_DOWSING_ROD_NAME">
+      <Text>Wichelroede</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_RELIC_DOWSING_ROD_DESCRIPTION">
+      <Text>De wichelroede van een boer, door bijgelovige lieden gebruikt om water te vinden. Met een draaitje hier en daar wijst hij misschien naar goud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_DOWSING_ROD_NAME">
+      <Text>Wichelroede</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RELIC_DOWSING_ROD_DESCRIPTION">
+      <Text>Elk schip voelt de dichtstbijzijnde schatkist binnen 20 gebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKBEARD_FUSE_NAME">
+      <Text>Kort lontje van Zwartbaard</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKBEARD_FUSE_DESCRIPTION">
+      <Text>Aanvallen geven de getroffen eenheid de volgende beurt -2 [ICON_Movement] verplaatsing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_KRAKANNONS_RANGE_BONUS_NAME">
+      <Text>Bereikbonus Krakanonnen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_KRAKANNONS_RANGE_BONUS_DESCRIPTION">
+      <Text>+1 [ICON_range] bereik</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_KRAKANNONS_COMBAT_BONUS_NAME">
+      <Text>Gevechtsbonus Krakanonnen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_KRAKANNONS_COMBAT_BONUS_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BONNY_PISTOLS_NUM_ATTACKS_NAME">
+      <Text>Bonny's paar pistolen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BONNY_PISTOLS_NUM_ATTACKS_DESCRIPTION">
+      <Text>+1 extra aanval per beurt als [ICON_Movement] verplaatsing dit toestaat. Kan zich verplaatsen na aanvallen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SKULL_FIRESHOT_NAME">
+      <Text>Krijsende schedelvuurkogel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SKULL_FIRESHOT_DESCRIPTION">
+      <Text>+3 [ICON_Strength] gevechtskracht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FISHING_FLOATS_NAME">
+      <Text>Windvisdrijvers van de Noordzee</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FISHING_FLOATS_DESCRIPTION">
+      <Text>+2 [ICON_Movement] verplaatsing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIC_SCREEN_TITLE">
+      <Text>Piratenrelikwieën</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIC_SCREEN_CHOOSE_RELIC">
+      <Text>Kies een relikwie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIC_SCREEN_ACTIVE_RELICS">
+      <Text>Actieve relikwieën</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIC_SCREEN_ASSIGN_ALL_RELICS">
+      <Text>Alle relikwieën toewijzen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIC_SCREEN_CONFIRM_RELICS">
+      <Text>Relikwieën bevestigen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIC_SCREEN_DRAG_RELIC_TEXT">
+      <Text>Sleep een relikwie hierheen om het te plaatsen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIC_POPUP_RELIC_FOUND">
+      <Text>Relikwie gevonden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIC_POPUP_CHANGE_RELIC">
+      <Text>Relikwie uitrusten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIC_POPUP_UNLOCKED_BY_RELIC">
+      <Text>Ontgrendeld door dit relikwie:</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TAVERN_AVAILABLE">
+      <Text>Je kunt deze taveerne bezoeken!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TAVERN_COOLDOWN">
+      <Text>De rum is op! [NEWLINE] Kom terug over {1_Turns: plural 1?{1_turns} beurt; other?{1_Turns} beurten;}!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_CITY_SACKED">
+      <Text>Er stijgt nog rook op uit de stad.[NEWLINE]Je kunt haar opnieuw plunderen over {1_Turns: plural 1?{1_turns} beurt; other?{1_Turns} beurten;}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_CITY_NOT_SACKED">
+      <Text>Deze stad is rijp voor de oogst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_MORALE_TRACKER_TITLE">
+      <Text>[ICON_GoldLarge]Moreel van de bemanning[ICON_GoldLarge]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_MORALE_TRACKER_GOLD">
+      <Text>Goud: {1_totalGold}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_MORALE_TRACKER_GOLD_USAGE">
+      <Text>Per beurt: {1_usagePerTurn}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_MORALE_TRACKER_MUTINY_TURNS">
+      <Text>Muiterij dreigt over {1_Turns: plural 1?{1_turns} beurt; other?{1_Turns} beurten;}!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_MORALE_TRACKER_PROFIT">
+      <Text>Onze schat groeit, maten!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_MORALE_TRACKER_STABLE">
+      <Text>Onze schatkist is stabiel!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_MORALE_TRACKER_TOTAL_MUTINY_TURNS">
+      <Text>Totale muiterij over {1_Turns: plural 1?{1_turns} beurt; other?{1_Turns} beurten;}!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_MORALE_TRACKER_NO_MORE_UNITS">
+      <Text>Je vloot is leeg!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_PLOT_TOOLTIP_TREASURE_MAP">
+      <Text>Ho ho, me maten! We ruiken goud op de wind, jazeker!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_PLOT_TOOLTIP_INFAMOUS_PIRATE">
+      <Text>[COLOR_RED]Daar is het kielzog van een boekanier in het schuim. Ze zijn dichtbij![ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_PLOT_TOOLTIP_TREASURE_FLEET">
+      <Text>We liggen precies op de route van een schatvloot!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_PLOT_TOOLTIP_TREASURE_OWNER">
+      <Text>Schat van {1_OwnerName}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_PLOT_TOOLTIP_TREASURE_OWNER_NONE">
+      <Text>Schat van een beruchte piraat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DEFEAT_PIRATE_NAME">
+      <Text>Vloot verloren!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DEFEAT_PIRATE_TEXT">
+      <Text>De zee eist op wat van haar is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DEFEAT_COLONIAL_NAME">
+      <Text>Koloniale mogendheid verslagen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DEFEAT_COLONIAL_TEXT">
+      <Text>Koloniale mogendheden horen niet verslagen te kunnen worden. Hoe heeft de Admiraal van het Zwart de reus geveld?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_GRANT_GOLD_WORLD_TEXT">
+      <Text>[COLOR_FLOAT_GOLD]+{1_Amount} [ICON_Gold][ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_SACKED_WORLDTEXT">
+      <Text>De muren storten in! Het goud is van ons!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_RECENTLY_SACKED_WORLDTEXT">
+      <Text>Yarr, hier is geen goud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNKNOWN_TREASURE_OWNER">
+      <Text>Onbekende piraat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_BUCCANEER_DESCRIPTION">
+      <Text>Boekaniers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_VERA_CRUZ">
+      <Text>Vera Cruz</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_VILLA_HERMOSA">
+      <Text>Villa Hermosa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_CAMPECHE">
+      <Text>Campeche</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LA_HABANA">
+      <Text>Havana</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ST_AUGUSTINE">
+      <Text>St. Augustine</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SANTA_CATALINA">
+      <Text>Santa Catalina</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PUERTO_BELLO">
+      <Text>Puerto Bello</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_NOMBRE_DE_DIOS">
+      <Text>Nombre de Dios</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_RIO_DE_LA_HACHA">
+      <Text>Rio de la Hacha</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PURTO_CABELLO">
+      <Text>Puerto Cabello</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_GIBRALTAR">
+      <Text>Gibraltar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MARGARITA">
+      <Text>Margarita</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_TRINIDAD">
+      <Text>Trinidad</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SANTO_DOMINGO">
+      <Text>Santo Domingo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SANTIAGO">
+      <Text>Santiago</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PORT_ROYAL">
+      <Text>Port Royal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ST_KITTS">
+      <Text>Saint Kitts</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ANTIGUA">
+      <Text>Antigua</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BARBADOS">
+      <Text>Barbados</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_NASSAU">
+      <Text>Nassau</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ELUTHERA">
+      <Text>Eleuthera</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_GRAND_BAHAMA">
+      <Text>Grand Bahama</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_NEVIS">
+      <Text>Nevis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ST_MARTIN">
+      <Text>Sint Maarten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ST_EUSTATIUS">
+      <Text>Sint Eustatius</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_CURACAO">
+      <Text>Curaçao</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ARUBA">
+      <Text>Aruba</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BONAIRE">
+      <Text>Bonaire</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SABA">
+      <Text>Saba</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_FLORIDA_KEYS">
+      <Text>Florida Keys</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_TORTUGA">
+      <Text>Tortuga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PORT_DE_PAIX">
+      <Text>Port-de-Paix</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LEOGANE">
+      <Text>Leogane</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PETIT_GOAVE">
+      <Text>Petit Goave</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MONTSERRAT">
+      <Text>Montserrat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_GUADELOUPE">
+      <Text>Guadeloupe</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MARTINIQUE">
+      <Text>Martinique</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

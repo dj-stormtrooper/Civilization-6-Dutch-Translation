@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_ERA_INDUSTRIAL_DESCRIPTION">
+      <Text>In dit scenario voer je het bevel over het leger van Frankrijk of Duitsland in de eerste maand van de Eerste Wereldoorlog. Je hebt een enorm leger dat klaarstaat om toe te slaan, een industriële natie die het kan steunen, en maar 40 beurten om Parijs te veroveren of te verdedigen. Kun jij zegevieren in het grootste treffen dat de wereld ooit heeft gezien? Of word je overweldigd door oorlogvoering op deze schaal en met deze snelheid?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_NAME">
+      <Text>Oorlogsmachine</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_SCORE_VICTORY_NAME">
+      <Text>Oorlogsmachine-overwinning</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_SCORE_VICTORY_TT">
+      <Text>Als Duitsland moet je Parijs binnen de tijdslimiet veroveren. Als Frankrijk moet je Parijs tegen verovering verdedigen tot de tijd om is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VICTORY_WARMACHINE_SCENARIO_NAME">
+      <Text>Oorlogsmachine-overwinning</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VICTORY_WARMACHINE_SCENARIO_TEXT">
+      <Text>Je bent als overwinnaar uit je veldtocht gekomen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VICTORY_WARMACHINE_SCENARIO_TT">
+      <Text>Winnen als Duitsland: verover Parijs voordat de tijd om is. Winnen als Frankrijk: verdedig Parijs tegen verovering tot de tijd om is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAPSIZE_WARMACHINE_SCENARIO_NAME">
+      <Text>Westfront WO I</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAPSIZE_WARMACHINE_SCENARIO_DESCRIPTION">
+      <Text>Een standaardkaart van het grensgebied tussen Frankrijk en Duitsland in 1914.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_WARMACHINE_SCENARIO_FRANCE_NAME">
+      <Text>Franse opperbevel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WARMACHINE_SCENARIO_FRANCE_NAME">
+      <Text>Frankrijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WARMACHINE_SCENARIO_FRANCE_DESCRIPTION">
+      <Text>Derde Franse Republiek</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WARMACHINE_SCENARIO_FRANCE_ADJECTIVE">
+      <Text>Franse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_FRANCE_ABILITY_NAME">
+      <Text>Attaque à Outrance</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_FRANCE_ABILITY_DESCRIPTION">
+      <Text>Infanterie krijgt +4 [ICON_Strength] gevechtskracht bij het aanvallen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_WARMACHINE_SCENARIO_GERMANY_NAME">
+      <Text>Duitse generale staf</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WARMACHINE_SCENARIO_GERMANY_NAME">
+      <Text>Duitse Keizerrijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WARMACHINE_SCENARIO_GERMANY_DESCRIPTION">
+      <Text>Duitse Keizerrijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WARMACHINE_SCENARIO_GERMANY_ADJECTIVE">
+      <Text>Duitse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_GERMANY_ABILITY_NAME">
+      <Text>Innovatie van Krupp</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_GERMANY_ABILITY_DESCRIPTION">
+      <Text>Artillerie krijgt +4 [ICON_Strength] gevechtskracht bij het aanvallen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_WARMACHINE_SCENARIO_BRITAIN_NAME">
+      <Text>BEF</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WARMACHINE_SCENARIO_BRITAIN_NAME">
+      <Text>Groot-Brittannië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WARMACHINE_SCENARIO_BRITAIN_DESCRIPTION">
+      <Text>Het Verenigd Koninkrijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WARMACHINE_SCENARIO_BRITAIN_ADJECTIVE">
+      <Text>Britse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_WARMACHINE_SCENARIO_BELGIUM_NAME">
+      <Text>Koning Albert I</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WARMACHINE_SCENARIO_BELGIUM_NAME">
+      <Text>België</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WARMACHINE_SCENARIO_BELGIUM_DESCRIPTION">
+      <Text>Koninkrijk België</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WARMACHINE_SCENARIO_BELGIUM_ADJECTIVE">
+      <Text>Belgische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WARMACHINE_SCENARIO_LUXEMBOURG_NAME">
+      <Text>Luxemburg</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WARMACHINE_SCENARIO_LUXEMBOURG_DESCRIPTION">
+      <Text>Groothertogdom Luxemburg</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WARMACHINE_SCENARIO_LUXEMBOURG_ADJECTIVE">
+      <Text>Luxemburgse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_WARMACHINE_SCENARIO_LUXEMBOURG_NAME">
+      <Text>Luxemburg</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

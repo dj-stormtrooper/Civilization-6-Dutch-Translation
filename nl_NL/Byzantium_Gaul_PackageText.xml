@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_BYZANTIUM_GAUL_MOD_TITLE">
+      <Text>Pakket Byzantium en Gallië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BYZANTIUM_GAUL_MOD_TEASER">
+      <Text>Nieuwe beschavingen en leiders: Basileios II van Byzantium en Ambiorix van Gallië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BYZANTIUM_GAUL_MOD_DESCRIPTION">
+      <Text>Bevat twee nieuwe beschavingen en leiders, 2 nieuwe wereldwonderen, 1 nieuw kaartscript en de spelmodus Dramatische tijdperken.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

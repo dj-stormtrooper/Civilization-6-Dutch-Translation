@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_ELIZABETH_NAME">
+      <Text>Elizabeth I</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_HARDRADA_ORIGINAL_NAME">
+      <Text>Harald Hardrada (Konge)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_HARALD_ALT_NAME">
+      <Text>Harald Hardrada (Varjaag)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_VICTORIA_ALT_NAME">
+      <Text>Victoria (Tijdperk van de stoom)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_VICTORIA_ORIGINAL_NAME">
+      <Text>Victoria (Tijdperk van het imperium)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_ELIZABETH">
+      <Text>Elizabeth Regina, maagdelijke koningin van Engeland en vorstin van de zeeën, jij voert het bevel over de houten muur die Engeland beschermt tegen wie het wil veroveren. Hoed je voor intriges in binnen- en buitenland en laat je kapiteins op jouw bevel uitvaren. Buig voor niemand je hoofd, en Britannia zal over de golven heersen!</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

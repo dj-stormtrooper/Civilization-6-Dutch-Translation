@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_ALEXANDER_SCENARIO_NAME">
+      <Text>Veroveringen van Alexander</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALEXANDER_SCENARIO_TOOLTIP">
+      <Text>Kun jij een rijk veroveren dat Alexander de Grote waardig is? Duurt maximaal 60 beurten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALEXANDER_SCENARIO_DESCRIPTION">
+      <Text>In dit scenario voor één speler met een tijdslimiet moet je je rijk snel uitbreiden om de titel "Alexander de Grote" echt te verdienen. De nadruk ligt op gevechten, gebiedsuitbreiding en doordacht gebruik van de Grote Generaals die aan je zijde vechten.[NEWLINE][NEWLINE]Om te winnen moet je alle steden op de kaart veroveren binnen een aantal beurten dat van je moeilijkheidsgraad afhangt:[NEWLINE][NEWLINE]Kolonist: 60 beurten[NEWLINE]Krijgsheer of Stamhoofd: 55 beurten[NEWLINE]Koning of Prins: 50 beurten[NEWLINE]Onsterfelijk of Keizer: 45 beurten[NEWLINE]Godheid: 37 beurten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOD_ALEXANDERSCENARIO_MAP_NAME">
+      <Text>Wereld van Alexander</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOD_ALEXANDER_SCENARIO_MAP_DESCRIPTION">
+      <Text>Van Griekenland via Egypte tot India.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOD_ALEXANDER_SCENARIO_DARIUS_III_NAME">
+      <Text>Darius III</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOD_ALEXANDER_SCENARIO_MACEDON_TRAIT_NAME">
+      <Text>Naar hem vernoemde steden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOD_ALEXANDER_SCENARIO_MACEDON_TRAIT_DESCRIPTION">
+      <Text>Kolonisten krijgen +1 [ICON_Movement] verplaatsing. Alle steden beginnen met 2 [ICON_Citizen] bevolking en een graanschuur. De [ICON_Production] productietijd van wijken is korter en Kampementen beginnen met een Basilikoi Paides.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOD_ALEXANDER_SCENARIO_PERSIA_TRAIT_NAME">
+      <Text>Bondgenoten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOD_ALEXANDER_SCENARIO_PERSIA_TRAIT_DESCRIPTION">
+      <Text>Begin het spel als suzerein van Athene, Marakanda en Patala.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOD_ALEXANDER_SCENARIO_DARIUS_III_TRAIT_NAME">
+      <Text>Eisen van de postdienst</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOD_ALEXANDER_SCENARIO_DARIUS_III_TRAIT_DESCRIPTION">
+      <Text>Bouwers kunnen 1 verbetering extra bouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOD_ALEXANDER_SCENARIO_UNIT_SETTLER_TRAIT_NAME">
+      <Text>Unieke eenheid van Macedonië: kolonist</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALEXANDER_ENDGAME_RANKING_LEADER_QUOTE">
+      <Text>"Ik steel geen overwinning." —Alexander de Grote</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALEXANDER_ENDGAME_RANKING_LEADER_1_NAME">
+      <Text>Alexander de Aantoonbaar Grote</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALEXANDER_ENDGAME_RANKING_LEADER_1_QUOTE">
+      <Text>"Aan de sterkste!"</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALEXANDER_ENDGAME_RANKING_LEADER_2_NAME">
+      <Text>Alexander de Zeer Goede</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALEXANDER_ENDGAME_RANKING_LEADER_2_QUOTE">
+      <Text>"Niets is onmogelijk voor wie het wil proberen."</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALEXANDER_ENDGAME_RANKING_LEADER_3_NAME">
+      <Text>Alexander de Heel Behoorlijke</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALEXANDER_ENDGAME_RANKING_LEADER_3_QUOTE">
+      <Text>"Ik overtref anderen liever in de kennis van wat voortreffelijk is dan in de omvang van mijn macht en heerschappij."</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALEXANDER_ENDGAME_RANKING_LEADER_4_NAME">
+      <Text>Alexander de Buitengewoon Middelmatige</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALEXANDER_ENDGAME_RANKING_LEADER_4_QUOTE">
+      <Text>"Weet je dan niet dat het doel van een verovering is om níet hetzelfde te doen als de overwonnenen?"</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALEXANDER_ENDGAME_RANKING_LEADER_5_NAME">
+      <Text>Alexander de Bewijsbaar Vreselijke</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALEXANDER_ENDGAME_RANKING_LEADER_5_QUOTE">
+      <Text>"Heilige schimmen van de doden, jullie wrede, bittere lot is niet mijn schuld."</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

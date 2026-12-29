@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BYZANTIUM_NAME">
+      <Text>Byzantium</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BYZANTIUM_DESCRIPTION">
+      <Text>Byzantijnse Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BYZANTIUM_ADJECTIVE">
+      <Text>Byzantijnse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_BYZANTIUM_COMBAT_UNITS_NAME">
+      <Text>Strijd van de Heilige Stad</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_BYZANTIUM_COMBAT_UNITS_DESCRIPTION">
+      <Text>Krijg +3 [ICON_Strength] gevechtskracht voor elke Heilige Stad die tot jouw religie is bekeerd. De religie van Byzantium verspreidt zich naar steden in de buurt als een eenheid van een grote beschaving wordt verslagen (Taxis)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_NUMBER_HOLY_CITIES_CONVERTED_BONUS_DESC">
+      <Text>+{1_Amount} gevechtskracht door de eigenschap Taxis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_BYZANTIUM_RELIGIOUS_UNITS_NAME">
+      <Text>Religieuze kracht van de Heilige Stad</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_BYZANTIUM_RELIGIOUS_UNITS_DESCRIPTION">
+      <Text>Krijg +3 [ICON_RELIGION] religieuze kracht voor elke Heilige Stad die tot jouw religie is bekeerd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_NUMBER_HOLY_CITIES_CONVERTED_RELIGIOUS_BONUS_DESC">
+      <Text>+{1_Amount} religieuze kracht door de eigenschap Taxis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_HIPPODROME_NAME">
+      <Text>Hippodroom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_HIPPODROME_DESCRIPTION">
+      <Text>Een wijk die uniek is voor Byzantium. Vervangt het uitgaanscentrum, geeft +3 [ICON_Amenities] voorzieningen en is goedkoper om te bouwen. Als het hippodroom of een gebouw in deze wijk is gebouwd, krijg je een zware cavalerie-eenheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_HIPPODROME_EXPANSION1_DESCRIPTION">
+      <Text>Een wijk die uniek is voor Byzantium. Vervangt het uitgaanscentrum, geeft +3 [ICON_Amenities] voorzieningen en is goedkoper om te bouwen. Als het hippodroom of een gebouw in deze wijk is gebouwd, krijg je een zware cavalerie-eenheid. Kan niet worden gebouwd in een stad met een waterpark.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_HIPPODROME_EXPANSION2_DESCRIPTION">
+      <Text>Een wijk die uniek is voor Byzantium. Vervangt het uitgaanscentrum, geeft +3 [ICON_Amenities] voorzieningen en is goedkoper om te bouwen. Als het hippodroom of een gebouw in deze wijk is gebouwd, krijg je een zware cavalerie-eenheid. Eenheden die je via deze wijk krijgt, kosten geen hulpbronnen als onderhoud. Kan niet worden gebouwd in een stad met een waterpark.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_FREE_RESOURCE_MAITENANCE_HIPPODROME_NAME">
+      <Text>Hippodroom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_FREE_RESOURCE_MAITENANCE_HIPPODROME_DESCRIPTION">
+      <Text>Deze eenheid kost dankzij het hippodroom geen strategische hulpbronnen per beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_HIPPODROME_CULTURE">
+      <Text>+{1_num} [ICON_Culture] cultuur van het aangrenzende hippodroom.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_BASIL_NAME">
+      <Text>Basileios II</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_BASIL">
+      <Text>Je vijanden zullen je vrezen, koning Basileios II, want je bent in het vuur gesmeed. Laat je sluwheid en ambitie je zwaard scherpen. Bescherm je trots en houd stand tegen je vijanden, binnen je muren en daarbuiten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_BYZANTINE_DROMON_NAME">
+      <Text>Dromon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_BYZANTINE_DROMON_DESCRIPTION">
+      <Text>Unieke Byzantijnse eenheid uit de klassieke oudheid die de quadrireem vervangt. Heeft extra bereik en krijgt +10 [ICON_Strength] gevechtskracht tegen eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_DROMON_NAME">
+      <Text>Grieks vuur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_DROMON_DESCRIPTION">
+      <Text>Krijgt +10 [ICON_Strength] gevechtskracht tegen eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_DROMON_COMBAT_STRENGTH_AGAINST_UNITS_DESCRIPTION">
+      <Text>+{1_Amount} gevechtskracht tegen eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_BYZANTINE_TAGMA_NAME">
+      <Text>Tagma</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_BYZANTINE_TAGMA_DESCRIPTION">
+      <Text>Unieke middeleeuwse eenheid van Basileios II die de ridder vervangt. Landeenheden binnen 1 gebiedsdeel van de tagma krijgen +4 [ICON_Strength] gevechtskracht of [ICON_RELIGION] religieuze kracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_TAGMA_NAME">
+      <Text>Tagma</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_TAGMA_DESCRIPTION">
+      <Text>Landeenheden binnen 1 gebiedsdeel van de tagma krijgen +4 [ICON_Strength] gevechtskracht of [ICON_RELIGION] religieuze kracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_TAGMA_NONRELIGIOUS_COMBAT_NAME">
+      <Text>Gevechtskracht van de tagma</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_TAGMA_NONRELIGIOUS_COMBAT_DESCRIPTION">
+      <Text>+4 [ICON_Strength] gevechtskracht binnen 1 gebiedsdeel van de tagma.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_TAGMA_COMBAT_STRENGTH_DESCRIPTION">
+      <Text>+{1_Amount} gevechtskracht binnen 1 gebiedsdeel van de tagma.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_TAGMA_RELIGIOUS_COMBAT_NAME">
+      <Text>Religieuze kracht van de tagma</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_TAGMA_RELIGIOUS_COMBAT_DESCRIPTION">
+      <Text>+4 [ICON_RELIGION] religieuze kracht binnen 1 gebiedsdeel van de tagma.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_TAGMA_RELIGIOUS_DESCRIPTION">
+      <Text>+{1_Amount} religieuze kracht binnen 1 gebiedsdeel van de tagma.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ENABLE_WALL_ATTACK_SAME_RELIGION_NAME">
+      <Text>Porphyrogénnētos</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ENABLE_WALL_ATTACK_SAME_RELIGION_DESCRIPTION">
+      <Text>Doet volledige schade aan steden met dezelfde religie als Byzantium (Porphyrogénnētos)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GAUL_NAME">
+      <Text>Gallië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GAUL_DESCRIPTION">
+      <Text>Gallische Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GAUL_ADJECTIVE">
+      <Text>Gallische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_OPPIDUM_NAME">
+      <Text>Oppidum</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_OPPIDUM_DESCRIPTION">
+      <Text>Een wijk die uniek is voor Gallië, en goedkoper en eerder beschikbaar dan het industriegebied dat ze vervangt. Het oppidum kan zich verdedigen met een afstandsaanval. Als het eerste oppidum is gebouwd, wordt de technologie Leerlingwezen ontgrendeld.[NEWLINE][NEWLINE]Nabijheidsbonus van +2 [ICON_Production] productie door groeven en strategische hulpbronnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_AMBIORIX_NAME">
+      <Text>Ambiorix</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_AMBIORIX_NEIGHBOR_COMBAT_BONUS_NAME">
+      <Text>Ambiorix</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_AMBIORIX_NEIGHBOR_COMBAT_BONUS_DESCRIPTION">
+      <Text>Krijgt +2 [ICON_Strength] gevechtskracht voor elke aangrenzende eenheid (Koning van de Eburonen)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_NEIGHBOR_COMBAT_BONUS_DESC">
+      <Text>+{1_Amount} gevechtskracht door de eigenschap Koning van de Eburonen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_AMBIORIX">
+      <Text>Je scherpzinnigheid zal je goed van pas komen, Ambiorix. Waar de omvang van je legers tekortschiet, gebruik je je hoofd en je gladde tong om je land terug te winnen. Je bondgenoten zullen je volgen en je sterke speerarm zal het verzet van je vijanden breken. Vecht, grote krijger-koning!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_GAUL_GAESATAE_NAME">
+      <Text>Gaesatae</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_GAUL_GAESATAE_DESCRIPTION">
+      <Text>Unieke Gallische eenheid uit de oudheid die de krijger vervangt. Kost meer en krijgt +10 [ICON_Strength] gevechtskracht tegen eenheden met een hogere basisgevechtskracht. +5 [ICON_Strength] gevechtskracht tegen wijkverdediging.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_GAESATAE_NAME">
+      <Text>Gaesatae</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_GAESATAE_DESCRIPTION">
+      <Text>Krijgt +10 [ICON_Strength] gevechtskracht tegen eenheden met een hogere basisgevechtskracht. +5 [ICON_Strength] gevechtskracht tegen wijkverdediging.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_GAESATAE_COMBAT_STRENGTH_DESCRIPTION">
+      <Text>+{1_Amount} gevechtskracht tegen eenheden met een hogere basisgevechtskracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_GAESATAE_COMBAT_DISTRICTS_DESCRIPTION">
+      <Text>+{1_Amount} gevechtskracht tegen wijkverdediging.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAP_HIGHLANDS_NAME">
+      <Text>Hooglanden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAP_HIGHLANDS_DESCRIPTION">
+      <Text>Een groot gebied dat wordt gedomineerd door heuvels en bergketens.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GAMEMODE_DRAMATICAGES_NAME">
+      <Text>Modus Dramatische tijdperken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GAMEMODE_DRAMATICAGES_DESCRIPTION">
+      <Text>Deze spelmodus maakt Donkere en Gouden Eeuwen krachtiger dan ooit. Heroïsche Eeuwen vervallen en spelers kunnen alleen in het eerste tijdperk een Normale Tijd hebben. Daarna krijgen ze altijd een Donkere of een Gouden Eeuw.[NEWLINE][NEWLINE]In plaats van toewijdingen krijgen spelers krachtig nieuw sociaal beleid dat bij hun eeuw past. Donker beleid keert terug met vernieuwde, krachtige effecten. Wie een Gouden Eeuw bereikt, krijgt gloednieuw Gouden beleid. Je verdient tijdperkscore door technologieën en ontplooiingen te voltooien en militaire eenheden te laten promoveren.[NEWLINE][NEWLINE]Donkere Eeuwen zijn extra gevaarlijk. Een deel van je rijk wordt dan meteen een Vrije Stad, en Vrije Steden kunnen druk uitoefenen op andere steden. Op lagere moeilijkheidsgraden verliezen AI-spelers veel steden, op hogere moeilijkheidsgraden menselijke spelers. Op Prins verliezen ze er evenveel.[NEWLINE][NEWLINE]De unieke vaardigheid van de Georgische beschaving is gloednieuw en past bij de unieke regels van deze modus.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

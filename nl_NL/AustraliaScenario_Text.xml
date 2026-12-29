@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_SCENARIO_PALACE_NAME">
+      <Text>Gouverneurshuis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_SCENARIO_SHIPYARD_DESCRIPTION">
+      <Text>Extra [ICON_Production] productie, gelijk aan de nabijheidsbonus van de haven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_SYDNEY_NAME">
+      <Text>Nieuw-Zuid-Wales</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_SYDNEY_DESCRIPTION">
+      <Text>Staat Nieuw-Zuid-Wales</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_PENAL_COLONY_NAME">
+      <Text>Strafkolonie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_GOLD_RUSH_NAME">
+      <Text>Goudkoorts</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_CROWN_COLONY_NAME">
+      <Text>Kroonkolonie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_SHEEP_REARING_NAME">
+      <Text>Schapenfokkerij</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_PASTORAL_LEASES_NAME">
+      <Text>Weidepacht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_FEDERATION_NAME">
+      <Text>Federatie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_GREAT_WAR_NAME">
+      <Text>De Grote Oorlog</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_AERIAL_SERVICES_NAME">
+      <Text>Luchtdiensten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_WORLD_WAR_II_NAME">
+      <Text>Tweede Wereldoorlog</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_CRUISE_LINES_NAME">
+      <Text>Passagiersschepen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_PENAL_COLONY_DESCRIPTION">
+      <Text>Ontvang bij voltooiing een gratis kolonist in je hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_GOLD_RUSH_DESCRIPTION">
+      <Text>Ontvang bij voltooiing 2 gratis kolonisten in je hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_CROWN_COLONY_DESCRIPTION">
+      <Text>Ontvang bij voltooiing een gratis kolonist in je hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_PASTORAL_LEASES_DESCRIPTION">
+      <Text>Ontvang bij voltooiing een gratis kolonist in je hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_FEDERATION_DESCRIPTION">
+      <Text>Ontvang bij voltooiing een gratis kolonist in je hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_CONSERVATION_DESCRIPTION">
+      <Text>Maakt de bouw van nationale parken mogelijk. Eenheden kunnen bos planten (secundair bos). Bos in je gebied dat nooit is verwijderd (oerbos) krijgt +1 aantrekkingskracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_GREAT_WAR_DESCRIPTION">
+      <Text>Ontvang bij voltooiing een gratis kolonist in je hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_WORLD_WAR_II_DESCRIPTION">
+      <Text>De beloning voor het voltooien van het AIF-project stijgt van +10 naar +20 [ICON_Gold] goud per beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_AERIAL_SERVICES_DESCRIPTION">
+      <Text>Outbackveehouderijen krijgen +1 [ICON_Food] voedsel voor elke twee aangrenzende outbackveehouderijen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_FUTURE_CIVIC_DESCRIPTION">
+      <Text>Kan meerdere keren worden voltooid, maar levert in dit scenario GEEN punten op voor de scoreoverwinning.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_ALL_DISTRICTS_CULTURE_BOMB_NAME">
+      <Text>Annexatie van de outback</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_ALL_DISTRICTS_CULTURE_BOMB_DESCRIPTION">
+      <Text>Het voltooien van een wijk veroorzaakt een cultuurbom.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CONTINENT_SCENARIO_NEW_HOLLAND_DESCRIPTION">
+      <Text>Nieuw-Holland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CONTINENT_SCENARIO_NEW_SOUTH_WALES_DESCRIPTION">
+      <Text>Nieuw-Zuid-Wales</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVERNMENT_PENAL_SETTLEMENT_NAME">
+      <Text>Strafnederzetting</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVERNMENT_COLONIAL_GOVERNMENT_NAME">
+      <Text>Koloniaal bestuur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVERNMENT_STATE_GOVERNMENT_NAME">
+      <Text>Deelstaatregering</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_SCENARIO_AERODROME_DESCRIPTION">
+      <Text>Kan niet op heuvels worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_MINE_DESCRIPTION">
+      <Text>Geeft de goudzoeker de mogelijkheid mijnen te bouwen.[NEWLINE][NEWLINE]+1 [ICON_Production] productie. +2 [ICON_Gold] goud. -1 aantrekkingskracht. Kan alleen op heuvels of bepaalde hulpbronnen worden gebouwd.[NEWLINE][NEWLINE]Als de mijn op een luxe hulpbron of strategische hulpbron wordt gebouwd, kan de stad die hulpbron gebruiken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_PASTURE_DESCRIPTION">
+      <Text>Geeft de veehouder de mogelijkheid weilanden te bouwen.[NEWLINE][NEWLINE]+1 [ICON_Production] productie. +1 [ICON_Gold] goud. Kan alleen op [ICON_RESOURCE_CATTLE] vee, [ICON_RESOURCE_SHEEP] schapen of [ICON_RESOURCE_HORSES] paarden worden gebouwd.[NEWLINE][NEWLINE]Als het weiland op [ICON_RESOURCE_HORSES] paarden wordt gebouwd, kan de stad die hulpbron gebruiken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_OUTBACK_STATION_DESCRIPTION">
+      <Text>Geeft de veehouder de mogelijkheid een outbackveehouderij te bouwen.[NEWLINE][NEWLINE]+1 [ICON_FOOD] voedsel, +1 [ICON_Gold] goud en +1 [ICON_PRODUCTION] productie. +1 [ICON_Food] voedsel voor elk aangrenzend weiland. Extra [ICON_FOOD] voedsel en [ICON_PRODUCTION] productie voor aangrenzende outbackveehouderijen en weilanden naarmate je verder komt in de technologieboom en ontplooiingenboom. Kan alleen op woestijn, woestijnheuvels, grasland en vlaktes worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_BEACH_RESORT_DESCRIPTION">
+      <Text>Geeft de natuuronderzoeker de mogelijkheid badplaatsen te bouwen.[NEWLINE][NEWLINE]Geeft [ICON_Gold] goud, gelijk aan de aantrekkingskracht van het gebiedsdeel. Kan alleen op woestijn, vlaktes of grasland aan de kust worden gebouwd. De aantrekkingskracht moet minimaal adembenemend zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_PLANTATION_DESCRIPTION">
+      <Text>Geeft de boer de mogelijkheid plantages te bouwen.[NEWLINE][NEWLINE]+1 [ICON_Gold] goud. Kan alleen op [ICON_RESOURCE_BANANAS] bananen, [ICON_RESOURCE_CITRUS] citrusvruchten, [ICON_RESOURCE_COTTON] katoen, [ICON_RESOURCE_SUGAR] suiker, [ICON_RESOURCE_TEA] thee of [ICON_RESOURCE_WINE] wijn worden gebouwd.[NEWLINE][NEWLINE]Als de plantage op een luxe hulpbron wordt gebouwd, kan de stad die hulpbron gebruiken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_KAKADU_NAME">
+      <Text>Kakadu</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_PINNACLES_NAME">
+      <Text>Pinnacles</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_SCENARIO_ULURU_DESCRIPTION">
+      <Text>Onbegaanbaar natuurlijk wonder van één gebiedsdeel. Geeft +2 [ICON_CULTURE] cultuur en +2 [ICON_Gold] goud aan aangrenzende gebiedsdelen. Geeft +4 aantrekkingskracht aan aangrenzende gebiedsdelen, in plaats van de gebruikelijke +2.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RESOURCE_SCENARIO_GOLD_NAME">
+      <Text>Gouderts</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_LAND_GRANTS_NAME">
+      <Text>Landtoewijzing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_FIRST_FLEET_NAME">
+      <Text>Eerste vloot</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_REWARDS_OFFERED_NAME">
+      <Text>Uitgeloofde beloningen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_TERRA_NULLIUS_NAME">
+      <Text>Terra Nullius</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_COLONIAL_ARCHITECTS_NAME">
+      <Text>Koloniale architecten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_PARRAMATTA_ROAD_NAME">
+      <Text>Parramatta Road</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_TICKET_OF_LEAVE_NAME">
+      <Text>Verlofpas</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MOUNTED_STOCKMEN_NAME">
+      <Text>Bereden veedrijvers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_TRANS_AUSTRALIAN_RAILWAY_NAME">
+      <Text>Trans-Australische spoorlijn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_FEED_THE_TROOPS_NAME">
+      <Text>Scheepsbeschuit</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_GALLIPOLLI_NAME">
+      <Text>Gallipoli</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCHOOL_OF_THE_AIR_NAME">
+      <Text>Onderwijs via de radio</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_FLYING_DOCTORS_NAME">
+      <Text>Vliegende dokters</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MILITARY_MATERIEL_NAME">
+      <Text>Oorlogsmaterieel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_INVASION_THREAT_NAME">
+      <Text>Invasiedreiging</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SEAFOOD_PRESERVATION_NAME">
+      <Text>Garnalenventers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_PARK_RANGERS_NAME">
+      <Text>Parkwachters</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_LAND_GRANTS_DESCRIPTION">
+      <Text>+30% [ICON_Production] productie voor boeren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_FIRST_FLEET_DESCRIPTION">
+      <Text>+30% [ICON_Production] productie voor vissers.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_REWARDS_OFFERED_DESCRIPTION">
+      <Text>+30% [ICON_Production] productie voor goudzoekers.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_TERRA_NULLIUS_DESCRIPTION">
+      <Text>Nieuw getrainde boeren krijgen 2 extra bouwacties.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_COLONIAL_ARCHITECTS_DESCRIPTION">
+      <Text>+1 [ICON_Production] productie in alle steden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_PARRAMATTA_ROAD_DESCRIPTION">
+      <Text>+1 [ICON_Food] voedsel en +1 [ICON_Production] productie van binnenlandse [ICON_TradeRoute] handelsroutes.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_TICKET_OF_LEAVE_DESCRIPTION">
+      <Text>+30% [ICON_Production] productie voor veehouders.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MOUNTED_STOCKMEN_DESCRIPTION">
+      <Text>Nieuw getrainde veehouders krijgen 2 extra bouwacties.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_TRANS_AUSTRALIAN_RAILWAY_DESCRIPTION">
+      <Text>+6 [ICON_Gold] goud van internationale [ICON_TradeRoute] handelsroutes.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_FEED_THE_TROOPS_DESCRIPTION">
+      <Text>+1 [ICON_Gold] goud van boerderijen en plantages.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_GALLIPOLLI_DESCRIPTION">
+      <Text>+50% [ICON_Production] productie voor AIF-projecten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCHOOL_OF_THE_AIR_DESCRIPTION">
+      <Text>+2 [ICON_Gold] goud van alle steengroeven en mijnen op luxe hulpbronnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_FLYING_DOCTORS_DESCRIPTION">
+      <Text>+1 [ICON_Gold] goud van weilanden en outbackveehouderijen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MILITARY_MATERIEL_DESCRIPTION">
+      <Text>+4 [ICON_Gold] goud van mijnen op strategische hulpbronnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_INVASION_THREAT_DESCRIPTION">
+      <Text>+100% [ICON_Production] productie voor AIF-projecten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SEAFOOD_PRESERVATION_DESCRIPTION">
+      <Text>+2 [ICON_Gold] goud van vissersboten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_PARK_RANGERS_DESCRIPTION">
+      <Text>Alle gebiedsdelen in je beschaving krijgen +2 aantrekkingskracht. -1 [ICON_GOLD] goud van mijnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_IRRIGATION_SCENARIO_DESCRIPTION">
+      <Text>Boerderijen krijgen nu +1 [ICON_Food] voedsel voor elke aangrenzende boerderij wanneer er 3 boerderijen aan elkaar grenzen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_CARTOGRAPHY_SCENARIO_DESCRIPTION">
+      <Text>Maakt het kappen van bos en regenwoud mogelijk. Je eenheden hebben een grotere kans om in de outback te overleven en brengen meer gebied in kaart als ze daar een gunstige gebeurtenis meemaken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_CARTOGRAPHY_SCENARIO_ABILITY_DESCRIPTION">
+      <Text>Je eenheden hebben een grotere kans om in de outback te overleven en brengen meer gebied in kaart als ze daar een gunstige gebeurtenis meemaken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_MINING_SCENARIO_DESCRIPTION">
+      <Text>Maakt het oogsten van [ICON_RESOURCE_STONE] steen mogelijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCIENTIFIC_THEORY_SCENARIO_DESCRIPTION">
+      <Text>Upgradet boerderijen tot gemechaniseerde landbouw. +1 [ICON_Food] voedsel voor iedere aanliggende boerderij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_FLIGHT_SCENARIO_DESCRIPTION">
+      <Text>Outbackveehouderijen krijgen +1 [ICON_Production] productie voor elke twee aangrenzende outbackveehouderijen. Weilanden krijgen +1 [ICON_PRODUCTION] productie voor elke aangrenzende outbackveehouderij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_EXPLORER_NAME">
+      <Text>Ontdekkingsreiziger</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_PROSPECTOR_NAME">
+      <Text>Goudzoeker</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_GRAZIER_NAME">
+      <Text>Veehouder</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_FARMER_NAME">
+      <Text>Boer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_FISHER_NAME">
+      <Text>Visser</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_EXPLORER_DESCRIPTION">
+      <Text>Snelle verkenningseenheid. Burgereenheid die in dit scenario niet kan aanvallen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_PROSPECTOR_DESCRIPTION">
+      <Text>Kan mijnen, steengroeven, oliebronnen en landingsbanen bouwen. Goudzoekers kunnen 3 keer worden gebruikt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_GRAZIER_DESCRIPTION">
+      <Text>Kan weilanden en outbackveehouderijen bouwen. Veehouders kunnen 3 keer worden gebruikt. Dit aantal is te verhogen met het beleid Bereden veedrijvers.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_FARMER_DESCRIPTION">
+      <Text>Kan boerderijen, plantages en houtzagerijen bouwen. Boeren kunnen 3 keer worden gebruikt. Dit aantal is te verhogen met het beleid Terra Nullius.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_FISHER_DESCRIPTION">
+      <Text>Kan vissersboten bouwen. Vissers kunnen 3 keer worden gebruikt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_SETTLER_DESCRIPTION">
+      <Text>Kan nieuwe steden stichten. In dit scenario krijg je kolonisten alleen door ontplooiingen te voltooien. Je kunt ze nooit bouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_NATURALIST_DESCRIPTION">
+      <Text>Een burger uit het late spel die één badplaats of één nationaal park kan maken om het [ICON_Gold] goud per [ICON_Turn] beurt te verhogen. Verdwijnt uit het spel nadat de badplaats of het nationale park is gemaakt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_GOLD_RUSH">
+      <Text>Onthul 1 keer [ICON_RESOURCE_GOLD] gouderts.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_CROWN_COLONY">
+      <Text>Heb een inkomen van 15 [ICON_GOLD] goud per [ICON_Turn] beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_SHEEP_REARING">
+      <Text>Onthul 3 keer [ICON_RESOURCE_SHEEP] schapen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_DRAMA_POETRY">
+      <Text>Laat je beschaving groeien tot minstens 12 [ICON_Citizen] bevolking.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_PASTORAL_LEASES">
+      <Text>Bouw 3 weilanden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_FEDERATION">
+      <Text>Heb een inkomen van 30 [ICON_GOLD] goud per [ICON_Turn] beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_URBANIZATION">
+      <Text>Laat een stad groeien tot 10 [ICON_Citizen] bevolking.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_CONSERVATION">
+      <Text>Vind een natuurlijk wonder.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_GREAT_WAR">
+      <Text>Bereik [ICON_Turn] beurt 45.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_AERIAL_SERVICES">
+      <Text>Bouw een landingsbaan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_WORLD_WAR_II">
+      <Text>Bereik [ICON_Turn] beurt 53.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_CRUISE_LINES">
+      <Text>Maak een nationaal park.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_GOLD_RUSH">
+      <Text>De goudkoorts is uitgebroken! Gelukzoekers uit alle werelddelen haasten zich naar Australië om rijk te worden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_CROWN_COLONY">
+      <Text>De winst begint te groeien. De koningin zal van je land binnenkort een echte kroonkolonie maken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_SHEEP_REARING">
+      <Text>Met zoveel open ruimte in dit land lijkt schapen fokken een uitstekend plan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_DRAMA_POETRY">
+      <Text>Met zoveel burgers vinden sommigen tijd om zich in de kunsten te verdiepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_PASTORAL_LEASES">
+      <Text>Je mooie winst uit weilanden trekt de aandacht van de overheid. Misschien verpacht die binnenkort kroonland.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_FEDERATION">
+      <Text>Nu het je voor de wind gaat, roepen geboren Australiërs om een eigen natie, onafhankelijk van Groot-Brittannië.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_URBANIZATION">
+      <Text>Je grote stad raakt overbevolkt. Het wordt tijd buitenwijken te plannen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_CONSERVATION">
+      <Text>De natuurlijke schoonheid van dit land is ongeëvenaard en moet voor latere generaties worden bewaard.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_GREAT_WAR">
+      <Text>De grote mogendheden zijn in een bloedig conflict verwikkeld geraakt. Tijd om het moederland te hulp te schieten!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_AERIAL_SERVICES">
+      <Text>Het vliegtuig is in Australië aangekomen. Is dat niet dé manier om de uitgestrekte outback te bedienen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_WORLD_WAR_II">
+      <Text>In Duitsland en Japan is het fascisme opgekomen. Zou zelfs Australië gevaar kunnen lopen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_CRUISE_LINES">
+      <Text>Je nieuwe nationale park kan een belangrijke bestemming worden voor de nieuwe oceaanstomers.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_EDUCATION">
+      <Text>Laat een stad groeien tot 6 [ICON_Citizen] bevolking.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_BANKING">
+      <Text>Onderhoud 2 [ICON_TradeRoute] handelsroutes.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_INDUSTRIALIZATION">
+      <Text>Bouw drie mijnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_ENGINEERING">
+      <Text>Bouw 2 steengroeven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_SCIENTIFIC_THEORY">
+      <Text>Bouw 2 bibliotheken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_ECONOMICS">
+      <Text>Bouw twee markten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_ELECTRICITY">
+      <Text>Bouw 2 werkplaatsen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_FLIGHT">
+      <Text>Bezit de ontplooiing De Grote Oorlog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_COMBUSTION">
+      <Text>Bezit de ontplooiing Tweede Wereldoorlog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_RADIO">
+      <Text>Bouw een onderzoekslaboratorium.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_ADVANCED_FLIGHT">
+      <Text>Bouw een hangar.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_EDUCATION">
+      <Text>Je nieuwe stedelijke centrum is een uitgelezen plek voor een centrum van geleerdheid met een bibliotheek en universiteit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_BANKING">
+      <Text>Je winstgevende handelsnetwerk heeft ons kapitaal overgelaten. Als we nu banken opzetten, kunnen die verdere investeringen aanjagen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_INDUSTRIALIZATION">
+      <Text>Met talloze werkende mijnen is het materiaal voor vooruitgang binnen handbereik. Staat er een Industriële Revolutie voor de deur?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_ENGINEERING">
+      <Text>Het steen uit je groeven geeft ons de basis voor grote bouwwerken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_SCIENTIFIC_THEORY">
+      <Text>Met twee bibliotheken in bedrijf is je wetenschappelijke gemeenschap goed op weg.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_ECONOMICS">
+      <Text>Je commerciële succes heeft velen aangemoedigd in je economie te investeren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_ELECTRICITY">
+      <Text>Je industriële productie is indrukwekkend, maar kan met de komst van elektriciteit nog verder groeien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_FLIGHT">
+      <Text>Australische vliegeniers zijn uit de oorlog teruggekeerd met verhalen over hun vluchten boven de loopgraven van Europa.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_COMBUSTION">
+      <Text>Nu het Japanse Keizerrijk zich uitbreidt, wordt de strijd om de olie in de Stille Oceaan steeds feller.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_RADIO">
+      <Text>Met een modern onderzoekscentrum hou je de nieuwste ontwikkelingen in de communicatie bij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_SCENARIO_ADVANCED_FLIGHT">
+      <Text>Nu je een vliegveld en een hangar hebt, kun je aan een moderne luchthaven beginnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_AIF_SCENARIO_DESCRIPTION">
+      <Text>Het project Australian Imperial Force (AIF) werft troepen voor uitzending tijdens de wereldoorlogen. Als een stad het voltooit, krijgt die stad +10 [ICON_Gold] goud per [ICON_Turn] beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_AIF_SCENARIO_NAME">
+      <Text>AIF-training</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_AIF_SCENARIO_SHORT_NAME">
+      <Text>AIF-training</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CATEGORY_INCOME_NAME">
+      <Text>Inkomen ([ICON_Gold] goud per [ICON_Turn] beurt)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_DIFFICULTY">
+      <Text>Moeilijkheidsgraad: {1_DifficultyName}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_CURRENT_GAME_DIFFICULTY">
+      <Text>Huidig spel: {1_Difficulty}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_SINGLE_PLAYER_SCORE">
+      <Text>Vereiste score voor overwinning: {1_Score}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_OUTBACK_TITLE">
+      <Text>DE OUTBACK</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_OUTBACK_EFFECTS">
+      <Text>Alle landgebiedsdelen die niet van een speler zijn, horen bij de Australische outback: een gevaarlijk oord vol giftige planten en dieren, met een van de barste klimaten ter wereld. Een eenheid die haar beurt op een gebiedsdeel van de outback eindigt, kan een speciale outbackgebeurtenis meemaken. Veel van die gebeurtenissen veroorzaken schade of oponthoud, maar een paar ervan geven je verkennende eenheid unieke bonussen. Over het algemeen kun je de tijd die je eenheden in die ongetemde wildernis doorbrengen het best beperken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_OUTBACK_TOOLTIP">
+      <Text>Outback</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_WARWICK">
+      <Text>Warwick</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_GYMPIE">
+      <Text>Gympie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_TOODYAY">
+      <Text>Toodyay</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_ALBANY">
+      <Text>Albany</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_GERALDTON">
+      <Text>Geraldton</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_BUNBURY">
+      <Text>Bunbury</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_GUILDFORD">
+      <Text>Guildford</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_CASTLEMAINE">
+      <Text>Castlemaine</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_BEECHWORTH">
+      <Text>Beechworth</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_PORT_FAIRY">
+      <Text>Port Fairy</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_MOUNT_GAMBIER">
+      <Text>Mount Gambier</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_MOONTA">
+      <Text>Moonta</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_WALLAROO">
+      <Text>Wallaroo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_PORT_AUGUSTA">
+      <Text>Port Augusta</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_NARACOORTE">
+      <Text>Naracoorte</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_GAWLER">
+      <Text>Gawler</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

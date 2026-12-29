@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_EYJAFJALLAJOKULL_QUOTE">
+      <Text>“Een enorme, hoge vuurzuil liet de mensen in Holt 's nachts even goed lezen als overdag.”[NEWLINE]– Liverpool Mercury</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_GIANTS_CAUSEWAY_QUOTE">
+      <Text>“Hier het donkerbruine, vormloze basalt, daar de rode oker, en daaronder weer de dunne maar duidelijke lijnen van de bruinkool.”[NEWLINE]– Dublin Penny Journal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_LYSEFJORDEN_QUOTE">
+      <Text>“In deze zee, midden in deze eenzaamheid, verrijst een grote, sombere straat; een straat voor geen mensenvoet bestemd. Niemand komt er ooit door, geen schip waagt zich er ooit in.”[NEWLINE]– Victor Hugo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AUCKLAND_NAME">
+      <Text>Auckland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ANTANANARIVO_NAME">
+      <Text>Antananarivo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ARMAGH_NAME">
+      <Text>Armagh</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GRANADA_NAME">
+      <Text>Granada</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MUSCAT_NAME">
+      <Text>Muscat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MITLA_NAME">
+      <Text>Mitla</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PALENQUE_NAME">
+      <Text>Mitla</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AUCKLAND_DESCRIPTION">
+      <Text>stadstaat Auckland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ANTANANARIVO_DESCRIPTION">
+      <Text>stadstaat Antananarivo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ARMAGH_DESCRIPTION">
+      <Text>stadstaat Armagh</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GRANADA_DESCRIPTION">
+      <Text>stadstaat Granada</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MUSCAT_DESCRIPTION">
+      <Text>stadstaat Muscat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MITLA_DESCRIPTION">
+      <Text>stadstaat Mitla</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PALENQUE_DESCRIPTION">
+      <Text>stadstaat Mitla</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AUCKLAND_ADJECTIVE">
+      <Text>Auckland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ANTANANARIVO_ADJECTIVE">
+      <Text>Antananarivo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ARMAGH_ADJECTIVE">
+      <Text>Armagh</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GRANADA_ADJECTIVE">
+      <Text>Granada</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MUSCAT_ADJECTIVE">
+      <Text>Muscat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MITLA_ADJECTIVE">
+      <Text>Mitla</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PALENQUE_ADJECTIVE">
+      <Text>Mitla</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_AUCKLAND_NAME">
+      <Text>Suzereinbonus Auckland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_ANTANANARIVO_NAME">
+      <Text>Suzereinbonus Antananarivo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_ARMAGH_NAME">
+      <Text>Suzereinbonus Armagh</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_GRANADA_NAME">
+      <Text>Suzereinbonus Granada</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_MUSCAT_NAME">
+      <Text>Suzereinbonus Muscat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_MITLA_NAME">
+      <Text>Suzereinbonus Mitla</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_AUCKLAND_DESCRIPTION">
+      <Text>Ondiepe watergebiedsdelen in je bezit geven +1 [ICON_Production] productie. Nog eens +1 als je het industriële tijdperk bereikt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_ANTANANARIVO_DESCRIPTION">
+      <Text>Je beschaving krijgt +2% [ICON_Culture] cultuur voor elk Belangrijk Persoon dat ze ooit heeft verdiend, tot een totaal van +30%.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_ARMAGH_DESCRIPTION">
+      <Text>Je bouwers kunnen nu kloosters bouwen.[NEWLINE][NEWLINE]Kloosters geven +2 [ICON_Faith] geloof. +15 HP genezing voor een bevriende religieuze eenheid op dit gebiedsdeel die deze beurt niet heeft aangevallen. Kan niet naast een ander klooster worden gebouwd</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_GRANADA_DESCRIPTION">
+      <Text>Je bouwers kunnen nu alcázars bouwen.[NEWLINE][NEWLINE]Alcázars geven +2 [ICON_Culture] cultuur. Een eenheid op dit gebiedsdeel krijgt +4 [ICON_Strength] verdedigingskracht en automatisch 2 beurten verschansing. Kan niet naast een andere alcázar worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_MUSCAT_DESCRIPTION">
+      <Text>+1 [ICON_Amenities] voorziening in steden met een commercieel centrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_MITLA_DESCRIPTION">
+      <Text>Steden met een campus groeien 15% sneller.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SPEAR_OF_FIONN_NAME">
+      <Text>Speer van Fionn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SPEAR_OF_FIONN_DESCRIPTION">
+      <Text>Speer van Fionn: +5 gevechtskracht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ALCAZAR_NAME">
+      <Text>Alcázar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MONASTERY_NAME">
+      <Text>Klooster</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ALCAZAR_DESCRIPTION">
+      <Text>Geeft de bouwer de mogelijkheid een alcázar te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Culture] cultuur. Een eenheid op dit gebiedsdeel krijgt +4 [ICON_Strength] verdedigingskracht en automatisch 2 beurten verschansing. Kan niet naast een andere alcázar worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MONASTERY_DESCRIPTION">
+      <Text>Geeft de bouwer de mogelijkheid een klooster te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Faith] geloof. +15 HP genezing voor een bevriende religieuze eenheid op dit gebiedsdeel die deze beurt niet heeft aangevallen. Kan niet naast een ander klooster worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_AUCKLAND">
+      <Text>Auckland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ANTANANARIVO">
+      <Text>Antananarivo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ARMAGH">
+      <Text>Armagh</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_GRANADA">
+      <Text>Granada</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MUSCAT">
+      <Text>Muscat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PALENQUE">
+      <Text>Mitla</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_DELEGATIONS">
+      <Text>{Value : number +#.#;-#.#} van delegaties</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_EMBASSIES">
+      <Text>{Value : number +#.#;-#.#} van ambassades</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_LEY_LINE_RESOURCE">
+      <Text>Hulpbron leylijn</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

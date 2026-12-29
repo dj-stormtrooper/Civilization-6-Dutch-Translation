@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SEJONG_NAME">
+      <Text>Sejong</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_LUDWIG_NAME">
+      <Text>Ludwig II</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_THEODORA_NAME">
+      <Text>Theodora</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_SEJONG">
+      <Text>Sejong Dewang, Sejong de Grote, heerser van Joseon, uit je penseel vloeien afkondigingen die de loop van de geschiedenis bepalen. Aan jou de taak een nieuwe samenleving, een nieuwe manier van leven vorm te geven. Laat je volk naar jouw voorbeeld in harmonie leven, en laat je wijsheid en kennis Korea naar zijn bestemming leiden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_LUDWIG">
+      <Text>Koning Ludwig, ze noemen je gek, maar jouw gekte is die van dromen, van poëzie en sprookjes. Je stelde je voor dat de wereld anders kon zijn, dat we een betoverd koninkrijk konden bouwen waar alles saai en alledaags leek. O Zwanenkoning, de wereld heeft je kastelen en ridders nodig, je bergen vol draken en je mystieke grotten. Kom terug en geef ons nieuwe dromen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_THEODORA">
+      <Text>Keizerin Theodora, vanuit het niets kwam je heersen over de overblijfselen van Rome! Met je geest en schoonheid betoverde je de mensen van Constantinopel, en je legde je hand op het grote rad van de macht. Laat iedereen zich in een tijd van strijd en verdeeldheid door jouw raad leiden en druk je stralende zegel op het land.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

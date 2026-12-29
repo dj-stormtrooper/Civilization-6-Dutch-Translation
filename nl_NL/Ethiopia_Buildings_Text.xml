@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_CONSULATE_NAME">
+      <Text>Consulaat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_CHANCERY_NAME">
+      <Text>Kanselarij</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_CONSULATE_DESCRIPTION">
+      <Text>+2 invloedspunten per beurt. Het niveau van een vijandelijke spion daalt met 1 als hij het op deze stad of op steden met een kampement heeft gemunt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_CHANCERY_DESCRIPTION">
+      <Text>+3 invloedspunten per beurt. Als deze beschaving een vijandelijke spion gevangenneemt of doodt, krijg je 50 [ICON_Science] wetenschap voor elk niveau van die spion.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_AUTOCRACY_ETHIOPIA">
+      <Text>+1 op alle opbrengsten voor elk regeringspleingebouw, elk gebouw van de diplomatieke wijk en elk paleis in een stad.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

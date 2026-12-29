@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_TREE_RANDOMIZER_MOD_TITLE">
+      <Text>Spelmodus Geschudde technologieën en ontplooiingen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TREE_RANDOMIZER_MOD_TEASER">
+      <Text>Een spelmodus met een willekeurige technologieboom en ontplooiingenboom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TREE_RANDOMIZER_MOD_DESCRIPTION">
+      <Text>Bevat de spelmodus Geschudde technologieën en ontplooiingen, met een willekeurige technologieboom en ontplooiingenboom.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

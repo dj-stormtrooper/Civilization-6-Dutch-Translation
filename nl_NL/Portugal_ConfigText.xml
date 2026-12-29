@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_NAVIGATION_SCHOOL_NAME">
+      <Text>Zeevaartschool</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_NAVIGATION_SCHOOL_DESCRIPTION">
+      <Text>Een gebouw dat uniek is voor Portugal. +25% [ICON_PRODUCTION] productie voor zeevarende eenheden in deze stad. +1 [ICON_SCiENCE] wetenschap voor elke twee kust- of meergebiedsdelen in deze stad. +1 [ICON_GreatAdmiral] Grote Admiraal-punt en +1 [ICON_GreatScientist] Grote Wetenschapper-punt per beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_YIELD_FROM_TERRAIN_TOOLTIP">
+      <Text>{Value : number +#.#;-#.#} van terrein</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PORTUGAL_NAME">
+      <Text>Portugal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PORTUGAL_DESCRIPTION">
+      <Text>Portugese Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PORTUGAL_ADJECTIVE">
+      <Text>Portugese</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_FEITORIA_NAME">
+      <Text>Feitoria</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_FEITORIA_DESCRIPTION">
+      <Text>Geeft de nau de mogelijkheid een feitoria te bouwen, uniek voor Portugal.[NEWLINE][NEWLINE]Geeft +4 [ICON_Gold] goud en +1 [ICON_Production] productie. Handelsroutes vanuit Portugal naar deze stad krijgen +4 [ICON_GOLD] goud en +1 [ICON_PRODUCTION] productie. Kan alleen naast luxe hulpbronnen of bonushulpbronnen worden gebouwd, in gebied van andere beschavingen of stadstaten waarmee je open grenzen hebt. Moet op een kust- of meergebiedsdeel naast land worden gebouwd, en niet naast een andere feitoria. Feitoria's kunnen niet worden verwijderd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_JOAO_III_NAME">
+      <Text>João III</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_JOAO_III">
+      <Text>João III, je staat pal voor je overtuigingen en brengt anderen ertoe. Terwijl je je religie en handelsnetwerken buiten je kusten verspreidt, breng je welvaart terug naar je volk, zodat het nieuwe manieren van leven leert kennen die nog nooit iemand heeft gezien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_PORTA_DO_CERCO_EXTRA_SIGHT_NAME">
+      <Text>Porta do Cerco</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_PORTA_DO_CERCO_EXTRA_SIGHT_DESCRIPTION">
+      <Text>+1 zicht door de eigenschap Porta do Cerco.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_PORTUGUESE_NAU_NAME">
+      <Text>Nau</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_PORTUGUESE_NAU_DESCRIPTION">
+      <Text>Unieke Portugese melee-eenheid voor op zee die de karveel vervangt. Begint met 1 gratis promotie en kost minder onderhoud. Heeft twee ladingen om feitoria's te bouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_NAU_NAME">
+      <Text>Nau</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_NAU_DESCRIPTION">
+      <Text>Begint met 1 gratis promotie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GAMEMODE_TOWERDEFENSE_NAME">
+      <Text>Modus Zombieverdediging</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GAMEMODE_TOWERDEFENSE_DESCRIPTION">
+      <Text>In deze spelmodus staan de doden op om dood en verderf te zaaien onder de levenden! Gebruik nieuwe verdedigingswerken om je gebied te beschermen en manipuleer zombies om je tegenstanders te vertragen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOF_STAT_ZOMBIES_KILLED">
+      <Text>Gedode zombies</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAP_WETLANDS_NAME">
+      <Text>Moerasland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAP_WETLANDS_DESCRIPTION">
+      <Text>Een continentenkaart vol rivieren en moerassen. Er zijn ook extra bossen, overstromingsvlaktes en regenwouden.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

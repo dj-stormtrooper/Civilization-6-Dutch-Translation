@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_SEJONG_LAGGING">
+      <Text>Sejong is blij dat je weinig wetenschap en cultuur hebt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_SEJONG_LEADING">
+      <Text>Sejong is teleurgesteld over je wetenschap en cultuur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_SEJONG_NAME">
+      <Text>Neoconfucianisme</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_SEJONG_DESCRIPTION">
+      <Text>Vriendelijk tegen achtergebleven beschavingen met weinig [ICON_Science] wetenschap en [ICON_Culture] cultuur. Houdt niet van beschavingen die op hem voorlopen in [ICON_Science] wetenschap en [ICON_Culture] cultuur.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_SEJONG_ANY">
+      <Text>Ik ben Sejong, brenger van kalme orde waar eerst gewelddadige verdeeldheid was.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_SEJONG_ANY">
+      <Text>Joseon zal worden bevrijd van je slechte invloed!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_SEJONG_ANY">
+      <Text>Te lang heeft je schaduw ons land verduisterd! We wachten niet tot jij komt, wij komen naar jou!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_SEJONG_ANY">
+      <Text>De ware geleerde gaat voorop en geeft anderen het voorbeeld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_SEJONG_ANY">
+      <Text>Een stap op het verkeerde pad is geen vooruitgang.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_SEJONG_ANY">
+      <Text>Je kunt mijn legers verslaan en mijn steden plunderen. Maar de wrok die we in ons hart tegen je koesteren, wis je nooit uit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SEJONG_ANY">
+      <Text>We kunnen elkaar de Weg wijzen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SEJONG_ANY">
+      <Text>Ik moet goed kiezen met wie ik omga.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_SEJONG_ANY">
+      <Text>We groeien alleen door van onze vrienden te leren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_SEJONG_ANY">
+      <Text>Vrede werkt, zolang we onze plaats kennen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_SEJONG_ANY">
+      <Text>Als een os banjer je over de grenzen die we zo keurig hebben getrokken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_SEJONG_ANY">
+      <Text>We namen je delegatie mee naar het oude meer van Anapji, waar we gedichten schreven en in de schemering wijnkommen lieten drijven. De gedichten van je afgevaardigden waren … niet best.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_SEJONG_ANY">
+      <Text>We letten goed op onze grenzen, let jij op de jouwe.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_SEJONG_ANY">
+      <Text>Hier, een surasang! Schalen met alles wat er in Joseon lekker is: sura, jjim, tang en negen soorten kimchi.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_SEJONG_ANY">
+      <Text>Woorden die in woede worden gesproken, hebben geen enkel nut.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_SEJONG_ANY">
+      <Text>Je bent hier ernstig in dwaling geraakt. (Veroordeelt je)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_SEJONG_ANY">
+      <Text>Je land maakt indruk, al blijven we naar huis verlangen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_SEJONG_ANY">
+      <Text>Zeker.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_SEJONG_ANY">
+      <Text>We zouden elkaars land moeten leren kennen, zodat we beter kunnen leren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_SEJONG_ANY">
+      <Text>Wat kunnen we vandaag van elkaar leren?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_SEJONG_ANY">
+      <Text>Een schip vaart toch sneller met twee masten, nietwaar?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_SEJONG_ANY">
+      <Text>Aan het einde van ontbering komt geluk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_SEJONG_ANY">
+      <Text>We koesteren nog altijd een wrok.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_SEJONG_ANY">
+      <Text>Je land maakt indruk, al blijven we naar huis verlangen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_SEJONG_ANY">
+      <Text>Laten we samen op weg gaan en groeien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_SEJONG_ANY">
+      <Text>We vertrouwen je gewoon niet genoeg.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_SEJONG_ANY">
+      <Text>We kunnen samen onze kennis vergroten als onze volkeren op betere voet met elkaar staan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_SEJONG_ANY">
+      <Text>Ik ben geen groot koning geworden door dreigingen aan mijn grens te negeren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_SEJONG_ANY">
+      <Text>Dit kan niet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_SEJONG_ANY">
+      <Text>We zullen samen groeien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_LUDWIG_REASON_ANY">
+      <Text>(Je hebt je steden gevuld met wijken.)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_LUDWIG_REASON_ANY">
+      <Text>(Je vult je steden niet met alle mogelijke wijken.)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_ETERNAL_LAGGING">
+      <Text>Ludwig is blij dat je achterloopt met het bouwen van wijken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_ETERNAL_LEADING">
+      <Text>Ludwig is ontevreden dat je je steden volbouwt met wijken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_ETERNAL_NAME">
+      <Text>Eeuwig raadsel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_ETERNAL_DESCRIPTION">
+      <Text>Houdt van beschavingen die niet in elke stad het maximale aantal wijken hebben. Houdt niet van beschavingen die zoveel mogelijk wijken bouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_LUDWIG_ANY">
+      <Text>Ik ben Ludwig van Beieren, koning van dit land en de belichaming van de legendarische Zwaanridder.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_LUDWIG_ANY">
+      <Text>Schurk! Je bent zo verachtelijk als die graaf Telramund! Als die Fafnir!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_LUDWIG_ANY">
+      <Text>En garde dan! Over deze dag zullen we nieuwe legenden schrijven!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_LUDWIG_ANY">
+      <Text>Jij weet hoe je de bossen en meren van je vaderland moet koesteren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_LUDWIG_ANY">
+      <Text>Je deelt je steden in als een kasboek: hier gaan de wetenschappers, daar is een zone voor dichters. Banaal.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_LUDWIG_ANY">
+      <Text>Misschien ontmoeten we elkaar op de weg tussen het Woud en de Wereld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_LUDWIG_ANY">
+      <Text>Ik aanvaard je vriendschap van ganser harte. Mag ik nu alleen zijn?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_LUDWIG_ANY">
+      <Text>Wat moet ik met vrienden, als ik muziek en kunst heb?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_LUDWIG_ANY">
+      <Text>Laten we kameraden zijn! Zolang we elkaar niet vaak hoeven te zien. En je moet een masker dragen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_LUDWIG_ANY">
+      <Text>Fantastisch. Ga nu alsjeblieft weg.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_LUDWIG_ANY">
+      <Text>Jammer. Ga nu alsjeblieft weg.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_LUDWIG_ANY">
+      <Text>Je delegatie heeft in mijn hoofdstad een negen uur durende uitvoering van Duitse romantische muziek bijgewoond. Aan het eind zag ik tranen in hun ogen, zo prachtig vonden ze het.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_LUDWIG_ANY">
+      <Text>Ik heb die avond al plannen. Ik ben van plan te lezen en over de regen in de bomen te mijmeren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_LUDWIG_ANY">
+      <Text>Ik heb je honderd zwanen gestuurd … ik heb je vijftig zw… Neem me niet kwalijk, ik had ze niet goed vastgebonden. Ik heb je een zwaan gestuurd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_LUDWIG_ANY">
+      <Text>Dat is … dat is niet erg aardig van je.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_LUDWIG_ANY">
+      <Text>Mijn ridderlijke erecode gebiedt me je te veroordelen als schurk en verrader. Zo. Je bent veroordeeld. (Veroordeelt je)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_LUDWIG_ANY">
+      <Text>Kom de zwanengrot bekijken. Zie de torens en spitsen van mijn huis.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_LUDWIG_ANY">
+      <Text>Het zij zo.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_LUDWIG_ANY">
+      <Text>Zing voor me de liederen van je land! Hebben jullie zwanen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_LUDWIG_ANY">
+      <Text>Ik zat hier net te lezen. Wie was je ook alweer?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_LUDWIG_ANY">
+      <Text>Zullen we een bondgenootschap sluiten? Hier, je mag deze mantel en dit masker dragen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_LUDWIG_ANY">
+      <Text>Waren we in oorlog?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_LUDWIG_ANY">
+      <Text>Ik verzamel de spannendste heldenverhalen van mijn krijgers. Ik kan nu niet stoppen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_LUDWIG_ANY">
+      <Text>Ik heb net gehoord dat we in oorlog waren! Met mensen die elkaar proberen te doden! In verhalen is dat prachtig, maar laten we er nu mee ophouden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_LUDWIG_ANY">
+      <Text>Je mag mijn bossen en beken bezoeken, mijn paleizen en kastelen. Kijk alleen wel eerst of ik er niet ben.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_LUDWIG_ANY">
+      <Text>O, de woestheid van de bosgeesten zou je doodsbang maken als je dichtbij kwam! Zo is het beter.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_LUDWIG_ANY">
+      <Text>We zoeken verhalen uit verre landen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_LUDWIG_ANY">
+      <Text>Het vurige hart van de ridderlijkheid klopt in de borst van mijn soldaten terwijl ze naar je samentrekkende troepen kijken. Ik smeek je, verleid ze niet tot volstrekt glorieuze waaghalzerij!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_LUDWIG_ANY">
+      <Text>Ik moet een monument van twaalf meter voor de Zwaanridder bouwen, en dat lukt niet met zulke deals.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_LUDWIG_ANY">
+      <Text>Prachtig. We houden een receptie in de grot. Uiteraard 's nachts.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_FARM_1_FAITH">
+      <Text>+{1_num} [ICON_Faith] geloof van de aangrenzende {1_Num : plural 1?boerderij; other?boerderijen;}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_NEW_ROME_NAME">
+      <Text>Nieuw Rome</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_NEW_ROME_DESCRIPTION">
+      <Text>Probeert veel [ICON_Culture] cultuur te ontwikkelen en houdt van beschavingen die zich ook op [ICON_Culture] cultuur richten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_THEODORA_ANY">
+      <Text>Ik ben Theodora, die uit het niets op de troon kwam met enkel dromen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_THEODORA_ANY">
+      <Text>Niemand drijft de keizerin in een hoek.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_THEODORA_ANY">
+      <Text>Mijn volk eist een beter leven. Jij staat dat in de weg.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_THEODORA_ANY">
+      <Text>We scheppen macht met rekwisieten en decors, met poëzie en gratie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_THEODORA_ANY">
+      <Text>Het leven heeft toch wel meer te bieden dan wat jij biedt?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_THEODORA_ANY">
+      <Text>De troon is een glorieus graf.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_THEODORA_ANY">
+      <Text>Heerlijk. Voorspelbaar, maar heerlijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_THEODORA_ANY">
+      <Text>Alleen een streber herkent een streber.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_THEODORA_ANY">
+      <Text>Vriendschap en goede gesprekken zijn de kern van elk succes, vind je niet?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_THEODORA_ANY">
+      <Text>Ik zie dat de charmes van Rome werken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_THEODORA_ANY">
+      <Text>Ik heb wel wat beters te doen en belangrijkere mensen om mee te praten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_THEODORA_ANY">
+      <Text>We hebben je delegatie meegenomen naar de wagenrennen, waar ze helaas voor de Groenen juichten. De overlevenden sturen we je terug.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_THEODORA_ANY">
+      <Text>Leer je delegatie eerst betere manieren, dan misschien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_THEODORA_ANY">
+      <Text>We sturen je een groep dansers die Leda en de Zwaan opvoert. Probeer niet al te geschokt te zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_THEODORA_ANY">
+      <Text>Schokkend. Ik heb wel erger gehoord.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_THEODORA_ANY">
+      <Text>Kijk nou eens naar jezelf. Je volk lijdt onder onrecht, je vrienden laten je in de steek en zo te zien staakt je kleermaker. (Veroordeelt je)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_THEODORA_ANY">
+      <Text>Kom de schepen door de zeestraat zien varen, hoor de roep van de wagenmenner in het hippodroom, kom onze glorie bekijken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_THEODORA_ANY">
+      <Text>Ik ben best inschikkelijk, bij de juiste schikking.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_THEODORA_ANY">
+      <Text>Laat ons je ons rijk en al zijn genoegens tonen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_THEODORA_ANY">
+      <Text>Ik luister.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_THEODORA_ANY">
+      <Text>Ik heb altijd geweten wat een partnerschap waard is. Zullen we er een sluiten?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_THEODORA_ANY">
+      <Text>Veldslagen zijn zoveel vermakelijker in het hippodroom.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_THEODORA_ANY">
+      <Text>Zijn onze troepen dat hele eind gekomen om gewoon weer naar huis te gaan?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_THEODORA_ANY">
+      <Text>Een strijd van geest en woorden, van sport en vaardigheid, is zoveel interessanter.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_THEODORA_ANY">
+      <Text>We weten dat we op het kruispunt van de wereld staan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_THEODORA_ANY">
+      <Text>Wij beheersen het kruispunt van de wereld, en dus kunnen we nee zeggen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_THEODORA_ANY">
+      <Text>Ons rijk breidt zijn bereik uit. Wil je ons daarbij helpen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_THEODORA_ANY">
+      <Text>Kom naar ons rijk als vriend, als bezoeker, als pelgrim. Maar niet als soldaat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_THEODORA_ANY">
+      <Text>Kom nou, je kunt wel beter.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_THEODORA_ANY">
+      <Text>Laten we dit werkelijkheid maken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MUNICH_CAPITAL">
+      <Text>München</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

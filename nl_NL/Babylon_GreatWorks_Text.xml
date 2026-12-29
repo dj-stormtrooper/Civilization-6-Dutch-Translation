@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_BEHZAD_1_NAME">
+      <Text>Slagveld van Timoer en de Egyptische koning</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_BEHZAD_2_NAME">
+      <Text>Yusuf en Zulaikha</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_BEHZAD_3_NAME">
+      <Text>Timoer verleent audiëntie bij zijn troonsbestijging</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_TOHAKU_1_NAME">
+      <Text>Pijnbomen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_TOHAKU_2_NAME">
+      <Text>Esdoorn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_TOHAKU_3_NAME">
+      <Text>Vogels en bloemen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_KADINSKY_1_NAME">
+      <Text>Compositie 8</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_KADINSKY_2_NAME">
+      <Text>De Blauwe Ruiter</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_KADINSKY_3_NAME">
+      <Text>Rode Plein</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_CANTEMIR_1_NAME">
+      <Text>Peşrev Adjem Yegiahi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_CANTEMIR_2_NAME">
+      <Text>Vorst van Moldavië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_CANTEMIR_3_NAME">
+      <Text>Uzzusule Beresvan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_JOPLIN_1_NAME">
+      <Text>The Entertainer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_JOPLIN_2_NAME">
+      <Text>Maple Leaf Rag</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_JOPLIN_3_NAME">
+      <Text>The Easy Winners</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_BARTOK_1_NAME">
+      <Text>Strijkkwartet nr. 2</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_BARTOK_2_NAME">
+      <Text>Danssuite</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_BARTOK_3_NAME">
+      <Text>Strijkkwartet nr. 1</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_BEATRIX_POTTER_1_NAME">
+      <Text>Het verhaal van Pieter Konijn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_BEATRIX_POTTER_2_NAME">
+      <Text>De kleermaker van Gloucester</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_VALMIKI_1_NAME">
+      <Text>Ramayana</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_VALMIKI_2_NAME">
+      <Text>Yoga Vasistha</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_RUMI_1_NAME">
+      <Text>Divani Shamsi Tabriz</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_RUMI_2_NAME">
+      <Text>Masnavi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_GABRIELA_MISTRAL_1_NAME">
+      <Text>Lecturas para mujeres (Teksten voor vrouwen)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_GABRIELA_MISTRAL_2_NAME">
+      <Text>Sonetos de la muerte (Sonnetten van de dood)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_BEATRIX_POTTER_1_QUOTE">
+      <Text>"Nu, lieverds," zei de oude mevrouw Konijn op een ochtend, "jullie mogen naar de velden of het laantje in, maar ga niet naar de tuin van meneer McGregor: jullie vader heeft daar een ongeluk gehad; mevrouw McGregor heeft een pastei van hem gemaakt."</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_BEATRIX_POTTER_2_QUOTE">
+      <Text>Geen garen meer!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_VALMIKI_1_QUOTE">
+      <Text>De held legde op zijn pees[NEWLINE]een pijl die als een slang zo siste,[NEWLINE]gevederd met de snelle wind;</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_VALMIKI_2_QUOTE">
+      <Text>Het is verbazend dat elke ziel haar eigen aard vergeet en denkt dat zij een levende ziel is die in het lichaam huist … als opgesloten in een pot</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_RUMI_1_QUOTE">
+      <Text>Plant, als dappere mannen, je banier midden in de woestijn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_RUMI_2_QUOTE">
+      <Text>Hoe kan brood tot voedsel dienen voordat het gebroken is?[NEWLINE]Hoe kunnen druiven wijn geven voordat ze geplet zijn?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_GABRIELA_MISTRAL_1_QUOTE">
+      <Text>De ware leermeester zal altijd iets van een kunstenaar hebben; we kunnen geen soort "ploegbaas" of "opzichter" aanvaarden, waarin sommigen de geestelijk leider zouden willen veranderen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_GABRIELA_MISTRAL_2_QUOTE">
+      <Text>Ik zal weglopen en mijn mooie wraak bezingen, want in die verborgen diepte zal geen hand reiken om jouw handvol botten van mij te stelen!</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

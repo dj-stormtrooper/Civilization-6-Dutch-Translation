@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_EMERGENCY_APPEASE_NAME">
+      <Text>Stem de goden gunstig</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_APPEASE_SUMMARY">
+      <Text>"De goden hebben ons gewaarschuwd: het einde van de wereld komt eraan. Ze zullen hun aanhangers gunsten verlenen, maar eerst moeten we onze ijver bewijzen. Alleen de vurigsten worden beloond."</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_APPEASE">
+      <Text>De goden hebben ons gewaarschuwd dat het einde nabij is. Ze zullen hun aanhangers gunsten verlenen, maar eerst moeten we onze ijver bewijzen. Alleen de vurigsten worden beloond.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_EMERGENCY_FLAVOR_APPEASE">
+      <Text>De goden hebben ons gewaarschuwd dat het einde nabij is. Ze zullen hun aanhangers gunsten verlenen, maar eerst moeten we onze ijver bewijzen. Alleen de vurigsten worden beloond.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_APPEASE_DESC">
+      <Text>De actie "Aangrenzende eenheid offeren" uitvoeren met hun waarzegger. De score is gelijk aan de [ICON_Strength] gevechtskracht van de geofferde eenheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_BUFF_DESCRIPTION_ACCESS_TO_APPEASE_UNIT_ACTION">
+      <Text>Waarzeggers van leden kunnen de actie "Aangrenzende eenheid offeren" gebruiken op bevriende eenheden naast actieve vulkanen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_FREE_SOOTHSAYER_DESCRIPTION">
+      <Text>1 gratis waarzegger</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_SOOTHSAYER_PROMOTION_DESCRIPTION">
+      <Text>1 gratis willekeurige promotie voor alle huidige en toekomstige waarzeggers.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_EMERGENCY_REWARD_FAITH_PER_TURN_DESCRIPTION">
+      <Text>+2 [ICON_Faith] geloof per beurt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ACTIVATE_BLOCKER_NO_ADJACENT_VOLCANO">
+      <Text>Moet grenzen aan een bevriende gevechtseenheid die naast een actieve vulkaan staat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ACTIVATE_BLOCKER_NOT_VALID_DISASTER_TILE">
+      <Text>Moet op een gebiedsdeel staan dat door een natuurramp kan worden getroffen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ACTIVATE_BLOCKER_NOT_VALID_TERRITORY_TILE">
+      <Text>Je moet in oorlog zijn met de eigenaar om een ramp in buitenlands gebied te veroorzaken.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

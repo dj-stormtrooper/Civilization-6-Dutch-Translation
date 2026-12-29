@@ -1,0 +1,806 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_NUN_NAME">
+      <Text>God van de waterige diepte (Noen)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_ATUM_NAME">
+      <Text>God van de schepping (Atoem)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_AMON_NAME">
+      <Text>Heer van alle goden (Amon)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_ISIS_NAME">
+      <Text>Godin van de vruchtbaarheid (Isis)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_APEDEMAK_NAME">
+      <Text>God van de oorlog (Apedemak)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_ANUBIS_NAME">
+      <Text>God van de mummificatie (Anubis)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_HORUS_NAME">
+      <Text>Beschermer van de farao's (Horus)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SEBIUMEKER_NAME">
+      <Text>Beschermgod (Sebiumeker)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_BES_NAME">
+      <Text>Huisgod (Bes)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_ASH_NAME">
+      <Text>God van de oases (Asj)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_NUN_DESCRIPTION">
+      <Text>+1 [ICON_Production] productie van vissersboten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_ATUM_DESCRIPTION">
+      <Text>Alle bouwers kunnen 1 verbetering extra bouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_AMON_DESCRIPTION">
+      <Text>+30% [ICON_Production] productie voor wonderen. Aankopen met [ICON_Faith] geloof zijn 30% goedkoper.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_ISIS_DESCRIPTION">
+      <Text>De groeisnelheid van steden is 15% hoger.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_APEDEMAK_DESCRIPTION">
+      <Text>Gewonnen gevechten geven [ICON_Science] wetenschap, gelijk aan 50% van de [ICON_Strength] gevechtskracht van de verslagen eenheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_ANUBIS_DESCRIPTION">
+      <Text>Alle gebouwen in Heilige Plaatsen geven +2 [ICON_Faith] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_HORUS_DESCRIPTION">
+      <Text>Eén extra beleidsplaats voor vrije keuze in elke regering.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SEBIUMEKER_DESCRIPTION">
+      <Text>Gevechtseenheden krijgen +10 [ICON_Strength] gevechtskracht binnen de grenzen van bevriende steden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_BES_DESCRIPTION">
+      <Text>Alle bevriende steden krijgen +1 [ICON_Amenities] voorziening.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_ASH_DESCRIPTION">
+      <Text>+3 [ICON_Culture] cultuur, +3 [ICON_Faith] geloof en +2 [ICON_Production] productie op oases.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SEBIUMEKER_DESCRIPTION">
+      <Text>+{1_Value} van de geloofsovertuiging Beschermgod (Sebiumeker)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_OBELISK_NAME">
+      <Text>Obelisk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_NUBIAN_SHRINE_NAME">
+      <Text>Heiligdom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_TEMPLE_AMUN_NAME">
+      <Text>Tempel van Amon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_NILOMETER_NAME">
+      <Text>Nilometer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_NILOMETER_DESCRIPTION">
+      <Text>+1 [ICON_Food] voedsel en +1 [ICON_Production] productie op alle overstromingsvlaktes. Kan alleen worden gebouwd in een stad naast een gebiedsdeel van de Nijl.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_NUBIA_SCENARIO_WALLS_DESCRIPTION">
+      <Text>Plaatst muren rond het stadscentrum en het Kampement. Muren maken [ICON_Ranged] afstandsaanvallen vanuit het stadscentrum en het Kampement mogelijk en moeten worden verslagen voordat een stad kan worden bestormd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_NUBIA_SCENARIO_GREAT_LIBRARY_DESCRIPTION">
+      <Text>Ontvang boosts voor alle technologieën uit de oudheid en het klassieke tijdperk. Moet op vlak land worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_NUBIA_SCENARIO_GREAT_LIGHTHOUSE_DESCRIPTION">
+      <Text>+2 [ICON_Movement] verplaatsing voor alle zeevarende eenheden[NEWLINE][NEWLINE]Moet aan de kust worden gebouwd, naast land en naast een haven met een vuurtoren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_NUBIA_SCENARIO_PYRAMIDS_DESCRIPTION">
+      <Text>Staat bij aanvang van het scenario al in Gizeh, een plek bij de stadstaat On. Kan worden veroverd voor een belangrijke bron van geloof en geeft alle nieuwe bouwers de mogelijkheid 1 verbetering extra te bouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_ASHMUNEIN_DESCRIPTION">
+      <Text>stadstaat Ashmunein</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_BAHARIYA_DESCRIPTION">
+      <Text>stadstaat Bahariya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_BYBLOS_DESCRIPTION">
+      <Text>stadstaat Byblos</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_DAKHLA_DESCRIPTION">
+      <Text>stadstaat Dakhla</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_IHNASIYA_DESCRIPTION">
+      <Text>stadstaat Ihnasiya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_IREM_DESCRIPTION">
+      <Text>stadstaat Irem</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_KHARGA_DESCRIPTION">
+      <Text>stadstaat Kharga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_NEKHEN_DESCRIPTION">
+      <Text>stadstaat Nekhen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_ON_DESCRIPTION">
+      <Text>stadstaat On</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_PUNT_DESCRIPTION">
+      <Text>stadstaat Punt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_SHARUHEN_DESCRIPTION">
+      <Text>stadstaat Sharuhen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_SERABIT_EL_KHADIM_DESCRIPTION">
+      <Text>stadstaat Serabit el-Khadim</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_THINIS_DESCRIPTION">
+      <Text>stadstaat Thinis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_NUBIA_SCENARIO_IREM_NAME">
+      <Text>Suzereinbonus Irem</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_NUBIA_SCENARIO_BYBLOS_NAME">
+      <Text>Suzereinbonus Byblos</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_NUBIA_SCENARIO_SERABIT_NAME">
+      <Text>Suzereinbonus Serabit el-Khadim</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_NUBIA_SCENARIO_OASES_NAME">
+      <Text>Suzereinbonus Woestijnoase</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_NUBIA_SCENARIO_PUNT_NAME">
+      <Text>Suzereinbonus Punt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_NONE_NAME">
+      <Text>Geen suzereinbonus</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_NONE_DESCRIPTION">
+      <Text>Er is geen unieke bonus als je suzerein van deze stadstaat wordt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_HYKSOS_DESCRIPTION">
+      <Text>Hyksosrijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_LIBYANS_DESCRIPTION">
+      <Text>Libische Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_ASSYRIA_DESCRIPTION">
+      <Text>Assyrische Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_PERSIA_DESCRIPTION">
+      <Text>Perzische Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_MACEDON_DESCRIPTION">
+      <Text>Macedonische Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_HYKSOS_ADJECTIVE">
+      <Text>Hyksos</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_LIBYANS_ADJECTIVE">
+      <Text>Libische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_ASSYRIA_ADJECTIVE">
+      <Text>Assyrische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_PERSIA_ADJECTIVE">
+      <Text>Perzische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_MACEDON_ADJECTIVE">
+      <Text>Macedonische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_ROYAL_DYNASTIES_NAME">
+      <Text>Koninklijke dynastieën</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_HIEROGLYPHICS_NAME">
+      <Text>Hiërogliefen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_MUMMIFICATION_NAME">
+      <Text>Mummificatie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCRIBES_NAME">
+      <Text>Schrijvers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_BOOK_OF_THE_DEAD_NAME">
+      <Text>Dodenboek</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_INSTITUTION_OF_THE_MUSES_NAME">
+      <Text>Instelling van de Muzen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SEPATS_NAME">
+      <Text>Sepats</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_BOARDGAMES_ATHLETICS_NAME">
+      <Text>Bordspellen en atletiek</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_AMUN_LORD_OF_ALL_GODS_NAME">
+      <Text>Amon: heer van alle goden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_ROYAL_DYNASTIES_DESCRIPTION">
+      <Text>Ontvang bij voltooiing een gratis kolonist in je [ICON_Capital] hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_HIEROGLYPHICS_DESCRIPTION">
+      <Text>Beloont je met 1 [ICON_Envoy] gezant.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_MUMMIFICATION_DESCRIPTION">
+      <Text>Voeg een geloofsovertuiging aan je religie toe.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_NUBIA_SCENARIO_STATE_WORKFORCE_DESCRIPTION">
+      <Text>Ontvang bij voltooiing een gratis kolonist in je [ICON_Capital] hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_NUBIA_SCENARIO_FOREIGN_TRADE_DESCRIPTION">
+      <Text>Maakt één extra [ICON_TradeRoute] handelsroute mogelijk. Geeft 1 [ICON_Envoy] gezant.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCRIBES_DESCRIPTION">
+      <Text>Beloont je met 1 [ICON_Envoy] gezant.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_BOOK_OF_THE_DEAD_DESCRIPTION">
+      <Text>Voeg een geloofsovertuiging aan je religie toe.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_INSTITUTION_OF_THE_MUSES_DESCRIPTION">
+      <Text>Beloont je met 1 [ICON_Envoy] gezant.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SEPATS_DESCRIPTION">
+      <Text>Ontvang bij voltooiing een gratis kolonist in je [ICON_Capital] hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_BOARDGAMES_ATHLETICS_DESCRIPTION">
+      <Text>Ontvang bij voltooiing een gratis [ICON_GreatGeneral] Grote Generaal in je [ICON_Capital] hoofdstad. Geeft alle gevechtseenheden flank- en steunbonussen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_AMUN_LORD_OF_ALL_GODS_DESCRIPTION">
+      <Text>Voeg een geloofsovertuiging aan je religie toe.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_NUBIA_SCENARIO_FUTURE_CIVIC_DESCRIPTION">
+      <Text>Kan meerdere keren worden voltooid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_NUBIA_SCENARIO_HARBOR_DESCRIPTION">
+      <Text>Een wijk voor maritieme activiteiten in je stad. Heft ook de straf op [ICON_Movement] verplaatsing op bij het in- en ontschepen van en naar dit gebiedsdeel. Moet op kust, Nijl of meer naast land worden gebouwd.[NEWLINE][NEWLINE]+1 capaciteit voor [ICON_TradeRoute] handelsroutes, als deze stad nog geen Commercieel centrum heeft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_NILE_RIVER_FAITH">
+      <Text>+{1_num} [ICON_Faith] geloof van {1_Num : plural 1?het aangrenzende gebiedsdeel; other?de aangrenzende gebiedsdelen;} van de Nijl.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_NILE_RIVER_GOLD">
+      <Text>+{1_num} [ICON_Gold] goud van {1_Num : plural 1?het aangrenzende gebiedsdeel; other?de aangrenzende gebiedsdelen;} van de Nijl.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVERNMENT_KANDAKE_NAME">
+      <Text>Kandake</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVERNMENT_PHARAOH_NAME">
+      <Text>Farao</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_KANDAKE">
+      <Text>+1 [ICON_TradeRoute] handelsroute.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_PHARAOH">
+      <Text>De [ICON_Capital] hoofdstad krijgt +2 op alle opbrengsten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATING_BONUS_KANDAKE">
+      <Text>15% korting op aankopen met [ICON_Gold] goud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATING_BONUS_PHARAOH">
+      <Text>+2 [ICON_Housing] huisvesting in elke stad met een Heilige Plaats.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_DOUBLE_COMBAT_STRENGTH_AOE_LAND">
+      <Text>+10 [ICON_Strength] gevechtsbonus voor alle eenheden binnen 2 gebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_DOUBLE_COMBAT_STRENGTH_AOE_LAND_MODIFIER">
+      <Text>+10 [ICON_Strength] gevechtsbonus van [ICON_GreatGeneral] Grote Generaal.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_MONTUHOTEP_NAME">
+      <Text>Mentoehotep II</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_PIYE_NAME">
+      <Text>Piye</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_AMANIRENAS_NAME">
+      <Text>Amanirenas</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHA_NABU_SHU_NAME">
+      <Text>Sha-Nabu-shu</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_CAMBYSES_NAME">
+      <Text>Cambyses II</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_ALEXANDER_NAME">
+      <Text>Alexander</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_AMANISHAKETO_NAME">
+      <Text>Amanishaketo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_HOREMHEB_NAME">
+      <Text>Horemheb</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_NUBIA_SCENARIO_SPHINX_DESCRIPTION">
+      <Text>Geeft de hogepriesteres de mogelijkheid een sfinx te bouwen, uniek voor Egypte.[NEWLINE][NEWLINE]+1 [ICON_Faith] geloof en +1 [ICON_Culture] cultuur. +1 aantrekkingskracht. +2 [ICON_Faith] geloof naast een wonder of Heilige Plaats. Kan niet naast een andere sfinx worden gebouwd. Kan op overstromingsvlaktes worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_ABU_SIMBEL_NAME">
+      <Text>Aboe Simbel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_FRONTIER_FORTRESSES_NAME">
+      <Text>Grensforten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_INUNDATION_CALENDAR_NAME">
+      <Text>Overstromingskalender</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MERCENARIES_NAME">
+      <Text>Huurlingen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MILITARY_COMMUNICATION_NAME">
+      <Text>Militaire communicatie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MUSAEUM_NAME">
+      <Text>Musaeum</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RECORDKEEPING_NAME">
+      <Text>Administratie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_ROYAL_BODYGUARDS_NAME">
+      <Text>Koninklijke lijfwacht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCORPION_KING_NAME">
+      <Text>Schorpioenkoning</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_TRADE_AGREEMENT_NAME">
+      <Text>Handelsovereenkomst</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_VALLEY_OF_THE_KINGS_NAME">
+      <Text>Vallei der Koningen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_NUBIA_SCENARIO_CONSCRIPTION_DESCRIPTION">
+      <Text>+50% [ICON_Production] productie voor melee-eenheden en afstandseenheden uit de oudheid en het klassieke tijdperk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_NUBIA_SCENARIO_GOD_KING_DESCRIPTION">
+      <Text>+2 [ICON_Faith] geloof in de [ICON_Capital] hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_NUBIA_SCENARIO_MANEUVER_DESCRIPTION">
+      <Text>+100% [ICON_Production] productie voor zware en lichte cavalerie uit de oudheid en het klassieke tijdperk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_ABU_SIMBEL_DESCRIPTION">
+      <Text>+100% [ICON_Culture] cultuur van gebouwen in Heilige Plaatsen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_FRONTIER_FORTRESSES_DESCRIPTION">
+      <Text>+4 [ICON_Gold] goud van alle [ICON_TradeRoute] handelsroutes.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_INUNDATION_CALENDAR_DESCRIPTION">
+      <Text>+1 [ICON_Science] wetenschap voor elke stad naast een watergebiedsdeel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MERCENARIES_DESCRIPTION">
+      <Text>Betaal de helft van de gewone kosten om eenheden van stadstaten te vorderen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MILITARY_COMMUNICATION_DESCRIPTION">
+      <Text>+2 [ICON_Movement] verplaatsing voor alle landeenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_MUSAEUM_DESCRIPTION">
+      <Text>Verdubbelt de [ICON_Science] wetenschap van al je steden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_RECORDKEEPING_DESCRIPTION">
+      <Text>Het onderhoud van eenheden is 1 [ICON_Gold] goud per beurt per eenheid lager.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_ROYAL_BODYGUARDS_DESCRIPTION">
+      <Text>+2 [ICON_Culture] cultuur in de [ICON_Capital] hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCORPION_KING_DESCRIPTION">
+      <Text>+4 [ICON_Strength] gevechtskracht voor alle eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_SCORPION_KING_COMBAT_STRENGTH">
+      <Text>+{1_Value} van de Schorpioenkoning.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_TRADE_AGREEMENT_DESCRIPTION">
+      <Text>+2 [ICON_Gold] goud van internationale [ICON_TradeRoute] handelsroutes.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_VALLEY_OF_THE_KINGS_DESCRIPTION">
+      <Text>+100% nabijheidsbonus voor Heilige Plaatsen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIGION_NUBIA_SCENARIO_NUBIA_NAME">
+      <Text>Nubische goden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIGION_NUBIA_SCENARIO_EGYPT_NAME">
+      <Text>Egyptische goden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ROUTE_NUBIA_SCENARIO_ROAD_DESCRIPTION">
+      <Text>Kan via [ICON_TradeRoute] handelsroutes worden aangelegd. Verhoogt de [ICON_Movement] verplaatsingssnelheid van eenheden die van het ene gebiedsdeel met een weg naar het andere gaan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_FISHING_NAME">
+      <Text>Visserij</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_MEDICINE_NAME">
+      <Text>Geneeskunde</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_FORTIFICATION_NAME">
+      <Text>Vestingbouw</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_TOMB_BUILDING_NAME">
+      <Text>Grafbouw</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_FISHING_DESCRIPTION">
+      <Text>Bouwers kunnen inschepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_NUBIA_SCENARIO_SAILING_DESCRIPTION">
+      <Text>Alle landeenheden kunnen inschepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_NUBIA_SCENARIO_MATHEMATICS_DESCRIPTION">
+      <Text>+2 [ICON_Movement] verplaatsing voor alle zeevarende eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_MEDICINE_DESCRIPTION">
+      <Text>Ontvang bij voltooiing 2 gratis kolonisten in je [ICON_Capital] hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_NUBIA_SCENARIO_GREAT_GENERAL_DESCRIPTION">
+      <Text>In dit scenario heeft elke [ICON_GreatGeneral] Grote Generaal een passief gevechtseffect op eenheden in de buurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_NUBIA_SCENARIO_GREAT_PROPHET_DESCRIPTION">
+      <Text>In dit scenario zijn er geen Grote [ICON_GreatProphet] Profeten. Egypte en Nubië krijgen automatisch een religie zodra hun hoofdstad is gesticht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_NUBIA_SCENARIO_EGYPTIAN_CHARIOT_ARCHER_DESCRIPTION">
+      <Text>Unieke Egyptische afstandseenheid uit de oudheid die de zware strijdwagen vervangt. 6 [ICON_Movement] verplaatsing als de beurt in open terrein begint.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_NUBIA_SCENARIO_SETTLER_DESCRIPTION">
+      <Text>Kan nieuwe steden stichten. In dit scenario krijg je kolonisten alleen door ontplooiingen en de technologie Geneeskunde te voltooien. Je kunt ze nooit bouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HIGH_PRIESTESS_NAME">
+      <Text>Hogepriesteres</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_MEDJAY_NAME">
+      <Text>Medjay</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HIGH_PRIESTESS_DESCRIPTION">
+      <Text>Een unieke bouwer met als enige functie het bouwen van één sfinx of Nubische piramide.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_MEDJAY_DESCRIPTION">
+      <Text>Sterke melee-eenheid met een grote gevechtsbonus in bevriend gebied binnen 1 gebiedsdeel van een Heilige Plaats. Je kunt Medjay alleen bouwen in een stad met een Heilige Plaats waarin een heiligdom staat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MEDJAY_HOLY_SITE_COMBAT_MODIFIER_DESCRIPTION">
+      <Text>+{1_Value} gevechtskracht in bevriend gebied bij een Heilige Plaats.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MEDJAY_DESCRIPTION">
+      <Text>+20 [ICON_Strength] gevechtsbonus naast een Heilige Plaats met een heiligdom.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_STATE_WORKFORCE">
+      <Text>Verbeter 8 gebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_FOREIGN_TRADE">
+      <Text>Ontmoet 6 stadstaten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_SCRIBES">
+      <Text>Bouw 2 verschillende gespecialiseerde wijken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_BOOK_OF_THE_DEAD">
+      <Text>Verover een stad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_INSTITUTION_OF_THE_MUSES">
+      <Text>Onderzoek de technologie Wiskunde.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_SEPATS">
+      <Text>Bouw 2 Kampementen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_BOARDGAMES_ATHLETICS">
+      <Text>Laat je beschaving groeien tot minstens 24 bevolking.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_AMUN_LORD_OF_ALL_GODS">
+      <Text>Bouw 3 heiligdommen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_STATE_WORKFORCE">
+      <Text>Nu het land rond onze eerste steden zich goed ontwikkelt, kunnen we onze productietechnieken verfijnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_FOREIGN_TRADE">
+      <Text>Je contact met andere staten heeft kansen op winstgevende handel geschapen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_SCRIBES">
+      <Text>Onze stad groeit zo snel dat we een nieuwe klasse werkers nodig hebben om alles bij te houden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_BOOK_OF_THE_DEAD">
+      <Text>Bij de verovering van de stad zijn helden gevallen. Laten we hun tocht door de onderwereld verlichten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_INSTITUTION_OF_THE_MUSES">
+      <Text>Onze geleerde wiskundigen zijn een voorbeeld voor de wetenschap. Laten we ze helpen door de kennis van de wereld onder één dak te verzamelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_SEPATS">
+      <Text>Nu er een Kampement is om ons land te verdedigen en onze grenzen te bewaken, kunnen we ons gezag in de regio laten gelden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_BOARDGAMES_ATHLETICS">
+      <Text>Het groeiende aantal burgers in je land heeft meer vermaak nodig. Zullen we senet spelen of ons in boogschieten proberen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_AMUN_LORD_OF_ALL_GODS">
+      <Text>Ons volk erkent nu de ene oppergod, Amon. Laten we grote tempels bouwen ter ere van deze schepper van alle leven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_SAILING">
+      <Text>Verbeter twee zee-hulpbronnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_IRRIGATION">
+      <Text>Bouw 4 boerderijen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_THE_WHEEL">
+      <Text>Leg een wei aan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_MEDICINE">
+      <Text>Bouw 2 plantages.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_FORTIFICATION">
+      <Text>Word het doelwit van een oorlogsverklaring.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_TOMB_BUILDING">
+      <Text>Bezit de ontplooiing Dodenboek.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_CELESTIAL_NAVIGATION">
+      <Text>Bezit twee galeien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_MATHEMATICS">
+      <Text>Bouw 3 nilometers.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_IRON_WORKING">
+      <Text>Dood een vijandelijke zwaardvechter.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_HORSEBACK_RIDING">
+      <Text>Dood een vijandelijke ruiter.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_SAILING">
+      <Text>Je vissers helpen ons te leren hoe je schepen voor militaire doeleinden bouwt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_IRRIGATION">
+      <Text>Door je talrijke boerderijen zie je het belang in van het bevloeien van je gewassen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_THE_WHEEL">
+      <Text>Dieren temmen moet nuttig blijken. Kunnen we ze troepen naar de strijd laten dragen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_MEDICINE">
+      <Text>Op je plantages meng je kruiden tussen de gewassen. Hebben sommige een geneeskrachtige werking?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_FORTIFICATION">
+      <Text>Nu er een invasie dreigt, is je volk klaar om vernieuwende verdedigingswerken te bedenken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_TOMB_BUILDING">
+      <Text>Nu alle juiste gebeden zijn vastgelegd, kunnen we graven bouwen om onze grootsten te eren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_CELESTIAL_NAVIGATION">
+      <Text>De bemanningen van je galeien leren hun koers te bepalen door de nachthemel te bestuderen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_MATHEMATICS">
+      <Text>Je knapste koppen voorspellen de overstromingen van de Nijl steeds nauwkeuriger.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_IRON_WORKING">
+      <Text>We hebben zoveel zwaardvechters verslagen dat we binnenkort zelf zulke eenheden kunnen inzetten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_NUBIA_SCENARIO_TRIGGER_LONGDESC_HORSEBACK_RIDING">
+      <Text>We hebben zoveel ruiters verslagen dat we binnenkort zelf zulke eenheden kunnen inzetten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_CATARACT_NAME">
+      <Text>Cataract</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TERRAIN_NILE_RIVER_NAME">
+      <Text>Nijl</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VICTORY_NUBIA_SCENARIO_TEXT">
+      <Text>Je hebt als eerste speler 7 tempels gebouwd ter ere van de grote god Amon. Er zou een grote piramide moeten worden gebouwd om je prestaties te vieren!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VICTORY_TEMPLE_COUNT">
+      <Text>{1_Player} - Gebouwde tempels van Amon: {2_Num}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_ENDGAME_RANKING_LEADER_1_NAME">
+      <Text>Levend evenbeeld van Amon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_ENDGAME_RANKING_LEADER_2_NAME">
+      <Text>Vereerd door Isis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_ENDGAME_RANKING_LEADER_3_NAME">
+      <Text>Gezalfd door Anubis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_ENDGAME_RANKING_LEADER_4_NAME">
+      <Text>Discipel van Horus</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_ENDGAME_RANKING_LEADER_5_NAME">
+      <Text>Vergeten door Bes</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_ENDGAME_RANKING_LEADER_6_NAME">
+      <Text>Gemeden door Asj</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_ENDGAME_RANKING_LEADER_1_QUOTE">
+      <Text>De heer van alle goden eert je. (Laat het niet naar je hoofd stijgen.)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_ENDGAME_RANKING_LEADER_2_QUOTE">
+      <Text>Ze huilt tranen van vreugde om je prestatie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_ENDGAME_RANKING_LEADER_3_QUOTE">
+      <Text>Hij maakt speciale canopen klaar voor je ingewanden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_ENDGAME_RANKING_LEADER_4_QUOTE">
+      <Text>Omdat je zijn werken hebt geëerd, zul je nooit in een zandstorm belanden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_ENDGAME_RANKING_LEADER_5_QUOTE">
+      <Text>Misschien denkt hij er de volgende keer aan je voor de slangen te waarschuwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_ENDGAME_RANKING_LEADER_6_QUOTE">
+      <Text>Je zult in geen enkele woestijn een oase vinden, alleen zand op zand op zand.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_1">
+      <Text>Herbouw het Oude Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_2">
+      <Text>Nubië spant zijn boog</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_3">
+      <Text>Pítati keren terug naar Nubië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_4">
+      <Text>Pítati keren terug in onze dienst</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_5">
+      <Text>Farao Mentoehotep II bestijgt de troon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_6">
+      <Text>Farao Mentoehotep II ontmoet Osiris</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_7">
+      <Text>Hogepriesteres wijdt Heilige Plaats in</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_8">
+      <Text>Koning Piye bestijgt de troon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_9">
+      <Text>Koning Piye ontmoet Osiris</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_10">
+      <Text>Koningin Amanirenas bestijgt de troon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_11">
+      <Text>Koningin Amanirenas ontmoet Osiris</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_12">
+      <Text>Hyksos vallen binnen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_13">
+      <Text>Libië valt binnen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_14">
+      <Text>Assyrië valt binnen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_15">
+      <Text>Perzië valt binnen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_16">
+      <Text>Macedonië valt binnen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_17">
+      <Text>Rome valt binnen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_TITLE_18">
+      <Text>Geheime oorlogsolifanten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_1">
+      <Text>Het Oude Rijk is niet meer. Burgeroorlog teistert het land, maar de bestemming van je familie is een herenigd Egypte. Misschien kan tijdelijke hulp van Nubische huurlingen je helpen de steden langs de Nijl terug te winnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_2">
+      <Text>Je familie beheerst een cruciaal deel van de Nijl. Nu je Egyptische buren in het noorden door binnenlandse twisten worden geplaagd, staat het Land van de Boog op het punt een rijk te worden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_3">
+      <Text>Het contract van de Nubische huurlingen is afgelopen. Ze keren terug naar het Land van de Boog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_4">
+      <Text>Het contract van onze boogschutters met Egypte is afgelopen. Ze keren ervaren en goed betaald naar huis terug.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_5">
+      <Text>De grote Mentoehotep II streeft naar niets minder dan de hereniging van Opper- en Neder-Egypte. Als dat lukt, eren we hem met de titel "Horus die de Twee Landen verenigt".</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_6">
+      <Text>Met de dood van Mentoehotep II verlaat zijn levenskracht zijn lichaam en begint een nieuwe reis naar het hiernamaals. Daar wacht hem het oordeel van Osiris. Mogen zijn daden hem het eeuwige leven opleveren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_7">
+      <Text>Er staat een religieuze leider op om je nieuwe gebedsplaats te voltooien. Met haar hulp kunnen we nieuwe symbolen scheppen van de goddelijke krachten van onze goden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_8">
+      <Text>De rechtschapen koning Piye wil het Egyptische volk bevrijden van de verrotting in het hart van zijn meesters. Dat moet hij doen, ook als de Nubische heerschappij daardoor tot diep in Egyptisch gebied komt te reiken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_9">
+      <Text>Met de dood van Piye verlaat zijn levenskracht zijn lichaam en begint een nieuwe reis naar het hiernamaals. Daar wacht hem het oordeel van Osiris. Mogen zijn daden hem het eeuwige leven opleveren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_10">
+      <Text>De strijdlustige koningin Amanirenas vreest de buitenlandse indringers niet. Als iemand Nubië bedreigt, leidt ze persoonlijk de aanval, zelfs tegen de machtigste legers ter wereld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_11">
+      <Text>Met de dood van Amanirenas verlaat haar levenskracht haar lichaam en begint een nieuwe reis naar het hiernamaals. Daar wacht haar het oordeel van Osiris. Mogen haar daden haar het eeuwige leven opleveren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_12">
+      <Text>Buitenlandse indringers uit het noordoosten! De Hyksos voeren een geducht leger op strijdwagens aan uit de Levant. Ze brengen een oorlogsmiddel mee dat nog nooit eerder langs de Nijl is gezien: het paard.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_13">
+      <Text>Buitenlandse indringers vanaf de Middellandse Zee! De Libiërs komen uit het westen en marcheren langs de kust naar de Nijl. Uit het oosten komen hun mysterieuze bondgenoten: de Zeevolken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_14">
+      <Text>Buitenlandse indringers uit het noordoosten! Assyriërs onder leiding van Sha-Nabu-shu hebben Mesopotamië al veroverd. Pas op voor deze angstaanjagende vijand!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_15">
+      <Text>Buitenlandse indringers uit het noorden! De Perzen zitten de Assyriërs op de hielen. Krijgt een van deze oostelijke koninkrijken voet aan de grond langs de Nijl?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_16">
+      <Text>Buitenlandse indringers uit het noordoosten! De veroveringen van Alexander III van Macedonië reiken naar men zegt tot het einde van de wereld. Nu wil hij de volkeren van de Nijl aan zijn rijk toevoegen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_17">
+      <Text>Buitenlandse indringers uit het noorden! De machtige legioenen van het Romeinse leger komen uit het westen om de Nijl voor zich op te eisen. Kan iemand het machtigste leger van dit tijdperk tegenhouden?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_DESCRIPTION_18">
+      <Text>Tegen hoge kosten hebben we op een geheime oefenplaats oorlogsolifanten getraind. Bewaak ze goed. We kunnen hun aantal ondanks de trage voortplanting op peil houden, maar reken er niet op dat we er meer trainen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_1">
+      <Text>Deze Nubische Pítati-boogschutters dienen de komende 6 beurten in je leger.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_2">
+      <Text>Sticht een stad en verken de rijke mineraalafzettingen in de buurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_3">
+      <Text>Je Pítati-boogschutters zijn verwijderd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_4">
+      <Text>Deze ervaren Pítati-boogschutters zijn nu beschikbaar bij onze [ICON_Capital] hoofdstad. We hebben ook 100 [ICON_Gold] goud ontvangen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_5">
+      <Text>Deze [ICON_GreatGeneral] Grote Generaal leidt onze troepen de komende 15 beurten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_6">
+      <Text>De [ICON_GreatGeneral] Grote Generaal Mentoehotep II is verwijderd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_7">
+      <Text>Met deze hogepriesteres kun je je unieke verbetering (sfinx of Nubische piramide) bouwen zodra je de technologie Metselwerk hebt onderzocht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_8">
+      <Text>Deze [ICON_GreatGeneral] Grote Generaal leidt onze troepen de komende 15 beurten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_9">
+      <Text>De [ICON_GreatGeneral] Grote Generaal Piye is verwijderd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_10">
+      <Text>Deze [ICON_GreatGeneral] Grote Generaal leidt onze troepen de komende 15 beurten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_11">
+      <Text>De [ICON_GreatGeneral] Grote Generaal Amanirenas is verwijderd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_12">
+      <Text>Deze indringers van de Hyksos proberen steden te veroveren en een koninkrijk langs de Middellandse Zeekust te vestigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_13">
+      <Text>Deze Libische indringers proberen steden te veroveren en een koninkrijk langs de Middellandse Zeekust te vestigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_14">
+      <Text>Deze Assyrische indringers proberen steden te veroveren en een koninkrijk langs de Middellandse Zeekust te vestigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_15">
+      <Text>Deze Perzische indringers proberen steden te veroveren en een koninkrijk langs de Middellandse Zeekust te vestigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_16">
+      <Text>Deze Macedonische indringers proberen steden te veroveren en een koninkrijk langs de Middellandse Zeekust te vestigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_17">
+      <Text>Deze Romeinse indringers proberen steden te veroveren en een koninkrijk langs de Middellandse Zeekust te vestigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_NUBIA_EVENT_EFFECT_18">
+      <Text>Er zijn nieuwe oorlogsolifanten beschikbaar. Ze kunnen niet in een stad worden gebouwd en zijn alleen via deze gebeurtenis te krijgen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_ASHMUNEIN">
+      <Text>Ashmunein</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_BAHARIYA">
+      <Text>Bahariya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_BYBLOS">
+      <Text>Byblos</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_DAKHLA">
+      <Text>Dakhla</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_IHNASIYA">
+      <Text>Ihnasiya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_IREM">
+      <Text>Irem</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_KHARGA">
+      <Text>Kharga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_NEKHEN">
+      <Text>Nekhen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_ON">
+      <Text>On</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_PUNT">
+      <Text>Punt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_SHARUHEN">
+      <Text>Sharuhen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_SERABIT_EL_KHADIM">
+      <Text>Serabit el-Khadim</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_THINIS">
+      <Text>Thinis</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_MAAT_NAME">
+      <Text>Ma'at</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_MAAT_DESCRIPTION">
+      <Text>Verwijdert alle kenmerken en verbetert zoveel mogelijk gebiedsdelen. Houdt van beschavingen met een hoog percentage verbeterde gebiedsdelen. Houdt niet van beschavingen met een laag percentage verbeterde gebiedsdelen of die nationale parken stichten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_RAMSES_ANY">
+      <Text>Ik ben Ramses, geliefde van Amon. Elk land beeft voor mij, met angst in het hart.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_RAMSES_ANY">
+      <Text>Schiet je pijlen op de zon. Sla met je zwaarden tegen de vloed. Het haalt evenveel uit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_RAMSES_ANY">
+      <Text>Aanschouw mijn legers, gij machtigen, en wanhoop.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_RAMSES_ANY">
+      <Text>Wij bouwen opdat onze naam niet uitsterft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_RAMSES_ANY">
+      <Text>Denk je dat je zand kunt bebouwen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_RAMSES_ANY">
+      <Text>Versla me maar. Mijn monumenten blijven staan, boven de glorie die Ramses was, koning der koningen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_RAMSES_ANY">
+      <Text>Het is gebeurd. Een verbond tussen het zwarte land van Horus en het jouwe.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_RAMSES_ANY">
+      <Text>Aan dezelfde tafel zitten? Instemmen als gelijken? Ik denk het niet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_RAMSES_ANY">
+      <Text>Wil je een vriend zijn van het eeuwige koninkrijk?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_RAMSES_ANY">
+      <Text>Zo zal het zijn: een vereniging als die van Osiris en Isis!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_RAMSES_ANY">
+      <Text>Wij hebben geen gelijke.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_RAMSES_ANY">
+      <Text>Je delegatie heeft de wonderen van mijn rijk gezien. Misschien vinden ze het wat jammer om naar huis te gaan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_RAMSES_ANY">
+      <Text>De schubben van de cobra glanzen als edelstenen in de zon. Maar we willen hem niet vastpakken. Zo is het ook met jouw geschenken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_RAMSES_ANY">
+      <Text>Ik breng je een kleine glimp van de wonderen van Egypte: sieraden van goud en lapis, ivoor en been. Ze kosten vele deben, maar wij hebben ze in overvloed.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_RAMSES_ANY">
+      <Text>Blafte daar net een jakhals?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_RAMSES_ANY">
+      <Text>Ik laat je doorrazen, zodat iedereen weet dat je gek bent. (Veroordeelt je)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_RAMSES_ANY">
+      <Text>Ik nodig je uit ons land te bezoeken, al zul je wanhopen bij het zien van zijn glorie en de rivier zouten met je tranen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_RAMSES_ANY">
+      <Text>Ja</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_RAMSES_ANY">
+      <Text>Ik kan je vertellen over het hart van de zon en de eeuwige verandering van de rivieren. En jij kunt mij vertellen over waar je ook vandaan komt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_RAMSES_ANY">
+      <Text>Hoe voelt het om voor mij te staan? Om zo dicht bij de zon te staan?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_RAMSES_ANY">
+      <Text>De rode en de witte kroon stralen des te helderder als ze tot één worden samengevoegd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_RAMSES_ANY">
+      <Text>De vloed trekt zich terug.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_RAMSES_ANY">
+      <Text>De leeuwin van de oorlog raast nog door het land. Ik kan haar niet terugroepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_RAMSES_ANY">
+      <Text>Sekhmet heeft genoeg gedronken. Zullen we vrede sluiten?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_RAMSES_ANY">
+      <Text>Zwerf door ons land, maar weet dat het niet van jou is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_RAMSES_ANY">
+      <Text>Voor jou blijven de grenzen van Egypte muren van steen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_RAMSES_ANY">
+      <Text>We moeten door je land trekken en vragen alleen dat je volk niet naar onze troepen kijkt, anders worden ze verblind door hun glans.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_RAMSES_ANY">
+      <Text>De zon duldt geen andere lichten aan de hemel als ze schijnt. Zo duld ik jouw troepen niet in mijn buurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_RAMSES_ANY">
+      <Text>Dit ontzeg ik je.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_RAMSES_ANY">
+      <Text>Laat het zo geschreven worden. Laat het zo geschieden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_LION_OF_MALI_NAME">
+      <Text>Leeuw van Mali</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_LION_OF_MALI_DESCRIPTION">
+      <Text>Wil de beschaving met het meeste [ICON_Tourism] toerisme zijn en houdt niet van wie op het gebied van [ICON_Tourism] toerisme met hem concurreert.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Ik ben Sundiata Keita. Mijn licht springt over de bergen en straalt vanuit Mali over de wereld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Zolang ik adem, zal Mali nooit je slaaf zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Na de oorlog van monden moeten de zwaarden beslissen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Wijsheid zit in woorden, liederen en verhalen: de woorden, liederen en verhalen van Mali.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Bij jouw volk denkt iedereen de ware verhalen te kennen, maar ware wijsheid leeft in het geheugen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Helaas, mijn stad, mijn thuis, is nu een plek waar parelhoenders en patrijzen een stofbad nemen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Een groot koning vergeet niemand.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Een groot koning vergeet niemand.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Je familie kun je niet kiezen, maar je vrienden wel. Ik kies jou.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Onze daden zijn niets zonder een vriend om het verhaal te vertellen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Koningen vergeten hun nederigheid. Dat is niet meer dan natuurlijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>We hebben de nacht doorgebracht met luisteren naar de liederen van de griot en dromen over de tijd van de helden. En die is nu.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Ik heb geen tijd om vreemdelingen door mijn koninkrijk te begeleiden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Mijn koninkrijk is nog niet rijk, misschien maken mijn kleinkinderen het dat. Maar we sturen je lamsvlees in pindastoofpot, die wij tiguadege na noemen, en een stoel van luipaardvel om tijdens het eten op te zitten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Een slang die verborgen blijft, wordt oud. Jij hebt je laten zien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Mij noemen ze een leeuw. Jou, heb ik gehoord, een jakhals. (Veroordeelt je)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Hier hoor je het lied van de griots rechtstreeks uit hun mond!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Afgesproken!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Je hebt de liederen toch over de vlakten horen schallen? Zullen we je vertellen waar ze vandaan komen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Welkom, welkom!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>We zullen deze band aan de verzamelde krijgers verkondigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Laat de jagers terugkeren naar de savanne. Daar zijn ze gelukkiger.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Een gewonde slang kan nog bijten. Je moet hem vertrappen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>De dageraad komt en de leeuw slaapt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Als jongen zwierf ik door dit land. Nu mag jij dat ook.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Helaas niet. Er zijn leeuwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>We reizen ver. Wil je ons de doortocht gemakkelijk maken?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Je krijgers dwalen ver van hun jachtgronden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Dit kunnen we niet doen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_SUNDIATA_KEITA_ANY">
+      <Text>Ik stem er graag mee in.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_FOOD">
+      <Text>Deze leider is blij om nog een goed gevoede beschaving te zien</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_FOOD">
+      <Text>Deze leider houdt niet van beschavingen met weinig voedsel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_PREFER_FOOD_NAME">
+      <Text>Basilike Ge</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_PREFER_FOOD_DESCRIPTION">
+      <Text>Probeert veel [ICON_Food] voedsel te produceren en houdt van beschavingen die zich ook op [ICON_Food] voedsel richten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_DEFEAT_FROM_AI_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_HUMAN_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_DEFEAT_FROM_HUMAN_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_DELEGATION_FROM_AI_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_GREETING_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>Al onze grote goddelijke ambities beginnen met een stukje brood, nietwaar?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_CLEOPATRA_ALT_REASON_ANY">
+      <Text>(Je produceert veel voedsel.)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>Ik hoor dat je volk pap maakt van as en takjes. Vertel eens, klopt dat?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_CLEOPATRA_ALT_REASON_ANY">
+      <Text>(Je voedselproductie schiet tekort.)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_CLEOPATRA_ALT_ANY">
+      <Text>{LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_CLEOPATRA_ANY}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_FOOD">
+      <Text>Ik ben onder de indruk van hoe goed je je volk voedt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_LOW_FOOD">
+      <Text>Je doet er wel heel weinig aan om je bevolking te laten groeien. Wat eet je volk eigenlijk?</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

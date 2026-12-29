@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_TUTORIAL_FIRST_TIME_DRAMATIC_AGES">
+      <Text>Met Dramatische tijdperken staat er elke eeuw veel meer op het spel! Na de eerste periode is elke eeuw Gouden of Donker, afhankelijk van de tijdperkscore van je beschaving. Je krijgt tijdperkscore door technologieën en ontplooiingen uit het huidige tijdperk of later te voltooien. Als je een Gouden Eeuw bereikt, wordt overtollige tijdperkscore omgezet in extra loyaliteitsdruk. Dat kan flink uitmaken als je buurman in een Donkere Eeuw is beland. Je krijgt ook krachtige beleidskaarten die je op de plaats voor vrije keuze van je regering kunt zetten. Maar pas op: als je een Donkere Eeuw ingaat, komen sommige van je steden in opstand!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TUTORIAL_DRAMATIC_AGES_FIRST_GOLDEN_AGE">
+      <Text>Je bent een Gouden Eeuw ingegaan! Je hebt nu toegang tot Gouden beleid dat je op de plaats voor vrije keuze van je regering kunt zetten. Overtollige tijdperkscore uit de vorige eeuw is omgezet in extra loyaliteitsdruk. Dit is het moment om die te gebruiken!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TUTORIAL_DRAMATIC_AGES_FIRST_DARK_AGE">
+      <Text>Je beschaving is een Donkere Eeuw ingegaan. Sommige van je steden zijn in opstand gekomen en hebben zich bij de Vrije Steden aangesloten; die zijn vijandig! Als troost heb je nu toegang tot Donker beleid, waarmee je het tij kunt proberen te keren.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

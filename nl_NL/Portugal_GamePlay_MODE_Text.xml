@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_TOWERDEFENSE_ZOMBIE_COMBAT_STRENGTH_DESC">
+      <Text>+{Property} mutatiekracht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ANCIENT_TOWER_DEFENSE_NAME">
+      <Text>Barricade</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MODERN_TOWER_DEFENSE_NAME">
+      <Text>Versterkte barricade</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ANCIENT_TRAP_DEFENSE_NAME">
+      <Text>Val</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MODERN_TRAP_DEFENSE_NAME">
+      <Text>Gemoderniseerde val</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ANCIENT_TOWER_DEFENSE_DESC">
+      <Text>Een vroege verbetering die niet kan worden bewerkt. Doet kleine schade aan vijandelijke eenheden die eroverheen of erlangs trekken en oefent er een controlezone op uit. Ontgrendeld met Militaire techniek en gebouwd met een bouwactie van een bouwer. Houdt eenheden niet tegen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MODERN_TOWER_DEFENSE_DESC">
+      <Text>Een latere verbetering die niet kan worden bewerkt. Doet matige schade aan vijandelijke eenheden die eroverheen of erlangs trekken en oefent er een controlezone op uit. Ontgrendeld met Getrokken loop en gebouwd met een lading van een militair ingenieur. Houdt eenheden niet tegen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ANCIENT_TRAP_DEFENSE_DESC">
+      <Text>Een vroege verbetering die niet kan worden bewerkt. Doet matige schade aan vijandelijke eenheden die er rechtstreeks overheen trekken en verbruikt hun verplaatsing. Ontgrendeld met Constructie en gebouwd met een bouwactie van een bouwer. Houdt eenheden niet tegen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MODERN_TRAP_DEFENSE_DESC">
+      <Text>Een latere verbetering die niet kan worden bewerkt. Doet aanzienlijke schade aan vijandelijke eenheden die er rechtstreeks overheen trekken en verbruikt hun verplaatsing. Ontgrendeld met Ballistiek en gebouwd met een lading van een militair ingenieur. Houdt eenheden niet tegen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CONVERT_ZOMBIES_RELIGIOUS_NAME">
+      <Text>Ondoden bekeren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CONVERT_ZOMBIES_SCIENCE_NAME">
+      <Text>Duister signaal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CONVERT_ZOMBIES_RELIGIOUS_DESCRIPTION">
+      <Text>Bij voltooiing krijg je de controle over de zombies die zich in het gebied van deze stad bevinden. De controle duurt 15 beurten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CONVERT_ZOMBIES_SCIENCE_DESCRIPTION">
+      <Text>Bij voltooiing krijg je de controle over de zombies die zich in het gebied van deze stad bevinden. De controle duurt 30 beurten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_MODE_ZOMBIE_NAME">
+      <Text>Zombie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_MODE_ZOMBIE_DESCRIPTION">
+      <Text>Een vijandige melee-eenheid die kan verschijnen op de plek waar een eenheid is gestorven. De meleekracht neemt toe met elke zombie die wereldwijd is uitgeschakeld. Als een zombie een andere eenheid vernietigt, verschijnt er de volgende beurt een nieuwe zombie op dat gebiedsdeel. Als een zombie de bevolking van een stad verlaagt, verschijnt er direct naast de stad een nieuwe zombie. Zombies vallen de dichtstbijzijnde eenheid, stad of verdedigbare wijk aan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_RELEASE_LEVY_DESCRIPTION">
+      <Text>Geef de controle over deze eenheid op.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_SPY_SUMMON_ZOMBIES_NAME">
+      <Text>Zombie-uitbraak</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_SPY_SUMMON_ZOMBIES_DESCRIPTION">
+      <Text>Bij voltooiing is er voor elk door deze stad bewerkt gebiedsdeel een kans dat er een zombie verschijnt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_SUMMONED_ZOMBIES_SUMMARY">
+      <Text>Je agent {1_unitName} is erin geslaagd de bevolking van {2_CityName} te besmetten. Een zombiehorde valt nu de stad aan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_SUMMONED_ZOMBIES_MESSAGE">
+      <Text>Zombie-uitbraak geslaagd</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ENEMY_SUMMONED_ZOMBIES_SUMMARY">
+      <Text>Een vijandelijke spion in {1_CityName} is erin geslaagd je bevolking te besmetten. Een zombiehorde bedreigt nu je stad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ENEMY_SUMMONED_ZOMBIES_MESSAGE">
+      <Text>Vijand veroorzaakte zombie-uitbraak</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DESCRIPTION_ADDENDUM_WEAK_TRAP">
+      <Text>Doet kleine schade aan vijandelijke eenheden die dit gebiedsdeel betreden en verbruikt hun verplaatsing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DESCRIPTION_ADDENDUM_TRAP">
+      <Text>Doet matige schade aan vijandelijke eenheden die dit gebiedsdeel betreden en verbruikt hun verplaatsing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DESCRIPTION_ADDENDUM_BARRICADE">
+      <Text>Doet kleine schade aan vijandelijke eenheden die dit gebiedsdeel en de gebiedsdelen eromheen betreden en oefent er een controlezone op uit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ALCAZAR_DESCRIPTION_ZOMBIE">
+      <Text>{LOC_IMPROVEMENT_ALCAZAR_DESCRIPTION}[NEWLINE][NEWLINE]{LOC_DESCRIPTION_ADDENDUM_TRAP}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MAORI_PA_DESCRIPTION_ZOMBIE">
+      <Text>{LOC_IMPROVEMENT_MAORI_PA_DESCRIPTION}[NEWLINE][NEWLINE]{LOC_DESCRIPTION_ADDENDUM_WEAK_TRAP}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ROMAN_FORT_DESCRIPTION_ZOMBIE">
+      <Text>{LOC_IMPROVEMENT_ROMAN_FORT_DESCRIPTION}[NEWLINE][NEWLINE]{LOC_DESCRIPTION_ADDENDUM_WEAK_TRAP}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_FORT_DESCRIPTION_ZOMBIE">
+      <Text>{LOC_IMPROVEMENT_FORT_DESCRIPTION}[NEWLINE][NEWLINE]{LOC_DESCRIPTION_ADDENDUM_WEAK_TRAP}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_VAMPIRE_CASTLE_DESCRIPTION_ZOMBIE">
+      <Text>{LOC_IMPROVEMENT_VAMPIRE_CASTLE_DESCRIPTION}[NEWLINE][NEWLINE]{LOC_DESCRIPTION_ADDENDUM_WEAK_TRAP}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_GREAT_WALL_DESCRIPTION_ZOMBIE">
+      <Text>{LOC_IMPROVEMENT_GREAT_WALL_DESCRIPTION}[NEWLINE][NEWLINE]{LOC_DESCRIPTION_ADDENDUM_BARRICADE}</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

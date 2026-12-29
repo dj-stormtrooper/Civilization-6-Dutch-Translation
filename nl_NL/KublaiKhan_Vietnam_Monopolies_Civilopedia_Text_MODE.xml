@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_TERM_INDUSTRY">
+      <Text>Industrie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TERM_INDUSTRIES">
+      <Text>Industrieën</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TERM_CORPORATION">
+      <Text>Corporation</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TERM_CORPORATIONS">
+      <Text>Corporaties</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TERM_MONOPOLY">
+      <Text>Monopolie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TERM_MONOPOLIES">
+      <Text>Monopolies</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TERM_PRODUCT">
+      <Text>Product</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TERM_PRODUCTS">
+      <Text>Producten</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

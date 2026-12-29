@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MAHAVIHARA_NAME">
+      <Text>Mahavihara</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MAHAVIHARA_DESCRIPTION">
+      <Text>Geeft de bouwer de mogelijkheid een mahavihara te bouwen.[NEWLINE][NEWLINE]+2 [ICON_SCIENCE] wetenschap en +1 [Icon_Housing] huisvesting. +1 [ICON_Faith] geloof voor elke aangrenzende Heilige Plaats en +1 [ICON_Science] wetenschap voor elke aangrenzende campus. Na onderzoek naar Geleerde theorie nog eens +1 [Icon_Science] wetenschap voor elke aangrenzende campus. Als een speler de eerste mahavihara bouwt, levert dat een willekeurige technologie op. Moet op vlak terrein worden gebouwd dat niet aan een andere mahavihara grenst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_TRADING_DOME_NAME">
+      <Text>Handelskoepel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_TRADING_DOME_DESCRIPTION">
+      <Text>Geeft de bouwer de mogelijkheid een handelskoepel te bouwen.[NEWLINE][NEWLINE]+2 [ICON_GOLD] goud. +1 [ICON_Gold] goud voor elke aangrenzende luxe hulpbron. Je uitgaande internationale [ICON_TradeRoute] handelsroutes geven +1 [ICON_GOLD] goud per handelskoepel in de stad van herkomst. Kan niet naast een andere handelskoepel worden gebouwd.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

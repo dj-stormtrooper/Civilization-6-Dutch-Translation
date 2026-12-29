@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_POLAND_SCENARIO_NAME">
+      <Text>De erfenis van Jadwiga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLAND_SCENARIO_TOOLTIP">
+      <Text>Wie kan Polen in de renaissance het best tegen buitenlandse invasies verdedigen? Duurt 60 beurten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLAND_SCENARIO_DESCRIPTION">
+      <Text>In dit scenario van 60 beurten sta je op het kruispunt van Europa en bescherm je het vruchtbare Poolse thuisland tegen een voortdurende stroom indringers uit alle richtingen. Roep je gevleugelde huzaren op en neem het op tegen Duitse ridders en Ottomaanse Turken terwijl je beschaving groeit.[NEWLINE][NEWLINE]De speler die volgens de standaardscore aan het einde van het spel het beste rijk heeft, wint.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_POLAND_SCENARIO">
+      <Text>Jouw natie is verenigd: het koninkrijk Polen en het grootvorstendom Litouwen zijn versmolten tot een geheel dat meer is dan de som der delen. Met je gekozen vorst, religieuze tolerantie en de ruime rechten van je magnaten ben je een stralend baken in de chaos van Europa. Maar fel licht trekt ongewenste aandacht. Kun jij de unie waar je zo hard voor hebt gewerkt behouden tegenover onverzettelijke vijanden?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOD_POLANDSCENARIO_MAP_NAME">
+      <Text>Oost-Europa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_POLAND_SCENARIO_RADZIWILL_NAME">
+      <Text>Litouwse adel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_POLAND_SCENARIO_POTOCKI_NAME">
+      <Text>Poolse adel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_POLAND_SCENARIO_OSTROGSKI_NAME">
+      <Text>Wolynische adel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_RADZIWILL_NAME">
+      <Text>Litouwse adel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_POTOCKI_NAME">
+      <Text>Poolse adel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_OSTROGSKI_NAME">
+      <Text>Wolynische adel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_RADZIWILL_ABILITY_NAME">
+      <Text>Gouden Vrijheid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_RADZIWILL_ABILITY_DESCRIPTION">
+      <Text>Cultuurbom op aangrenzende gebiedsdelen bij het voltooien van een Kampement of fort binnen eigen gebied. Eén militaire beleidsplaats in de huidige regering wordt omgezet in een plaats voor vrije keuze.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_POTOCKI_ABILITY_NAME">
+      <Text>Gouden Vrijheid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_POTOCKI_ABILITY_DESCRIPTION">
+      <Text>Cultuurbom op aangrenzende gebiedsdelen bij het voltooien van een Kampement of fort binnen eigen gebied. Eén militaire beleidsplaats in de huidige regering wordt omgezet in een plaats voor vrije keuze.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_OSTROGSKI_ABILITY_NAME">
+      <Text>Gouden Vrijheid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_OSTROGSKI_ABILITY_DESCRIPTION">
+      <Text>Cultuurbom op aangrenzende gebiedsdelen bij het voltooien van een Kampement of fort binnen eigen gebied. Eén militaire beleidsplaats in de huidige regering wordt omgezet in een plaats voor vrije keuze.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_POLAND_SCENARIO_RADZIWILL_NAME">
+      <Text>Mikołaj Radziwiłł</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_POLAND_SCENARIO_POTOCKI_NAME">
+      <Text>Stanisław Potocki</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_POLAND_SCENARIO_OSTROGSKI_NAME">
+      <Text>Konstanty Ostrogski</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_RADZIWILL_NAME">
+      <Text>Mikołaj Radziwiłł</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_POTOCKI_NAME">
+      <Text>Stanisław Potocki</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_OSTROGSKI_NAME">
+      <Text>Konstanty Ostrogski</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_RADZIWILL_NAME">
+      <Text>Kasteel van Nesvizj</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_RADZIWILL_DESCRIPTION">
+      <Text>Ontvang een tweede militair ingenieur telkens als je er een traint.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_RADZIWILL_ALT_DESCRIPTION">
+      <Text>Ontvang een tweede bouwer of militair ingenieur telkens als je er een traint.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_POTOCKI_NAME">
+      <Text>Rotmistrz</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_POTOCKI_DESCRIPTION">
+      <Text>Ontvang een tweede ridder of gevleugelde huzaar telkens als je er een traint.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_OSTROGSKI_NAME">
+      <Text>Veldhetman</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_OSTROGSKI_DESCRIPTION">
+      <Text>Ontvang een tweede piekenier telkens als je er een traint.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_OSTROGSKI_ALT_DESCRIPTION">
+      <Text>Ontvang een tweede piekenier telkens als je er een traint. Ontvang kozakken als tweede unieke eenheid.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_OPEN_1">
+      <Text>Stille Vos</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_OPEN_2">
+      <Text>Dassenklauw</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_OPEN_3">
+      <Text>Zandslang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_OPEN_4">
+      <Text>Tijgertand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_OPEN_5">
+      <Text>Stenen Wouw</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_OPEN_6">
+      <Text>Grijze Rat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_FOREST_1">
+      <Text>Berenboom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_FOREST_2">
+      <Text>Eenoog</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_FOREST_3">
+      <Text>Drieblad</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_FOREST_4">
+      <Text>Vuurtak</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_FOREST_5">
+      <Text>Witte Uil</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_FOREST_6">
+      <Text>Nieuwe Zwerm</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_HILLS_1">
+      <Text>Ondergaande Zon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_HILLS_2">
+      <Text>Rotsgier</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_HILLS_3">
+      <Text>Kromme Boom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_HILLS_4">
+      <Text>Gespleten Rots</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_HILLS_5">
+      <Text>Gele Geit</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_MELEE_HILLS_6">
+      <Text>Stenen Gezicht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_OPEN_1">
+      <Text>Paarse Raaf</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_OPEN_2">
+      <Text>Stormwolk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_OPEN_3">
+      <Text>Winddraak</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_OPEN_4">
+      <Text>Vijf Sterren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_OPEN_5">
+      <Text>Halve Maan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_OPEN_6">
+      <Text>Morgenster</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_JUNGLE_1">
+      <Text>Gele Tand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_JUNGLE_2">
+      <Text>Groene Aap</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_JUNGLE_3">
+      <Text>Vuurmier</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_JUNGLE_4">
+      <Text>Witte Lotus</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_JUNGLE_5">
+      <Text>Vallend Water</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_JUNGLE_6">
+      <Text>Korte Slagtand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_CHARIOT_1">
+      <Text>Nachtdonder</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_CHARIOT_2">
+      <Text>Vaal Paard</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_CHARIOT_3">
+      <Text>Twee Vlaggen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_CHARIOT_4">
+      <Text>Twee Pijlen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_CHARIOT_5">
+      <Text>Halve Schedel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_CAVALRY_CHARIOT_6">
+      <Text>Buigend Riet</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_NAVAL_1">
+      <Text>Drie Zeilen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_NAVAL_2">
+      <Text>Grijze Haai</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_NAVAL_3">
+      <Text>Zeegeest</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_NAVAL_4">
+      <Text>Rood Rif</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_NAVAL_5">
+      <Text>Brekende Golf</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_NAVAL_6">
+      <Text>Spookvis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_TYPE_MELEE_OPEN">
+      <Text>Vlaktelandclan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_TYPE_MELEE_FOREST">
+      <Text>Bosclan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_TYPE_MELEE_HILLS">
+      <Text>Heuvelclan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_TYPE_CAVALRY_OPEN">
+      <Text>Zwerversclan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_TYPE_CAVALRY_JUNGLE">
+      <Text>Oerwoudclan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_TYPE_CAVALRY_CHARIOT">
+      <Text>Strijdwagenclan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLAN_TYPE_NAVAL">
+      <Text>Zeevarende clan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_TREAT_WITH_CLAN_DISPERSE_DESCRIPTION">
+      <Text>Clan uiteendrijven</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_TREAT_WITH_CLAN_DISPERSE_HELP">
+      <Text>Vernietig de buitenpost en verdien {1_XPAmount} ervaring.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_TREAT_WITH_CLAN_RAID_DESCRIPTION">
+      <Text>Clan plunderen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_TREAT_WITH_CLAN_RAID_HELP">
+      <Text>Verdien {1_GoldAmount} [ICON_GOLD] goud. De buitenpost blijft staan en verliest {2_ProgressAmount} punten voor de omvorming tot stadstaat. Clans kunnen eens in de {3_Turns} beurten worden geplunderd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_TREAT_WITH_CLAN_HIRE_DESCRIPTION">
+      <Text>Clan inhuren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_TREAT_WITH_CLAN_HIRE_HELP">
+      <Text>Betaal {1_GoldAmount} [ICON_Gold] goud om deze eenheid van de clan in te huren: {4_UnitName}. De eenheid verschijnt deze beurt bij de stad {5_CityName}. De clan krijgt {2_ProgressAmount} punten voor de omvorming tot stadstaat. Clans kunnen eens in de {3_Turns} beurten worden ingehuurd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_TREAT_WITH_CLAN_RANSOM_DESCRIPTION">
+      <Text>Eenheid vrijkopen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_TREAT_WITH_CLAN_RANSOM_HELP">
+      <Text>Betaal {1_GoldAmount} [ICON_Gold] goud om je gevangen eenheid terug te krijgen: {2_UnitName}. De clan verliest voortgang bij de omvorming tot stadstaat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_TREAT_WITH_CLAN_BRIBE_DESCRIPTION">
+      <Text>Clan omkopen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_TREAT_WITH_CLAN_BRIBE_HELP">
+      <Text>Betaal {1_GoldAmount} [ICON_Gold] goud om te voorkomen dat deze clan je steden {2_Turns} beurten lang aanvalt. De clan krijgt {3_ProgressAmount} punten voor de omvorming tot stadstaat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_TREAT_WITH_CLAN_INCITE_DESCRIPTION">
+      <Text>Clan ophitsen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_TREAT_WITH_CLAN_INCITE_HELP">
+      <Text>Betaal {1_GoldAmount} [ICON_Gold] goud om deze clan aan te sporen {4_CivName} aan te vallen. De clan verliest {2_ProgressAmount} punten voor de omvorming tot stadstaat. Clans kunnen eens in de {3_Turns} beurten worden opgehitst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_TREAT_WITH_CLAN_INCITE_HELP_GENERIC">
+      <Text>Betaal [ICON_Gold] goud om deze clan aan te sporen een andere beschaving of stadstaat in de buurt aan te vallen. De clan verliest {1_ProgressAmount} punten voor de omvorming tot stadstaat. Clans kunnen eens in de {2_Turns} beurten worden opgehitst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_CLANS_NOT_ON_CAMP">
+      <Text>Moet op een barbaarse buitenpost staan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_OPERATION_FAILURE_NOT_ENOUGH_GOLD">
+      <Text>Niet genoeg [ICON_Gold] goud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_CLANS_GOLD_COST">
+      <Text>Deze actie kost {1_GoldCost} [ICON_GOLD] goud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_CLANS_RECENTLY_RAIDED">
+      <Text>Deze clan kan {1_Turns} {1_Turns: plural 1?beurt; other?beurten;} niet opnieuw worden geplunderd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_CLANS_RECENTLY_HIRED">
+      <Text>Deze clan kan {1_Turns} {1_Turns: plural 1?beurt; other?beurten;} niet opnieuw worden ingehuurd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_CLANS_RECENTLY_INCITED">
+      <Text>Deze clan kan {1_Turns} {1_Turns: plural 1?beurt; other?beurten;} niet opnieuw worden opgehitst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_OPERATION_FAILURE_HAS_NOT_MET_INCITE_TARGET">
+      <Text>We hebben geen andere beschavingen ontmoet die deze clan kent.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_CLANS_ACTIVE_BRIBE">
+      <Text>Deze clan is al omgekocht voor {1_Turns} {1_Turns: plural 1?beurt; other?beurten;}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_BARBARIAN_CLAN_NAME">
+      <Text>Clan {1_ClanName}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_STATUS_BRIBED">
+      <Text>Je hebt deze eenheid omgekocht. (Nog {1_turnsRemaining} [ICON_Turn] {1_turnsRemaining : plural 1?beurt; other?beurten;})</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_STATUS_INCITED_BY_YOU">
+      <Text>Je hebt deze clan opgehitst tegen {1_playerName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_STATUS_INCITED_AGAINST_YOU">
+      <Text>Deze clan is door {1_playerName} tegen jou opgehitst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_STATUS_INCITED_AGAINST_YOU_UNKNOWN">
+      <Text>Deze clan is door een onbekende beschaving tegen jou opgehitst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRIBE_BANNER_CONVERSION_PERCENT">
+      <Text>Voortgang omvorming: {1_percent}%</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRIBE_BANNER_CONVERSION_TIP_TURNS">
+      <Text>Omvorming tot stadstaat: {1_Turns}+ beurten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRIBE_BANNER_CONVERSION_TIP_IMMINENT">
+      <Text>Omvorming tot stadstaat: aanstaande</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRIBE_BANNER_CONVERSION_TIP_DISABLED">
+      <Text>Omvorming tot stadstaat uitgeschakeld</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRIBE_BANNER_CONVERSION_TIP_DISABLED_NO_CANDIDATES">
+      <Text>Omvorming tot stadstaat uitgeschakeld: geen stadstaten beschikbaar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRIBE_BANNER_CONVERSION_TIP_DISABLED_INVALID_LOCATION">
+      <Text>Omvorming tot stadstaat uitgeschakeld: te dicht bij bestaande steden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_CONVERTED_TO_CITY_STATE_MESSAGE">
+      <Text>Clan stichtte stadstaat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_CONVERTED_TO_CITY_STATE_SUMMARY">
+      <Text>De barbaarse clan {1_ClanName} heeft een nieuwe stadstaat gesticht! Die heet nu {2_CivName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_HIRED_MESSAGE">
+      <Text>Barbaren ingehuurd</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_HIRED_SUMMARY">
+      <Text>{1_PlayerName} heeft militaire eenheden ingehuurd van de barbaarse clan {2_ClanName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_UNIT_RANSOMED_MESSAGE">
+      <Text>Losgeld aan barbaren betaald</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_UNIT_RANSOMED_SUMMARY">
+      <Text>{1_PlayerName} heeft losgeld betaald aan de barbaarse clan {2_ClanName} om een eenheid terug te krijgen: {3_UnitName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_BRIBED_MESSAGE">
+      <Text>Barbaren omgekocht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_BRIBED_SUMMARY">
+      <Text>Onze steden zijn {2_NumTurns} beurten beschermd tegen de barbaarse clan {1_ClanName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_BRIBE_EXPIRED_MESSAGE">
+      <Text>Omkoping van barbaren verlopen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_BRIBE_EXPIRED_SUMMARY">
+      <Text>Onze omkoping voor bescherming tegen de barbaarse clan {1_ClanName} is verlopen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_INCITED_MESSAGE">
+      <Text>Barbaren opgehitst</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_INCITED_AGAINST_CIV_SUMMARY">
+      <Text>We hebben de barbaarse clan {1_ClanName} opgehitst tegen {2_CivName}!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_INCITED_BY_UNKNOWN_SUMMARY">
+      <Text>Een onbekende beschaving heeft de barbaarse clan {1_ClanName} tegen ons opgehitst!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_INCITED_BY_CIV_SUMMARY">
+      <Text>{1_CivName} heeft de barbaarse clan {2_ClanName} tegen ons opgehitst!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_RAID_REPRISAL_UNIT_MOVED_MESSAGE">
+      <Text>Eenheid gevlucht voor vergelding</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_RAID_REPRISAL_UNIT_MOVED_SUMMARY">
+      <Text>Een eenheid van ons, {1_UnitName}, moest vluchten voor een vergeldingsaanval na onze plundering van de barbaarse clan {2_ClanName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_RAID_REPRISAL_UNIT_KILLED_MESSAGE">
+      <Text>Eenheid gedood bij vergelding</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_RAID_REPRISAL_UNIT_KILLED_SUMMARY">
+      <Text>Een eenheid van ons, {1_UnitName}, is ingesloten en gedood bij een vergeldingsaanval na onze plundering van de barbaarse clan {2_ClanName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_DISPERSED_MESSAGE">
+      <Text>Clan uiteengedreven</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAN_DISPERSED_SUMMARY">
+      <Text>De clan {1_ClanName} is vernietigd!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRIBE_BANNER_TREAT_WITH_TRIBE_TT">
+      <Text>Klik om met de clan {1_ClanName} te onderhandelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TREAT_WITH_TRIBE_POPUP_TITLE">
+      <Text>Onderhandel met stam</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TREAT_WITH_NAMED_CLAN">
+      <Text>Onderhandel met clan {1_ClanName}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TREAT_WITH_TRIBE_OPTION_HIRE">
+      <Text>Inhuren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TREAT_WITH_TRIBE_OPTION_BRIBE">
+      <Text>Omkopen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TREAT_WITH_TRIBE_OPTION_RANSOM">
+      <Text>Vrijkopen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TREAT_WITH_TRIBE_OPTION_INCITE">
+      <Text>Ophitsen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TREAT_WITH_TRIBE_INCITE_COST">
+      <Text>Kosten: [ICON_GOLD] {1_cost}</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

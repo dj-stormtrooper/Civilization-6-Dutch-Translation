@@ -1,0 +1,551 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_CIVROYALE_SCENARIO">
+      <Text>{LOC_CIV_ROYALE_MOD_DESCRIPTION_TUTORIAL}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_VICTORY_WIN_BLURB">
+      <Text>Ze lachten ons allemaal uit. Ze zeiden dat we te zwak en met te weinig waren om de lander te halen. Nou, wie lacht er nu? Wie is de laatste factie die van deze stomme, verrotte planeet af komt? Wie heeft een enkele reis naar een blinkend nieuw ruimteschip, met schoon water en lucht zonder giftig stof? Wij![NEWLINE][NEWLINE]Wij zijn hier weg! Berg je maar, universum!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_GRANT_WARRIOR_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Een infanterie-eenheid heeft zich bij je factie aangesloten.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_GRANT_ARCHER_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Een mitrailleureenheid heeft zich bij je factie aangesloten.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_GRANT_AT_TEAM_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Een antitankeenheid heeft zich bij je factie aangesloten.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_GRANT_SETTLER_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Burgers die in de ruïnes schuilden, hebben zich bij je factie aangesloten.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_GRANT_GUNSHIP_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Je hebt een werkende helikopter ontdekt.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_GRANT_TANK_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Je hebt een werkende tank ontdekt.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_GRANT_ARTILLERY_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Een artillerie-eenheid heeft zich bij je factie aangesloten.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_GRANT_NUKE_STRIKE_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Je hebt een werkende waterstofbom ontdekt.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_GRANT_ZOMBIES_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Je zombies maken weer een slachtoffer.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_GRANT_ZOMBIES_DESCRIPTION_B">
+      <Text>[COLOR_FLOAT_MILITARY]Meer lijven voor de horde.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_GRANT_ZOMBIES_DESCRIPTION_C">
+      <Text>[COLOR_FLOAT_MILITARY]Je hebt een zombiehorde ontdekt.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOODYHUT_IMPROVISED_TRAP_GOODIES">
+      <Text>Je bent in een val getrapt!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOODYHUT_GRIEVING_GIFT_GOODIES">
+      <Text>Het was een valstrik!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_HUD_TURNS_UNTIL_RING_SHRINKS">
+      <Text>Beurten tot de Veilige Zone krimpt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_HUD_TURNS_UNTIL_RING_SHRINKS_B">
+      <Text>{1_Turns} beurten tot de Veilige Zone krimpt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_HUD_TURNS_UNTIL_RING_SHRINKS_MIN_SIZE">
+      <Text>De Veilige Zone heeft haar minimale omvang.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_HUD_TURNS_UNTIL_RING_SHRINKS_MIN_SIZE_B">
+      <Text>De Veilige Zone is stabiel. [COLOR_RED]De evacuatie wordt geblokkeerd door andere overlevende facties.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_HUD_TURNS_UNTIL_RING_SHRINKS_MIN_SIZE_C">
+      <Text>De Veilige Zone is stabiel. [COLOR_RED]Het signaal van de lander wordt nog steeds gestoord door de andere facties![ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_HUD_STORM_STRENGTH">
+      <Text>Fall-out: categorie {1_safeZonePhase} (schade {2_dangerZoneDamage})</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_HUD_CATEGORY">
+      <Text>Categorie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_HUD_CATEGORY_TOOLTIP">
+      <Text>Een eenheid loopt {1_Damage} schade op door de fall-out in de ring.[NEWLINE]Tot nu toe is de Veilige Zone {2_RingCount} {2_RingCount : plural 1?keer; other?keer;} gekrompen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_HUD_DAMAGE">
+      <Text>Schade</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_HUD_DAMAGE_TOOLTIP">
+      <Text>De hoeveelheid schade die je overlevenden oplopen in de Rode Dood.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_HUD_TURNS">
+      <Text>{1_Turns : plural 1?beurt; other?beurten;}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_HUD_TURNS_TOOLTIP">
+      <Text>Hoeveel beurten het duurt tot de Rode Dood de Veilige Zone bereikt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_HUD_CIVILIAN_WARNING">
+      <Text>Je burger zit in de fall-out!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_HUD_PLAYER_NAME_LABEL">
+      <Text>Naam speler:</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_GLOBAL_ABILITY_AVAILABLE">
+      <Text>Vermogen beschikbaar!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_GLOBAL_ABILITY_CHARGES">
+      <Text>Ladingen: {1_CurrentCharges} / {2_Max_Charges}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_NOTIFICATION_SUPPLY_DROP_MESSAGE">
+      <Text>Bevoorrading!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_NOTIFICATION_SUPPLY_DROP_SUMMARY">
+      <Text>Er is een bevoorrading verschenen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_NOTIFICATION_SAFE_ZONE_APPEARED_MESSAGE">
+      <Text>Veilige Zone ingesteld</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_NOTIFICATION_SAFE_ZONE_APPEARED_SUMMARY">
+      <Text>De Rode Dood verandert van vorm. In het oog van de storm is op je kaart een Veilige Zone gemarkeerd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_NOTIFICATION_SAFE_ZONE_CHANGED_MESSAGE">
+      <Text>Veilige Zone gekrompen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_NOTIFICATION_SAFE_ZONE_CHANGED_SUMMARY">
+      <Text>De Rode Dood wordt erger. De Veilige Zone is verschoven en kleiner geworden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_NOTIFICATION_NEW_TREASURE_MAP_MESSAGE">
+      <Text>Nieuwe schatkaart</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_NOTIFICATION_NEW_TREASURE_MAP_SUMMARY">
+      <Text>Je hebt een nieuwe schatkaart ontdekt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_NOTIFICATION_HAIL_MARY_READY_MESSAGE">
+      <Text>Wanhoopspass gereed</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_NOTIFICATION_HAIL_MARY_READY_SUMMARY">
+      <Text>Wanhoopspass klaar voor gebruik.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_NOTIFICATION_ZOMBIE_DECAYED_MESSAGE">
+      <Text>Zombiehorde vergaan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_NOTIFICATION_ZOMBIE_DECAYED_SUMMARY">
+      <Text>Je zombiehorde is door ontbinding gedood.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SUPPLY_DROP_NAME">
+      <Text>Bevoorrading</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_IMPROVEMENT_GOODY_HUT_NAME">
+      <Text>Stadsruïnes</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_POPPED_GOODY_NAME">
+      <Text>Verkende stadsruïnes</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_IMPROVISED_TRAP">
+      <Text>Geïmproviseerde val</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_DESTROYED_CITY_NAME">
+      <Text>Verwoeste stad</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINIMAP_RED_DEATH_TOOLTIP">
+      <Text>Rode Dood</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINIMAP_SAFE_ZONE_TOOLTIP">
+      <Text>Veilige Zone</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCOUTING_REGIMENT_NAME">
+      <Text>Verkenningsregiment</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCOUTING_REGIMENT_DESCRIPTION">
+      <Text>De eenheid en haar formatie hebben geen extra [ICON_Movement] verplaatsingskosten in bos, regenwoud en heuvels.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_PROMOTION_CAPARISON_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht tegen antitankeenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_PROMOTION_COURSERS_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht bij een aanval op mitrailleurs.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_PROMOTION_ARMOR_PIERCING_DESCRIPTION">
+      <Text>+7 [ICON_Strength] gevechtskracht tegen andere tanks.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_PROMOTION_REACTIVE_ARMOR_DESCRIPTION">
+      <Text>+7 [ICON_Strength] gevechtskracht bij het verdedigen tegen tanks en antitankeenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_PROMOTION_ECHELON_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht tegen tanks en helikopters.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_PROMOTION_HOLD_THE_LINE_DESCRIPTION">
+      <Text>Aangrenzende eenheden van een andere klasse krijgen +10 [ICON_Strength] gevechtskracht tegen tanks en helikopters.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_PROMOTION_CHOKE_POINTS_DESCRIPTION">
+      <Text>+7 [ICON_Strength] gevechtskracht indien verdedigend in bos, regenwoud, heuvels of moeras.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_ATTACK_RANGE_NAME">
+      <Text>Lanceerbuizen vervangen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_ATTACK_RANGE_DESC">
+      <Text>+1 [ICON_Range] aanvalsbereik</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_MOVE_NAME">
+      <Text>Beenactuatoren vervangen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_MOVE_DESC">
+      <Text>+2 [ICON_Movement] verplaatsing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_LIMITED_HEAL_NAME">
+      <Text>Reparatienanieten bijvullen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_LIMITED_HEAL_DESC">
+      <Text>+10 herstelsnelheid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_ATTACK_1_NAME">
+      <Text>Geweerlopen vervangen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_ATTACK_1_DESC">
+      <Text>+8 [ICON_Strength] gevechtskracht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_ATTACK_2_NAME">
+      <Text>Richtcomputer vervangen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_ATTACK_2_DESC">
+      <Text>+8 [ICON_Strength] gevechtskracht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_ATTACK_3_NAME">
+      <Text>Verse munitie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_ATTACK_3_DESC">
+      <Text>+8 [ICON_Strength] gevechtskracht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_ZOMBIE_ATTACK_1_NAME">
+      <Text>Hersenen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_ZOMBIE_ATTACK_1_DESC">
+      <Text>+5 [ICON_Strength] gevechtskracht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_ZOMBIE_ATTACK_2_NAME">
+      <Text>Hersenen!!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_ZOMBIE_ATTACK_2_DESC">
+      <Text>+5 [ICON_Strength] gevechtskracht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_ZOMBIE_ATTACK_3_NAME">
+      <Text>Hersenen!!!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_ZOMBIE_ATTACK_3_DESC">
+      <Text>+5 [ICON_Strength] gevechtskracht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_ZOMBIE_LESS_DECAY_NAME">
+      <Text>Uhh!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_ZOMBIE_LESS_DECAY_DESC">
+      <Text>Geen ontbindingsschade</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_ZOMBIE_MOVE_1_NAME">
+      <Text>Graa!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_ZOMBIE_MOVE_1_DESC">
+      <Text>+1 [ICON_Movement] verplaatsing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_ZOMBIE_MOVE_2_NAME">
+      <Text>Graa!!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_ZOMBIE_MOVE_2_DESC">
+      <Text>+1 [ICON_Movement] verplaatsing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_ZOMBIE_MOVE_3_NAME">
+      <Text>Graa!!!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_ZOMBIE_MOVE_3_DESC">
+      <Text>+1 [ICON_Movement] verplaatsing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_TANK_MOVEMENT_DESCRIPTION">
+      <Text>+1 [ICON_Movement] verplaatsing als de beurt in Woestenij begint.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ALIENS_HEAL_MOVE_NAME">
+      <Text>Xenologische regeneratie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ALIENS_HEAL_MOVE_DESCRIPTION">
+      <Text>De eenheid herstelt elke beurt buiten water en fall-out. Herstelt op 50% van de standaardsnelheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ALIENS_HEAL_MOVE_UNITPANEL_DESCRIPTION">
+      <Text>Herstelt elke beurt buiten water en fall-out. Herstelt op 50% van de standaardsnelheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ALIENS_XENO_STEALTH_NAME">
+      <Text>Xenologische camouflage</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ALIENS_XENO_STEALTH_DESCRIPTION">
+      <Text>Onzichtbaar voor vijandelijke eenheden, tenzij ze aangrenzend zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_CULTISTS_UNIT_SIGHT_NAME">
+      <Text>Het einde aanschouwen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_CULTISTS_UNIT_SIGHT_DESCRIPTION">
+      <Text>+3 zicht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_UNIT_BASE_WMD_RESISTANCE_NAME">
+      <Text>Gewend aan rampen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_UNIT_BASE_WMD_RESISTANCE_DESCRIPTION">
+      <Text>Verliest door massavernietigingswapens 50 HP in plaats van meteen te sterven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ABILITY_WMD_STRIKE_NAME">
+      <Text>Kan massavernietigingswapens lanceren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_WMD_STRIKE_DESCRIPTION">
+      <Text>Kan massavernietigingswapens lanceren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_PIRATES_IGNORE_EMBARK_DISEMBARK_COST_DESCRIPTION">
+      <Text>Heeft geen extra [ICON_Movement] verplaatsingskosten bij het in- en ontschepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MAD_SCIENTISTS_UNIT_SHIELD_NAME">
+      <Text>Defensief traagheidsschild</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MAD_SCIENTISTS_UNIT_SHIELD_DESCRIPTION">
+      <Text>+10 [ICON_Strength] gevechtskracht bij het verdedigen. Volledig immuun voor schade door water, de Rode Dood en massavernietigingswapens.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_CRIPPLED_GDR_NO_HEAL_NAME">
+      <Text>Geen reserveonderdelen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_CRIPPLED_GDR_NO_HEAL_DESCRIPTION">
+      <Text>De eenheid herstelt niet per beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ZOMBIES_NO_HEAL_NAME">
+      <Text>Ontbinding van zombies</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ZOMBIES_NO_HEAL_DESCRIPTION">
+      <Text>Loopt elke beurt ontbindingsschade op en herstelt alleen door promoties of door eenheden te doden die geen zombie zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ZOMBIES_COMBAT_SPAWN_NAME">
+      <Text>Zombies uit gevechten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ZOMBIES_COMBAT_SPAWN_DESCRIPTION">
+      <Text>Maakt een zombiehorde bij het doden van een eenheid die geen zombie is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ZOMBIES_RANGED_RESISTANCE_NAME">
+      <Text>Geen pijn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_ZOMBIES_RANGED_RESISTANCE_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht bij het verdedigen tegen afstandsaanvallen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MUTANTS_SPREAD_FALLOUT_IMMUNE_NAME">
+      <Text>Immuniteit voor door mutanten verspreide fall-out</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MUTANTS_SPREAD_FALLOUT_IMMUNE_DESCRIPTION">
+      <Text>Immuun voor schade door Rode Dood die door mutanten is verspreid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MUTANTS_FALLOUT_SPEED_NAME">
+      <Text>Radioactieve verplaatsing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MUTANTS_FALLOUT_SPEED_DESCRIPTION">
+      <Text>+3 [ICON_Movement] verplaatsing in de Rode Dood.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MUTANTS_FALLOUT_RESISTANCE_NAME">
+      <Text>Radioactieve weerstand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MUTANTS_FALLOUT_RESISTANCE_DESCRIPTION">
+      <Text>-50% schade door de Rode Dood.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAD_SCIENTISTS_UNIT_SHIELD_MODIFIER">
+      <Text>+{1_Amount} traagheidsschild</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BORDERLORD_EDGENESS_COMBAT_BONUS_MODIFIER">
+      <Text>+{1_Amount} randgevalbonus</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ZOMBIES_DEFENSE_BONUS_VS_RANGED_COMBAT_MODIFIER">
+      <Text>+{1_Amount} afstandsweerstand van zombies</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SHIELDS_DEPLETED">
+      <Text>Schilden uitgeput</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SHIELD_TT">
+      <Text>Defensief traagheidsschild[NEWLINE][NEWLINE]Zet een defensief traagheidsschild in dat +10 [ICON_Strength] gevechtskracht geeft bij het verdedigen. Het schild maakt de eenheid ook volledig immuun voor water, de Rode Dood en explosieschade van massavernietigingswapens. Het schild werkt 4 beurten en heeft 6 beurten nodig om op te laden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SHIELD_ACTIVE_TT">
+      <Text>Schild is actief. Resterende beurten: {1_turnsRemaining}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SHIELD_ACTIVE_WORLDTEXT">
+      <Text>Schilden omhoog!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SHIELD_RECHARGING_TT">
+      <Text>Schild laadt op. Resterende beurten: {1_turnsRemaining}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ROAD_VISION_NAME">
+      <Text>Wegvisie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ROAD_VISION_TT">
+      <Text>Wegvisie[NEWLINE][NEWLINE]Onthult al het eerder verkende gebied.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ROAD_VISION_ACTIVE_TT">
+      <Text>Wegvisie is actief. Resterende beurten: {1_turnsRemaining}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ROAD_VISION_ACTIVE_WORLDTEXT">
+      <Text>Dat herinner ik me!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ROAD_VISION_RECHARGING_TT">
+      <Text>Wegvisie laadt op. Resterende beurten: {1_turnsRemaining}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PLACE_TRAP_TT">
+      <Text>Geïmproviseerde val bouwen[NEWLINE][NEWLINE]Plaats een geïmproviseerde val op het huidige gebiedsdeel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PLACE_TRAP_OUT_OF_TRAPS_TT">
+      <Text>Geen vallen meer.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PLACE_TRAP_FAILED_WORLDTEXT">
+      <Text>Kan hier geen val plaatsen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_PANEL_TRAPS">
+      <Text>Vallen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GRIEVING_GIFT_NAME">
+      <Text>Rouwgeschenk sturen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GRIEVING_GIFT_TT">
+      <Text>Rouwgeschenk sturen[NEWLINE][NEWLINE]Kies een gebiedsdeel waar de volgende beurt een Rouwgeschenk met een valstrik verschijnt. Voor alle andere spelers ziet het Rouwgeschenk eruit als een gewone bevoorrading. Je kunt maximaal twee Rouwgeschenken bewaren, die 5 beurten nodig hebben om op te laden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GRIEVING_GIFT_ACTIVE_WORLDTEXT">
+      <Text>Kan hier geen geschenk plaatsen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GRIEVING_GIFT_COUNT_TT">
+      <Text>Geschenken gereed: {1_giftCount}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GRIEVING_GIFT_RECHARGING_TT">
+      <Text>Nieuwe geschenken worden ingepakt. Resterende beurten: {1_turnsRemaining}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GRIEVING_GIFT_EMPTY_TT">
+      <Text>Geen Rouwgeschenken meer.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_CLOAK_TT">
+      <Text>Xenologische camouflage[NEWLINE][NEWLINE]Word vrijwel onzichtbaar.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_CLOAK_ACTIVE_TT">
+      <Text>Camouflage is actief. Resterende beurten: {1_turnsRemaining}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_CLOAK_RECHARGING_TT">
+      <Text>Camouflage laadt op. Resterende beurten: {1_turnsRemaining}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BURN_TREASURE_MAP_NAME">
+      <Text>Schatkaart verbranden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BURN_TREASURE_MAP_TT">
+      <Text>Schatkaart verbranden[NEWLINE][NEWLINE]Verbrand je schatkaart en krijg een nieuwe.[NEWLINE]"Nu vinden ze m'n schat nooit!"</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BURN_TREASURE_MAP_ACTIVE_WORLDTEXT">
+      <Text>Hij staat in de hens!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BURN_TREASURE_MAP_RECHARGING_TT">
+      <Text>Schatkaart verbranden laadt op. Resterende beurten: {1_turnsRemaining}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SACRIFICE_TT">
+      <Text>Eenheid opofferen[NEWLINE][NEWLINE]Offer deze eenheid op om het Onsterfelijke Oog een promotie te geven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SACRIFICE_TT_B">
+      <Text>Eenheid opofferen[NEWLINE][NEWLINE]Offer deze eenheid op om een promotie te geven aan: {1_UnitName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SACRIFICE_TT_C">
+      <Text>Over de plank lopen[NEWLINE][NEWLINE]Vernietig deze eenheid om de bemanning van de GDRRRrrrr te vermaken en hem een promotie te geven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SACRIFICE_WORLDTEXT">
+      <Text>Ik sterf om te dienen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SACRIFICE_WORLDTEXT_PIRATE">
+      <Text>Arr! Een gift aan de goden van de diepte!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SACRIFICE_NOT_ADJACENT_TT">
+      <Text>Het Onsterfelijke Oog aanvaardt alleen offers van aangrenzende gebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SACRIFICE_NOT_ADJACENT_TT_B">
+      <Text>De eenheid {1_UnitName} aanvaardt alleen offers van aangrenzende gebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SACRIFICE_NOT_ADJACENT_TT_C">
+      <Text>Je kunt eenheden alleen over de plank laten lopen naast de GDRRRrrrr.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SACRIFICE_MAX_PROMOTIONS_TT">
+      <Text>Het Onsterfelijke Oog is volledig gemanifesteerd en heeft geen offers meer nodig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SACRIFICE_MAX_PROMOTIONS_TT_B">
+      <Text>De eenheid {1_UnitName} is volledig gemanifesteerd en heeft geen offers meer nodig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SACRIFICE_MAX_PROMOTIONS_TT_C">
+      <Text>De bemanning van de GDRRRrrrr is uitgekeken op eenheden die over de plank lopen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_RAD_SPREAD_TT">
+      <Text>Stralende persoonlijkheden aan/uit[NEWLINE][NEWLINE]Schakelt in of uit of deze eenheid bij het verplaatsen straling van de Rode Dood verspreidt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_TERRAIN_WASTELAND_NAME">
+      <Text>Woestenij</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_TERRAIN_WASTELAND_HILLS_NAME">
+      <Text>Woestenij (heuvels)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVROYALE_TERRAIN_WASTELAND_MOUNTAIN_NAME">
+      <Text>Woestenij (berg)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NEW_BARBARIAN_CAMP_MESSAGE">
+      <Text>Nieuwe plunderaarsbuitenpost</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_NEW_BARBARIAN_CAMP_SUMMARY">
+      <Text>Er gaan geruchten dat een nieuwe bende plunderaars een gebied in de buurt is binnengetrokken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_EDGELORD_COMBAT_BONUS_OVERLAY_TT">
+      <Text>Gevechtsbonuszone van de grensheren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_ZOMBIE_NAME">
+      <Text>Zombiehorde</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_ZOMBIE_DESCRIPTION">
+      <Text>Nauwelijks als wapen bruikbare zombiehorde</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_CRIPPLED_GDR_NAME">
+      <Text>Kreupele GDR</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_CRIPPLED_GDR_DESCRIPTION">
+      <Text>Deze Gigantische Doodsrobot heeft betere tijden gekend. Hij wordt nooit meer de oude, maar is nog steeds een macht om rekening mee te houden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_UNDYING_EYE_NAME">
+      <Text>Onsterfelijke Oog</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_PIRATE_TREASURE_TANK_NAME">
+      <Text>Schattank</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_PIRATE_TREASURE_CRIPPLED_GDR_NAME">
+      <Text>GDRRRrrrr</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_PIRATE_TREASURE_INFANTRY_NAME">
+      <Text>Landrot</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_JOCKS_COMBAT_BONUS_DESC">
+      <Text>+{1_Amount} Aanschouw de perfectie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WMD_HAIL_MARY_NAME">
+      <Text>Wanhoopspass</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WMD_HAIL_MARY_DISABLED_COOLDOWN">
+      <Text>[COLOR:Red]{1_turns} beurten tot de volgende wanhoopspass.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TREASURE_UNIT_INFANTRY_RECRUITED">
+      <Text>We hebben nieuwe rekruten gevonden!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TREASURE_UNIT_TANK_RECRUITED">
+      <Text>'t Is een tank!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TREASURE_UNIT_CRIPPLED_GDR_RECRUITED">
+      <Text>GDRRRRrrrr!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UFO_UNIT_NAME1">
+      <Text>"Moerasgas"</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UFO_UNIT_NAME2">
+      <Text>"Zeldzame wolken"</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UFO_UNIT_NAME3">
+      <Text>"Dronken getuige"</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UFO_UNIT_NAME4">
+      <Text>"Slaappillen"</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UFO_UNIT_NAME5">
+      <Text>"Ongevolgde meteoriet"</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UFO_UNIT_NAME6">
+      <Text>"Test van geheim wapen"</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

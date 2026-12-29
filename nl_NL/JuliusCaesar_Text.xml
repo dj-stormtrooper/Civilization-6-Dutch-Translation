@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_GALLIC_WARS_NAME">
+      <Text>Gallische Oorlog</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_GALLIC_WARS_DESCRIPTION">
+      <Text>Haat barbaren. Houdt van beschavingen die barbaarse buitenposten opruimen. Houdt niet van beschavingen die barbaarse buitenposten negeren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Ik ben Caesar, vernietiger van samenzweringen, zowel in de Alpenwouden als in de Senaat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Ambitieus. Je wilt me veroveren voordat ik tegen jou optrek. Dat bevalt me.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_JULIUS_CAESAR_ANY">
+      <Text>De teerling is geworpen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Een zegevierend leger is een leger dat door een overwinnaar wordt geleid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Het gevaar staat bij je op de stoep, en jij doet niets.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Tu quoque? Val dan, Caesar.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Onder mijn vrienden tel ik Octavianus, Antonius en mijn dierbare Brutus. En nu jou!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Een verraderlijke vriend herken ik altijd. Altijd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Rome kent ook zijn hoffelijkheid. Sluit vriendschap met ons.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Ik zal net zo'n trouwe vriend voor jou zijn als mijn dierbare Brutus voor mij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Je ziet er mager en hongerig uit. Zulke mensen zijn gevaarlijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_JULIUS_CAESAR_ANY">
+      <Text>We zullen ze door Rome leiden, net zoals we met Vercingetorix deden!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Geschenken zijn nooit gratis.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_JULIUS_CAESAR_ANY">
+      <Text>De geschenken van Rome: brood, olijven, kaas en garum. Die schenken je, net als mijn gunst, naar men zegt een lang leven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Ik hoop voor je dat je meent wat je zegt. Zelf uit ik geen loze dreigementen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Je hebt een bleke, hongerige blik. Die bevalt me niet erg. (Veroordeelt je)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Alle wegen leiden naar Rome, ten goede of ten kwade. Wil je het zien?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Het gaat wel voorbij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Groeten uit Rome! We horen graag over andere lichten van beschaving in de wildernis. Wil je me over het jouwe vertellen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Leen mij je oor.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Onze belangen sluiten aaneen als een testudo. Zullen we dit bekrachtigen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Zelfs een zwaard raakt het slaan ooit moe.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Er komt pas vrede als ik heb wat mij toekomt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Deze oorlog slurpt krachten op die we beter tegen anderen kunnen gebruiken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Ons rijk omvat duizenden verschillende volkeren. Het jouwe zal zich op doorreis thuis voelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Laten we barbaarse krijgers vrij door ons land banjeren? Nee. Nee, dat doen we niet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Zullen we als ordelijke mensen afspreken dat onze troepen in vrede naar andere landen mogen marcheren?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Spreek klare taal. Zijn deze troepen voor Rome bedoeld? Roep je ze terug naar de vrede, of stuur je ze naar de slachtbank?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Veto.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_JULIUS_CAESAR_ANY">
+      <Text>Het zij zo.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

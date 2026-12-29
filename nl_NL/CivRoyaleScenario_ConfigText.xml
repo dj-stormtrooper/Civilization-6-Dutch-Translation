@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_RULESET_TITLE">
+      <Text>Rode Dood (battle royale)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_MOD_DESCRIPTION">
+      <Text>Rode Dood (battle royale)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_RULESET_TEASER">
+      <Text>Rode Dood is de draai die Civilization VI aan een battle royale geeft. Speel als overlevenden die strijden om het enige ticket om van een stervende planeet weg te komen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_VICTORY_TITLE">
+      <Text>Doorsta de Royale des tijds</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_VICTORY_DESC">
+      <Text>Wees de laatste factie die overeind staat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_CIVROYALE_SCENARIO_ALIENS_NAME">
+      <Text>Aliens</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_ALIENS_NAME">
+      <Text>Aliens</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_ALIENS_DESCRIPTION">
+      <Text>Undercover-aliens</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_ALIENS_ADJECTIVE">
+      <Text>Aliens</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALIENS_XENO_REGENERATION_ABILITY_NAME">
+      <Text>Xenologische regeneratie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALIENS_XENO_REGENERATION_ABILITY_DESCRIPTION">
+      <Text>Alle eenheden herstellen elke beurt buiten water, Rode Dood en fall-out van massavernietigingswapens, ongeacht verplaatsing of acties. Aliens herstellen 50% langzamer.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALIENS_XENO_STEALTH_ABILITY_NAME">
+      <Text>Xenologische camouflage</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ALIENS_XENO_STEALTH_ABILITY_DESCRIPTION">
+      <Text>Alle eenheden kunnen met xenologische camouflage onzichtbaar worden voor de meeste eenheden. Aangrenzende vijandelijke eenheden zien gecamoufleerde eenheden wel. Aanvallen schakelt xenologische camouflage uit. De camouflage duurt 6 beurten en heeft 6 beurten nodig om op te laden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_CIVROYALE_SCENARIO_CULTISTS_NAME">
+      <Text>Sekteleden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_CULTISTS_NAME">
+      <Text>Sekteleden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_CULTISTS_DESCRIPTION">
+      <Text>Zeer toegewijde sekteleden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_CULTISTS_ADJECTIVE">
+      <Text>Sekteleden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CULTISTS_SIGHT_ABILITY_NAME">
+      <Text>Het einde aanschouwen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CULTISTS_SIGHT_ABILITY_DESCRIPTION">
+      <Text>Alle eenheden hebben +3 zicht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CULTISTS_UNDYING_EYE_ABILITY_NAME">
+      <Text>Het Onsterfelijke Oog</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CULTISTS_UNDYING_EYE_ABILITY_DESCRIPTION">
+      <Text>Sekteleden beginnen het spel met een kreupele GDR (die ze aanbidden). De GDR is bij het begin zwaar beschadigd en herstelt niet en krijgt geen ervaring op de normale manier. De GDR verdient promoties doordat aangrenzende eenheden van de sekte zich vrijwillig opofferen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_CIVROYALE_SCENARIO_EDGELORDS_NAME">
+      <Text>Grensheren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_EDGELORDS_NAME">
+      <Text>Grensheren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_EDGELORDS_DESCRIPTION">
+      <Text>Zeer gothic grensheren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_EDGELORDS_ADJECTIVE">
+      <Text>Grensheren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_EDGELORDS_EDGENESS_ABILITY_NAME">
+      <Text>Leven op het randje</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_EDGENESS_ABILITY_DESCRIPTION">
+      <Text>+10 [ICON_Strength] gevechtskracht op 3 of minder gebiedsdelen van de grens van de Veilige Zone.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_EDGELORDS_GRIEVING_GIFT_ABILITY_NAME">
+      <Text>Rouwgeschenk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_EDGELORDS_GRIEVING_GIFT_ABILITY_DESCRIPTION">
+      <Text>Als vrije actie kan elke eenheid van de grensheren een gebiedsdeel aanwijzen waar de volgende beurt een Rouwgeschenk met een valstrik verschijnt. Voor alle andere spelers ziet het Rouwgeschenk eruit als een gewone bevoorrading. De grensheren kunnen maximaal twee Rouwgeschenken bewaren, die 5 beurten nodig hebben om op te laden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_CIVROYALE_SCENARIO_JOCKS_NAME">
+      <Text>Sporthelden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_JOCKS_NAME">
+      <Text>Sporthelden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_JOCKS_DESCRIPTION">
+      <Text>Gemeenste sporthelden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_JOCKS_ADJECTIVE">
+      <Text>Sporthelden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_JOCK_COMBAT_BONUS_ABILITY_NAME">
+      <Text>Aanschouw de perfectie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_JOCK_COMBAT_BONUS_ABILITY_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_JOCK_HAIL_MARY_ABILITY_NAME">
+      <Text>Wanhoopspass</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_JOCK_HAIL_MARY_ABILITY_DESCRIPTION">
+      <Text>Werp elke 6 beurten vanuit een willekeurige gevechtseenheid een kleine tactische kernbom: een ‘wanhoopspass’.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_CIVROYALE_SCENARIO_MUTANTS_NAME">
+      <Text>Mutanten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_MUTANTS_NAME">
+      <Text>Mutanten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_MUTANTS_DESCRIPTION">
+      <Text>Afschuwelijk verminkte mutanten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_MUTANTS_ADJECTIVE">
+      <Text>Mutanten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_MUTANTS_WMD_RESIST_ABILITY_NAME">
+      <Text>Stralende persoonlijkheden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_MUTANTS_WMD_RESIST_ABILITY_DESCRIPTION">
+      <Text>-50% schade door de Rode Dood.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_MUTANTS_FALLOUT_MOVE_ABILITY_NAME">
+      <Text>Radioactieve verplaatsing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_MUTANTS_FALLOUT_MOVE_ABILITY_DESCRIPTION">
+      <Text>+3 [ICON_Movement] verplaatsing voor alle eenheden in de Rode Dood. -50% schade door de Rode Dood.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_MUTANTS_FALLOUT_SPREAD_ABILITY_NAME">
+      <Text>Stralende persoonlijkheden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_MUTANTS_FALLOUT_SPREAD_ABILITY_DESCRIPTION">
+      <Text>Mutanteneenheden nemen elke beurt 8 stralingsladingen op als ze de beurt beginnen in de Rode Dood of in fall-out van massavernietigingswapens. Ze verspreiden de Rode Dood naar niet-besmette gebiedsdelen, één keer per stralingslading. Mutanteneenheden lopen geen schade op door Rode Dood die door mutanten is verspreid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_CIVROYALE_SCENARIO_PREPPERS_NAME">
+      <Text>Doemdenkers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_PREPPERS_NAME">
+      <Text>Preppers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_PREPPERS_DESCRIPTION">
+      <Text>Krankzinnige doemdenkers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_PREPPERS_ADJECTIVE">
+      <Text>Preppers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PREPPERS_EXPERIENCE_ABILITY_NAME">
+      <Text>Bereid je altijd voor op het ergste</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PREPPERS_EXPERIENCE_ABILITY_DESCRIPTION">
+      <Text>Alle eenheden krijgen +100% ervaring.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PREPPERS_IMPROVISED_TRAPS_ABILITY_NAME">
+      <Text>Geïmproviseerde vallen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PREPPERS_IMPROVISED_TRAPS_ABILITY_DESCRIPTION">
+      <Text>Alle eenheden van de preppers kunnen een beperkt aantal geïmproviseerde vallen bouwen. Een geïmproviseerde val ontploft en doet 25 schade als een eenheid het gebiedsdeel betreedt. Preppers vinden meer vallen door stadsruïnes, plunderaarskampen of bevoorradingen te verkennen. Geïmproviseerde vallen zijn onzichtbaar voor alle andere facties.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_CIVROYALE_SCENARIO_PIRATES_NAME">
+      <Text>Piraten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_PIRATES_NAME">
+      <Text>Piraten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_PIRATES_DESCRIPTION">
+      <Text>Bestraalde piraten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_PIRATES_ADJECTIVE">
+      <Text>Piraten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_WATER_LOGGED_ABILITY_NAME">
+      <Text>Doorweekt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_WATER_LOGGED_ABILITY_DESCRIPTION">
+      <Text>Alle eenheden lopen 50% minder waterschade op en hebben geen extra verplaatsingskosten bij het in- en ontschepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_BURIED_TREASURE_ABILITY_NAME">
+      <Text>Begraven schat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_BURIED_TREASURE_ABILITY_DESCRIPTION">
+      <Text>Piraten beginnen het spel met een schatkaart, op de kaart aangegeven als een extra bevoorrading. Door die plek te bezoeken krijgen piraten een speciale beloning en een nieuwe schatkaart. Als vrije actie kunnen piraten elke 6 beurten hun schatkaart verbranden om een nieuwe te krijgen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_CIVROYALE_SCENARIO_SCIENTISTS_NAME">
+      <Text>Gestoorde wetenschappers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_SCIENTISTS_NAME">
+      <Text>Gestoorde wetenschappers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_SCIENTISTS_DESCRIPTION">
+      <Text>Ethisch flexibele wetenschappers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_SCIENTISTS_ADJECTIVE">
+      <Text>Gestoorde wetenschappers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCIENTISTS_HEAL_FASTER_ABILITY_NAME">
+      <Text>Dit doet maar heel even pijn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCIENTISTS_HEAL_FASTER_ABILITY_DESCRIPTION">
+      <Text>Alle eenheden herstellen 2 keer zo snel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCIENTISTS_UNIT_SHIELDS_ABILITY_NAME">
+      <Text>Defensief traagheidsschild</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCIENTISTS_UNIT_SHIELDS_ABILITY_DESCRIPTION">
+      <Text>Alle eenheden kunnen een defensief traagheidsschild inzetten dat +10 [ICON_Strength] gevechtskracht geeft bij het verdedigen. Het schild maakt de eenheid ook volledig immuun voor water, de Rode Dood en explosieschade van massavernietigingswapens. Het schild werkt 4 beurten en heeft 6 beurten nodig om op te laden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_CIVROYALE_SCENARIO_WANDERERS_NAME">
+      <Text>Zwervers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_WANDERERS_NAME">
+      <Text>Zwervers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_WANDERERS_DESCRIPTION">
+      <Text>Vrijgevochten zwervers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_WANDERERS_ADJECTIVE">
+      <Text>Zwervers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WANDERERS_MOVE_BONUS_ABILITY_NAME">
+      <Text>Tot later</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WANDERERS_MOVE_BONUS_ABILITY_DESCRIPTION">
+      <Text>Infanterie en mitrailleurs, en burgers die met ze in formatie zijn, hebben een snellere [ICON_Movement] verplaatsing door bos, regenwoud en heuvels.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WANDERERS_MOVE_BONUS_ABILITY_DESCRIPTION_V2">
+      <Text>Infanterie, antitankeenheden en mitrailleurs, en burgers die met ze in formatie zijn, hebben een snellere [ICON_Movement] verplaatsing door bos, regenwoud en heuvels.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WANDERERS_ROAD_VISION_ABILITY_NAME">
+      <Text>Wegvisie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WANDERERS_ROAD_VISION_ABILITY_DESCRIPTION">
+      <Text>Als vrije actie kan elke eenheid 1 beurt lang alle eerder verkende gebiedsdelen onthullen. Opladen duurt 3 beurten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_CIVROYALE_SCENARIO_ZOMBIES_NAME">
+      <Text>Zombies</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_ZOMBIES_NAME">
+      <Text>Zombies</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_ZOMBIES_DESCRIPTION">
+      <Text>Zombietemmers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_ZOMBIES_ADJECTIVE">
+      <Text>Zombies</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_ZOMBIES_WEAPONIZED_ZOMBIES_ABILITY_NAME">
+      <Text>Nauwelijks als wapen bruikbare zombies</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_ZOMBIES_WEAPONIZED_ZOMBIES_ABILITY_DESCRIPTION">
+      <Text>Zombietemmers hebben alle gevechtseenheden vervangen door nauwelijks te beheersen zombiehordes. Stadsruïnes, plunderaarskampen en bevoorradingen leveren extra zombiehordes op in plaats van gewone eenheden. Een zombiehorde die in een gevecht een vijandelijke eenheid doodt die geen zombie is, maakt een nieuwe zombiehorde. Zombiehordes vechten niet slechter wanneer ze beschadigd zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_ZOMBIES_BRAINS_ABILITY_NAME">
+      <Text>Hersenen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_ZOMBIES_BRAINS_ABILITY_DESCRIPTION">
+      <Text>Zombiehordes herstellen niet op de normale manier en lopen geleidelijk schade op. Ze herstellen als ze eenheden doden of promotie krijgen. Ook stadsruïnes, plunderaarskampen en bevoorradingen herstellen zombiehordes. Zombiehordes voelen de dichtstbijzijnde ongeziene vijandelijke eenheid tot op 8 gebiedsdelen afstand. Zombiehordes krijgen +5 [ICON_Strength] gevechtskracht bij het verdedigen tegen afstandsaanvallen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOF_STAT_PLAYER_CITY_RUINS">
+      <Text>Verkende stadsruïnes</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOF_STAT_RAIDERS_KILLED">
+      <Text>Gedode plunderaars</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOF_STAT_RAIDER_CAMPS">
+      <Text>Opgeruimde plunderaarskampen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_RAIDER_KILLS">
+      <Text>Gedode plunderaars</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_RAIDER_CAMPS">
+      <Text>Opgeruimde plunderaarskampen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_CITY_RUINS">
+      <Text>Verkende stadsruïnes</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_CULTISTS_ABILITY_NAME">
+      <Text>Het einde aanschouwen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_CULTISTS_ABILITY_DESCRIPTION">
+      <Text>Alle eenheden hebben +3 zicht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_EDGELORDS_ABILITY_NAME">
+      <Text>Leven op het randje</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_EDGELORDS_ABILITY_DESCRIPTION">
+      <Text>+10 [ICON_Strength] gevechtskracht op 3 of minder gebiedsdelen van de grens van de Veilige Zone.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_JOCKS_ABILITY_NAME">
+      <Text>Aanschouw de perfectie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_JOCKS_ABILITY_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_PREPPERS_ABILITY_NAME">
+      <Text>Bereid je altijd voor op het ergste</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_PREPPERS_ABILITY_DESCRIPTION">
+      <Text>Alle eenheden krijgen +100% ervaring.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_PIRATES_ABILITY_NAME">
+      <Text>Doorweekt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_PIRATES_CIV_ABILITY_DESCRIPTION">
+      <Text>Alle eenheden lopen 50% minder waterschade op en hebben geen extra verplaatsingskosten bij het in- en ontschepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_PIRATES_LEADER_ABILITY_DESCRIPTION">
+      <Text>Geen straf op [ICON_Movement] verplaatsing bij het in- en ontschepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_SCIENTISTS_ABILITY_NAME">
+      <Text>Dit doet maar heel even pijn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_SCIENTISTS_ABILITY_DESCRIPTION">
+      <Text>Alle eenheden herstellen 2 keer zo snel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_WANDERERS_ABILITY_NAME">
+      <Text>Tot later</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_WANDERERS_ABILITY_DESCRIPTION">
+      <Text>Infanterie en mitrailleurs, en burgers die met ze in formatie zijn, hebben een snellere [ICON_Movement] verplaatsing door bos, regenwoud en heuvels.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_WANDERERS_ABILITY_DESCRIPTION_B">
+      <Text>Alle militaire eenheden hebben een snellere [ICON_Movement] verplaatsing door bos, regenwoud en heuvels.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_WANDERERS_ABILITY_DESCRIPTION_C">
+      <Text>Burgers en niet-gemechaniseerde eenheden hebben een snellere [ICON_Movement] verplaatsing door bos, regenwoud en heuvels.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CIVROYALE_SCENARIO_WANDERERS_ABILITY_DESCRIPTION_D">
+      <Text>Alle niet-gemechaniseerde eenheden hebben een snellere [ICON_Movement] verplaatsing door bos, regenwoud en heuvels.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

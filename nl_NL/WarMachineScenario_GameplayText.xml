@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_CALENDAR_AUGUST">
+      <Text>{1_Day} augustus 1914</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_CALENDAR_SEPT">
+      <Text>{1_Day} september 1914</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_GENERAL_DEFAULT_NAME">
+      <Text>Veldcommandant</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_WARMACHINE_GREAT_GENERAL_STRENGTH">
+      <Text>+3 [ICON_Strength] gevechtskracht voor landeenheden binnen 2 gebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_WARMACHINE_GREAT_GENERAL_STRENGTH_MODIFIER">
+      <Text>+3 [ICON_Strength] gevechtsbonus van Grote Generaal.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_HEADQUARTERS_NAME">
+      <Text>Hoofdkwartier</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_AIRCRAFT_NAME">
+      <Text>Vliegtuigen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_FORTIFICATIONS_NAME">
+      <Text>Vestingwerken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_FORTIFICATIONS_DESCRIPTION">
+      <Text>+100 levenspunten in alle steden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_HEAVY_ARTILLERY_NAME">
+      <Text>Zware artillerie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_HEAVY_ARTILLERY_DESCRIPTION">
+      <Text>+6 [ICON_Strength] gevechtskracht voor artillerie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_LOGISTICS_NAME">
+      <Text>Logistiek</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_LOGISTICS_DESCRIPTION">
+      <Text>Legers kunnen worden gevormd en getraind.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_COMMAND_NAME">
+      <Text>Bevelvoering</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_COMMAND_DESCRIPTION">
+      <Text>Geeft 2 gratis [ICON_GreatGeneral] Grote Generaals in je [ICON_Capital] hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_INDUSTRIAL_WARFARE_NAME">
+      <Text>Industriële oorlogvoering</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_INDUSTRIAL_WARFARE_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht voor alle eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDUSTRIAL_WARFARE_COMBAT_STRENGTH_PREVIEW_TEXT">
+      <Text>+{1_Amount} Industriële oorlogvoering</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HEAVY_ARTILLERY_COMBAT_STRENGTH_PREVIEW_TEXT">
+      <Text>+{1_Amount} Zware artillerie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_MILITARY_ENGINEER_WARMACHINE_DESCRIPTION">
+      <Text>Ondersteuningseenheid uit de middeleeuwen. Vereist een Wapenzaal. Kan spoorlijnen, forten en landingsbanen bouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_CATEGORY_CONTROL_OF_PARIS_NAME">
+      <Text>Controle over Parijs</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_LINE_ITEM_CONTROL_OF_PARIS_NAME">
+      <Text>Controle over Parijs</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_ENDGAME_RANK_1_NAME">
+      <Text>Veldmaarschalk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_ENDGAME_RANK_1_QUOTE">
+      <Text>Militair meesterschap bewijst zich niet in slepende veldtochten, maar in een beslissende overwinning.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_ENDGAME_RANK_2_NAME">
+      <Text>Generaal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_ENDGAME_RANK_2_QUOTE">
+      <Text>Bevel voeren is de kunst om de krachten van de oorlog met succes en zonder moeite te sturen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_ENDGAME_RANK_3_NAME">
+      <Text>Kolonel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_ENDGAME_RANK_3_QUOTE">
+      <Text>Succes of mislukking balanceert op het scherp van de snede tussen informatie en intuïtie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_ENDGAME_RANK_4_NAME">
+      <Text>Majoor</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_ENDGAME_RANK_4_QUOTE">
+      <Text>Waar moed is, is durf. Waar durf is, is vaart. Waar vaart is, is de overwinning.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_ENDGAME_RANK_5_NAME">
+      <Text>Kapitein</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_ENDGAME_RANK_5_QUOTE">
+      <Text>De overwinning als het kan, maar eer boven alles.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LILLE">
+      <Text>Rijsel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_REIMS">
+      <Text>Reims</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_NANCY">
+      <Text>Nancy</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BELFORT">
+      <Text>Belfort</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ORLEANS">
+      <Text>Orléans</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_CHARTES">
+      <Text>Chartes</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_KOLN">
+      <Text>Keulen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_KOBLENZ">
+      <Text>Koblenz</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MANNHEIM">
+      <Text>Mannheim</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_STRASSBURG">
+      <Text>Straatsburg</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_COLMAR">
+      <Text>Colmar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ANTWERP">
+      <Text>Antwerpen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LIEGE">
+      <Text>Luik</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_NAMUR">
+      <Text>Namen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MONS">
+      <Text>Bergen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LUXEMBOURG">
+      <Text>Luxemburg</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

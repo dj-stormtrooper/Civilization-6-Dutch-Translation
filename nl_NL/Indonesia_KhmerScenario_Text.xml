@@ -1,0 +1,854 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_SCENARIO_LIGHTHOUSE_DESCRIPTION">
+      <Text>+1 [ICON_FOOD] voedsel op alle kustgebiedsdelen van deze stad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_SCENARIO_TEMPLE_DESCRIPTION">
+      <Text>Religieuze eenheden die hier worden getraind, krijgen een extra promotie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_SCENARIO_MOSQUE_DESCRIPTION">
+      <Text>Missionarissen en monniken die hier worden gemaakt, krijgen +1 verspreiding.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_SCENARIO_PAGODA_DESCRIPTION">
+      <Text>Priesters die hier worden gemaakt, krijgen +1 keer Verwijder ketterij, en goeroes die hier worden getraind +1 genezingslading.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_SCENARIO_MAHABODHI_TEMPLE_DESCRIPTION">
+      <Text>Geeft bij voltooiing 2 willekeurig gekozen gratis ontplooiingen. Alle nieuw getrainde missionarissen en monniken krijgen +1 verspreiding.[NEWLINE][NEWLINE]Moet op bos of regenwoud worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_SCENARIO_ANGKOR_WAT_DESCRIPTION">
+      <Text>Als dit wonder is gebouwd, krijg je +3 [ICON_ENVOY] gezanten en +1 [ICON_Citizen] bevolking in al je huidige steden. +1 [ICON_Housing] huisvesting in alle steden. [NEWLINE][NEWLINE]Moet naast een aquaduct worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_SCENARIO_POTALA_PALACE_DESCRIPTION">
+      <Text>+1 beleidsplaats voor vrije keuze[NEWLINE][NEWLINE]Moet op een heuvel worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_DALI_DESCRIPTION">
+      <Text>stadstaat Dali</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_DELHI_DESCRIPTION">
+      <Text>stadstaat Delhi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_GAOCHANG_DESCRIPTION">
+      <Text>stadstaat Gaochang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_GOA_DESCRIPTION">
+      <Text>stadstaat Goa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_HEIAN_DESCRIPTION">
+      <Text>stadstaat Heian</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_KAESONG_DESCRIPTION">
+      <Text>stadstaat Kaesong</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_KASHGAR_DESCRIPTION">
+      <Text>stadstaat Kashgar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_KHOTAN_DESCRIPTION">
+      <Text>stadstaat Khotan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_KUCHA_DESCRIPTION">
+      <Text>stadstaat Kucha</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_LAMPHUN_DESCRIPTION">
+      <Text>stadstaat Lamphun</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_LAMURI_DESCRIPTION">
+      <Text>stadstaat Lamuri</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_MALABANG_DESCRIPTION">
+      <Text>stadstaat Malabang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_PAGAN_DESCRIPTION">
+      <Text>stadstaat Pagan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_PALEMBANG_DESCRIPTION">
+      <Text>stadstaat Palembang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_SAMARKAND_DESCRIPTION">
+      <Text>stadstaat Samarkand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_SOMNATH_DESCRIPTION">
+      <Text>stadstaat Somnath</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_THANG_LONG_DESCRIPTION">
+      <Text>stadstaat Thăng Long</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_TEMASEK_DESCRIPTION">
+      <Text>stadstaat Temasek</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_TONDO_DESCRIPTION">
+      <Text>stadstaat Tondo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_TURPAN_DESCRIPTION">
+      <Text>stadstaat Turpan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_UJJAIN_DESCRIPTION">
+      <Text>stadstaat Ujjain</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_VIJAYA_DESCRIPTION">
+      <Text>stadstaat Vijaya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_XINGQING_DESCRIPTION">
+      <Text>stadstaat Xingqing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_ZHONGJING_DESCRIPTION">
+      <Text>stadstaat Zhongjing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_TRADE_TRAIT_DESCRIPTION">
+      <Text>{LOC_MINOR_CIV_SMALL_INFLUENCE_ENVOYS} {LOC_MINOR_CIV_TRADE_TRAIT_SMALL_INFLUENCE_BONUS}[NEWLINE]{LOC_MINOR_CIV_MEDIUM_INFLUENCE_ENVOYS} {LOC_MINOR_CIV_TRADE_TRAIT_MEDIUM_INFLUENCE_BONUS}[NEWLINE]{LOC_MINOR_CIV_LARGE_INFLUENCE_ENVOYS} {LOC_MINOR_CIV_TRADE_TRAIT_LARGE_INFLUENCE_BONUS}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_CULTURAL_TRAIT_DESCRIPTION">
+      <Text>{LOC_MINOR_CIV_SMALL_INFLUENCE_ENVOYS} {LOC_MINOR_CIV_CULTURAL_TRAIT_SMALL_INFLUENCE_BONUS}[NEWLINE]{LOC_MINOR_CIV_MEDIUM_INFLUENCE_ENVOYS} {LOC_MINOR_CIV_CULTURAL_TRAIT_MEDIUM_INFLUENCE_BONUS}[NEWLINE]{LOC_MINOR_CIV_LARGE_INFLUENCE_ENVOYS} {LOC_MINOR_CIV_CULTURAL_TRAIT_LARGE_INFLUENCE_BONUS}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_MARITIME_TRAIT_NAME">
+      <Text>Maritieme stadstaat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_MARITIME_TRAIT_DESCRIPTION">
+      <Text>{LOC_MINOR_CIV_SMALL_INFLUENCE_ENVOYS} {LOC_MINOR_CIV_SCENARIO_MARITIME_TRAIT_SMALL_INFLUENCE_BONUS}[NEWLINE]{LOC_MINOR_CIV_MEDIUM_INFLUENCE_ENVOYS} {LOC_MINOR_CIV_SCENARIO_MARITIME_TRAIT_MEDIUM_INFLUENCE_BONUS}[NEWLINE]{LOC_MINOR_CIV_LARGE_INFLUENCE_ENVOYS} {LOC_MINOR_CIV_SCENARIO_MARITIME_TRAIT_LARGE_INFLUENCE_BONUS}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_MARITIME_TRAIT_SMALL_INFLUENCE_BONUS">
+      <Text>+2 [ICON_FOOD] voedsel in de [ICON_Capital] hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_MARITIME_TRAIT_MEDIUM_INFLUENCE_BONUS">
+      <Text>+2 [ICON_FOOD] voedsel in elke haven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_MARITIME_TRAIT_LARGE_INFLUENCE_BONUS">
+      <Text>Nog eens +2 [ICON_FOOD] voedsel in elke haven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_INDUSTRIAL_TRAIT_DESCRIPTION">
+      <Text>{LOC_MINOR_CIV_SMALL_INFLUENCE_ENVOYS} {LOC_MINOR_CIV_INDUSTRIAL_TRAIT_SMALL_INFLUENCE_BONUS}[NEWLINE]{LOC_MINOR_CIV_MEDIUM_INFLUENCE_ENVOYS} {LOC_MINOR_CIV_INDUSTRIAL_TRAIT_MEDIUM_INFLUENCE_BONUS}[NEWLINE]{LOC_MINOR_CIV_LARGE_INFLUENCE_ENVOYS} {LOC_MINOR_CIV_INDUSTRIAL_TRAIT_LARGE_INFLUENCE_BONUS}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_DALI_TRAIT_NAME">
+      <Text>Suzereinbonus Dali</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_DELHI_TRAIT_NAME">
+      <Text>Suzereinbonus Delhi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_GAOCHANG_TRAIT_NAME">
+      <Text>Suzereinbonus Gaochang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_GOA_TRAIT_NAME">
+      <Text>Suzereinbonus Goa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_HEIAN_TRAIT_NAME">
+      <Text>Suzereinbonus Heian</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_KAESONG_TRAIT_NAME">
+      <Text>Suzereinbonus Kaesong</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_KASHGAR_TRAIT_NAME">
+      <Text>Suzereinbonus Kashgar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_KHOTAN_TRAIT_NAME">
+      <Text>Suzereinbonus Khotan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_KUCHA_TRAIT_NAME">
+      <Text>Suzereinbonus Kucha</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_LAMPHUN_TRAIT_NAME">
+      <Text>Suzereinbonus Lamphun</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_LAMURI_TRAIT_NAME">
+      <Text>Suzereinbonus Lamuri</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_MALABANG_TRAIT_NAME">
+      <Text>Suzereinbonus Malabang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_PAGAN_TRAIT_NAME">
+      <Text>Suzereinbonus Pagan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_PALEMBANG_TRAIT_NAME">
+      <Text>Suzereinbonus Palembang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_SAMARKAND_TRAIT_NAME">
+      <Text>Suzereinbonus Samarkand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_SOMNATH_TRAIT_NAME">
+      <Text>Suzereinbonus Somnath</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_THANG_LONG_TRAIT_NAME">
+      <Text>Suzereinbonus Thăng Long</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_TEMASEK_TRAIT_NAME">
+      <Text>Suzereinbonus Temasek</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_TONDO_TRAIT_NAME">
+      <Text>Suzereinbonus Tondo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_TURPAN_TRAIT_NAME">
+      <Text>Suzereinbonus Turpan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_UJJAIN_TRAIT_NAME">
+      <Text>Suzereinbonus Ujjain</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_VIJAYA_TRAIT_NAME">
+      <Text>Suzereinbonus Vijaya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_XINGQING_TRAIT_NAME">
+      <Text>Suzereinbonus Xingqing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_ZHONGJING_TRAIT_NAME">
+      <Text>Suzereinbonus Zhongjing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_BANDAR_BRUNEI_TRAIT_DESCRIPTION">
+      <Text>Je wijken op of naast kustgebiedsdelen geven +2 [ICON_FAITH] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_DALI_TRAIT_DESCRIPTION">
+      <Text>+1 [ICON_Amenities] voorziening in steden met een commercieel centrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_DELHI_TRAIT_DESCRIPTION">
+      <Text>Je [ICON_TradeRoute] handelsroutes naar stadstaten geven +2 [ICON_FAITH] geloof voor elke gespecialiseerde wijk in de stad van herkomst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_GAOCHANG_TRAIT_DESCRIPTION">
+      <Text>+1 [ICON_Amenities] voorziening in steden met een commercieel centrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_GOA_TRAIT_DESCRIPTION">
+      <Text>Je wijken op of naast kustgebiedsdelen geven +2 [ICON_FAITH] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_HEIAN_TRAIT_DESCRIPTION">
+      <Text>Je wijken op of naast kustgebiedsdelen geven +2 [ICON_FAITH] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_KAESONG_TRAIT_DESCRIPTION">
+      <Text>Je [ICON_TradeRoute] handelsroutes naar stadstaten geven +2 [ICON_FAITH] geloof voor elke gespecialiseerde wijk in de stad van herkomst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_KASHGAR_TRAIT_DESCRIPTION">
+      <Text>Je [ICON_TradeRoute] handelsroutes naar buitenlandse steden leveren +1 [ICON_FAITH] geloof op voor elke luxe hulpbron op de bestemming.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_KHOTAN_TRAIT_DESCRIPTION">
+      <Text>+1 [ICON_Amenities] voorziening in steden met een commercieel centrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_KUCHA_TRAIT_DESCRIPTION">
+      <Text>Je [ICON_TradingPost] handelsposten in buitenlandse steden geven +1 [ICON_CULTURE] cultuur aan je [ICON_TradeRoute] handelsroutes die door of naar die stad gaan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_LAMPHUN_TRAIT_DESCRIPTION">
+      <Text>Je bonus-hulpbronnen gedragen zich als luxegoederenbronnen en leveren 1 [ICON_Amenities] voorziening per type op.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_LAMURI_TRAIT_DESCRIPTION">
+      <Text>Je [ICON_TradeRoute] handelsroutes naar stadstaten geven +2 [ICON_FAITH] geloof voor elke gespecialiseerde wijk in de stad van herkomst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_MALABANG_TRAIT_DESCRIPTION">
+      <Text>Je [ICON_TradeRoute] handelsroutes naar stadstaten geven +2 [ICON_FAITH] geloof voor elke gespecialiseerde wijk in de stad van herkomst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_PAGAN_TRAIT_DESCRIPTION">
+      <Text>Je [ICON_TradeRoute] handelsroutes naar stadstaten geven +2 [ICON_FAITH] geloof voor elke gespecialiseerde wijk in de stad van herkomst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_PALEMBANG_TRAIT_DESCRIPTION">
+      <Text>+1 [ICON_Amenities] voorziening in steden met een commercieel centrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_SAMARKAND_TRAIT_DESCRIPTION">
+      <Text>+1 [ICON_Amenities] voorziening in steden met een commercieel centrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_SOMNATH_TRAIT_DESCRIPTION">
+      <Text>Je [ICON_TradeRoute] handelsroutes naar stadstaten geven +2 [ICON_FAITH] geloof voor elke gespecialiseerde wijk in de stad van herkomst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_THANG_LONG_TRAIT_DESCRIPTION">
+      <Text>Je wijken op of naast kustgebiedsdelen geven +2 [ICON_FAITH] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_TEMASEK_TRAIT_DESCRIPTION">
+      <Text>Je bonus-hulpbronnen gedragen zich als luxegoederenbronnen en leveren 1 [ICON_Amenities] voorziening per type op.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_TONDO_TRAIT_DESCRIPTION">
+      <Text>Je wijken op of naast kustgebiedsdelen geven +2 [ICON_FAITH] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_TURPAN_TRAIT_DESCRIPTION">
+      <Text>Je [ICON_TradeRoute] handelsroutes naar stadstaten geven +2 [ICON_FAITH] geloof voor elke gespecialiseerde wijk in de stad van herkomst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_UJJAIN_TRAIT_DESCRIPTION">
+      <Text>Je bonus-hulpbronnen gedragen zich als luxegoederenbronnen en leveren 1 [ICON_Amenities] voorziening per type op.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_VIJAYA_TRAIT_DESCRIPTION">
+      <Text>Je [ICON_TradeRoute] handelsroutes naar stadstaten geven +2 [ICON_FAITH] geloof voor elke gespecialiseerde wijk in de stad van herkomst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_XINGQING_TRAIT_DESCRIPTION">
+      <Text>Je bonus-hulpbronnen gedragen zich als luxegoederenbronnen en leveren 1 [ICON_Amenities] voorziening per type op.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MINOR_CIV_SCENARIO_ZHONGJING_TRAIT_DESCRIPTION">
+      <Text>Je [ICON_TradingPost] handelsposten in buitenlandse steden geven +1 [ICON_CULTURE] cultuur aan je [ICON_TradeRoute] handelsroutes die door of naar die stad gaan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_PAPERMAKING_NAME">
+      <Text>Papierfabricage</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_LONGDESC_PRINTING">
+      <Text>Van stam naar papier. Van papier naar pagina's. Van pagina's naar boeken. Van boeken naar gedachten. Van gedachten naar zielen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_COMPASS_NAME">
+      <Text>Kompas</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_CELESTIAL_NAVIGATION_DESCRIPTION">
+      <Text>+2 [ICON_Movement] verplaatsing voor ingescheepte eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_LONGDESC_GUILDS">
+      <Text>Nu onze steden bloeien, vinden gelijkgestemden elkaar in voorspoed.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_LONGDESC_ENGINEERING">
+      <Text>Een gestandaardiseerde el is ook in de wereldse sfeer van waarde.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_THEOLOGY">
+      <Text>Bezit 3 missionarissen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_LONGDESC_THEOLOGY">
+      <Text>Nu we missionarissen uitzenden, merken we dat we een rechtzinnige leer nodig hebben.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_MACHINERY">
+      <Text>Bouw 2 aquaducten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_LONGDESC_MACHINERY">
+      <Text>"Stel je een waterrad voor," zeggen onze ingenieurs, "maar dan eentje dat bijna alles kan aandrijven!"</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_FEUDALISM">
+      <Text>Laat een stad groeien tot 14 bevolking.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_LONGDESC_FEUDALISM">
+      <Text>Onze steden herbergen menigten. Laten we de plichten van koning tot gewone burger vastleggen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_PAPERMAKING">
+      <Text>Onderhoud 3 [ICON_TradeRoute] handelsroutes.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_LONGDESC_PAPERMAKING">
+      <Text>Er is toch wel een betere manier om karavanen bij te houden dan krabbelen op potscherven?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_CIVIL_SERVICE">
+      <Text>Wees tegelijk suzerein van 3 stadstaten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_LONGDESC_CIVIL_SERVICE">
+      <Text>Als je delegaties nu eens kon delegeren aan een legioen secretarissen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_LONGDESC_BANKING">
+      <Text>Het pad naar de hemel is misschien kostbaarder dan goud, maar goud loont bijna net zo goed.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_COMPASS">
+      <Text>Bouw 3 vuurtorens.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_LONGDESC_COMPASS">
+      <Text>Een zeeman droomt ervan te varen op een onzichtbare vuurtoren aan de hemel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_DIVINE_RIGHT">
+      <Text>Heb 15 steden die je religie volgen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SCENARIO_LONGDESC_DIVINE_RIGHT">
+      <Text>Is er een beter bewijs van de juistheid van je geloof dan zo vele ogen die op je gericht zijn?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_SCENARIO_RIVER_CULTURE">
+      <Text>+{1_num} [ICON_CULTURE] cultuur van de aangrenzende rivier.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_SCENARIO_HARBOR_CULTURE">
+      <Text>+{1_num} [ICON_CULTURE] cultuur van de aangrenzende haven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_SCENARIO_CITY_CENTER_CULTURE">
+      <Text>+{1_num} [ICON_CULTURE] cultuur van het aangrenzende stadscentrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_SCENARIO_DISTRICT_CULTURE">
+      <Text>+{1_num} [ICON_CULTURE] cultuur van de aangrenzende {1_Num : plural 1?wijk; other?wijken;}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_SCENARIO_SEARESOURCE_CULTURE">
+      <Text>+{1_num} [ICON_CULTURE] cultuur van de aangrenzende {1_Num : plural 1?hulpbron; other?hulpbronnen;} in zee.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_SCENARIO_MONARCHY_DESCRIPTION">
+      <Text>De hoofdstad krijgt +3 [ICON_FAITH] geloof, +1 [ICON_CULTURE] cultuur, +1 [ICON_PRODUCTION] productie en +1 [ICON_FOOD] voedsel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVERNMENT_SCENARIO_THALASSOCRACY_NAME">
+      <Text>Thalassocratie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_SCENARIO_THALASSOCRACY_DESCRIPTION">
+      <Text>+1 [ICON_FAITH] geloof voor elke vissersboot.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_SCENARIO_THEOCRACY_DESCRIPTION">
+      <Text>Alle religieuze eenheden krijgen het vermogen Martelaar, dat een [ICON_GreatWork_Relic] relikwie oplevert als de eenheid in theologische strijd sterft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_CAMP_DESCRIPTION">
+      <Text>Geeft de bouwer de mogelijkheid kampen te bouwen.[NEWLINE][NEWLINE]+1 [ICON_FOOD] voedsel. Kan alleen op geschikte hulpbronnen worden gebouwd.[NEWLINE][NEWLINE]Als het kamp op een luxe hulpbron wordt gebouwd, kan de stad die hulpbron gebruiken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_KAMPUNG_DESCRIPTION">
+      <Text>Geeft de bouwer de mogelijkheid een kampung te bouwen.[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] productie en +1 [ICON_Housing] huisvesting. +1 [ICON_FOOD] voedsel voor elke aangrenzende vissersboot. Moet op een kust- of meergebiedsdeel naast een hulpbron in zee worden geplaatst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_URBAN_PLANNING_DESCRIPTION">
+      <Text>+1 [ICON_FAITH] geloof in alle steden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_CARAVANSARIES_DESCRIPTION">
+      <Text>+1 [ICON_FAITH] geloof van internationale [ICON_TradeRoute] handelsroutes.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_NOBLE_PATH_NAME">
+      <Text>Edel Pad</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_NOBLE_PATH_DESCRIPTION">
+      <Text>+1 [ICON_FAITH] geloof van binnenlandse [ICON_TradeRoute] handelsroutes.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_CORVEE_DESCRIPTION">
+      <Text>+15% [ICON_Production] productie voor wonderen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_DEVOTION_NAME">
+      <Text>Devotie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_DEVOTION_DESCRIPTION">
+      <Text>+25% [ICON_Production] productie voor religieuze eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_RAJ_DESCRIPTION">
+      <Text>+6 [ICON_Faith] geloof van elke stadstaat waarvan je suzerein bent.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_MERITOCRACY_DESCRIPTION">
+      <Text>Elke stad krijgt +1 [ICON_FAITH] geloof voor elke gespecialiseerde wijk die ze bouwt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_MERCHANT_CONFEDERATION_DESCRIPTION">
+      <Text>+1 [ICON_FAITH] geloof van elk van je [ICON_Envoy] gezanten bij stadstaten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_CHARITY_NAME">
+      <Text>Liefdadigheid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_QUECHANG_NAME">
+      <Text>Quechang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_QUECHANG_DESCRIPTION">
+      <Text>+100% [ICON_PRODUCTION] productie van gebouwen in Commerciële centra.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_TRADE_CONFEDERATION_DESCRIPTION">
+      <Text>+3 [ICON_FAITH] geloof van alle [ICON_TradeRoute] handelsroutes.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_JUNK_NAME">
+      <Text>Jonk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_JUNK_DESCRIPTION">
+      <Text>Verdubbelt de opbrengst aan [ICON_FOOD] voedsel en [ICON_PRODUCTION] productie van gebouwen in havens.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SCENARIO_FESTIVALS_NAME">
+      <Text>Festivals</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_SCENARIO_ENHANCE_DISTRICT_HARBOR_DESCRIPTION">
+      <Text>Project van een wijk dat elke beurt [ICON_CULTURE] cultuur geeft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_SCENARIO_ENHANCE_DISTRICT_COMMERCIAL_HUB_DESCRIPTION">
+      <Text>Project van een wijk dat elke beurt [ICON_CULTURE] cultuur geeft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_SCENARIO_ENHANCE_DISTRICT_HOLY_SITE_DESCRIPTION">
+      <Text>Project van een wijk dat elke beurt veel [ICON_FAITH] geloof geeft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIGION_SCENARIO_CUSTOM1_NAME">
+      <Text>Shaivisme</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIGION_SCENARIO_CUSTOM2_NAME">
+      <Text>Hindoe-dharma</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIGION_SCENARIO_CUSTOM3_NAME">
+      <Text>Theravadaboeddhisme</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIGION_SCENARIO_CUSTOM4_NAME">
+      <Text>Mahayanaboeddhisme</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RELIGION_SCENARIO_CUSTOM5_NAME">
+      <Text>Vajrayanaboeddhisme</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_GOD_OF_THE_OPEN_SKY_DESCRIPTION">
+      <Text>+2 [ICON_FOOD] voedsel van weilanden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_STONE_CIRCLES_DESCRIPTION">
+      <Text>+2 [ICON_Faith] geloof en +2 [ICON_Production] productie van steengroeven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_DANA_NAME">
+      <Text>Dāna</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_DANA_DESCRIPTION">
+      <Text>Graanschuren geven elk +3 [ICON_FAITH] geloof. +1 [ICON_Amenities] voorziening voor elke stad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_NUSANTARA_DESCRIPTION">
+      <Text>Kust- en meergebiedsdelen geven een kleine nabijheidsbonus voor Heilige Plaatsen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_LINGA_NAME">
+      <Text>Linga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_LINGA_DESCRIPTION">
+      <Text>Gebouwen in Commerciële centra en havens kunnen met [ICON_Faith] geloof worden gekocht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_VAJRAYANA_STUPA_NAME">
+      <Text>Vajrayana Stupa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_VAJRAYANA_STUPA_DESCRIPTION">
+      <Text>Maakt de bouw van stoepa's mogelijk (+3 [ICON_Faith] geloof, +1 [ICON_Amenities] voorziening). Ontgrendeld met Boekdrukkunst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_MAHAYANA_STUPA_NAME">
+      <Text>Mahayana Stupa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_MAHAYANA_STUPA_DESCRIPTION">
+      <Text>Maakt de bouw van stoepa's mogelijk (+3 [ICON_Faith] geloof, +1 [ICON_Amenities] voorziening). Ontgrendeld met Boekdrukkunst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_STEWARDSHIP_DESCRIPTION">
+      <Text>Elk Commercieel centrum en elke haven in een stad die deze religie volgt geeft +1 [ICON_FAITH] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_KAMPUNG_DESCRIPTION">
+      <Text>Je bouwers kunnen nu kampungs bouwen. Ontgrendeld met Gilden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_MOSQUE_DESCRIPTION">
+      <Text>Maakt de bouw van moskeeën mogelijk (+3 [ICON_Faith] geloof). Missionarissen en monniken krijgen +1 verspreiding. Ontgrendeld met Boekdrukkunst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_PAGODA_DESCRIPTION">
+      <Text>Maakt de bouw van pagodes mogelijk (+3 [ICON_Faith] geloof). Priesters krijgen +1 keer Verwijder ketterij en goeroes +1 genezingslading. Ontgrendeld met Boekdrukkunst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_WAT_DESCRIPTION">
+      <Text>Maakt de bouw van wats mogelijk (+3 [ICON_Faith] geloof, +1 [ICON_Housing] huisvesting). Ontgrendeld met Boekdrukkunst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_HOLY_ORDER_DESCRIPTION">
+      <Text>Missionarissen en monniken zijn 30% goedkoper.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_YOGA_NAME">
+      <Text>Yoga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BELIEF_SCENARIO_YOGA_DESCRIPTION">
+      <Text>Burgereenheden kunnen met [ICON_Faith] geloof worden gekocht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_CATEGORY_SCENARIO_FOLLOWERS_NAME">
+      <Text>Volgelingen van de religie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_CATEGORY_SCENARIO_FOREIGN_CITIES_NAME">
+      <Text>Buitenlandse steden die de religie volgen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_CATEGORY_SCENARIO_FAITH_NAME">
+      <Text>Geloof per beurt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_WORLD_RANKING_1">
+      <Text>Speciale scenarioregels:</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_WORLD_RANKING_2">
+      <Text>Geen technologieboom, goud, diplomatie, toerisme of wetenschap. Cultuurgrenzen liggen vast. Kenmerken kunnen niet worden verwijderd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_WORLD_RANKING_3">
+      <Text>Alle religieuze eenheden beginnen met 1 promotie en kunnen worden getraind.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_WORLD_RANKING_4">
+      <Text>Van elk type stadstaat geeft maar één suzereinbonus extra opbrengsten of [ICON_Amenities] voorzieningen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_WORLD_RANKING_5">
+      <Text>Handelaren leggen geen wegen aan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_WORLD_RANKING_6">
+      <Text>Punten krijg je voor:</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_WORLD_RANKING_7">
+      <Text>Volgelingen van je religie: {1_Followers} {1_Followers: plural 1?punt; other?punten;} voor elke aanhanger van deze religie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_WORLD_RANKING_8">
+      <Text>Buitenlandse steden: {2_Cities} {2_Cities : plural 1?punt; other?punten;} voor alle buitenlandse steden die deze religie volgen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_WORLD_RANKING_9">
+      <Text>Geloof: {1_Faith} {2_Faith : plural 1?punt; other?punten;} voor elke [ICON_FAITH] geloof per [ICON_TURN] beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_WORLD_RANKING_10">
+      <Text>Als je een [ICON_ENVOY] gezant naar een stadstaat stuurt, krijgt die stadstaat er 300 religieuze druk bij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SLOT_SCENARIO_RELIGIOUS_NAME">
+      <Text>Religieus</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_BUILDER_DESCRIPTION">
+      <Text>Kan verbeteringen op gebiedsdelen bouwen of sommige hulpbronnen oogsten. Bouwers kunnen 3 keer worden gebruikt. Dit aantal is te verhogen met beleid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_TRADER_DESCRIPTION">
+      <Text>Kan één [ICON_TradeRoute] handelsroute opzetten en onderhouden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_PRIEST_NAME">
+      <Text>Priester</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_MONK_NAME">
+      <Text>Monnik</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UI_RELIGION_PRIEST_TT">
+      <Text>Priesters kunnen andere religies in hun gebied uitbannen en theologische strijd aangaan met eenheden van andere religies.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UI_RELIGION_MONK_TT">
+      <Text>Monniken kunnen [ICON_Citizen] burgers tot hun religie bekeren en theologische strijd aangaan met eenheden van andere religies.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_SCENARIO_MISSIONARY_NAME">
+      <Text>Religieuze missionaris</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_SCENARIO_PRIEST_NAME">
+      <Text>Religieuze priester</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_SCENARIO_MONK_NAME">
+      <Text>Religieuze monnik</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_SCENARIO_GURU_NAME">
+      <Text>Religieuze goeroe</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_WALK_ON_WATER_NAME">
+      <Text>Over water lopen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_WALK_ON_WATER_DESCRIPTION">
+      <Text>Geen straf op [ICON_Movement] verplaatsing bij beweging vanuit zee of over een rivier.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_TRAVELER_NAME">
+      <Text>Reiziger</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_TRAVELER_DESCRIPTION">
+      <Text>Snellere [ICON_Movement] verplaatsing door bos, regenwoud, heuvels en moeras.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_PROPAGATOR_NAME">
+      <Text>Verbreider</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_PROPAGATOR_DESCRIPTION">
+      <Text>+2 [ICON_Movement] verplaatsing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_PRACTITIONER_NAME">
+      <Text>Beoefenaar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_PRACTITIONER_DESCRIPTION">
+      <Text>+10 [ICON_Religion] religieuze kracht in theologische strijd in buitenlands gebied.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_GARRISON_DESCRIPTION">
+      <Text>+10 [ICON_Religion] religieuze kracht in theologische strijd op een wijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_ORATOR_DESCRIPTION">
+      <Text>Kan 2 extra keren ketterij verwijderen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_ALCHEMIST_NAME">
+      <Text>Alchemist</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_ALCHEMIST_DESCRIPTION">
+      <Text>+7 [ICON_Religion] religieuze kracht in theologische strijd bij het verdedigen in bos, regenwoud, heuvels of moeras.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_INTERPRETER_NAME">
+      <Text>Tolk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_INTERPRETER_DESCRIPTION">
+      <Text>Ontvang 75 [ICON_FAITH] geloof als deze eenheid een stad voor het eerst tot je religie bekeert.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_SANGHA_NAME">
+      <Text>Sangha</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_SANGHA_DESCRIPTION">
+      <Text>2x flankeerbonus.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_GUIDE_NAME">
+      <Text>Gids</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_GUIDE_DESCRIPTION">
+      <Text>+1 [ICON_Movement] verplaatsing voor religieuze eenheden die de beurt binnen 2 gebiedsdelen beginnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_SAGE_NAME">
+      <Text>Wijze</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_SAGE_DESCRIPTION">
+      <Text>+10 [ICON_Religion] religieuze kracht in theologische strijd voor religieuze eenheden binnen 2 gebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_TEACHER_NAME">
+      <Text>Leraar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_TEACHER_DESCRIPTION">
+      <Text>Deze eenheid werkt als een hospik en geeft eenheden binnen 1 gebiedsdeel extra genezing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_MASTER_NAME">
+      <Text>Meester</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SCENARIO_MASTER_DESCRIPTION">
+      <Text>+1 genezingslading.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_SAGE_COMBAT_STRENGTH_AOE_RELIGIOUS_MODIFIER">
+      <Text>+10 [ICON_Religion] religieuze kracht in theologische strijd door de promotie Wijze van de goeroe</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_SAGE_COMBAT_STRENGTH_AOE_RELIGIOUS">
+      <Text>+10 [ICON_Religion] religieuze kracht in theologische strijd voor religieuze eenheden binnen 2 gebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_GUIDE_MOVEMENT_AOE_RELIGIOUS">
+      <Text>+1 [ICON_Movement] verplaatsing voor religieuze eenheden die de beurt binnen 2 gebiedsdelen beginnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_STATES_SCENARIO_TYPE_MARITIME">
+      <Text>Maritiem</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_ENDGAME_RANKING_LEADER_1_NAME">
+      <Text>Arahant</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_ENDGAME_RANKING_LEADER_2_NAME">
+      <Text>Anāgāmi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_ENDGAME_RANKING_LEADER_3_NAME">
+      <Text>Sakadagami</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_ENDGAME_RANKING_LEADER_4_NAME">
+      <Text>Sotāpanna</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_ENDGAME_RANKING_LEADER_5_NAME">
+      <Text>Puthujjana</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_ENDGAME_RANKING_LEADER_1_QUOTE">
+      <Text>Verlichting bereikt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_ENDGAME_RANKING_LEADER_2_QUOTE">
+      <Text>Iemand die niet terugkeert naar de fysieke wereld</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_ENDGAME_RANKING_LEADER_3_QUOTE">
+      <Text>Iemand die nog één keer terugkeert naar de fysieke wereld</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_ENDGAME_RANKING_LEADER_4_QUOTE">
+      <Text>Iemand die de stroom naar het pad van de verlichting is ingegaan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_INDONESIAKHMER_SCENARIO_ENDGAME_RANKING_LEADER_5_QUOTE">
+      <Text>Een gewoon mens</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_KAIFENG">
+      <Text>Kaifeng</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_LINAN">
+      <Text>Lin'an</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_QUANZHOU">
+      <Text>Quanzhou</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_CHONGQING">
+      <Text>Chongqing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_CHANGAN">
+      <Text>Chang'an</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_PANYU">
+      <Text>Panyu</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_ANURADHAPURA">
+      <Text>Anuradhapura</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_VENGI">
+      <Text>Vengi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_BANAVASI">
+      <Text>Banavasi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_KADARAM">
+      <Text>Kadaram</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_PEGU">
+      <Text>Pegu</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_MA_NAKKAVARAM">
+      <Text>Ma-Nakkavaram</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_GHAZNA">
+      <Text>Ghazni</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_LAHORE">
+      <Text>Lahore</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_BALKH">
+      <Text>Balkh</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_BIKRAMPUR">
+      <Text>Bikrampur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_PATALIPUTRA">
+      <Text>Pataliputra</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_KANNAUJ">
+      <Text>Kannauj</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_DURJAYA">
+      <Text>Durjaya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_LHASA">
+      <Text>Lhasa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_QAMDO">
+      <Text>Qamdo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_BURANG">
+      <Text>Burang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_XINING">
+      <Text>Xining</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_NAGQU">
+      <Text>Nagqu</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_DALI">
+      <Text>Dali</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_DELHI">
+      <Text>Delhi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_GAOCHANG">
+      <Text>Gaochang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_GOA">
+      <Text>Goa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_HEIAN">
+      <Text>Heian</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_KAESONG">
+      <Text>Kaesong</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_KASHGAR">
+      <Text>Kashgar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_KHOTAN">
+      <Text>Khotan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_KUCHA">
+      <Text>Kucha</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_LAMPHUN">
+      <Text>Lamphun</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_LAMURI">
+      <Text>Lamuri</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_MALABANG">
+      <Text>Malabang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_PAGAN">
+      <Text>Pagan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_SAMARKAND">
+      <Text>Samarkand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_SOMNATH">
+      <Text>Somnath</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_THANG_LONG">
+      <Text>Thăng Long</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_TEMASEK">
+      <Text>Temasek</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_TONDO">
+      <Text>Tondo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_TURPAN">
+      <Text>Turpan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_UJJAIN">
+      <Text>Ujjain</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_VIJAYA">
+      <Text>Vijaya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_XINGQING">
+      <Text>Xingqing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SCENARIO_ZHONGJING">
+      <Text>Zhongjing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SCENARIO_TUFAN_MALE_1">
+      <Text>Norbu</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SCENARIO_TUFAN_MALE_2">
+      <Text>Phuntsok</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SCENARIO_TUFAN_MALE_3">
+      <Text>Rabten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SCENARIO_TUFAN_MALE_4">
+      <Text>Tashi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SCENARIO_TUFAN_MALE_5">
+      <Text>Wangchuk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SCENARIO_TUFAN_FEMALE_1">
+      <Text>Dawa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SCENARIO_TUFAN_FEMALE_2">
+      <Text>Jungney</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SCENARIO_TUFAN_FEMALE_3">
+      <Text>Pema</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SCENARIO_TUFAN_FEMALE_4">
+      <Text>Rinchen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_SCENARIO_TUFAN_FEMALE_5">
+      <Text>Tsering</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

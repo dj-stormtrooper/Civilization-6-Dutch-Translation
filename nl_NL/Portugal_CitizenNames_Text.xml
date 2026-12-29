@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MALE_1">
+      <Text>Airas</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MALE_2">
+      <Text>Ansur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MALE_3">
+      <Text>Bellchior</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MALE_4">
+      <Text>Estevoo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MALE_5">
+      <Text>Joam</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MALE_6">
+      <Text>Loys</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MALE_7">
+      <Text>Lopo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MALE_8">
+      <Text>Pero</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MALE_9">
+      <Text>Mendo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MALE_10">
+      <Text>Xil</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_FEMALE_1">
+      <Text>Toda</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_FEMALE_2">
+      <Text>Eyria</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_FEMALE_3">
+      <Text>Margaida</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_FEMALE_4">
+      <Text>Maior</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_FEMALE_5">
+      <Text>Lyonor</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_FEMALE_6">
+      <Text>Katalina</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_FEMALE_7">
+      <Text>Guymar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_FEMALE_8">
+      <Text>Ilduara</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_FEMALE_9">
+      <Text>Ilena</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_FEMALE_10">
+      <Text>Giomar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_MALE_1">
+      <Text>Diogo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_MALE_2">
+      <Text>Goncalo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_MALE_3">
+      <Text>Marco</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_MALE_4">
+      <Text>Luis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_MALE_5">
+      <Text>Duarte</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_MALE_6">
+      <Text>Leandro</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_MALE_7">
+      <Text>Francesco</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_MALE_8">
+      <Text>Rodrigo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_MALE_9">
+      <Text>Octavio</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_MALE_10">
+      <Text>Bruno</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_FEMALE_1">
+      <Text>Marta</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_FEMALE_2">
+      <Text>Ida</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_FEMALE_3">
+      <Text>Joanna</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_FEMALE_4">
+      <Text>Aisa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_FEMALE_5">
+      <Text>Laira</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_FEMALE_6">
+      <Text>Ines</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_FEMALE_7">
+      <Text>Mariana</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_FEMALE_8">
+      <Text>Rita</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_FEMALE_9">
+      <Text>Sofia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_PORTUAL_MODERN_FEMALE_10">
+      <Text>Carina</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

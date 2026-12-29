@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_KUBLAIKHAN_VIETNAM_MOD_TITLE">
+      <Text>Pakket Vietnam en Kublai Khan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_KUBLAIKHAN_VIETNAM_MOD_TEASER">
+      <Text>Nieuwe beschaving en leiders: Vietnam, en Kublai Khan als alternatieve leider voor China en Mongolië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_KUBLAIKHAN_VIETNAM_MOD_DESCRIPTION">
+      <Text>Bevat een nieuwe beschaving, twee nieuwe leiders, een nieuwe wijk, twee nieuwe gebouwen en de spelmodus Monopolies en corporaties.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

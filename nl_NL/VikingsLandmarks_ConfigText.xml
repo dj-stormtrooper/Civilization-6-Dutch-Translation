@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_EYJAFJALLAJOKULL_NAME">
+      <Text>Eyjafjallajökull</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_GIANTS_CAUSEWAY_NAME">
+      <Text>Giant's Causeway</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_LYSEFJORDEN_NAME">
+      <Text>Lysefjord</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_EYJAFJALLAJOKULL_DESCRIPTION">
+      <Text>Aangrenzende gebiedsdelen geven +1 [ICON_Culture] cultuur en +2 [ICON_Food] voedsel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_GIANTS_CAUSEWAY_DESCRIPTION">
+      <Text>Gevechtseenheden op het land die een aangrenzend gebiedsdeel betreden, krijgen de vaardigheid 'Speer van Fionn' (+5 gevechtskracht). Aangrenzende gebiedsdelen geven +1 [ICON_Culture] cultuur.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_LYSEFJORDEN_DESCRIPTION">
+      <Text>Gevechtseenheden op zee die een aangrenzend gebiedsdeel betreden, krijgen hun volgende promotie. Aangrenzende gebiedsdelen geven +1 [ICON_Production] productie.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

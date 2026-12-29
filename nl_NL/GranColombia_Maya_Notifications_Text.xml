@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_FIRE_STARTED">
+      <Text>Brand uitgebroken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FIRE_STARTED_DESC">
+      <Text>Er {FertilityAdded : plural 1?is; other?zijn;} {FertilityAdded} {FertilityAdded : plural 1?brand; other?branden;} uitgebroken. {UnitsLost} {UnitsLost : plural 1?eenheid is; other?eenheden zijn;} beschadigd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FIRE_CONTINUED">
+      <Text>Brand gedoofd</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FIRE_CONTINUED_DESC">
+      <Text>{FertilityAdded} {FertilityAdded : plural 1?brand is; other?branden zijn;} gedoofd. De gebiedsdelen zijn weer veilig begaanbaar, maar het duurt even voordat de bomen zijn aangegroeid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FIRE_JUNGLE_OVER">
+      <Text>Regenwoud weer aangegroeid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FIRE_JUNGLE_OVER_DESC">
+      <Text>Na verwoesting door brand {FertilityAdded : plural 1?is; other?zijn;} {FertilityAdded} {FertilityAdded : plural 1?regenwoud; other?regenwouden;} weer aangegroeid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FIRE_FOREST_OVER">
+      <Text>Bos weer aangegroeid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FIRE_FOREST_OVER_DESC">
+      <Text>Na verwoesting door brand {FertilityAdded : plural 1?is; other?zijn;} {FertilityAdded} {FertilityAdded : plural 1?bos; other?bossen;} weer aangegroeid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_METEOR_HAPPENED">
+      <Text>Meteorenregen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_METEOR_HAPPENED_DESC">
+      <Text>Meteoren hebben {FertilityAdded} {FertilityAdded : plural 1?gebiedsdeel; other?gebiedsdelen;} bestookt en hulpbronnen achtergelaten. Wie ze verzamelt, krijgt geavanceerde wapens.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_COMET_HAPPENED">
+      <Text>Komeetinslagen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_COMET_HAPPENED_DESC">
+      <Text>Een komeet stortte uit de hemel neer en verwoestte {FertilityAdded} {FertilityAdded : plural 1?gebiedsdeel; other?gebiedsdelen;} op zijn pad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SOLAR_FLARE_HAPPENED">
+      <Text>Zonnevlam</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SOLAR_FLARE_HAPPENED_DESC">
+      <Text>Over de hele wereld komt geavanceerde techniek knarsend tot stilstand door kosmische straling. {UnitsLost} {UnitsLost : plural 1?eenheid is; other?eenheden zijn;} vernietigd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_METEOR_GRABBED">
+      <Text>Meteorietplek leeggehaald</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_METEOR_GRABBED_DESC">
+      <Text>Je hebt een meteorietplek leeggehaald. Met de zeldzame materialen krijg je een geavanceerde eenheid.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

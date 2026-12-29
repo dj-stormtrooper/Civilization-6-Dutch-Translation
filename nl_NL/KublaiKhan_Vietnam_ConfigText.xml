@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_KUBLAI_KHAN_CHINA">
+      <Text>Kublai Khan, kleinzoon van Genghis Khan, je zult een rijk opbouwen dat het zijne evenaart. Je weet wanneer je moet buigen en wanneer je moet toeslaan om in het voordeel te komen. Je scherpzinnigheid en politieke talent zullen je van pas komen, net als je krijgskunst bij je veroveringen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_KUBLAI_KHAN_MONGOLIA">
+      <Text>Kublai Khan, kleinzoon van Genghis Khan, je zult een rijk opbouwen dat het zijne evenaart. Je weet wanneer je moet buigen en wanneer je moet toeslaan om in het voordeel te komen. Je scherpzinnigheid en politieke talent zullen je van pas komen, net als je krijgskunst bij je veroveringen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_LADY_TRIEU">
+      <Text>Bà Triệu, je volk zal je als een godin gedenken. Houd stand tegen wie je storm wil beteugelen en hef je zwaard vol verzet. Familie noch vijand zal je tegenhouden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_KUBLAI_KHAN_C_NAME">
+      <Text>Kublai Khan (China)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_KUBLAI_KHAN_NAME">
+      <Text>Kublai Khan (Mongolië)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_THANH_NAME">
+      <Text>Thành</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_THANH_DESCRIPTION">
+      <Text>Een wijk die uniek is voor Vietnam en het kampement vervangt. +2 [ICON_CULTURE] cultuur voor elke aangrenzende wijk. Na onderzoek naar Luchtvaart krijg je [ICON_TOURISM] toerisme ter waarde van de [ICON_CULTURE] cultuur. Deze wijk vereist geen bevolking, is goedkoper om te bouwen, kan niet naast het stadscentrum worden gebouwd, geeft geen punten voor [ICON_GreatPerson] Belangrijke Personen en is geen gespecialiseerde wijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_DISTRICT_CULTURE_MAJOR">
+      <Text>+{1_num} [ICON_Culture] cultuur van aangrenzende {1_Num : plural 1?wijk; other?wijken;}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_VIETNAM_NAME">
+      <Text>Vietnam</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_VIETNAM_DESCRIPTION">
+      <Text>Vietnamese Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_VIETNAM_ADJECTIVE">
+      <Text>Vietnamese</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_LADY_TRIEU_NAME">
+      <Text>Bà Triệu</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_TRIEU_FEATURES_NAME">
+      <Text>Verdrijf de agressors</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_TRIEU_FEATURES_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht voor eenheden die in regenwoud, moeras of bos vechten. +1 [ICON_Movement] verplaatsing als ze daar hun beurt beginnen. Beide bonussen worden verdubbeld als het gebiedsdeel van jou is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_TRIEU_FRIENDLY_COMBAT_DESCRIPTION">
+      <Text>+{1_Amount} gevechtskracht door de eigenschap Verdrijf de agressors</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_TRIEU_UNFRIENDLY_COMBAT_DESCRIPTION">
+      <Text>+{1_Amount} gevechtskracht door de eigenschap Verdrijf de agressors</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_VIETNAMESE_VOI_CHIEN_NAME">
+      <Text>Voi Chiến</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_VIETNAMESE_VOI_CHIEN_DESCRIPTION">
+      <Text>Unieke Vietnamese middeleeuwse afstandseenheid die de kruisboogschutter vervangt. Deze eenheden hebben extra verplaatsing en kunnen zich na een aanval verplaatsen. Ze zijn ook sterker bij het verdedigen, duurder en hebben meer zicht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_VOI_CHIEN_NAME">
+      <Text>Voi Chiến</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_VOI_CHIEN_DESCRIPTION">
+      <Text>Kan zich verplaatsen na aanvallen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_PRESERVE_NAME">
+      <Text>Natuurreservaat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_PRESERVE_DESCRIPTION">
+      <Text>Geeft tot 3 [ICON_Housing] huisvesting op basis van aantrekkingskracht. Gooit een cultuurbom op aangrenzende neutrale gebiedsdelen en verhoogt hun aantrekkingskracht met 1.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_GROVE_NAME">
+      <Text>Heilig bos</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_GROVE_DESCRIPTION">
+      <Text>Geeft +1 [ICON_FOOD] voedsel en +1 [ICON_FAITH] geloof aan aangrenzende onverbeterde charmante gebiedsdelen. Aangrenzende onverbeterde adembenemende gebiedsdelen krijgen +2 [ICON_FOOD] voedsel, +2 [ICON_FAITH] geloof en +2 [ICON_CULTURE] cultuur.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_SANCTUARY_NAME">
+      <Text>Toevluchtsoord</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_SANCTUARY_DESCRIPTION">
+      <Text>Geeft +1 [ICON_SCIENCE] wetenschap en +1 [ICON_GOLD] goud aan aangrenzende onverbeterde charmante gebiedsdelen. Aangrenzende onverbeterde adembenemende gebiedsdelen krijgen +2 [ICON_SCIENCE] wetenschap, +2 [ICON_GOLD] goud en +2 [ICON_PRODUCTION] productie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GAMEMODE_MONOPOLIES_NAME">
+      <Text>Modus Monopolies en corporaties</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GAMEMODE_MONOPOLIES_DESCRIPTION">
+      <Text>Beheer, verbeter en benut je luxe hulpbronnen! In de modus Monopolies en corporaties bouw je winstgevende industrieën rond luxe hulpbronnen, sticht je corporaties om ze verder te ontwikkelen en maak je unieke producten om je plaats in de kapitalistische geschiedenis veilig te stellen.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

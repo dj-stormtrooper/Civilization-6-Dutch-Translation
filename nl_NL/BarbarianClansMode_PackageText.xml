@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLANS_MODE_TITLE">
+      <Text>Spelmodus Barbaarse clans</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLANS_MODE_TEASER">
+      <Text>Een spelmodus die uiteenlopende barbarengroepen en strategieën toevoegt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BARBARIAN_CLANS_MODE_DESCRIPTION">
+      <Text>Bevat de spelmodus Barbaarse clans, die barbarengroepen en strategieën gevarieerder maakt.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

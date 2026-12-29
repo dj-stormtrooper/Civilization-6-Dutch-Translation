@@ -1,0 +1,536 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCHOLAR_NAME">
+      <Text>Geleerde</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCHOLAR_DESCRIPTION">
+      <Text>Burgereenheid die door de pest getroffen steden kan bestuderen om [Icon_Science] wetenschap te verkrijgen. Geleerden kunnen 2 keer worden gebruikt. Dit aantal is te verhogen met het beleid Studia Generalia.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_PLAGUE_DOCTOR_NAME">
+      <Text>Pestdokter</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_PLAGUE_DOCTOR_DESCRIPTION">
+      <Text>Burgereenheid die de duur van de pest op getroffen gebiedsdelen kan verkorten en de loyaliteit van steden kan herstellen. Pestdokters kunnen 2 keer worden gebruikt. Dit aantal is te verhogen met het beleid Studia Generalia.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_FLAGELLANT_NAME">
+      <Text>Flagellant</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_FLAGELLANT_DESCRIPTION">
+      <Text>Burgereenheid die [Icon_Faith] geloof, [Icon_Culture] cultuur en loyaliteit uit door de pest getroffen steden kan halen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_STUDY_NAME">
+      <Text>Pest bestuderen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_STUDY_DESCRIPTION">
+      <Text>Ontvang {1_Num} [ICON_Science] wetenschap.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_STUDY_DISABLED_TT">
+      <Text>[COLOR:Civ6Red]Moet in een door de pest getroffen stad worden gebruikt. Kan niet in een stad die al eerder is bestudeerd.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_MINISTER_NAME">
+      <Text>Zieken verzorgen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_MINISTER_DESCRIPTION">
+      <Text>Verkort de duur van de pest op dit gebiedsdeel met 50%.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_MINISTER_DISABLED_TT">
+      <Text>[COLOR:Civ6Red]Moet op een door de pest getroffen gebiedsdeel worden gebruikt.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_PACIFY_NAME">
+      <Text>Stad tot bedaren brengen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_PACIFY_DESCRIPTION">
+      <Text>Geef de stad {1_Num} loyaliteit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_PACIFY_DISABLED_TT">
+      <Text>[COLOR:Civ6Red]Moet in een stad worden gebruikt.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_PURGE_NAME">
+      <Text>Zonden uitdrijven</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_PURGE_DESCRIPTION">
+      <Text>Ontvang {1_Num} [ICON_Faith] geloof en {2_Num} [ICON_Culture] cultuur. Geef de stad {3_Num} loyaliteit. De flagellant verdwijnt door deze actie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_PURGE_DISABLED_TT">
+      <Text>[COLOR:Civ6Red]Moet in een door de pest getroffen stad worden gebruikt.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_HOLY_FERVOR_NAME">
+      <Text>Heilige ijver</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_HOLY_FERVOR_DESCRIPTION">
+      <Text>Geef {1_Num} [ICON_Faith] geloof uit om de verplaatsings- en aanvalspunten van deze eenheid te herstellen. Kan maar één keer per beurt worden gebruikt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_HOLY_FERVOR_DISABLED_TT">
+      <Text>[COLOR:Civ6Red]Kan alleen worden gebruikt na een verplaatsing of actie.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_TEUTONIC_KNIGHT_NAME">
+      <Text>Kruisvaardersijver</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_TEUTONIC_KNIGHT_DESCRIPTION">
+      <Text>+8 [ICON_Strength] gevechtskracht in vijandelijk gebied.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_SCENARIO_ABILITY_TEUTONIC_KNIGHT_STRENGTH_ENEMY_TERRITORY_DESCRIPTION">
+      <Text>+{1_Amount} gevechtskracht in vijandelijk gebied.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_WALLED_QUARTER_NAME">
+      <Text>Ommuurde wijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_WALLED_QUARTER_DESCRIPTION">
+      <Text>15% kans om elke beurt pestdoden te voorkomen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_THEATER_CULTURE">
+      <Text>+{1_num} [ICON_Culture] cultuur van het aangrenzende Theaterplein.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_COMMERCIAL_GOLD">
+      <Text>+{1_num} [ICON_Gold] goud van het aangrenzende Commercieel centrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_HOLY_SITE_FAITH">
+      <Text>+{1_num} [ICON_Faith] geloof van de aangrenzende Heilige Plaats.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_CAMPUS_SCIENCE">
+      <Text>+{1_num} [ICON_Science] wetenschap van de aangrenzende Campus.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_GUILDHALL_NAME">
+      <Text>Gildehuis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_MASS_GRAVE_NAME">
+      <Text>Massagraf</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_MASS_GRAVE_DESCRIPTION">
+      <Text>Verkort de duur van de pest in deze stad met 2 beurten (tot minimaal 1).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_SCENARIO_SEWER_DESCRIPTION">
+      <Text>20% kans om elke beurt pestdoden te voorkomen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_PLAGUE_HOSPITAL_NAME">
+      <Text>Pesthuis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_PLAGUE_HOSPITAL_DESCRIPTION">
+      <Text>+50% [ICON_Production] productie bij het bouwen van geleerden en pestdokters.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_KEEP_NAME">
+      <Text>Donjon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_KEEP_DESCRIPTION">
+      <Text>Verkort de duur van de pest in deze stad met 1 beurt (tot minimaal 1).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_CIVIL_ENGINEERING_NAME">
+      <Text>Civiele techniek</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_MEDICINE_NAME">
+      <Text>Geneeskunde</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_INVENTION_NAME">
+      <Text>Uitvinding</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TECH_SCENARIO_INVENTION_DESCRIPTION">
+      <Text>Win het scenario.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_FEUDALISM_DESCRIPTION">
+      <Text>+1 [ICON_Food] voedsel van boerderijen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_WAGE_REFORM_NAME">
+      <Text>Loonhervorming</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_HIGHER_LEARNING_NAME">
+      <Text>Hoger onderwijs</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_LABOR_ECONOMY_NAME">
+      <Text>Arbeidseconomie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_URBANIZATION_NAME">
+      <Text>Verstedelijking</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_MIDDLE_CLASS_NAME">
+      <Text>De middenklasse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVIC_SCENARIO_MIDDLE_CLASS_DESCRIPTION">
+      <Text>Win het scenario.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_POLICY_CHIVALRY_DESCRIPTION">
+      <Text>+50% [ICON_Production] productie voor militaire eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_POLICY_SERFDOM_DESCRIPTION">
+      <Text>Boerderijen krijgen +1 [ICON_Food] voedsel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_POLICY_TOWN_CHARTERS_DESCRIPTION">
+      <Text>+100% nabijheidsbonus voor Commerciële centra.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_POLICY_MERITOCRACY_DESCRIPTION">
+      <Text>+100% nabijheidsbonus voor Campussen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_FEALTY_NAME">
+      <Text>Leenmanstrouw</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_FEALTY_DESCRIPTION">
+      <Text>+50% [ICON_Production] productie voor burgereenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_UNDERCLASS_NAME">
+      <Text>Stedelijke onderklasse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_UNDERCLASS_DESCRIPTION">
+      <Text>+2 [ICON_Gold] goud en +2 [ICON_Faith] geloof in alle steden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_STUDIA_GENERALIA_NAME">
+      <Text>Studia Generalia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_STUDIA_GENERALIA_DESCRIPTION">
+      <Text>Nieuw getrainde geleerden krijgen 2 extra ladingen. Nieuw getrainde pestdokters krijgen 1 extra lading.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_COTTAGE_INDUSTRIES_NAME">
+      <Text>Huisnijverheid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_COTTAGE_INDUSTRIES_DESCRIPTION">
+      <Text>+3 [ICON_Gold] goud van werkplaatsen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SKILLED_TRADES_NAME">
+      <Text>Geschoolde ambachten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SKILLED_TRADES_DESCRIPTION">
+      <Text>+100% nabijheidsbonus voor Industriegebieden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_PUBLIC_SERVANTS_NAME">
+      <Text>Ambtenaren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_PUBLIC_SERVANTS_DESCRIPTION">
+      <Text>50% korting bij het kopen van gebouwen en burgereenheden met [ICON_Gold] goud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SPECIALIZATION_NAME">
+      <Text>Specialisatie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_SPECIALIZATION_DESCRIPTION">
+      <Text>+4 [ICON_Production] productie van fabrieken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_COMMERCIAL_LEAGUE_NAME">
+      <Text>Handelsverbond</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_COMMERCIAL_LEAGUE_DESCRIPTION">
+      <Text>+4 [ICON_Gold] goud van gildehuizen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_LABOR_MARKET_NAME">
+      <Text>Arbeidsmarkt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_LABOR_MARKET_DESCRIPTION">
+      <Text>+1 [ICON_Housing] huisvesting per wijk, +2 [ICON_Gold] goud in alle steden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_CIVIL_QUARANTINE_NAME">
+      <Text>Burgerlijke quarantaine</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_CIVIL_QUARANTINE_DESCRIPTION">
+      <Text>+2 [ICON_Science] wetenschap van Campussen. Door de pest getroffen steden krijgen elke beurt 10% kans om [ICON_Citizen] bevolkingsverlies te voorkomen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_POGROM_NAME">
+      <Text>Pogrom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_POGROM_DESCRIPTION">
+      <Text>+2 [ICON_Culture] cultuur, +4 [ICON_Gold] goud in alle steden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_PATRONAGE_NAME">
+      <Text>Mecenaat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_PATRONAGE_DESCRIPTION">
+      <Text>+100% nabijheidsbonus voor Theaterpleinen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_NOBLESSE_OBLIGE_NAME">
+      <Text>Noblesse Oblige</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POLICY_NOBLESSE_OBLIGE_DESCRIPTION">
+      <Text>Het onderhoud van eenheden is 1 [ICON_Gold] goud per beurt per eenheid lager.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_GOVT_INHERENT_BONUS_MONARCHY">
+      <Text>Geen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_HUD_CHARGES">
+      <Text>Ladingen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FLYOVER_PLAGUE_POS">
+      <Text>[COLOR:FoodDark]+{1_Num} pest[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FLYOVER_PLAGUE">
+      <Text>[COLOR:FoodDark]{1_Num} pest[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FLYOVER_LOYALTY_POS">
+      <Text>[COLOR:Happiness]+{1_Num} loyaliteit[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FLYOVER_LOYALTY">
+      <Text>[COLOR:Happiness]{1_Num} loyaliteit[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FLYOVER_HOLY_FERVOR">
+      <Text>[COLOR_FLOAT_FAITH] Heilige ijver![ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVT_PAPAL_SLOT_NAME">
+      <Text>Pauselijk beleid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVT_PAPAL_SLOT_DESC">
+      <Text>Onderhoud: {1_Num} [ICON_Faith] geloof per beurt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GOVT_PAPAL_SLOT_FAITH_TT">
+      <Text>{1_Num} van Pauselijk beleid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PLOTINFO_COERCE_LABEL">
+      <Text>Dwingen ({1_Num} [ICON_Gold] goud)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PLOTINFO_COERCE_TT">
+      <Text>Dwing dit gebiedsdeel {1_NumTurns} beurten lang. Gedwongen gebiedsdelen kunnen normaal worden bewerkt, verbeterd of bebouwd, zelfs als ze door de pest zijn getroffen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PLOTINFO_YOU_NEED_MORE_GOLD_TO_COERCE">
+      <Text>Je hebt nog {1_num} [ICON_Gold] goud nodig om dit gebiedsdeel te dwingen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PLOTINFO_COERCED_TURNS_LABEL">
+      <Text>Gedwongen: {1_Num} beurten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HUD_PLAGUE_LENS">
+      <Text>Pest</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HUD_PLAGUE_LENS_TT">
+      <Text>Toont gebiedsdelen die door de Zwarte Dood zijn besmet (blauwe gebiedsdelen zijn niet besmet, bij rode is de besmetting op haar hoogtepunt).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HUD_PLAGUE_LENS_KEY_MIN">
+      <Text>Pest aanwezig</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HUD_PLAGUE_LENS_KEY_MAX">
+      <Text>Pestepidemie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_NOTIFICATION_PLAGUE_RUMOR_MESSAGE">
+      <Text>Gerucht over de pest</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_NOTIFICATION_PLAGUE_RUMOR_SUMMARY">
+      <Text>Er wordt gezegd dat de Zwarte Dood mogelijk in de stad {1_CityName} rondwaart.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_NOTIFICATION_PLAGUE_OUTBREAK_MESSAGE">
+      <Text>Uitbraak van de pest!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_NOTIFICATION_PLAGUE_OUTBREAK_SUMMARY">
+      <Text>De Zwarte Dood heeft onze stad {1_CityName} bereikt!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_NOTIFICATION_FRANCE_PAPAL_SLOT_SUMMARY">
+      <Text>Er is niet genoeg [ICON_Faith] geloof om onze plaats voor Pauselijk beleid te onderhouden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_NOTIFICATION_FRANCE_PAPAL_SLOT_MESSAGE">
+      <Text>Pauselijk beleid vervallen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_UNIT_LOST_TO_RADIATION_POISONING">
+      <Text>Je hebt door de pest een eenheid verloren: {1_UnitName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_BLACKDEATH_SCENARIO_RULES">
+      <Text>In dit scenario moet je je middeleeuwse beschaving door de beruchte Zwarte Dood loodsen en haar cultuur en wetenschap in leven houden terwijl de bevolking lijdt onder dood en wanhoop. Om te winnen moet je de laatste technologie (Uitvinding) of de laatste ontplooiing (De middenklasse) ontgrendelen en zo het zaad planten voor de Verlichting die nog moet komen.[NEWLINE][NEWLINE]DE PEST[NEWLINE][NEWLINE]In 85 beurten trekt de Zwarte Dood in golven over het continent. De ziekte ontstaat in elk land in havensteden en verspreidt zich van daaruit over het landschap. Ze kan zich naar elk landgebiedsdeel verspreiden, behalve bergen, en bereikt steden, wegen, kusten met havens en verbeteringen op het platteland makkelijker. Als de pest een gebiedsdeel bereikt, is het een aantal beurten [COLOR:Red]door de pest getroffen[ENDCOLOR]. Daarna herstelt het gebiedsdeel, maar zolang het getroffen is, gelden de volgende effecten:[NEWLINE][NEWLINE][COLOR:Red][ICON_BULLET]Door de pest getroffen gebiedsdelen kunnen niet door burgers worden bewerkt, niet worden verbeterd of hersteld en niet worden gebruikt om wijken te bouwen of gebouwen aan een bestaande wijk toe te voegen[NEWLINE][NEWLINE][ICON_BULLET]Als het gebiedsdeel een stadscentrum is, is er elke beurt dat de pest blijft een grote kans dat er één bevolking sterft. Die kans is te verkleinen met bepaalde gebouwen of bepaald regeringsbeleid[NEWLINE][NEWLINE][ICON_BULLET]Eenheden die hun beurt op een door de pest getroffen gebiedsdeel eindigen, lopen 20 schade op[ENDCOLOR][NEWLINE][NEWLINE]Bestrijd de Zwarte Dood door ervoor te zorgen dat je steden tijdens de ramp kunnen blijven werken. Bouw belangrijke wijken zolang je burgers dat nog kunnen. Hou je reserves aan [ICON_Gold] goud en [ICON_Faith] geloof hoog om gebouwen en eenheden te kopen als je steden verlamd zijn. Sticht vroeg centra van wetenschap en cultuur en bescherm die zo goed mogelijk. Zodra er pestdokters beschikbaar komen, gebruik je die om je kwetsbaarste gebieden te beschermen of de loyaliteit van wankelende steden te versterken.[NEWLINE][NEWLINE]De moeilijkheidsgraad beïnvloedt [ICON_GOLD] goud en [ICON_FAITH] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VICTORY_BLACKDEATH_REQUIRES_PLAYER_HAS_FINAL_CIVIC_PROGRESS">
+      <Text>Ontplooiingen: {NumCompleted}/{NumTotal} ( ~{EstimatedTurns}[ICON_Turn])</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VICTORY_BLACKDEATH_REQUIRES_PLAYER_HAS_FINAL_TECH_PROGRESS">
+      <Text>Technologieën: {NumCompleted}/{NumTotal} ( ~{EstimatedTurns}[ICON_Turn])</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_VICTORY_BLACKDEATH_SCENARIO">
+      <Text>{1_CompletedCivics}/{2_TotalCivics} ontplooiingen, {3_CompletedTechs}/{4_TotalTechs} technologieën</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_BANNER_PLAGUE_TT">
+      <Text>Deze stad is door de pest getroffen. Zolang de pest blijft, verliest ze elke beurt loyaliteit en mogelijk [ICON_Citizen] bevolking.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_CULTURE_THEATER">
+      <Text>+{1_num} [ICON_Culture] cultuur van het aangrenzende Theaterplein.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_GOLD_COMMERCIAL_HUB">
+      <Text>+{1_num} [ICON_Gold] goud van het aangrenzende Commercieel centrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_FAITH_HOLY_SITE">
+      <Text>+{1_num} [ICON_Faith] geloof van de aangrenzende Heilige Plaats.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_SCIENCE_CAMPUS">
+      <Text>+{1_num} [ICON_Science] wetenschap van de aangrenzende Campus.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_1_NAME">
+      <Text>Zonder smet</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_1_QUOTE">
+      <Text>Maar als de priester binnengaat en ziet dat de plaag zich niet door het huis heeft verspreid nadat het gepleisterd is, dan zal de priester het huis rein verklaren, want de plaag is genezen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_2_NAME">
+      <Text>Pestdokter</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_2_QUOTE">
+      <Text>Want zoals bij alle andere kunsten de beoefenaars sterk van elkaar verschillen in vaardigheid en kennis, zo is het ook met de geneeskunde.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_3_NAME">
+      <Text>Derde stand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_3_QUOTE">
+      <Text>Baksters en brouwsters,/En beenhouwers vele,/Wolwevers en wevers/Van linnen en laken,/Kleermakers, ketellappers,/En tollenaars op markten,/Metselaars, mijnwerkers,/En menig ander ambacht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_4_NAME">
+      <Text>Filosoof</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_4_QUOTE">
+      <Text>Al mag de mens wat zijn kennis te boven gaat niet met zijn verstand zoeken, toch moet hij het, zodra God het heeft geopenbaard, in geloof aanvaarden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_5_NAME">
+      <Text>Bedelmonnik</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_5_QUOTE">
+      <Text>: Daar vond ik de broeders,/Alle vier de orden,/Prekend voor het volk/Tot eigen gewin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_6_NAME">
+      <Text>Rattenvanger</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_6_QUOTE">
+      <Text>Waarom leeft een hond, een paard, een rat, en heb jij helemaal geen adem meer?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_7_NAME">
+      <Text>Doodgraver</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_7_QUOTE">
+      <Text>… in het eerste het beste lege graf dat ze vonden, zonder zich te bekommeren om een al te lange of plechtige dienst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_8_NAME">
+      <Text>Flagellant</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_8_QUOTE">
+      <Text>Pie Jesu Domine, Dona eis requiem.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_GENERIC_WHICH_PATH">
+      <Text>Welk pad kies je?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_PLAGUE_APPEARS_TITLE">
+      <Text>Er duikt een nieuwe ziekte op</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_PLAGUE_APPEARS_DESCRIPTION">
+      <Text>Het gerucht gaat dat er in de drukke havens van de Middellandse Zee een dodelijke ziekte is uitgebroken. Misschien is ze al op weg naar jouw kusten, in het ruim van handelsschepen of achter op karren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_PLAGUE_APPEARS_EFFECT">
+      <Text>Hou je wegen en havens in de gaten voor de eerste tekenen van een uitbraak. Je zult snel moeten handelen om verspreiding in te dammen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_OUTBREAK_TITLE">
+      <Text>Uitbraak!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_OUTBREAK_DESCRIPTION">
+      <Text>De pest heeft [COLOR:Civ6Yellow]{1_CityName}[ENDCOLOR] bereikt! De ziekte is niet langer een gerucht, maar waart nu onder ons rond. Angst en paniek maken zich van de bevolking meester.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_OUTBREAK_EFFECT">
+      <Text>Doden zijn misschien onvermijdelijk, maar we moeten de stad stabiel houden en verdere verspreiding vertragen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_OUTBREAK_REPEAT_DESCRIPTION">
+      <Text>De pest heeft [COLOR:Civ6Yellow]{1_CityName}[ENDCOLOR] bereikt!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_OUTBREAK_REPEAT_EFFECT">
+      <Text>Net als bij eerdere uitbraken raakt deze stad verlamd doordat haar gebiedsdelen en wijken onbruikbaar worden en de bevolking slinkt. Wees alert op hongersnood en verlies van loyaliteit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_NOBILITY_FLEES_TITLE">
+      <Text>De adel vlucht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_NOBILITY_FLEES_DESCRIPTION">
+      <Text>Rijke landeigenaren wijten de dodelijke ziekte aan het miasma, de rottende dampen die in de volle steden hangen. Ze vluchten massaal naar hun landgoederen, nemen hun gevolg mee en laten de straten over aan armen en daklozen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_NOBILITY_FLEES_EFFECT">
+      <Text>Angst drijft een deel van de bevolking naar je steden toe en een ander deel eruit weg. Met nieuw beleid kies je welke groep je steunt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_FALSE_CURES_TITLE">
+      <Text>Valse remedies, loze beloften</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_FALSE_CURES_DESCRIPTION">
+      <Text>Velen beweren de macht of de kennis te hebben om de pest te stoppen. Maar of het nu kwakzalvers, priesters, artsen of koningen zijn, de pest tart hen allemaal. Het volk is radeloos en snakt naar antwoorden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_FALSE_CURES_EFFECT">
+      <Text>Met nieuw beleid kun je strengere maatregelen nemen om de gemoederen te bedaren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_ALL_FALL_DOWN_TITLE">
+      <Text>Iedereen is de klos</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_ALL_FALL_DOWN_DESCRIPTION">
+      <Text>De pest en haar gruwelijke oogst liggen over het land. Waar je volk ook kijkt, overal staat het oog in oog met de dood. Wat heeft streven nog voor zin als hoog en laag, rijk en arm op gelijke wijze worden geveld?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_ALL_FALL_DOWN_EFFECT">
+      <Text>-30% [ICON_Food] groei, -3 [ICON_Production] productie, -3 [ICON_Gold] goud en -3 [ICON_Faith] geloof in alle steden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_SICK_IN_BODY_TITLE">
+      <Text>Ziek naar lichaam en ziel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_SICK_IN_BODY_DESCRIPTION">
+      <Text>De ziekte raast door het land en werpt de stabiliteit en tradities omver waar onze samenleving al tientallen jaren op steunt. De machthebbers geven het voorbeeld hoe je op de afbrokkelende maatschappelijke orde reageert.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_SICK_IN_BODY_CHOICE_A">
+      <Text>Toon berouw</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_SICK_IN_BODY_CHOICE_A_EFFECT">
+      <Text>-2 [ICON_Production] productie, +3 [ICON_Faith] geloof in alle steden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_SICK_IN_BODY_CHOICE_B">
+      <Text>Geef je over aan losbandigheid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_SICK_IN_BODY_CHOICE_B_EFFECT">
+      <Text>-20% [ICON_Food] groei, +3 [ICON_Gold] goud in alle steden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_HEAL_THYSELF_TITLE">
+      <Text>Geneesheer, genees uzelf</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_HEAL_THYSELF_DESCRIPTION">
+      <Text>Terwijl het dodental stijgt, zoekt het volk hulp bij de autoriteiten die het vertrouwt. Velen geloven dat de wetenschap de sleutel heeft en willen artsen inhuren om de zieken bij te staan. Anderen worden tot fanatisme gedreven en eisen boetedoening om God te smeken de pest te stoppen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_HEAL_THYSELF_CHOICE_A">
+      <Text>Behandel de zieken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_HEAL_THYSELF_CHOICE_B">
+      <Text>Maak de zondaar te schande</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_END_OF_THE_WORLD_TITLE">
+      <Text>Het einde van de wereld</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_END_OF_THE_WORLD_DESCRIPTION">
+      <Text>Het dodental stijgt boven elke verbeelding uit. Het vertrouwen in kerk en staat brokkelt af terwijl de wanhoop toeslaat. De samenleving kan zo niet doorgaan. Er moet een breuk komen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_END_OF_THE_WORLD_CHOICE_A">
+      <Text>Geef je over aan God</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_END_OF_THE_WORLD_CHOICE_A_EFFECT">
+      <Text>-3 op alle opbrengsten behalve [ICON_Faith] geloof in alle steden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_END_OF_THE_WORLD_CHOICE_B">
+      <Text>Zweer God af</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_END_OF_THE_WORLD_CHOICE_B_EFFECT">
+      <Text>-10 [ICON_Faith] geloof in alle steden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_GODS_JUDGEMENT_TITLE">
+      <Text>Is dit Gods oordeel?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_GODS_JUDGEMENT_DESCRIPTION">
+      <Text>De doden vullen de steden en overspoelen de kerkhoven. Zelfs de meest behoudende mensen zien de verwoesting en vragen zich af of de slechtheid van de wereld eindelijk goddelijke vergelding heeft uitgelokt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_GODS_JUDGEMENT_CHOICE_A">
+      <Text>Onze geesten zijn uitgeput</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_GODS_JUDGEMENT_CHOICE_A_EFFECT">
+      <Text>-1 [ICON_Culture] cultuur, -1 [ICON_Faith] geloof in alle steden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_GODS_JUDGEMENT_CHOICE_B">
+      <Text>Onze inspanningen zijn zinloos</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_GODS_JUDGEMENT_CHOICE_B_EFFECT">
+      <Text>-1 [ICON_Science] wetenschap, -10% [ICON_Food] groei in alle steden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BREST">
+      <Text>Brest</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ANGERS">
+      <Text>Angers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LANCASTER">
+      <Text>Lancaster</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_DUBLIN">
+      <Text>Dublin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MUNICH">
+      <Text>München</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_STRASBOURG">
+      <Text>Straatsburg</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BRANDENBURG">
+      <Text>Brandenburg</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LEON">
+      <Text>León</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MALE_1">
+      <Text>Feliciano</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MALE_2">
+      <Text>Vicente</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MALE_3">
+      <Text>Fernando</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MALE_4">
+      <Text>Francisco</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MALE_5">
+      <Text>Joaquín</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MALE_6">
+      <Text>Atanasio</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MALE_7">
+      <Text>Antonio</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MALE_8">
+      <Text>Mariano</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MALE_9">
+      <Text>Onofre</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MALE_10">
+      <Text>Ramón</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_FEMALE_1">
+      <Text>Josefina</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_FEMALE_2">
+      <Text>Manuela</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_FEMALE_3">
+      <Text>María</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_FEMALE_4">
+      <Text>Nicolasa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_FEMALE_5">
+      <Text>Bernardina</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_FEMALE_6">
+      <Text>Joaquina</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_FEMALE_7">
+      <Text>Margarita</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_FEMALE_8">
+      <Text>Francisca</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_FEMALE_9">
+      <Text>Pancha</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_FEMALE_10">
+      <Text>Policarpa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_MALE_1">
+      <Text>Diego</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_MALE_2">
+      <Text>Luis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_MALE_3">
+      <Text>Tomás</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_MALE_4">
+      <Text>Narciso</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_MALE_5">
+      <Text>Rafael</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_MALE_6">
+      <Text>Jacinto</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_MALE_7">
+      <Text>Florentino</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_MALE_8">
+      <Text>Manuel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_MALE_9">
+      <Text>Liborio</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_MALE_10">
+      <Text>Germán</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_FEMALE_1">
+      <Text>Carmen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_FEMALE_2">
+      <Text>Juana</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_FEMALE_3">
+      <Text>Ana</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_FEMALE_4">
+      <Text>Rosa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_FEMALE_5">
+      <Text>Antonia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_FEMALE_6">
+      <Text>Natalia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_FEMALE_7">
+      <Text>Dolores</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_FEMALE_8">
+      <Text>Teresa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_FEMALE_9">
+      <Text>Dominga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_GRAN_COLOMBIA_MODERN_FEMALE_10">
+      <Text>Mercedes</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MALE_1">
+      <Text>Gebonden-Steen-Jaguar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MALE_2">
+      <Text>Rokende Eekhoorn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MALE_3">
+      <Text>Rolslang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MALE_4">
+      <Text>Maanjaguar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MALE_5">
+      <Text>Schildschedel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MALE_6">
+      <Text>Schildpadtand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MALE_7">
+      <Text>Heer Chocolade</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MALE_8">
+      <Text>Vogelklauw</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MALE_9">
+      <Text>Stormhemel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MALE_10">
+      <Text>Witte Heuvelgoffer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_FEMALE_1">
+      <Text>Twaalf Baby-ara's</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_FEMALE_2">
+      <Text>Sterrenhuis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_FEMALE_3">
+      <Text>Vrouwe Witte Quetzal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_FEMALE_4">
+      <Text>Babyjaguar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_FEMALE_5">
+      <Text>Vrouwe Schedel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_FEMALE_6">
+      <Text>Rol-in-de-hand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_FEMALE_7">
+      <Text>Waterleliehand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_FEMALE_8">
+      <Text>Avondster</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_FEMALE_9">
+      <Text>Schelpster</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_FEMALE_10">
+      <Text>Vrouwe Krokodil</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_MALE_1">
+      <Text>Speerwerperuil</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_MALE_2">
+      <Text>Stookt-de-Hemel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_MALE_3">
+      <Text>Achttien Konijn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_MALE_4">
+      <Text>Cauac Head</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_MALE_5">
+      <Text>Jaguarrook</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_MALE_6">
+      <Text>Regengod van de Boomtak</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_MALE_7">
+      <Text>Maanduizendpoot</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_MALE_8">
+      <Text>Rokende Kikker</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_MALE_9">
+      <Text>Maan Nul Vogel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_MALE_10">
+      <Text>Apenster</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_FEMALE_1">
+      <Text>Batzek</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_FEMALE_2">
+      <Text>Grote Bloem</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_FEMALE_3">
+      <Text>Vrouwe Groene Quetzal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_FEMALE_4">
+      <Text>Vrouwe Schild</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_FEMALE_5">
+      <Text>Aardhaai</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_FEMALE_6">
+      <Text>Binding-K’inich</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_FEMALE_7">
+      <Text>Hart van de Windplaats</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_FEMALE_8">
+      <Text>Yohl Ik'nal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_FEMALE_9">
+      <Text>Vogeljaguar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_MAYA_MODERN_FEMALE_10">
+      <Text>Volle Bloem</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

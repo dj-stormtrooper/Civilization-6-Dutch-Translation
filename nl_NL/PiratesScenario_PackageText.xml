@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_MOD_TITLE">
+      <Text>Piraten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_MOD_TEASER">
+      <Text>Plunder de open zee tijdens de Gouden Eeuw van de piraterij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_MOD_DESCRIPTION">
+      <Text>Arr, maten! In deze Gouden Eeuw van de boekaniers is de tropische zee een wetteloos, gevaarlijk oord. En dat komt mede door jullie. Er ligt goud zat in het ruim van Spaanse galjoenen en in Engelse steden, op Franse fregatten en Nederlandse koopvaarders, goud dat gestolen wil worden. Ben jij piraat genoeg om fortuin en roem te vergaren en de gevreesde Admiraal van het Zwart te worden? Of val je in de klauwen van Davy Jones of Jack Ketch? Bouw je vloot van sloepen en brigantijnen, vind begraven goud en steek de steden van je vijanden in de fik!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_MOD_DESCRIPTION_ALT_1">
+      <Text>In de gouden eeuw van de piraterij zijn de tropische zeeën gevaarlijke, wetteloze oorden. En dat komt mede door jou. Kun jij de rijkdom van de grote koloniale mogendheden stelen, je kwade reputatie over de zee verspreiden en je hoofd erbij houden? Bouw een piratenvloot, vind begraven schatten, kom andere gevreesde piraten tegen en plunder de steden van de zuidelijke zeeën terwijl je roem en fortuin vergaart!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MOD_PIRATES_SCENARIO_TITLE">
+      <Text>Scenario voor meerdere spelers: Piraten</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

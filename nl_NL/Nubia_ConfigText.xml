@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NUBIA_NAME">
+      <Text>Nubië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_PYRAMID_NAME">
+      <Text>Nubische piramide</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_PYRAMID_DESCRIPTION">
+      <Text>Verbetering die vrijkomt met Metselwerk en op woestijn, woestijnheuvels of overstromingsvlakte moet worden gebouwd. +2 [ICON_Faith] geloof en +2 [ICON_Food] voedsel. Krijgt extra opbrengst van aangrenzende wijken. +1 [ICON_Food] voedsel naast een stadscentrum. Voor alle andere wijken met een nabijheidsbonus: +1 van de bijbehorende opbrengst als die wijk aangrenzend is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_AMANITORE_NAME">
+      <Text>Amanitore</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_NUBIAN_PITATI_NAME">
+      <Text>Pítati-boogschutter</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_NUBIAN_PITATI_DESCRIPTION">
+      <Text>Unieke Nubische eenheid uit de oudheid die de boogschutter vervangt. Sterker dan de boogschutter en met extra [ICON_Movement] verplaatsing. Wordt opgewaardeerd tot kruisboogschutter.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_NUBIA_RANGED_EXPERIENCE_MODIFIER_DESCRIPTION">
+      <Text>+50% verdiende gevechtservaring. (Ta-Seti)</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

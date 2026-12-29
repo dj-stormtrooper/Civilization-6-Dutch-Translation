@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_UNITOPERATION_CAUSE_DISASTER_DESCRIPTION">
+      <Text>Ramp veroorzaken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITOPERATION_SACRIFICE_UNIT_DESCRIPTION">
+      <Text>Aangrenzende eenheid offeren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_SOOTHSAYER_NAME">
+      <Text>Waarzegger</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SOOTHSAYER_MESSENGER_NAME">
+      <Text>Boodschapper</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SOOTHSAYER_INQUISITOR_NAME">
+      <Text>Inquisiteur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SOOTHSAYER_ZEALOT_NAME">
+      <Text>Zeloot</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SOOTHSAYER_INCANTATION_NAME">
+      <Text>Bezwering</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SOOTHSAYER_PLAGUE_BEARER_NAME">
+      <Text>Pestdrager</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SOOTHSAYER_MESSENGER_DESCRIPTION">
+      <Text>+1 lading, +2 [ICON_Movement] verplaatsing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SOOTHSAYER_INQUISITOR_DESCRIPTION">
+      <Text>+1 lading, wordt onzichtbaar.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SOOTHSAYER_ZEALOT_DESCRIPTION">
+      <Text>+2 ladingen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SOOTHSAYER_INCANTATION_DESCRIPTION">
+      <Text>+1 lading. Aangrenzende eenheden krijgen +5 [ICON_Strength] gevechtskracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROMOTION_SOOTHSAYER_PLAGUE_BEARER_DESCRIPTION">
+      <Text>+1 lading. Aangrenzende vijandelijke steden worden automatisch belegerd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_AUTO_SIEGE_DESCRIPTION">
+      <Text>Aangrenzende vijandelijke steden worden automatisch belegerd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SOOTHSAYER_AOE_COMBAT_STRENGTH_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht van aangrenzende waarzegger.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SOOTHSAYER_AOE_COMBAT_STRENGTH_PREVIEW">
+      <Text>+5 [ICON_Strength] gevechtskracht van waarzegger.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

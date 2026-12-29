@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MAGDALENA_RIVER_NAME">
+      <Text>Magdalena</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_APURE_RIVER_NAME">
+      <Text>Apure</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_META_RIVER_NAME">
+      <Text>Meta</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ARAUCA_RIVER_NAME">
+      <Text>Arauca</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_CAUCA_RIVER_NAME">
+      <Text>Cauca</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_CARONI_RIVER_NAME">
+      <Text>Caroní</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MOTAGUA_RIVER_NAME">
+      <Text>Motagua</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_GRIJALVA_RIVER_NAME">
+      <Text>Grijalva</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_SAMALA_RIVER_NAME">
+      <Text>Samalá</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_CHIXOY_RIVER_NAME">
+      <Text>Chixoy</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_USUMACINTA_RIVER_NAME">
+      <Text>Usumacinta</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_BELIZE_RIVER_NAME">
+      <Text>Belize</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_HONDO_RIVER_NAME">
+      <Text>Hondo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_CHIMBORAZO_NAME">
+      <Text>Chimborazo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_VOLCAN_PURACE_NAME">
+      <Text>Volcán Puracé</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_NEVADO_DEL_TOLIMA_NAME">
+      <Text>Nevado del Tolima</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_VOLCAN_COTOPAXI_NAME">
+      <Text>Volcán Cotopaxi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_GUAGUA_PICHINCHA_NAME">
+      <Text>Guagua Pichincha</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_TUNGURAHUA_NAME">
+      <Text>Tungurahua</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_HUNAHPU_NAME">
+      <Text>Hunahpú</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_VOLCAN_ATITLAN_NAME">
+      <Text>Volcán Atitlán</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_VOLCAN_TOLIMAN_NAME">
+      <Text>Volcán Tolimán</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_PACAYA_NAME">
+      <Text>Pacaya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CORDILLERA_CENTRAL_NAME">
+      <Text>Cordillera Central</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CORDILLERA_OCCIDENTAL_NAME">
+      <Text>Cordillera Occidental</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CORDILLERA_ORIENTAL_NAME">
+      <Text>Cordillera Oriental</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_GUIANA_HIGHLANDS_NAME">
+      <Text>Hoogland van Guyana</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CORDILLERA_DE_MERIDA_NAME">
+      <Text>Cordillera de Mérida</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CORDILLERA_DE_LA_COSTA_NAME">
+      <Text>Cordillera de la Costa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_MAYA_MOUNTAINS_NAME">
+      <Text>Mayagebergte</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SIERRA_MADRE_DE_CHIAPAS_NAME">
+      <Text>Sierra Madre de Chiapas</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SIERRA_DE_LOS_CUCHUMATANES_NAME">
+      <Text>Sierra de los Cuchumatanes</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_GUATEMALAN_HIGHLANDS_NAME">
+      <Text>Hoogland van Guatemala</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SIERRA_DE_LAS_MINAS_NAME">
+      <Text>Sierra de las Minas</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_LA_GUAJIRA_DESERT_NAME">
+      <Text>La Guajira-woestijn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_TATACOA_DESERT_NAME">
+      <Text>Tatacoa-woestijn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_MEDANOS_DE_CORO_NAME">
+      <Text>Médanos de Coro</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_LEOPOLDO_NAME">
+      <Text>Leopoldomeer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_VALENCIA_NAME">
+      <Text>Meer van Valencia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_TOTA_NAME">
+      <Text>Totameer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAGUNA_DE_LA_COCHA_NAME">
+      <Text>Laguna de la Cocha</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_HERRERA_NAME">
+      <Text>Herrerameer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_IZABAL_NAME">
+      <Text>Izabalmeer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_PETEN_ITZA_NAME">
+      <Text>Petén Itzá-meer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_AMATITLAN_NAME">
+      <Text>Amatitlánmeer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_GUIJA_NAME">
+      <Text>Güijameer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_DARIEN_NAME">
+      <Text>Golf van Darién</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_VENEZUELA_NAME">
+      <Text>Golf van Venezuela</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_PARIA_NAME">
+      <Text>Golf van Paria</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_SEA_GULF_OF_HONDURAS_NAME">
+      <Text>Golf van Honduras</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_SEA_AMATIQUE_BAY_NAME">
+      <Text>Baai van Amatique</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_SEA_TERMINOS_LAGOON_NAME">
+      <Text>Términoslagune</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

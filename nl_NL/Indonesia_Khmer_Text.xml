@@ -1,0 +1,659 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_KHMER_ADJECTIVE">
+      <Text>Khmer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_INDONESIA_ADJECTIVE">
+      <Text>Indonesische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_END_TO_SUFFERING_NAME">
+      <Text>Een einde aan het lijden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_END_TO_SUFFERING_DESCRIPTION">
+      <Text>Houdt van beschavingen met veel Heilige Plaatsen en een hoge gemiddelde [ICON_Citizen] bevolking per stad. Houdt niet van beschavingen die op een van deze punten tekortschieten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_ARCHIPELAGIC_STATE_NAME">
+      <Text>Eilandstaat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_ARCHIPELAGIC_STATE_DESCRIPTION">
+      <Text>Houdt van beschavingen die geen steden stichten of veroveren op kleine landmassa's. Haat iedereen met veel steden op zulke eilanden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_ARCHIPELAGIC_STATE">
+      <Text>Wil alle eilanden beheersen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_END_TO_SUFFERING">
+      <Text>Houdt van beschavingen met Heilige Plaatsen en steden met veel bevolking</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MARTYR_DESCRIPTION">
+      <Text>Als deze eenheid sterft in theologische strijd, ontstaat een [ICON_GreatWork_Relic] relikwie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_JONG_DESCRIPTION">
+      <Text>+5 [ICON_Strength] gevechtskracht in een formatie.[NEWLINE][ICON_Bullet]Eenheden in de formatie nemen de verplaatsing van de jong over.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_GITARJA_RELIGIOUS_NO_EMBARK_DISEMBARK_COST_DESCRIPTION">
+      <Text>Geen verplaatsingskosten om in of uit te schepen. (Gitarja)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_ANGKOR_WAT_NAME">
+      <Text>Angkor Wat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_ANGKOR_WAT_DESCRIPTION">
+      <Text>+1 [ICON_Citizen] bevolking in alle huidige steden bij voltooiing. +1 [ICON_Housing] huisvesting in alle steden. [NEWLINE][NEWLINE]Moet naast een aquaduct worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_NUSANTARA_FAITH">
+      <Text>+{1_num} [ICON_Faith] geloof van aangrenzende kustgebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_NUSANTARA_SCIENCE">
+      <Text>+{1_num} [ICON_Science] wetenschap van aangrenzende kustgebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_NUSANTARA_PRODUCTION">
+      <Text>+{1_num} [ICON_Production] productie van aangrenzende kustgebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_NUSANTARA_CULTURE">
+      <Text>+{1_num} [ICON_Culture] cultuur van aangrenzende kustgebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_GITARJA_ANY">
+      <Text>Een gelukkig toeval: ik wilde net hetzelfde vragen. Goed! Dat is dan geregeld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_GITARJA_ANY">
+      <Text>Ik zou niet zo ver gaan om je een "vriend" te noemen. Tot ik je ware motieven ken, moet alles blijven zoals het is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_GITARJA_ANY">
+      <Text>Mijn volk ontmoet het jouwe met plezier. Als jij dat ook vindt van Indonesië, laten we het dan aan de wereld verkondigen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_GITARJA_ANY">
+      <Text>Goed, goed.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_GITARJA_ANY">
+      <Text>Probeer je me te beledigen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_GITARJA_ANY">
+      <Text>Echt? Wist je niet dat mijn wraak een moesson in de schaduw stelt? Dat zul je snel merken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_GITARJA_ANY">
+      <Text>Voor deze oorlog eindigt, zul je de woede van duizend schepen kennen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_GITARJA_ANY">
+      <Text>Je delegatie heeft zichzelf niet voor schut gezet. Dat zegt iets goeds over je volk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_GITARJA_ANY">
+      <Text>Nu even niet. Er komt een kwaad tij opzetten. Mijn volk kan het beter niet met het jouwe in verband brengen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_GITARJA_ANY">
+      <Text>Onze delegatie brengt oncom, een gefermenteerde koek. De rode oncom heeft gembersaus nodig, maar de zwarte is zo al heerlijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_GITARJA_ANY">
+      <Text>Noem je dat een belediging? Een zielige poging van een vastgekoekte zeepok!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_GITARJA_ANY">
+      <Text>Je bent als de drab die zich in kalm water rond schepen verspreidt. Wie bij jou in de buurt is, kan het best wegvaren. (Veroordeelt je)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_GITARJA_ANY">
+      <Text>Ik ben Gitarja, koningin en beschermer van Indonesië. Wie ons zwak vond, ligt nu op de bodem van de oceaan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_GITARJA_ANY">
+      <Text>Onze stad is dichtbij. Kom toch langs! Maak een wandeling door de kampung.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_GITARJA_ANY">
+      <Text>Ik wist dat je het in je had.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_GITARJA_ANY">
+      <Text>Waar ligt je hoofdstad? Natuurlijk vertel ik je ook waar de mijne ligt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_GITARJA_ANY">
+      <Text>Ik zie je.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_GITARJA_ANY">
+      <Text>Je mijdt de kleinere kusten. Zoveel respect wordt opgemerkt, en gewaardeerd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_GITARJA_ANY">
+      <Text>Je kunt je eilandgebieden niet vasthouden. Geef ze liever aan iemand die dat wel kan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_GITARJA_ANY">
+      <Text>Jouw vloot en de mijne, samen op zee. Wat vind je daarvan?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_GITARJA_ANY">
+      <Text>Hier kan ik mee leven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_GITARJA_ANY">
+      <Text>Dat aanbod is bijna beledigend.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_GITARJA_ANY">
+      <Text>Genoeg. Dit gevecht brengt alleen onze echte vijanden in verleiding.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_GITARJA_ANY">
+      <Text>Natuurlijk. We hebben niets te verbergen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_GITARJA_ANY">
+      <Text>Nee. Wil je Indonesisch land bekijken? Doe dat maar van een afstand.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_GITARJA_ANY">
+      <Text>Je land intrigeert het Indonesische volk. Met open grenzen kunnen we het verkennen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_GITARJA_ANY">
+      <Text>Je legers zullen verhongeren voordat ze zich aan Indonesisch land tegoed doen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_GITARJA_ANY">
+      <Text>De droom van Nusantara gaat verloren in het kerende tij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_GITARJA_ANY">
+      <Text>Ik vind het niet leuk, maar ik begrijp het.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_GITARJA_ANY">
+      <Text>Goed!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_JAYAVARMAN_ANY">
+      <Text>Misschien … ja.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_JAYAVARMAN_ANY">
+      <Text>Ik moet weigeren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_JAYAVARMAN_ANY">
+      <Text>De hemel lacht je toe, net als de Khmer. De wereld moet van onze vriendschap weten. Zullen we haar bekendmaken?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_JAYAVARMAN_ANY">
+      <Text>Dat is wijs van je.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_JAYAVARMAN_ANY">
+      <Text>Hmm. Ik begrijp het.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_JAYAVARMAN_ANY">
+      <Text>Oorlog dus? Dwazen denken dat het geluk aan hun kant staat. Wie geef je de schuld als het jouwe opraakt?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_JAYAVARMAN_ANY">
+      <Text>Je daden verraden je verlangen naar oorlog. De Khmer zullen je je zin geven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_JAYAVARMAN_ANY">
+      <Text>We hebben je delegatie in onze hoofdstad ontvangen. De Khmer waarderen je geschenk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_JAYAVARMAN_ANY">
+      <Text>We kunnen dit niet aannemen. De Khmer hebben geen vreemde geschenken uit verre landen nodig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_JAYAVARMAN_ANY">
+      <Text>Onze delegatie brengt a-ping, een gefrituurd gerecht. Eet eerst de poten op voordat je aan de rest van de vogelspin begint.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_JAYAVARMAN_ANY">
+      <Text>Je trotseert de hemel met je harde woorden. Dat gevoel ken je vast!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_JAYAVARMAN_ANY">
+      <Text>Je moet wel weten hoe je een goddelijk leven leidt. Hoe kun je je volk anders het tegenovergestelde leren? (Veroordeelt je)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_JAYAVARMAN_ANY">
+      <Text>Ik ben Jayavarman VII, en de Khmer staan me toe hen te leiden. Hun lijden is mijn lijden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_JAYAVARMAN_ANY">
+      <Text>Kom naar onze hoofdstad. Bekijk onze prasat om te begrijpen wat de Khmer dierbaar is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_JAYAVARMAN_ANY">
+      <Text>Goed dan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_JAYAVARMAN_ANY">
+      <Text>Goed dan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_JAYAVARMAN_ANY">
+      <Text>Waarom stoor je me?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_JAYAVARMAN_ANY">
+      <Text>Geestelijk lijden beëindigen is net zo belangrijk als lichamelijke nood verlichten. Jij begrijpt dit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_JAYAVARMAN_ANY">
+      <Text>Hoe kan je volk het goddelijke bereiken zonder voorbeelden van goddelijkheid?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_JAYAVARMAN_ANY">
+      <Text>Je daden tonen dat je dicht genoeg bij de hemel staat voor een bondgenootschap. Wil je aan de zijde van de Khmer gaan?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_JAYAVARMAN_ANY">
+      <Text>Er schuilt grote wijsheid in vrede sluiten. Dit kan ik aanvaarden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_JAYAVARMAN_ANY">
+      <Text>Mijn volk zou er niets aan hebben.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_JAYAVARMAN_ANY">
+      <Text>Onze beide volken lijden. Zullen we deze zinloze oorlog beëindigen?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_JAYAVARMAN_ANY">
+      <Text>Akkoord. Als je volk beter wil leven, moet het de levenswijze van de Khmer ervaren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_JAYAVARMAN_ANY">
+      <Text>Te veel invloeden van buitenaf vergiftigen de levenswijze van de Khmer. Dat kan ik niet toestaan. Niet nu.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_JAYAVARMAN_ANY">
+      <Text>Er zouden geen wereldse barrières tussen onze volken moeten zijn. Vind je ook niet?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_JAYAVARMAN_ANY">
+      <Text>Je laat je soldaten dicht bij Khmergebied marcheren. Veel te dichtbij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_JAYAVARMAN_ANY">
+      <Text>Door een nederlaag leer je nederigheid. Ik bid dat jou de grootste nederigheid van allemaal wordt gegund.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_JAYAVARMAN_ANY">
+      <Text>Ik zie hier geen wijsheid in.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_JAYAVARMAN_ANY">
+      <Text>Ja. Dit is goed voor de Khmer.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MALE_1">
+      <Text>Adityawarman</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MALE_2">
+      <Text>Airlangga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MALE_3">
+      <Text>Anusapati</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MALE_4">
+      <Text>Jayakatwang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MALE_5">
+      <Text>Jayapangus</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MALE_6">
+      <Text>Kertanegara</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MALE_7">
+      <Text>Nambi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MALE_8">
+      <Text>Prapanca</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MALE_9">
+      <Text>Samaragrawira</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MALE_10">
+      <Text>Wijaya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_FEMALE_1">
+      <Text>Gayatri</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_FEMALE_2">
+      <Text>Kidul</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_FEMALE_3">
+      <Text>Kusumawardhani</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_FEMALE_4">
+      <Text>Mahendradatta</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_FEMALE_5">
+      <Text>Melati</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_FEMALE_6">
+      <Text>Pitaloka</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_FEMALE_7">
+      <Text>Rajapatni</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_FEMALE_8">
+      <Text>Sinta</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_FEMALE_9">
+      <Text>Suhita</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_FEMALE_10">
+      <Text>Susilawati</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_MALE_1">
+      <Text>Adhy</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_MALE_2">
+      <Text>Arief</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_MALE_3">
+      <Text>Bayu</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_MALE_4">
+      <Text>BIntang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_MALE_5">
+      <Text>Hanifah</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_MALE_6">
+      <Text>Lingga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_MALE_7">
+      <Text>Raden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_MALE_8">
+      <Text>Rafian</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_MALE_9">
+      <Text>Randika</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_MALE_10">
+      <Text>Zulfikri</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_FEMALE_1">
+      <Text>Anisah</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_FEMALE_2">
+      <Text>Ayu</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_FEMALE_3">
+      <Text>Citra</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_FEMALE_4">
+      <Text>Dewi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_FEMALE_5">
+      <Text>Hanifah</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_FEMALE_6">
+      <Text>Megawati</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_FEMALE_7">
+      <Text>Puti</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_FEMALE_8">
+      <Text>Sukarna</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_FEMALE_9">
+      <Text>Vidia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_INDONESIA_MODERN_FEMALE_10">
+      <Text>Yuvashi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MALE_1">
+      <Text>Balarama</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MALE_2">
+      <Text>Boran</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MALE_3">
+      <Text>Damkhat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MALE_4">
+      <Text>Indravarman</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MALE_5">
+      <Text>Laksmana</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MALE_6">
+      <Text>Nimol</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MALE_7">
+      <Text>Rama</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MALE_8">
+      <Text>Suryavarman</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MALE_9">
+      <Text>Thomma</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MALE_10">
+      <Text>Yasovarman</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_FEMALE_1">
+      <Text>Bormey</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_FEMALE_2">
+      <Text>Indradevi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_FEMALE_3">
+      <Text>Jayarajadevi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_FEMALE_4">
+      <Text>Lakshmi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_FEMALE_5">
+      <Text>Parvati</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_FEMALE_6">
+      <Text>Romchang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_FEMALE_7">
+      <Text>Sorpheny</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_FEMALE_8">
+      <Text>Suryavana</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_FEMALE_9">
+      <Text>Tevoda</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_FEMALE_10">
+      <Text>Viralakshmi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_MALE_1">
+      <Text>Chakra</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_MALE_2">
+      <Text>Chhay</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_MALE_3">
+      <Text>Heng</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_MALE_4">
+      <Text>Kiri</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_MALE_5">
+      <Text>Maly</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_MALE_6">
+      <Text>Nimol</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_MALE_7">
+      <Text>Phala</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_MALE_8">
+      <Text>Rathanak</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_MALE_9">
+      <Text>Serey</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_MALE_10">
+      <Text>Sophal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_FEMALE_1">
+      <Text>Bopha</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_FEMALE_2">
+      <Text>Chantha</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_FEMALE_3">
+      <Text>Dara</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_FEMALE_4">
+      <Text>Jorani</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_FEMALE_5">
+      <Text>Leakena</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_FEMALE_6">
+      <Text>Phhoung</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_FEMALE_7">
+      <Text>Poeu</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_FEMALE_8">
+      <Text>Rachana</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_FEMALE_9">
+      <Text>Sophon</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_KHMER_MODERN_FEMALE_10">
+      <Text>Thyda</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MAJAPAHIT">
+      <Text>Majapahit</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_TUBAN">
+      <Text>Tuban</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PALEMBANG">
+      <Text>Palembang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_JAMBI">
+      <Text>Jambi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_TERNATE">
+      <Text>Ternate</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BADUNG">
+      <Text>Badung</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MATARAM">
+      <Text>Mataram</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SURABAYA">
+      <Text>Surabaya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BANJARMASIN">
+      <Text>Banjarmasin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BIMA">
+      <Text>Bima</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MAKASSAR">
+      <Text>Makassar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LAMPUNG">
+      <Text>Lampung</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BARUS">
+      <Text>Barus</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BANTEN">
+      <Text>Banten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_GELGEL">
+      <Text>Gelgel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BOGOR">
+      <Text>Bogor</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PAGARUYUNG">
+      <Text>Pagaruyung</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_GORONTALO">
+      <Text>Gorontalo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PEKALONGAN">
+      <Text>Pekalongan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SUKADANA">
+      <Text>Sukadana</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MALANG">
+      <Text>Malang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LAMBRI">
+      <Text>Lambri</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SUKABUMI">
+      <Text>Sukabumi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_KAHURIPAN">
+      <Text>Kahuripan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BENGKULU">
+      <Text>Bengkulu</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_KEDIRI">
+      <Text>Kediri</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_TANJUNGPINANG">
+      <Text>Tanjungpinang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BAU_BAU">
+      <Text>Bau-Bau</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_GRESIK">
+      <Text>Gresik</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PONTIANAK">
+      <Text>Pontianak</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PANGKALPINANG">
+      <Text>Pangkalpinang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ANGKOR_THOM">
+      <Text>Angkor Thom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ANGKOR_WAT">
+      <Text>Angkor Wat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_HARIHARALAYA">
+      <Text>Hariharalaya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_YASODHARAPURA">
+      <Text>Yaśodharapura</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MAHENDRAPARVATA">
+      <Text>Mahendraparvata</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_VIMAYAPURA">
+      <Text>Vimayapura</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_INDRAPURA">
+      <Text>Indrapura</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LINGAPURA">
+      <Text>Lingapura</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PREAH_VIHEAR">
+      <Text>Preah Vihear</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BHAVAPURA">
+      <Text>Bhavapura</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_KOMPONG_SVAY">
+      <Text>Kompong Svay</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_NAGARA_JAYASRI">
+      <Text>Nagara Jayasri</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_VYADHAPURA">
+      <Text>Vyadhapura</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_CHATURMUKHA">
+      <Text>Chaturmukha</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_DVIRADAPURA">
+      <Text>Dviradapura</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_RAJAVIHARA">
+      <Text>Rajavihara</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_AMARENDRAPURA">
+      <Text>Amarendrapura</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PHANOM_RUNG">
+      <Text>Phanom Rung</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ISVARAPURA">
+      <Text>Iśvarapura</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MUANG_TAM">
+      <Text>Muang Tam</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ANGKOR_BOREI">
+      <Text>Angkor Borei</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BANTEAY_KDEI">
+      <Text>Banteay Kdei</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PHETCHABURI">
+      <Text>Phetchaburi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_CHAIYA">
+      <Text>Chaiya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ISANAPURA">
+      <Text>Isanapura</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PRE_RUP">
+      <Text>Pre Rup</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BENG_MELEA">
+      <Text>Beng Melea</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LAVODAYAPURA">
+      <Text>Lavodayapura</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SHRESTAPURA">
+      <Text>Shrestapura</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ANINDITAPURA">
+      <Text>Aninditapura</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_ABRAHAM_LINCOLN_NAME">
+      <Text>Abraham Lincoln</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_ABRAHAM_LINCOLN">
+      <Text>Abraham Lincoln, je ging de uitdaging aan toen je land zichzelf verscheurde. Grijp de kracht van een nieuwe, jongere wereld, gebouwd op spoor en stoom, op vooruitgang en vrijheid, en verbreek de ketenen van de slavernij. Grote Bevrijder, in deze nieuwe tijd van strijd en verdeeldheid is het moment gekomen om je volk opnieuw te verenigen. Leid je volk naar de vrijheid en maak voorgoed een einde aan de boeien van het verleden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_NZINGA_MBANDE_NAME">
+      <Text>Nzinga Mbande</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_NZINGA_MBANDE">
+      <Text>Nzinga Mbande, koningin van Ndongo en Matamba, krijgsheer van de Imbangala, je weet maar al te goed dat macht niet wordt gegeven, maar elk moment opnieuw moet worden verworven. Hoed je voor wie je land en je volk voor eigen gewin wil inpikken. Sla terug tegen wie tegen je samenspant en neem wat van jou is, zo niet krachtens recht, dan krachtens je grootse visie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SALADIN_ORIGINAL_NAME">
+      <Text>Saladin (Vizier)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SALADIN_ALT_NAME">
+      <Text>Saladin (Sultan)</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

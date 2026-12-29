@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MINHO_RIVER_NAME">
+      <Text>Minho</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MONDEGO_RIVER_NAME">
+      <Text>Mondego</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_ZEZERE_RIVER_NAME">
+      <Text>Zêzere</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_AGUA_DE_PAU_MASSIF_NAME">
+      <Text>Água de Pau</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_CAPELINHOS_VOLCANO_NAME">
+      <Text>Capelinhos</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_FURNAS_VOLCANO_NAME">
+      <Text>Furnas</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_MOUNT_PICO_NAME">
+      <Text>Pico</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_VOLCANO_SETE_CIDADES_MASSIF_NAME">
+      <Text>Sete Cidades</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SERRA_DA_ESTRELA_NAME">
+      <Text>Serra da Estrela</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_SERRA_DE_MONCHIQUE_NAME">
+      <Text>Serra de Monchique</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_DESERT_BARREIRO_DA_FANECA_NAME">
+      <Text>Barreiro da Faneca</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAGOA_DO_FOGO_NAME">
+      <Text>Lagoa do Fogo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAGOA_DAS_SETE_CIDADES_NAME">
+      <Text>Lagoa das Sete Cidades</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAGOA_DAS_FURNAS_NAME">
+      <Text>Lagoa das Furnas</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAGOA_DE_SANTIAGO_NAME">
+      <Text>Lagoa de Santiago</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAGOAS_DE_BERTIANDOS_NAME">
+      <Text>Lagoas de Bertiandos</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_PATEIRA_DE_FERMENTELOS_NAME">
+      <Text>Pateira de Fermentelos</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAGOA_DA_VELA_NAME">
+      <Text>Lagoa da Vela</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_SEA_SETUBAL_BAY_NAME">
+      <Text>Baai van Setúbal</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAY_OF_ANGRA_NAME">
+      <Text>Baai van Angra</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_SEA_BAY_OF_REFUGO_NAME">
+      <Text>Baai van Refugo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_SEA_FUNCHAL_BAY_NAME">
+      <Text>Baai van Funchal</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

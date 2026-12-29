@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_JULIUS_CAESAR_NAME">
+      <Text>Julius Caesar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_JULIUS_CAESAR">
+      <Text>Heil Caesar! Generaal, patriciër en dictator van Rome. Je volk, en je ambitie, roepen je door de eeuwen heen. De teerling is geworpen. Laat niemand je visie in de weg staan, of het nu je bitterste vijanden zijn of je beste vrienden.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

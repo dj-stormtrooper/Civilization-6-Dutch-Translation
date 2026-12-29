@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_MEANDER_RIVER_NAME">
+      <Text>Meander</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_PRUT_RIVER_NAME">
+      <Text>Proet</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_RIVER_AISNE_RIVER_NAME">
+      <Text>Aisne</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_EIFEL_MOUNTAINS_NAME">
+      <Text>Eifel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_CEVENNES_NAME">
+      <Text>Cevennen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NAMED_LAKE_LAKE_NEUCHATEL_NAME">
+      <Text>Meer van Neuchâtel</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

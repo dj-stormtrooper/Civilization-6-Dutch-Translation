@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_GRANCOLOMBIA_MAYA_MOD_TITLE">
+      <Text>Pakket Maya's en Groot-Colombia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GRANCOLOMBIA_MAYA_MOD_TEASER">
+      <Text>Nieuwe beschavingen en leiders: Vrouwe Zes Hemel van de Maya's en Simón Bolívar van Groot-Colombia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GRANCOLOMBIA_MAYA_MOD_DESCRIPTION">
+      <Text>Bevat twee nieuwe beschavingen en leiders, zes nieuwe stadstaten, twee nieuwe hulpbronnen, drie nieuwe natuurlijke wonderen, extra rampen en de Apocalypsmodus.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

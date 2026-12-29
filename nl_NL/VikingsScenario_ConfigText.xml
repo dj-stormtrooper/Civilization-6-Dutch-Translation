@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_MAP_NAME">
+      <Text>Midgard</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_MAP_DESCRIPTION">
+      <Text>Het land van de Vikingen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_GAMESPEED_VALHALLA_NAME">
+      <Text>Valhalla</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_GAMESPEED_VALHALLA_HELP">
+      <Text>De snelheid van eeuwige strijd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_ERA_EARLY_NAME">
+      <Text>Lindisfarne</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_ERA_EARLY_DESCRIPTION">
+      <Text>Het tijdperk van Lindisfarne, het begin van de Vikingen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_ERA_MIDDLE_NAME">
+      <Text>Roes</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_ERA_MIDDLE_DESCRIPTION">
+      <Text>Het tijdperk van de Roes, het hoogtepunt van de Vikingen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_ERA_LATE_NAME">
+      <Text>Hastings</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_ERA_LATE_DESCRIPTION">
+      <Text>Het tijdperk van Hastings, de schemering van de Vikingen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_DENMARK_DESCRIPTION">
+      <Text>Deense Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_SWEDEN_DESCRIPTION">
+      <Text>Zweedse Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_AL_ANDALUS_DESCRIPTION">
+      <Text>Kalifaat van Al-Andalus</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_BYZANTIUM_DESCRIPTION">
+      <Text>Byzantijnse Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_FRANCIA_DESCRIPTION">
+      <Text>Frankische Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_AL_HAKAM_II_NAME">
+      <Text>Al-Hakam II</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_BASIL_II_NAME">
+      <Text>Basileios II</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_CHARLEMAGNE_NAME">
+      <Text>Karel de Grote</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_CNUT_NAME">
+      <Text>Knoet</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SCENARIO_OLOF_NAME">
+      <Text>Olof Skötkonung</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_DENMARK_NAME">
+      <Text>Denemarken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_SWEDEN_NAME">
+      <Text>Zweden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_AL_ANDALUS_NAME">
+      <Text>Al-Andalus</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_BYZANTIUM_NAME">
+      <Text>Byzantium</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCENARIO_FRANCIA_NAME">
+      <Text>Francië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_VIKING_NAME">
+      <Text>Viking</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_VIKING_DESCRIPTION">
+      <Text>Eenheden hebben geen extra verplaatsingskosten bij het in- en ontschepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_FRANKISH_NAME">
+      <Text>Frankische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_FRANKISH_DESCRIPTION">
+      <Text>Het wonder Mont Saint-Michel staat in Rouen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_MOORISH_NAME">
+      <Text>Moorse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_MOORISH_DESCRIPTION">
+      <Text>Het wonder Alhambra staat in Išbiliya.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_BYZANTINE_NAME">
+      <Text>Byzantijnse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_BYZANTINE_DESCRIPTION">
+      <Text>Het wonder Hagia Sophia staat in Constantinopel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_EXTRA_MILITARY_SLOT_NAME">
+      <Text>Noordzeerijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_EXTRA_MILITARY_SLOT_DESCRIPTION">
+      <Text>Heeft een extra militaire beleidsplaats. Kan de kolonist, het Vikinglangschip, missionarissen en de haven bouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_FASTER_SHIPS_DESCRIPTION">
+      <Text>Marine-eenheden hebben +2 verplaatsing. Kan de kolonist, het Vikinglangschip, missionarissen en de haven bouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_EXTRA_ECONOMIC_SLOT_NAME">
+      <Text>Schatkoning</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_EXTRA_ECONOMIC_SLOT_DESCRIPTION">
+      <Text>Heeft een extra economische beleidsplaats. Kan de kolonist, het Vikinglangschip, missionarissen en de haven bouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_PIOUS_NAME">
+      <Text>Vroom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_PIOUS_DESCRIPTION">
+      <Text>Begint met Theocratie en de mogelijkheid om ridders te bouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_NAME">
+      <Text>Vikingen, handelaren en plunderaars!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_TOOLTIP">
+      <Text>Kun jij als vikingkoning de grootste rijkdom vergaren? Duurt 60 beurten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_VIKING_SCENARIO_DESCRIPTION">
+      <Text>Breng Europa als machtigste vikingheer onder je heerschappij in dit scenario van 60 beurten. Speel als een van drie unieke vikingheersers uit Denemarken, Noorwegen of Zweden en plunder je een weg door Europa. Val Engeland vanuit zee binnen, verover Parijs, of vaar om Gibraltar heen en plunder langs de Middellandse Zee.[NEWLINE][NEWLINE]Bouw thuis een handelsrijk op met handelsroutes naar de winstgevendste steden die je kunt vinden. En als je een religie volgt, verspreid dan het goede woord en verkrijg [ICON_Faith] geloof voor je volk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_VIKING_SCENARIO">
+      <Text>Wat is een vikingheer waard? Je voert het bevel over zeevarende krijgers die je over de oceanen van de bekende wereld zouden volgen. Je langschepen werpen hun schaduw in het hart van wie zijn rijkdom in het zicht van de kust bewaart. Maar plunderen om het plunderen is ordinair banditisme. En jij, heer, bent niet ordinair en ook geen bandiet. Leer hun de harde waarheid over de rijkdom waarmee ze pronken: als ze die niet kunnen beschermen, was die nooit van hen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_FRANKISH_CABALLARII_NAME">
+      <Text>Caballarii</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_MOORISH_FARFANES_NAME">
+      <Text>Farfanes</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_NORWEGIAN_BERSERKER_DESCRIPTION">
+      <Text>Unieke eenheid van de Vikingen. 4 [ICON_Movement] verplaatsing als deze eenheid de beurt in vijandelijk gebied begint. +10 [ICON_Strength] gevechtskracht bij het aanvallen en -5 [ICON_Strength] gevechtskracht bij het verdedigen. Verdient Grote Generaal-punten voor gedode eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_NORWEGIAN_LONGSHIP_DESCRIPTION">
+      <Text>Unieke zeevarende eenheid van de Vikingen die de galei vervangt. Kan vijandelijke kustgebieden plunderen en aangrenzende burgers gevangennemen. Kan in neutraal gebied herstellen. Verdient Grote Admiraal-punten voor gedode eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_FRANKISH_CABALLARII_DESCRIPTION">
+      <Text>Unieke eenheid van Francië die de ridder vervangt. Vecht niet slechter wanneer hij beschadigd is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_MOORISH_FARFANES_DESCRIPTION">
+      <Text>Unieke eenheid van Al-Andalus. Lichte cavalerie die beter vecht in of naast eigen gebied. Kan zich na een aanval nog verplaatsen als er verplaatsingspunten over zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_SCENARIO_QUADRIREME_DESCRIPTION">
+      <Text>Unieke Byzantijnse eenheid. Eerste zeevarende afstandseenheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISTRICT_SCENARIO_HARBOR_DESCRIPTION">
+      <Text>Een wijk die uniek is voor de Vikingen, voor maritieme activiteiten in je stad. Heft ook de straf op [ICON_Movement] verplaatsing op bij het in- en ontschepen van en naar dit gebiedsdeel. Moet op kust of meer naast land worden gebouwd.[NEWLINE][NEWLINE]+1 capaciteit voor [ICON_TradeRoute] handelsroutes, als deze stad nog geen Commercieel centrum heeft. [NEWLINE][NEWLINE]Nabijheid: standaardbonus op [ICON_Gold] goud voor elke aangrenzende hulpbron aan de kust. Kleine bonus op [ICON_Gold] goud voor aangrenzende wijken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_ALCAZAR_NAME">
+      <Text>Alcázar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_MONASTERY_NAME">
+      <Text>Klooster</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_ALCAZAR_DESCRIPTION">
+      <Text>Verbetering van Al-Andalus die verschansing, [ICON_Faith] geloof en [ICON_Gold] goud geeft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_MONASTERY_DESCRIPTION">
+      <Text>Verbetering van de Franken, Byzantijnen en stadstaten die [ICON_Faith] geloof geeft.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

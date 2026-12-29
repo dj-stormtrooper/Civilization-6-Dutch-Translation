@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_MAYA_LOCATION">
+      <Text>Midden-Amerika, inclusief delen van het huidige Mexico, Guatemala, Honduras, Belize en El Salvador.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_MAYA_SIZE">
+      <Text>Op het hoogtepunt ongeveer 300.000 vierkante km. Ter vergelijking: dat is ruim twee keer zo groot als het middeleeuwse Engeland.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_MAYA_POPULATION">
+      <Text>Meestal geschat op ongeveer 5 miljoen op het hoogtepunt, maar nieuwe archeologische ontdekkingen wijzen eerder op 10 of 15 miljoen. Tegenwoordig zijn er ongeveer 5 miljoen sprekers van Mayatalen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_MAYA_CAPITAL">
+      <Text>De Maya's waren nooit in één rijk verenigd, maar hadden een reeks belangrijke steden, waaronder Tikal, Caracol, Mayapán, Calakmul en later Chichén Itzá.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_GRAN_COLOMBIA_LOCATION">
+      <Text>Zuid- en Midden-Amerika.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_GRAN_COLOMBIA_SIZE">
+      <Text>2,5 miljoen vierkante km.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_GRAN_COLOMBIA_POPULATION">
+      <Text>2,5 miljoen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_GRAN_COLOMBIA_CAPITAL">
+      <Text>Bogotá</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

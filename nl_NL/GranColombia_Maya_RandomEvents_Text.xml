@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_METEOR_SHOWER_NAME">
+      <Text>Meteorenregen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_METEOR_SHOWER_DESCRIPTION">
+      <Text>Het regent brokstukken uit de hemel. Verzamel de resten om een krachtige eenheid te verdienen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_COMET_STRIKE_NAME">
+      <Text>Komeetinslag</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_COMET_STRIKE_DESCRIPTION">
+      <Text>Asteroïden bestoken de planeet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_FOREST_FIRE_NAME">
+      <Text>Bosbrand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_FOREST_FIRE_DESCRIPTION">
+      <Text>De bomen vatten vlam en veroorzaken een onstuitbare brand die door het landschap raast. Alleen jij had dit kunnen voorkomen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SOLAR_FLARE_NAME">
+      <Text>Zonnevlam</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SOLAR_FLARE_DESCRIPTION">
+      <Text>Een uitbarsting van zonnestraling verlicht de atmosfeer en schakelt geavanceerde techniek uit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_COMET_STRIKE_EFFECT_DESCRIPTION">
+      <Text>- Laat een inslagzone achter en vernietigt alles waarop hij neerkomt, inclusief stadscentra</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_SOLAR_FLARE_EFFECT_DESCRIPTION">
+      <Text>- Kan geavanceerde eenheden en verbeteringen, gebouwen voor [ICON_POWER] stroom, campussen, industriegebieden en ruimtehavens beschadigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_FIRE_EFFECT_DESCRIPTION">
+      <Text>+ Zorgt dat het bos aangroeit met een betere opbrengst [NEWLINE]- Beschadigt eenheden en verbeteringen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_METEOR_SHOWER_EFFECT_DESCRIPTION">
+      <Text>+ Plaatst een verbetering die spelers kunnen verzamelen door een eenheid naar het gebiedsdeel te verplaatsen. Dat levert een geavanceerde eenheid op</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

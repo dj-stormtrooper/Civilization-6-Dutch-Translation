@@ -1,0 +1,764 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_TITLE_1">
+      <Text>ONTDEKKINGSREIZIGER GEREED</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_TITLE_2">
+      <Text>KOLONISTENSCHIP KOMT AAN</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_TITLE_3">
+      <Text>EEN NATIE IS GEBOREN</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_TITLE_4">
+      <Text>EERSTE WERELDOORLOG</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_TITLE_5">
+      <Text>TWEEDE WERELDOORLOG</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_TITLE_6">
+      <Text>EXTRA KOLONISTEN</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_DESCRIPTION_1">
+      <Text>Een avontuurlijke ontdekkingsreiziger heeft de Britse kolonie Nieuw-Zuid-Wales verlaten om de mysteries van het Australische continent te ontsluieren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_DESCRIPTION_2">
+      <Text>We hebben een schip vol taaie lieden geworven om je nieuwe kolonie te beginnen. We hebben hoge verwachtingen van deze groep: het zijn niet allemaal veroordeelden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_DESCRIPTION_3">
+      <Text>Nu er vele generaties als geboren Australiërs hebben geleefd en gestorven zijn, wil ons volk onze afzonderlijke staten tot één land verenigen. Het is tijd dat Australië een federatie wordt, een nieuwe natie die onafhankelijk is van Groot-Brittannië.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_DESCRIPTION_4">
+      <Text>Een grote oorlog teistert Europa, en ons moederland Groot-Brittannië is in die strijd geworpen. We sturen troepen om steun te verlenen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_DESCRIPTION_5">
+      <Text>Er is opnieuw een wereldoorlog uitgebroken, en dit keer loopt zelfs ons vaderland Australië gevaar. Zoals onze premier John Curtin ons heeft voorgehouden: “De vlam van de vrijheid, in dit land ontstoken door onze eerste kolonisten en brandend gehouden door de generaties daarna, kan door geen enkele vijand worden gedoofd.”</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_DESCRIPTION_6">
+      <Text>Je maatschappelijke vooruitgang is in Engeland opgemerkt. Er zijn zojuist nieuwe kolonisten aangekomen die van jouw kolonie hun nieuwe thuis willen maken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_EFFECT_1">
+      <Text>Gebruik deze ontdekkingsreiziger de komende vier beurten om de beste plek voor een nieuwe nederzetting te vinden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_EFFECT_2">
+      <Text>Aan het begin van de volgende beurt verschijnt er een gratis kolonist op het kustgebiedsdeel dat het dichtst bij je ontdekkingsreiziger ligt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_EFFECT_3">
+      <Text>Zodra je de ontplooiing Federatie hebt voltooid, kun je overstappen op het sterkste regeringsstelsel: Deelstaatregering.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_EFFECT_4">
+      <Text>Je kunt nu in elk van je steden met het AIF-project beginnen. Elke bijdrage aan de oorlogsinspanning verhoogt het aanzien van je staat binnen onze natie en levert je +10 [ICON_Gold] goud per beurt op.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_EFFECT_5">
+      <Text>Het AIF-project voltooien is nu nog belangrijker en levert je +20 [ICON_Gold] goud per beurt op.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_EFFECT_6">
+      <Text>Er is een gratis kolonist in je hoofdstad verschenen. Vanaf nu moeten nieuwe steden binnen 10 gebiedsdelen van een van je bestaande steden worden gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DANGER_EFFECT_1">
+      <Text>Je eenheid ({1_UnitName}) heeft {2_Damage} schade opgelopen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DANGER_EFFECT_2">
+      <Text>Je eenheid ({1_UnitName}) is gedood.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DANGER_EFFECT_3">
+      <Text>Je eenheid ({1_UnitName}) is blijvend 1 [ICON_Movement] verplaatsing kwijt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DANGER_EFFECT_4">
+      <Text>Je verliest {1_Amount} [ICON_Gold] goud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DANGER_EFFECT_5">
+      <Text>Je eenheid ({1_UnitName}) is teruggekeerd naar de dichtstbijzijnde stad, {2_CityName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DANGER_EFFECT_6">
+      <Text>Je verbetering in de buurt ({1_Improvement}) is geplunderd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DELAY_EFFECT_1">
+      <Text>Je eenheid ({1_UnitName}) heeft deze beurt {2_Movement} verplaatsingspunten verloren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DELAY_EFFECT_2">
+      <Text>Je eenheid ({1_UnitName}) kan zich deze beurt niet verplaatsen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DELAY_EFFECT_3">
+      <Text>De kennis van een deel van het terrein rond je eenheid ({1_UnitName}) is verloren gegaan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_1">
+      <Text>Er is een eenheid ({1_UnitName}) aangekomen in de dichtstbijzijnde stad, {2_CityName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_2">
+      <Text>Er is een eenheid ({1_UnitName}) aangekomen naast je {2_UnitName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_3">
+      <Text>Onverkend gebied rond je eenheid ({1_UnitName}) is onthuld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_4">
+      <Text>Je eenheid ({1_UnitName}) heeft blijvend +1 [ICON_Movement] verplaatsing gekregen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_5">
+      <Text>Je eenheid ({1_UnitName}) is volledig hersteld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_6">
+      <Text>Je eenheid ({1_UnitName}) heeft {2_HitPoints} schadepunten hersteld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_7">
+      <Text>Je nabijgelegen stad {1_CityName} heeft er 1 bevolking bij gekregen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_8">
+      <Text>Je krijgt {1_Amount} [ICON_Gold] goud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_9">
+      <Text>Je krijgt een Eureka voor de technologie {1_TechName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_10">
+      <Text>Je krijgt een Inspiratie voor de ontplooiing {1_CivicName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_TITLE_1">
+      <Text>Meegesleurd door een muistroom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_TITLE_2">
+      <Text>Tegen een kubuskwal aan gekomen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_TITLE_3">
+      <Text>Kegelschelp opgeraapt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_TITLE_4">
+      <Text>Opgehouden door verraderlijke mist</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_TITLE_5">
+      <Text>Bevoorraad door Aboriginal-vissers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_TITLE_6">
+      <Text>Rotsvissers te huur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_TITLE_7">
+      <Text>Rijke wateren gevonden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_TITLE_1">
+      <Text>Waterbehoefte schromelijk onderschat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_TITLE_2">
+      <Text>Op hol geslagen kamelen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_TITLE_3">
+      <Text>Op een doodsadder gestapt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_TITLE_4">
+      <Text>Opgehouden door onophoudelijke stofstorm</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_TITLE_5">
+      <Text>Oase in zicht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_TITLE_6">
+      <Text>Onbewaakt dingonest gevonden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_TITLE_1">
+      <Text>Overvallen door struikrovers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_TITLE_2">
+      <Text>Verrast door een bosbrand</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_TITLE_3">
+      <Text>Lastiggevallen door dingo's</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_TITLE_4">
+      <Text>De verkeerde bessen gegeten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_TITLE_5">
+      <Text>Bevoorraad door squatters</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_TITLE_6">
+      <Text>Zwervende arbeiders te huur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_TITLE_1">
+      <Text>Steenlawine!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_TITLE_2">
+      <Text>Uitzonderlijk ijzige nachten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_TITLE_3">
+      <Text>Voorraden in de kloof gevallen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_TITLE_4">
+      <Text>Vruchteloze doorgang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_TITLE_5">
+      <Text>Goudzoekers te huur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_TITLE_6">
+      <Text>Bergbron ontdekt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_TITLE_1">
+      <Text>Aanvaring met een rode kangoeroe</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_TITLE_2">
+      <Text>Aanhoudende droogte</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_TITLE_3">
+      <Text>Ontsteking door spinifex</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_TITLE_4">
+      <Text>Volledig de weg kwijt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_TITLE_5">
+      <Text>Veedrijvers te huur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_TITLE_6">
+      <Text>Door zwerm rozekaketoes naar water geleid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_TITLE_1">
+      <Text>Malariaperikelen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_TITLE_2">
+      <Text>Uitgehongerd door treksprinkhanen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_TITLE_3">
+      <Text>Weggespoeld door stortvloed</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_TITLE_4">
+      <Text>Vastgelopen in het slik</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_TITLE_5">
+      <Text>Yabby's gevangen in een beek</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_TITLE_1">
+      <Text>Verslonden door een zeekrokodil</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_TITLE_2">
+      <Text>Afschuwelijk besmette wonden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_TITLE_3">
+      <Text>Gebeten door een tunnelwebspin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_TITLE_4">
+      <Text>De verkeerde vis gegeten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_TITLE_5">
+      <Text>Verdwaald in het moeras</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_TITLE_6">
+      <Text>Angstaanjagende bunyipgeruchten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_TITLE_1">
+      <Text>Besmet met draadwormen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_TITLE_2">
+      <Text>Te veel water te snel gedronken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_TITLE_3">
+      <Text>Bijna-muiterij afgewend</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_TITLE_4">
+      <Text>Op krachten gekomen bij een billabong</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_TITLE_5">
+      <Text>Vredig hersteld</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_TITLE_1">
+      <Text>Alles is hier giftig</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_TITLE_2">
+      <Text>Een kasuaris laten schrikken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_TITLE_3">
+      <Text>Getroffen door knokkelkoorts</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_TITLE_4">
+      <Text>Geplaagd door een zwerm stekende mieren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_TITLE_5">
+      <Text>Wetenschappelijk raadsel ontdekt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_TITLE_1">
+      <Text>Geïrriteerde bruine slang</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_TITLE_2">
+      <Text>Brandhout van een gomboom gestookt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_TITLE_3">
+      <Text>Territoriale emoe boos gemaakt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_TITLE_4">
+      <Text>Valse geruchten over valberen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_TITLE_5">
+      <Text>Legsel van emoe-eieren gevonden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_1">
+      <Text>Ongelukkige val</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_2">
+      <Text>Getroffen door scheurbuik</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_3">
+      <Text>Onenigheid over de richting</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_4">
+      <Text>Vergeten de paarden vast te zetten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_5">
+      <Text>Een kortere weg ontdekt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_6">
+      <Text>Bevoorraad door een Aboriginal-clan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_7">
+      <Text>Dingospoor gevolgd</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_8">
+      <Text>Ruzie met rivaliserende ontdekkingsreizigers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_9">
+      <Text>Fouten in de kaarten ontdekt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_10">
+      <Text>Een schat!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_11">
+      <Text>Aboriginal-gidsen te huur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_12">
+      <Text>Aboriginals onbedoeld beledigd</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_13">
+      <Text>Per ongeluk een bosbrand veroorzaakt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_14">
+      <Text>Migratie van Aboriginals</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_15">
+      <Text>Vruchteloos gesprek met Aboriginals</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_DESCRIPTION_1">
+      <Text>Wat begon als een verfrissende duik in zee, eindigde in een tragedie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_DESCRIPTION_2">
+      <Text>Zo'n teer ding, vol vloeibare pijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_DESCRIPTION_3">
+      <Text>Achter de prachtige buitenkant zit een kleine, giftige harpoen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_DESCRIPTION_4">
+      <Text>Hij rolde vanuit zee binnen, dikker dan kanonnenrook.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_DESCRIPTION_5">
+      <Text>Zij kenden de lokale wateren en vingen lokale vis. Wij geen van beide.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_DESCRIPTION_6">
+      <Text>Hoe vissen ze vanaf de rotsen zonder uit te glijden? Een raadsel!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_DESCRIPTION_7">
+      <Text>Het was een prachtige vondst. Genoeg voor een hele nederzetting.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_DESCRIPTION_1">
+      <Text>De paarden stierven als eerste, ijlend van de dorst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_DESCRIPTION_2">
+      <Text>Vroege kolonisten lieten ze achter, en sindsdien zijn ze verwilderd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_DESCRIPTION_3">
+      <Text>In dat zongeblakerde land lijkt alles op elkaar. Zelfs slangen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_DESCRIPTION_4">
+      <Text>Het ging overal in zitten. Dagen later lieten we nog een spoor na.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_DESCRIPTION_5">
+      <Text>We vonden een eiland van leven in die vervloekte woestenij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_DESCRIPTION_6">
+      <Text>Je moet het begrijpen. We moesten wel, om te overleven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_DESCRIPTION_1">
+      <Text>Ze namen ons eten mee, maar lieten water achter. Dieven, geen moordenaars.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_DESCRIPTION_2">
+      <Text>Het brandde heter dan een gieterij. Wenkbrauwen geschroeid, huid verzengd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_DESCRIPTION_3">
+      <Text>Ze zaten ons dagenlang op de hielen en doodden ten slotte een verdwaald lastdier.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_DESCRIPTION_4">
+      <Text>De pijn trok als hete kolen door onze ingewanden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_DESCRIPTION_5">
+      <Text>Ze bouwden een nieuw leven op, daar in de bush.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_DESCRIPTION_6">
+      <Text>Rondtrekkende boeren zochten vast werk, afhankelijk van het seizoen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_DESCRIPTION_1">
+      <Text>Het was onze pech dat we ons kamp in de baan ervan hadden opgeslagen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_DESCRIPTION_2">
+      <Text>Schamele dekens hielden de kille bergwind niet tegen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_DESCRIPTION_3">
+      <Text>Achteraf hadden we ze verder van de rand moeten neerzetten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_DESCRIPTION_4">
+      <Text>Wat een veelbelovende kortere weg leek, werd een dag verspilde moeite.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_DESCRIPTION_5">
+      <Text>Velen zochten wijd en zijd naar goudvelden. Weinigen vonden echt fortuin.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_DESCRIPTION_6">
+      <Text>Een beschutte bron gaf ons zoveel water als we konden dragen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_DESCRIPTION_1">
+      <Text>Te onzer verdediging: we wilden weten wat hij in zijn buidel had.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_DESCRIPTION_2">
+      <Text>Gulzige planten zien liever ons van dorst sterven dan zichzelf.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_DESCRIPTION_3">
+      <Text>De bladpunten braken af in ons vlees toen we erlangs streken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_DESCRIPTION_4">
+      <Text>In dat eindeloos eentonige land raakten we makkelijk de weg kwijt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_DESCRIPTION_5">
+      <Text>Het was eenzaam en zwaar werk, maar dat deerde hen niet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_DESCRIPTION_6">
+      <Text>We trokken naar waar ze neerstreken. Prachtige vogels. Beetje wildsmaak.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_DESCRIPTION_1">
+      <Text>Er waren genoeg muggen om de hemel te verduisteren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_DESCRIPTION_2">
+      <Text>Ze vraten alles in het landschap op waar wij van hadden kunnen leven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_DESCRIPTION_3">
+      <Text>Wie geen hogere grond wist te bereiken, kon zomaar verdwijnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_DESCRIPTION_4">
+      <Text>Een paar laarzen en kousen gingen in de drek verloren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_DESCRIPTION_5">
+      <Text>Gekookt zijn ze eetbaar, op de schaal na.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_DESCRIPTION_1">
+      <Text>Er klonk geen geluid, geen schreeuw. Alleen een rimpeling in het water.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_DESCRIPTION_2">
+      <Text>Die vervloekte bromvliegen waren vrijwel zeker de schuldigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_DESCRIPTION_3">
+      <Text>Hoe kleiner het beest, hoe sterker het gif. Meestal.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_DESCRIPTION_4">
+      <Text>Niet alle vissen zijn om te eten. En die al helemaal niet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_DESCRIPTION_5">
+      <Text>Het terrein lijkt in de loop van de dag te verschuiven. Speling van het licht?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_DESCRIPTION_6">
+      <Text>Er is geen twijfel dat een bosgeest ons in dat moeras heeft beslopen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_DESCRIPTION_1">
+      <Text>Zelfs het zuiverste water van de outback is gevaarlijk voor de darmen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_DESCRIPTION_2">
+      <Text>Na zo'n lange tijd zonder water leidt dorst tot slechte keuzes.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_DESCRIPTION_3">
+      <Text>Ze weigerden de oase te verlaten. Het liep bijna op een gevecht uit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_DESCRIPTION_4">
+      <Text>De eenzame drinkplaats beurde ons op.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_DESCRIPTION_5">
+      <Text>Een heerlijke dag. Kon die maar tegen alle andere opwegen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_DESCRIPTION_1">
+      <Text>Elk insect, dier, bloem, wortel of liaan had ons kunnen doden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_DESCRIPTION_2">
+      <Text>Te bedenken dat we lachten toen hij voor het eerst opsprong en trapte.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_DESCRIPTION_3">
+      <Text>De koorts duurde een tijdje, tot een wond het lot bezegelde.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_DESCRIPTION_4">
+      <Text>We hadden de bijzondere pech dat we ons bed op mierenhopen hadden gespreid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_DESCRIPTION_5">
+      <Text>Er zijn wonderen te vinden in dit vreemde woud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_DESCRIPTION_1">
+      <Text>Hij toonde zijn boosaardige aard door zonder goede reden toe te slaan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_DESCRIPTION_2">
+      <Text>We zagen de explosie niet aankomen. Sommigen dachten aan een kanonaanval.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_DESCRIPTION_3">
+      <Text>Zijn felle gepik overviel ons.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_DESCRIPTION_4">
+      <Text>We zijn nooit een vleesetende koala tegengekomen. Wij waren de gelukkigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_DESCRIPTION_5">
+      <Text>Rauw gegeten had de dooier de structuur van stierenballen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_1">
+      <Text>Een kreupel rijdier kun je desnoods afschieten. Een mens niet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_2">
+      <Text>De huid liet los van je gehemelte. Zeer onaangenaam.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_3">
+      <Text>Barre omstandigheden en korte lontjes leiden vaak tot gekibbel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_4">
+      <Text>In de stad een foutje. In de outback wat meer dan dat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_5">
+      <Text>Een onopvallend pad bleek soms veelbelovend.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_6">
+      <Text>Gelukkig voor ons is niet de hele bush verstoken van menselijk leven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_7">
+      <Text>De dingo's trokken naar water en prooi. Volg altijd de lokale bewoners.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_8">
+      <Text>Velen wilden de ontdekkingen graag zelf opeisen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_9">
+      <Text>Misschien hadden ze gelijk. Perspectief is iets vreemds in de outback.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_10">
+      <Text>Jammer dat het op het lijk van een mislukte ontdekkingsreiziger lag.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_11">
+      <Text>We konden onze groep splitsen om meer terrein te bestrijken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_12">
+      <Text>Veel later begrepen we dat het een zware belediging voor de clan was.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_13">
+      <Text>We hadden toen geen idee hoe ver het zou komen. Veel te ver.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_14">
+      <Text>Slechte omstandigheden dwongen hen elders hun geluk te zoeken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_15">
+      <Text>Hun eerdere ontmoetingen met buitenstaanders waren kennelijk slecht verlopen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_JOURNAL_1">
+      <Text>Naar zee gesleurd, vermoedelijk verdronken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_JOURNAL_2">
+      <Text>Op parende kwallen getrapt. Amputatie mislukt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_JOURNAL_3">
+      <Text>Hield kegelschelp tegen oor. Hoorde de zee niet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_JOURNAL_4">
+      <Text>Zicht nihil. Geen vooruitgang.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_JOURNAL_5">
+      <Text>Geruild voor vers voedsel en water.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_JOURNAL_6">
+      <Text>Prettige lui, die graag willen werken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_JOURNAL_7">
+      <Text>Een ware hoorn des overvloeds. Locatie genoteerd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_JOURNAL_1">
+      <Text>Om te overleven zijn we aangewezen op ons eigen water.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_JOURNAL_2">
+      <Text>Vertrapt. Verblind door dromedarisspuug. Moreel laag.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_JOURNAL_3">
+      <Text>In de kuit gebeten. Longen sloten zich kort daarna.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_JOURNAL_4">
+      <Text>Zicht nihil. Speeksel modderig. Geen vooruitgang.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_JOURNAL_5">
+      <Text>Welkome verlichting in zicht. Locatie genoteerd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_JOURNAL_6">
+      <Text>Proviand aangevuld. Moreel laag.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_JOURNAL_1">
+      <Text>Tanden kwijtgeraakt bij de eerste vuistslagen. Proviand ook kwijt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_JOURNAL_2">
+      <Text>Kon geen resten onderscheiden in de as. We trekken verder.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_JOURNAL_3">
+      <Text>Eindeloos gehuil. Vier nachten zonder slaap. Moreel laag.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_JOURNAL_4">
+      <Text>Uitgedroogd. Gedemoraliseerd. Te zwak om te reizen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_JOURNAL_5">
+      <Text>Gevoed en bevoorraad. Moreel hoog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_JOURNAL_6">
+      <Text>Kaart naar dichtstbijzijnde nederzetting gegeven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_JOURNAL_1">
+      <Text>Medische voorraden kwijt. Verwondingen blijven, slecht behandeld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_JOURNAL_2">
+      <Text>Bevriezing. We moeten verder voor het ons allemaal treft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_JOURNAL_3">
+      <Text>Bergingspoging mislukt. Hongerig, gewond, gedemoraliseerd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_JOURNAL_4">
+      <Text>Pas liep dood. Teruggekeerd naar vorige kampplaats.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_JOURNAL_5">
+      <Text>Goudzoekers naar dichtstbijzijnde koloniale mijnkantoor verwezen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_JOURNAL_6">
+      <Text>Beschut en bevoorraad. Genoeg te vinden. Moreel hoog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_JOURNAL_1">
+      <Text>Herhaaldelijke trappen leidden tot orgaanschade, gevolgd door de dood.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_JOURNAL_2">
+      <Text>Land uitgedroogd. Expeditie ook. Voorwaarts.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_JOURNAL_3">
+      <Text>Spinifexpollen zijn in dit terrein niet te vermijden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_JOURNAL_4">
+      <Text>Voor de middag al twee keer het pad van gisteren gekruist. Moreel laag.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_JOURNAL_5">
+      <Text>De dichtstbijzijnde veehouderij heeft er straks veedrijvers bij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_JOURNAL_6">
+      <Text>Waterzakken en buiken tot barstens toe gevuld. Moreel hoog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_JOURNAL_1">
+      <Text>Eindeloze koorts. Herstellen onhaalbaar. Moreel laag.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_JOURNAL_2">
+      <Text>Voedsel zoeken levert niets op. Buikriem aangehaald. Moreel laag.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_JOURNAL_3">
+      <Text>'s Nachts uit het kamp gespoeld, vermoedelijk dood.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_JOURNAL_4">
+      <Text>Nauwelijks vooruitgang. Onder de vliegen. Moreel laag.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_JOURNAL_5">
+      <Text>Schaaldieren gevonden! Proviand aangevuld. Moreel hoog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_JOURNAL_1">
+      <Text>Vertrokken toen we dachten dat hij verzadigd was. Eén keer misgerekend.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_JOURNAL_2">
+      <Text>De getroffene vluchtte gillend het moeras in. Vermoedelijk dood.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_JOURNAL_3">
+      <Text>Wat een verschrikkingen herbergt dit onherbergzame land!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_JOURNAL_4">
+      <Text>Volledige verlamming, gevolgd door een smerige dood.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_JOURNAL_5">
+      <Text>Uren zwaar gereisd. Kamp gevonden. Het onze, van gisteren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_JOURNAL_6">
+      <Text>Bunyipverhaal is duidelijk een smoes. Geen vooruitgang.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_JOURNAL_1">
+      <Text>Jeuk leidde tot infectie. Kan niet slapen of blijven zitten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_JOURNAL_2">
+      <Text>Herstelt naar verwachting van waterziekte. Geen vooruitgang.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_JOURNAL_3">
+      <Text>Het lijkt verstandig onze rustperiode te verlengen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_JOURNAL_4">
+      <Text>Aangename wasbeurt. Moreel hoog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_JOURNAL_5">
+      <Text>Proviand aangevuld. Waterzakken bol. Moreel hoog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_JOURNAL_1">
+      <Text>Weer een dode, oorzaak onbekend, bron ongewoon.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_JOURNAL_2">
+      <Text>Keel doorgesneden door vogel met vlijmscherpe klauwen. Snelle dood.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_JOURNAL_3">
+      <Text>Het is knokkelkoorts. We weten allemaal hoe dit afloopt. Moreel laag.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_JOURNAL_4">
+      <Text>Slaapmatten onbruikbaar. Hele dag de mieren uitgerookt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_JOURNAL_5">
+      <Text>Uitvoerig aantekeningen gemaakt. Wij krijgen het naamrecht!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_JOURNAL_1">
+      <Text>Nogmaals op de gevaren van in het nauw gedreven slangen gewezen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_JOURNAL_2">
+      <Text>Paarden van streek. Brandwonden ingesmeerd. Wenkbrauwen geschroeid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_JOURNAL_3">
+      <Text>Oog kwijt. Oogkas ontstoken. Slachtoffer emoebout aangeboden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_JOURNAL_4">
+      <Text>Een dag verloren aan klinkklare onzin. Ik ben omringd door dwazen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_JOURNAL_5">
+      <Text>Proviand aangevuld. Moreel hoog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_1">
+      <Text>Ernstig letsel door de grillen van het terrein.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_2">
+      <Text>Dringend behoefte aan goede proviand.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_3">
+      <Text>Het kwam tot klappen, sommige flink. Moreel laag.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_4">
+      <Text>Met klem op de noodzaak van vastzetten gewezen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_5">
+      <Text>Verborgen pad gevonden om de reis van morgen te bespoedigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_6">
+      <Text>Geruild voor vers voedsel en water. Steeds voorwaarts.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_7">
+      <Text>Billabong gevonden, dingo's verjaagd, water aangevuld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_8">
+      <Text>Uiteindelijk overeenstemming over gedeeld naamrecht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_9">
+      <Text>Nog wat verkenning nodig. Locatie genoteerd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_10">
+      <Text>Belofte van beloning heeft de groep enthousiast gemaakt. Moreel hoog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_11">
+      <Text>Wat een geluk! Ons fortuin is nu verdubbeld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_12">
+      <Text>Haastig vertrokken om verdere ergernis te vermijden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_13">
+      <Text>Vonken van het kampvuur waren het begin. Vluchtten voor ons leven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_14">
+      <Text>Clan naar dichtstbijzijnde nederzetting verwezen. Voorwaarts.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_15">
+      <Text>Ruil geweigerd, ondanks verzekeringen. Kort daarna vertrokken.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

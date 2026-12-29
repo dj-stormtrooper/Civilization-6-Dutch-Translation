@@ -1,0 +1,653 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_ANANSI_NAME">
+      <Text>Anansi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_ANANSI_DESCRIPTION">
+      <Text>Halfgod en reiziger uit de Afrikaanse folklore, bekend om zijn scherpzinnigheid en listen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_ARTHUR_NAME">
+      <Text>Arthur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_ARTHUR_DESCRIPTION">
+      <Text>Koning en stichter van de Ridders van de Ronde Tafel, bekend om zijn deugd en ridderlijkheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_BEOWULF_NAME">
+      <Text>Beowulf</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_BEOWULF_DESCRIPTION">
+      <Text>Machtige krijger uit het hoge noorden, bekend om zijn kracht en moed in het tweegevecht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_HERCULES_NAME">
+      <Text>Hercules</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_HERCULES_DESCRIPTION">
+      <Text>Halfgod met bovenmenselijke kracht, bekend om zijn beroemde werken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_HIMIKO_NAME">
+      <Text>Himiko</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_HIMIKO_DESCRIPTION">
+      <Text>Sjamaankoningin van het oude Japan, bekend om haar wijsheid en mystieke kracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_HIPPOLYTA_NAME">
+      <Text>Hippolyta</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_HIPPOLYTA_DESCRIPTION">
+      <Text>Krijgerskoningin van de Amazonen, bekend om haar leiderschap en krijgskunst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_HUNAHPU_NAME">
+      <Text>Hunahpu en Xbalanque</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_HUNAHPU_DESCRIPTION">
+      <Text>Legendarische atleten en helden van de Maya's, bekend om hun macht over de dood en de onderwereld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_OYA_NAME">
+      <Text>Oya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_OYA_DESCRIPTION">
+      <Text>Orisja van wind, storm en bliksem, bekend om haar enorme kracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_MAUI_NAME">
+      <Text>Maui</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_MAUI_DESCRIPTION">
+      <Text>Halfgod en held uit de Polynesische mythologie, bekend om zijn heldendaden en geschenken aan de mensheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_MULAN_NAME">
+      <Text>Mulan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_MULAN_DESCRIPTION">
+      <Text>Toegewijde en bekwame krijger, bekend om haar toewijding en trouw.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_SINBAD_NAME">
+      <Text>Sinbad</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_SINBAD_DESCRIPTION">
+      <Text>[COLOR_LIGHTBLUE]Zeeheld.[ENDCOLOR] Avonturier en gelukzoeker, bekend om zijn vreemde en wonderbaarlijke reizen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_WUKONG_NAME">
+      <Text>Sun Wukong</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_HERO_WUKONG_DESCRIPTION">
+      <Text>De Apenkoning, held van het oude China, bekend om zijn sluwheid en onsterfelijkheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_QUESTING_KNIGHT_NAME">
+      <Text>Dolende ridder</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_QUESTING_KNIGHT_DESCRIPTION">
+      <Text>Zware cavalerie. Een van Arthurs uitverkoren ridders, gesterkt door zijn opdracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HERO_CLASS_NAME">
+      <Text>Held</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HERO_ABILITY_COMBAT_STRENGTH_AOE_NAME">
+      <Text>Inspirerend</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HERO_ABILITY_COMBAT_STRENGTH_AOE">
+      <Text>+5 [ICON_Strength] gevechtskracht voor alle eenheden binnen 2 gebiedsdelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HERO_COMBAT_STRENGTH_UNIT_MODIFIER">
+      <Text>+{1_Amount} [ICON_Strength] gevechtsbonus van een inspirerende held in de buurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_HIPPOLYTA_HEAL_PER_TURN_NAME">
+      <Text>Hippolyta's gunst</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MODIFIER_HIPPOLYTA_HEAL_PER_TURN">
+      <Text>Hippolyta geneest elke beurt automatisch {1_Amount} HP.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_HUNAHPU_RESURRECT_KILL_NAME">
+      <Text>De wederopstanding van de tweeling</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MODIFIER_HUNAHPU_RESURRECT_KILL">
+      <Text>Elke gewone landeenheid die door Hunahpu en Xbalanque wordt gedood, herrijst onder jouw bevel met volledige HP en verplaatsing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MULAN_STRENGTH_PER_TURN_NAME">
+      <Text>Mulans toewijding</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MODIFIER_MULAN_STRENGTH_PER_TURN">
+      <Text>Mulan krijgt elke beurt {1_Amount} [ICON_Strength] gevechtskracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_MULAN_FORTIFY_NAME">
+      <Text>Mulans trots</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MODIFIER_MULAN_FORTIFY">
+      <Text>Mulan verschanst zich aan het einde van elke beurt automatisch volledig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_WUKONG_STEALTH_NAME">
+      <Text>Sun Wukongs vermomming</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MODIFIER_WUKONG_STEALTH">
+      <Text>Sun Wukong is verborgen, tenzij hij naast een vijandelijke eenheid staat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_WUKONG_LIFESPAN_NAME">
+      <Text>Sun Wukongs onsterfelijkheid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_WUKONG_LIFESPAN">
+      <Text>Sun Wukong heeft een veel langere [ICON_Lifespan] levensduur.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SINBAD_GOLD_FOR_DISCOVERY_NAME">
+      <Text>Sinbads reizen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MODIFIER_SINBAD_GOLD_FOR_DISCOVERY">
+      <Text>Sinbad verdient {1_GoldReward} [ICON_GOLD] goud telkens als hij een continent of natuurlijk wonder ontdekt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SINBAD_OCEAN_VALID_TERRAIN_NAME">
+      <Text>Navigator</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_SINBAD_OCEAN_VALID_TERRAIN">
+      <Text>Kan oceaangebiedsdelen betreden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MODIFIER_TRAIT_SUMERIA_HEROES_LIFESPAN">
+      <Text>Alle helden hebben een {1_Amount} langere [ICON_Lifespan] levensduur.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MODIFIER_TRAIT_SUMERIA_HEROES_FASTER_CLAIM">
+      <Text>{1_Amount}% meer [ICON_Production] productie door heldhaftige queesten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_HERO_IGNORE_FOREST_TERRAIN_COST_NAME">
+      <Text>Behendig</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_HERO_IGNORE_FOREST_TERRAIN_COST">
+      <Text>Negeert straffen op [ICON_Movement] verplaatsing in bossen en regenwoud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_HERO_IGNORE_HILLS_TERRAIN_COST_NAME">
+      <Text>Taai</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_HERO_IGNORE_HILLS_TERRAIN_COST">
+      <Text>Negeert straffen op [ICON_Movement] verplaatsing in heuvels.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_HERO_IGNORE_ALL_TERRAIN_COST_NAME">
+      <Text>Snel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_HERO_IGNORE_ALL_TERRAIN_COST">
+      <Text>Negeert alle terreinstraffen op [ICON_Movement] verplaatsing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_HERO_ENTER_FOREIGN_LANDS_NAME">
+      <Text>Diplomatiek</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ABILITY_HERO_ENTER_FOREIGN_LANDS_MODIFIER">
+      <Text>Kan buitenlands gebied betreden als je niet in oorlog bent.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MODIFIER_ORACLE_RECALL_FAITH_COST_DISCOUNT">
+      <Text>{1_Amount} [ICON_Faith] geloof om helden terug te roepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_KILL_WEAKER_UNIT_DESCRIPTION">
+      <Text>Beowulfs uitdaging</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_KILL_WEAKER_UNIT_HELP">
+      <Text>Kies een aangrenzende vijandelijke eenheid met minder [ICON_Strength] gevechtskracht dan Beowulf. Beowulf vernietigt het doelwit onmiddellijk. Kost 1 lading en 1 [ICON_MOVEMENT] verplaatsing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_TRANSFORM_UNIT_DESCRIPTION">
+      <Text>Arthurs ridderslag</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_TRANSFORM_UNIT_HELP">
+      <Text>Kies een aangrenzende militaire landeenheid van jezelf. Arthur verandert de eenheid in een dolende ridder: een unieke zware cavalerie-eenheid met meer [ICON_Strength] gevechtskracht en een [ICON_Lifespan] levensduur van {1_LifespanVal}. Kost 1 lading en 1 [ICON_MOVEMENT] verplaatsing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_RESOURCE_INSPIRE_DESCRIPTION">
+      <Text>Anansi's listen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_RESOURCE_INSPIRE_HELP">
+      <Text>Gebruik dit op een bonushulpbron of luxe hulpbron. Anansi verbruikt de hulpbron en levert {1_ScienceReward} [ICON_SCIENCE] wetenschap en {2_CultureReward} [ICON_CULTURE] cultuur op. Een aanwezige verbetering wordt vernietigd. Kost 1 lading en beëindigt de beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_COMPLETE_DISTRICT_DESCRIPTION">
+      <Text>Hercules' werk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_COMPLETE_DISTRICT_HELP">
+      <Text>Gebruik dit op een eigen wijk in aanbouw. Hercules voltooit de bouw van de wijk onmiddellijk. Kost 2 ladingen en beëindigt de beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_DESTROY_DEVELOPMENT_DESCRIPTION">
+      <Text>Hercules' razernij</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_DESTROY_DEVELOPMENT_HELP">
+      <Text>Gebruik dit op een vijandelijke wijk. Hercules vernietigt alle aanwezige gebouwen en plundert de wijk. Kost 1 lading en beëindigt de beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_GRANT_ENVOY_DESCRIPTION">
+      <Text>Himiko's betovering</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_GRANT_ENVOY_HELP">
+      <Text>Kies een aangrenzende stadstaat. Himiko plaatst daar onmiddellijk 1 gratis [ICON_Envoy] gezant. Als je er al suzerein bent, levert Himiko ook {1_FaithChange} [ICON_FAITH] geloof op. Kost 1 lading en beëindigt de beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FORCE_LEVY_MILITARY_DESCRIPTION">
+      <Text>Himiko's heerschappij</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FORCE_LEVY_MILITARY_HELP">
+      <Text>Gebruik dit in het gebied van een stadstaat waarvan je suzerein bent. Himiko vordert onmiddellijk en gratis de krijgsmacht van de stadstaat. Kost 1 lading en beëindigt de beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_RESTORE_UNIT_MOVES_DESCRIPTION">
+      <Text>Hippolyta's bevel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_RESTORE_UNIT_MOVES_HELP">
+      <Text>Kies een aangrenzende bevriende eenheid die zich deze beurt heeft verplaatst of heeft aangevallen. Hippolyta herstelt onmiddellijk de verplaatsing en aanvallen van de eenheid. Eén keer per beurt te gebruiken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_NAVAL_GOLD_RAID_DESCRIPTION">
+      <Text>Sinbads fortuin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_NAVAL_GOLD_RAID_HELP">
+      <Text>Kies een aangrenzende vijandelijke zeevarende eenheid of barbaarse buitenpost. Het doelwit wordt opgeruimd of loopt 50% schade op, en Sinbad krijgt onmiddellijk {1_GoldReward} [ICON_GOLD] goud. Kost 1 lading en beëindigt de beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_CREATE_RANDOM_RESOURCE_DESCRIPTION">
+      <Text>Maui's uitvindingen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_CREATE_RANDOM_RESOURCE_HELP">
+      <Text>Gebruik dit op een leeg gebiedsdeel zonder eigenaar. Maui maakt er een willekeurige bonushulpbron of luxe hulpbron. Kost 1 lading en beëindigt de beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_AREA_DAMAGE_HEAL_DESCRIPTION">
+      <Text>Oya's storm</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_AREA_DAMAGE_HEAL_HELP">
+      <Text>Beschadigt alle aangrenzende vijanden en geneest alle aangrenzende eigen eenheden met {1_DamageAmount}. Kost 1 lading en beëindigt de beurt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_DISCOVER_NEXT_HERO_NAME">
+      <Text>Heldenverhalen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_DISCOVER_NEXT_HERO_SHORT_NAME">
+      <Text>Heldenverhalen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_DISCOVER_NEXT_HERO_DESCRIPTION">
+      <Text>Ontdek een nieuwe held.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_ANANSI_NAME">
+      <Text>Toewijding aan Anansi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_ANANSI_SHORT_NAME">
+      <Text>Toewijding aan Anansi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_ANANSI_DESCRIPTION">
+      <Text>Wijd deze stad aan de held Anansi. Bij voltooiing verschijnt Anansi in het stadscentrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_ARTHUR_NAME">
+      <Text>Toewijding aan Arthur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_ARTHUR_SHORT_NAME">
+      <Text>Toewijding aan Arthur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_ARTHUR_DESCRIPTION">
+      <Text>Wijd deze stad aan de held Arthur. Bij voltooiing verschijnt Arthur in het stadscentrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_BEOWULF_NAME">
+      <Text>Toewijding aan Beowulf</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_BEOWULF_SHORT_NAME">
+      <Text>Toewijding aan Beowulf</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_BEOWULF_DESCRIPTION">
+      <Text>Wijd deze stad aan de held Beowulf. Bij voltooiing verschijnt Beowulf in het stadscentrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_HERCULES_NAME">
+      <Text>Toewijding aan Hercules</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_HERCULES_SHORT_NAME">
+      <Text>Toewijding aan Hercules</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_HERCULES_DESCRIPTION">
+      <Text>Wijd deze stad aan de held Hercules. Bij voltooiing verschijnt Hercules in het stadscentrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_HIMIKO_NAME">
+      <Text>Toewijding aan Himiko</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_HIMIKO_SHORT_NAME">
+      <Text>Toewijding aan Himiko</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_HIMIKO_DESCRIPTION">
+      <Text>Wijd deze stad aan de held Himiko. Bij voltooiing verschijnt Himiko in het stadscentrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_HIPPOLYTA_NAME">
+      <Text>Toewijding aan Hippolyta</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_HIPPOLYTA_SHORT_NAME">
+      <Text>Toewijding aan Hippolyta</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_HIPPOLYTA_DESCRIPTION">
+      <Text>Wijd deze stad aan de held Hippolyta. Bij voltooiing verschijnt Hippolyta in het stadscentrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_HUNAHPU_NAME">
+      <Text>Toewijding aan Hunahpu en Xbalanque</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_HUNAHPU_SHORT_NAME">
+      <Text>Toewijding aan Hunahpu en Xbalanque</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_HUNAHPU_DESCRIPTION">
+      <Text>Wijd deze stad aan de heldentweeling Hunahpu en Xbalanque. Bij voltooiing verschijnen Hunahpu en Xbalanque in het stadscentrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_OYA_NAME">
+      <Text>Toewijding aan Oya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_OYA_SHORT_NAME">
+      <Text>Toewijding aan Oya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_OYA_DESCRIPTION">
+      <Text>Wijd deze stad aan de held Oya. Bij voltooiing verschijnt Oya in het stadscentrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_MAUI_NAME">
+      <Text>Toewijding aan Maui</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_MAUI_SHORT_NAME">
+      <Text>Toewijding aan Maui</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_MAUI_DESCRIPTION">
+      <Text>Wijd deze stad aan de held Maui. Bij voltooiing verschijnt Maui in het stadscentrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_MULAN_NAME">
+      <Text>Toewijding aan Mulan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_MULAN_SHORT_NAME">
+      <Text>Toewijding aan Mulan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_MULAN_DESCRIPTION">
+      <Text>Wijd deze stad aan de held Mulan. Bij voltooiing verschijnt Mulan in het stadscentrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_SINBAD_NAME">
+      <Text>Toewijding aan Sinbad</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_SINBAD_SHORT_NAME">
+      <Text>Toewijding aan Sinbad</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_SINBAD_DESCRIPTION">
+      <Text>Wijd deze stad aan de held Sinbad. Bij voltooiing verschijnt Sinbad in het stadscentrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_WUKONG_NAME">
+      <Text>Toewijding aan Sun Wukong</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_WUKONG_SHORT_NAME">
+      <Text>Toewijding aan Sun Wukong</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PROJECT_CREATE_HERO_WUKONG_DESCRIPTION">
+      <Text>Wijd deze stad aan de held Sun Wukong. Bij voltooiing verschijnt Sun Wukong in het stadscentrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORKOBJECT_HERO">
+      <Text>[ICON_GreatWork_HeroRelic] Heldenrelikwie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_SYMBOL_ANANSI_NAME">
+      <Text>Trommels van Anansi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_EPIC_ANANSI_NAME">
+      <Text>Epos van Anansi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_SYMBOL_ARTHUR_NAME">
+      <Text>Kelk van Arthur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_EPIC_ARTHUR_NAME">
+      <Text>Epos van Arthur</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_SYMBOL_BEOWULF_NAME">
+      <Text>Zwaard van Beowulf</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_EPIC_BEOWULF_NAME">
+      <Text>Epos van Beowulf</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_SYMBOL_HERCULES_NAME">
+      <Text>Knots van Hercules</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_EPIC_HERCULES_NAME">
+      <Text>Epos van Hercules</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_SYMBOL_HIMIKO_NAME">
+      <Text>Kroon van Himiko</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_EPIC_HIMIKO_NAME">
+      <Text>Epos van Himiko</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_SYMBOL_HIPPOLYTA_NAME">
+      <Text>Gordel van Hippolyta</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_EPIC_HIPPOLYTA_NAME">
+      <Text>Epos van Hippolyta</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_SYMBOL_HUNAHPU_NAME">
+      <Text>Mantels van de heldentweeling</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_EPIC_HUNAHPU_NAME">
+      <Text>Epos van de heldentweeling</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_SYMBOL_OYA_NAME">
+      <Text>Mes van Oya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_EPIC_OYA_NAME">
+      <Text>Epos van Oya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_SYMBOL_MAUI_NAME">
+      <Text>Fakkel van Maui</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_EPIC_MAUI_NAME">
+      <Text>Epos van Maui</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_SYMBOL_MULAN_NAME">
+      <Text>Harnas van Mulan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_EPIC_MULAN_NAME">
+      <Text>Epos van Mulan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_SYMBOL_SINBAD_NAME">
+      <Text>Kompas van Sinbad</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_EPIC_SINBAD_NAME">
+      <Text>Epos van Sinbad</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_SYMBOL_WUKONG_NAME">
+      <Text>Staf van Sun Wukong</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREATWORK_HERO_EPIC_WUKONG_NAME">
+      <Text>Epos van Sun Wukong</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_NAME_FOR_HERO">
+      <Text>{1_BuildingName} van {2_HeroName}</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_NO_TARGETS">
+      <Text>Geen doelwitten beschikbaar</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_HERO_FAILURE_NOT_ENOUGH_CHARGES">
+      <Text>Niet genoeg actieladingen over</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_HERO_FAILURE_REQUIRES_FULL_MOVEMENT">
+      <Text>Vereist volledige verplaatsing</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_HERO_FAILURE_NO_MOVES">
+      <Text>Geen verplaatsing over</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_ONCE_PER_TURN">
+      <Text>Deze beurt al gebruikt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_OWNED_PLOT">
+      <Text>Kan niet worden gebruikt op een gebiedsdeel dat een eigenaar heeft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_USED_CITY">
+      <Text>Deze vaardigheid is al gebruikt in {1_CityName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_USED_FEATURE">
+      <Text>Deze vaardigheid is hier al gebruikt: {1_FeatureName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_DISTRICT_AT_WAR">
+      <Text>Kan niet worden gebruikt op een wijk van een stad waarmee we in oorlog zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_CITY_AT_WAR">
+      <Text>Kan niet worden gebruikt op een stad waarmee we in oorlog zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_NO_LEVY_AVAILABLE">
+      <Text>Deze stadstaat heeft geen eenheden om te vorderen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_NOT_IN_SUZERAIN_TERRITORY">
+      <Text>Moet in het gebied van een stadstaat staan waarvan je suzerein bent.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_LEVY_ACTIVE">
+      <Text>De krijgsmacht van deze stadstaat is al gevorderd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_NOT_SUZERAIN_OF_CITY">
+      <Text>Je bent geen suzerein van {1_CityName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_NOT_ON_INCOMPLETE_DISTRICT">
+      <Text>Moet worden gebruikt op een wijk in aanbouw.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_NOT_ON_DISTRICT">
+      <Text>Moet worden gebruikt op een wijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_NOT_ON_DEVELOPMENT">
+      <Text>Moet worden gebruikt op een wijk of verbetering.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_NOT_ON_LUXURY_OR_BONUS_RESOURCE">
+      <Text>Moet worden gebruikt op een luxe hulpbron of bonushulpbron.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_DISTRICT_PILLAGED">
+      <Text>Deze wijk is al geplunderd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_ON_CITY_CENTER">
+      <Text>Kan niet worden gebruikt op een stadscentrum.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_ON_RESOURCE">
+      <Text>Kan niet worden gebruikt op een bestaande hulpbron.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_ON_IMPROVEMENT">
+      <Text>Kan niet worden gebruikt op een verbeterd gebiedsdeel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_ON_WONDER">
+      <Text>Kan niet worden gebruikt op een wonder.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_NO_VALID_RESOURCES">
+      <Text>Geen geldige hulpbronnen op deze plek.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_FAILURE_HERO_ON_ALLIED_PLOT">
+      <Text>Kan niet worden gebruikt op een gebiedsdeel van een bondgenoot.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CHOOSE_ARTIFACT_EXPLANATION_HEROIC_RELIC">
+      <Text>Je archeoloog {1_UnitName} heeft een iconisch voorwerp opgegraven dat is achtergelaten door een voorouderlijke held van {2_ActingCiv}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CAN_TRAIN_FAILURE_SAME_ERA">
+      <Text>Helden kunnen maar één keer per tijdperk verschijnen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HERO_DISCOVERED_DESC_GOODY_HUT">
+      <Text>De bewoners van het stamdorp hebben hun mythen en legenden met ons gedeeld. We hebben de {1_HeroName: plural 1?held; other?helden;} [COLOR_LIGHTBLUE]{1_HeroName}[ENDCOLOR] ontdekt!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HERO_DISCOVERED_DESC_PROJECT">
+      <Text>Heldenverhalen hebben legendarische daden onder ons volk bekendgemaakt. We hebben de {1_HeroName: plural 1?held; other?helden;} [COLOR_LIGHTBLUE]{1_HeroName}[ENDCOLOR] ontdekt!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HERO_DISCOVERED_DESC_CITY_STATE">
+      <Text>Nu onze invloed in {2_SourcePlayerName} groeit, deelt men daar mythen en legenden met ons. We hebben de {1_HeroName: plural 1?held; other?helden;} [COLOR_LIGHTBLUE]{1_HeroName}[ENDCOLOR] ontdekt!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HERO_DISCOVERED_DESC_CITY_STATE_SUZERAIN">
+      <Text>Onze suzereiniteit over {2_SourcePlayerName} heeft meer onthuld over de plaatselijke mythen en legenden. We hebben de {1_HeroName: plural 1?held; other?helden;} [COLOR_LIGHTBLUE]{1_HeroName}[ENDCOLOR] ontdekt!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HERO_DISCOVERED_DESC_NEW_CONTINENT">
+      <Text>We hebben het continent {2_ContinentName} ontdekt, en daarmee nieuwe mythen en legenden. We hebben de {1_HeroName: plural 1?held; other?helden;} [COLOR_LIGHTBLUE]{1_HeroName}[ENDCOLOR] ontdekt!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HERO_DISCOVERED_DESC_NATURAL_WONDER">
+      <Text>De ontzagwekkende aanblik van {2_FeatureName} heeft plaatselijke mythen en legenden geïnspireerd. We hebben de {1_HeroName: plural 1?held; other?helden;} [COLOR_LIGHTBLUE]{1_HeroName}[ENDCOLOR] ontdekt!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HERO_DISCOVERED_DESC_ENCOUNTER">
+      <Text>Er staat een legende voor ons! Onze troepen hebben de {1_HeroName: plural 1?held; other?helden;} [COLOR_LIGHTBLUE]{1_HeroName}[ENDCOLOR] persoonlijk ontmoet!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISCOVER_HERO_HELP">
+      <Text>Je kunt deze held opeisen door een project voor heldentoewijding te voltooien in een stad met dit gebouw: [COLOR:Civ6Yellow]{1_OriginBuilding}[ENDCOLOR]. In elke stad is maar één heldentoewijding mogelijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISCOVER_HERO_NAVAL_HELP">
+      <Text>Je kunt deze held opeisen door een project voor heldentoewijding te voltooien in een stad die zeevarende eenheden kan opleiden en dit gebouw heeft: [COLOR:Civ6Yellow]{1_OriginBuilding}[ENDCOLOR]. In elke stad is maar één heldentoewijding mogelijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DISCOVER_CLAIMED_HERO_HELP">
+      <Text>Deze held is al opgeëist door {1_PlayerName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HERO_EXPIRED_MESSAGE">
+      <Text>[ICON_Lifespan] Levensduur van held verstreken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HERO_EXPIRED_DESC">
+      <Text>De [ICON_Lifespan] levensduur van onze {1_UnitName: plural 1?held; other?helden;} [COLOR_LIGHTBLUE]{1_UnitName}[ENDCOLOR] is voorbij. {1_UnitName: plural 1?De held heeft; other?De helden hebben;} ons land verlaten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HERO_KILLED_MESSAGE">
+      <Text>Held gedood</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HERO_KILLED_DESC">
+      <Text>Onze {1_UnitName: plural 1?held; other?helden;} [COLOR_LIGHTBLUE]{1_UnitName}[ENDCOLOR] {1_UnitName: plural 1?is; other?zijn;} in de strijd gevallen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HEROES_HELP_RECALL_DESC">
+      <Text>Als een held is verdwenen of gedood, kun je hem met [ICON_Faith] geloof terugroepen in de stad waar zijn [COLOR:Civ6Yellow]{1_OriginBuilding}[ENDCOLOR] staat.[NEWLINE][NEWLINE]Teruggeroepen helden keren terug met een volledige [ICON_Lifespan] levensduur en alle actieladingen, maar bij elke verschijning kost het terugroepen meer [ICON_Faith] geloof. Helden kunnen één keer per tijdperk worden teruggeroepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOOK_AT_HERO">
+      <Text>Bekijk held</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_DISCOVERED_MESSAGE">
+      <Text>Held ontdekt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_DISCOVERED_SUMMARY">
+      <Text>Je hebt de {1_HeroName: plural 1?held; other?helden;} {1_HeroName} ontdekt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_LOW_LIFESPAN_MESSAGE">
+      <Text>[ICON_Lifespan] Levensduur van held bijna voorbij</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_LOW_LIFESPAN_SUMMARY">
+      <Text>Onze {1_HeroClassName: plural 1?held; other?helden;} {1_HeroClassName} {1_HeroClassName: plural 1?heeft; other?hebben;} minder dan {2_NumTurns} beurten [ICON_Lifespan] levensduur over.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_LOST_LIFESPAN_EXPIRED_MESSAGE">
+      <Text>Held verloren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_LOST_LIFESPAN_EXPIRED_SUMMARY">
+      <Text>De [ICON_Lifespan] levensduur van onze {1_HeroClassName: plural 1?held; other?helden;} {1_HeroClassName} is voorbij. {1_HeroClassName: plural 1?De held behoort; other?De helden behoren;} tot de geschiedenis totdat we genoeg [ICON_Faith] geloof hebben om ze terug te roepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_CAN_PURCHASE_WITH_FAITH_MESSAGE">
+      <Text>Kan held terugroepen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_CAN_PURCHASE_WITH_FAITH_SUMMARY">
+      <Text>Je hebt genoeg [ICON_Faith] geloof verzameld om de {1_HeroClassName: plural 1?held; other?helden;} {1_HeroClassName} terug te roepen in de stad {2_CityName}.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_KILLED_OTHER_MESSAGE">
+      <Text>Held gedood</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_KILLED_OTHER_SUMMARY">
+      <Text>De {1_HeroClassName: plural 1?held; other?helden;} {1_HeroClassName} {1_HeroClassName: plural 1?is; other?zijn;} in de strijd gevallen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_EXPIRED_OTHER_MESSAGE">
+      <Text>Held vertrokken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_EXPIRED_OTHER_SUMMARY">
+      <Text>De [ICON_Lifespan] levensduur van de {1_HeroClassName: plural 1?held; other?helden;} {1_HeroClassName} {1_HeroClassName: plural 1?is; other?is;} voorbij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_CLAIMED_OTHER_MESSAGE">
+      <Text>Held opgeëist</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_CLAIMED_OTHER_SUMMARY">
+      <Text>{1_CivName} heeft de {2_HeroName: plural 1?held; other?helden;} {2_HeroName} opgeëist!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_CLAIMED_OTHER_UNMET_SUMMARY">
+      <Text>Een onbekende speler heeft de {1_HeroName: plural 1?held; other?helden;} {1_HeroName} opgeëist!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_RECALLED_OTHER_MESSAGE">
+      <Text>Held teruggeroepen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_RECALLED_OTHER_SUMMARY">
+      <Text>{1_CivName} heeft de {2_HeroName: plural 1?held; other?helden;} {2_HeroName} teruggeroepen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_CLAIM_FAILED_MESSAGE">
+      <Text>Productie geborgen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HERO_CLAIM_FAILED_SUMMARY">
+      <Text>Je kon de {1_HeroName: plural 1?held; other?helden;} {1_HeroName} niet op tijd opeisen. Wel is {2_Production} [ICON_Production] productie van de poging gered en aan de stad {3_CityName} toegekend.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_TAB_HEROES">
+      <Text>Helden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_HEROES_RECRUITED_STATE">
+      <Text>OPGEËIST DOOR:</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_HEROES_DISCOVERED_STATE">
+      <Text>ONTDEKT</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_HEROES_LOOK_AT_HERO_TT">
+      <Text>Sluit dit venster en selecteer deze held.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_HEROES_LOOK_AT_CITY_TT">
+      <Text>Sluit dit venster en selecteer de stad waar deze overleden held vandaan kwam.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_HEROES_CIVILOPEDIA_ENTRY_TT">
+      <Text>Open het Civilopedia-artikel over deze held.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_HEROES_FAITH_RECALL">
+      <Text>Terugroepen met geloof</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_HEROES_FAITH_RECALL_TT">
+      <Text>Deze held kan worden teruggeroepen voor {1_Faith} [ICON_Faith] geloof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_HEROES_INSUFFICIENT_FAITH_TT">
+      <Text>[COLOR_RED]Niet genoeg [ICON_Faith] geloof om terug te roepen.[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_HEROES_DECEASED">
+      <Text>[COLOR_RED]OVERLEDEN[ENDCOLOR]</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AUSTRALIA_DESCRIPTION">
+      <Text>Australische Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AUSTRALIA_ADJECTIVE">
+      <Text>Australische</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_PERPETUALLY_ON_GUARD_NAME">
+      <Text>Altijd op wacht</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_AGENDA_PERPETUALLY_ON_GUARD_DESCRIPTION">
+      <Text>Houdt van beschavingen die steden bevrijden. Houdt niet van beschavingen die in een oorlog vijandelijke steden bezetten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_AUSTRALIA_LOCATION">
+      <Text>Het Australische continent</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_AUSTRALIA_SIZE">
+      <Text>Ongeveer 7,7 miljoen vierkante km</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_AUSTRALIA_POPULATION">
+      <Text>Ongeveer 24 miljoen (schatting uit 2017)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVINFO_AUSTRALIA_CAPITAL">
+      <Text>Melbourne, nu Canberra</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_ULURU_QUOTE">
+      <Text>"Wat moet dit een groots gezicht zijn in het regenseizoen: watervallen aan alle kanten!"[NEWLINE]– William Gosse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_JOHN_CURTIN_ANY">
+      <Text>We erkennen graag de hechte vriendschap tussen onze landen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_JOHN_CURTIN_ANY">
+      <Text>Ik hoop dat je het begrijpt, maar we kunnen ons op dit moment niet vastleggen op officiële gebaren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_JOHN_CURTIN_ANY">
+      <Text>Ik geloof dat onze vriendschap berust op een gedeeld belang: stabiliteit bewaren en mensen in nood beschermen. Ik hoop dat je het daarmee eens bent.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_JOHN_CURTIN_ANY">
+      <Text>Ik waardeer alles wat je hebt gedaan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_JOHN_CURTIN_ANY">
+      <Text>Een onwelkome wending.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_JOHN_CURTIN_ANY">
+      <Text>We zullen elk middel van verzet inzetten om deze aanval op ons land te stoppen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_JOHN_CURTIN_ANY">
+      <Text>Na grondig beraad staat Australië op een kruispunt. Bereid je voor, het is oorlog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_JOHN_CURTIN_ANY">
+      <Text>Australië heeft de delegatie die je naar onze hoofdstad stuurde hartelijk ontvangen. Ik ben van plan haar persoonlijk te ontmoeten om onze nieuwste plannen te bespreken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_JOHN_CURTIN_ANY">
+      <Text>Ik sla je delegatie beleefd af.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_JOHN_CURTIN_ANY">
+      <Text>Ik heb een handelsdelegatie naar je gebied gestuurd met een kleine selectie vlees van onze veehouders. Ik hoop dat je haar met mijn oprechte dank wilt ontvangen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_JOHN_CURTIN_ANY">
+      <Text>Je laster over Australië en zijn volk zal overal bekend zijn als je verzwakte land instort!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_JOHN_CURTIN_ANY">
+      <Text>Je verwerpelijke woorden en daden kunnen je volk alleen maar naar onwetendheid en armoede leiden. (Veroordeelt je).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_JOHN_CURTIN_ANY">
+      <Text>John Curtin. Ik spreek als premier namens het volk van Australië. We zoeken gelijkgestemde bondgenoten in de strijd tegen de oorlogshitsers.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_JOHN_CURTIN_ANY">
+      <Text>Als het je schikt, nodig ik je uit om onze dichtstbijzijnde stad te bezoeken. Kunnen we je misschien verleiden met geroosterde macadamianoten?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_JOHN_CURTIN_ANY">
+      <Text>Natuurlijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_JOHN_CURTIN_ANY">
+      <Text>Een uitwisseling van kennis, misschien de verhalen van onze hoofdsteden, zou onze prille vriendschap veel goed doen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_JOHN_CURTIN_ANY">
+      <Text>Goed je te zien!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_JOHN_CURTIN_ANY">
+      <Text>Ik prijs je doorzettingsvermogen. We willen allebei mensen beschermen die zichzelf vaak niet kunnen beschermen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_JOHN_CURTIN_ANY">
+      <Text>Oorlog brengt ons alleen maar verlies. Verlies van levens, verlies van productiviteit, verlies van onze menselijkheid!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_JOHN_CURTIN_ANY">
+      <Text>Wil je een bondgenootschap sluiten?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_JOHN_CURTIN_ANY">
+      <Text>We zouden een duurzame vrede tussen onze landen verwelkomen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_JOHN_CURTIN_ANY">
+      <Text>Nee, dat is niet genoeg.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_JOHN_CURTIN_ANY">
+      <Text>Landen die in vriendschap willen leven, moeten een prijs betalen voor vrede. Wij zijn daartoe bereid. De vraag is: jij ook?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_JOHN_CURTIN_ANY">
+      <Text>Zolang je dit met goede bedoelingen doet, hebben we er geen probleem mee.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_JOHN_CURTIN_ANY">
+      <Text>In het huidige klimaat en met de huidige stand van de Australische strijdkrachten lijkt me dat nu helaas niet verstandig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_JOHN_CURTIN_ANY">
+      <Text>Om de vrede te bewaren kan het nodig zijn dat Australische troepen door jouw gebied trekken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_JOHN_CURTIN_ANY">
+      <Text>Je begrijpt vast hoe het eruitziet dat je troepen zich langs onze grenzen verzamelen? Ik neem aan dat het een vergissing is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_JOHN_CURTIN_ANY">
+      <Text>De principes waarvoor wij hebben gevochten, zullen langer bestaan dan elk land dat jij ooit zou kunnen opbouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_JOHN_CURTIN_ANY">
+      <Text>Een onwelkome wending.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_JOHN_CURTIN_ANY">
+      <Text>Dan zijn we het eens!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_ON_GUARD_LIBERATE">
+      <Text>John Curtin is blij dat je een stad hebt bevrijd</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_ON_GUARD_OCCUPY">
+      <Text>John Curtin is ontevreden dat je vijandelijke steden bezet</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_CANBERRA">
+      <Text>Canberra</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_SYDNEY">
+      <Text>Sydney</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MELBOURNE">
+      <Text>Melbourne</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BRISBANE">
+      <Text>Brisbane</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ADELAIDE">
+      <Text>Adelaide</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PERTH">
+      <Text>Perth</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_HOBART">
+      <Text>Hobart</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_GEELONG">
+      <Text>Geelong</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LAUNCESTON">
+      <Text>Launceston</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BALLAARAT">
+      <Text>Ballarat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ROCKHAMPTON">
+      <Text>Rockhampton</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_TOOWOOMBA">
+      <Text>Toowoomba</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_TOWNSVILLE">
+      <Text>Townsville</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BENDIGO">
+      <Text>Bendigo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BROKEN_HILL">
+      <Text>Broken Hill</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MAITLAND">
+      <Text>Maitland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_WOLLONGONG">
+      <Text>Wollongong</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_CAIRNS">
+      <Text>Cairns</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_DARWIN">
+      <Text>Darwin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_GOULBURN">
+      <Text>Goulburn</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BUNDABERG">
+      <Text>Bundaberg</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_WAGGA_WAGGA">
+      <Text>Wagga Wagga</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LISMORE">
+      <Text>Lismore</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_LITHGOW">
+      <Text>Lithgow</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_MARYBOROUGH">
+      <Text>Maryborough</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ALBURY">
+      <Text>Albury</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ORANGE">
+      <Text>Orange</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_FREMANTLE">
+      <Text>Fremantle</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_TWEED_HEADS">
+      <Text>Tweed Heads</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_COFFS_HARBOUR">
+      <Text>Coffs Harbour</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_HERVEY_BAY">
+      <Text>Hervey Bay</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_KALGOORLIE">
+      <Text>Kalgoorlie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PORT_MACQUARIE">
+      <Text>Port Macquarie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_ALICE_SPRINGS">
+      <Text>Alice Springs</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BATHURST">
+      <Text>Bathurst</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_GLADSTONE">
+      <Text>Gladstone</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_QUEANBEYAN">
+      <Text>Queanbeyan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_PORT_PIRIE">
+      <Text>Port Pirie</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITY_NAME_BOOMAHNOOMOONAH">
+      <Text>Boomahnoomoonah</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MALE_1">
+      <Text>Anatjari</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MALE_2">
+      <Text>Colebee</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MALE_3">
+      <Text>Djalu</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MALE_4">
+      <Text>Gurumarra</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MALE_5">
+      <Text>Jarli</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MALE_6">
+      <Text>Mandawuy</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MALE_7">
+      <Text>Toba</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MALE_8">
+      <Text>Yarran</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MALE_9">
+      <Text>Warrin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MALE_10">
+      <Text>Waku</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_FEMALE_1">
+      <Text>Bindi</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_FEMALE_2">
+      <Text>Kalinda</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_FEMALE_3">
+      <Text>Kirra</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_FEMALE_4">
+      <Text>Ellin</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_FEMALE_5">
+      <Text>Jedda</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_FEMALE_6">
+      <Text>Lenah</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_FEMALE_7">
+      <Text>Marindah</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_FEMALE_8">
+      <Text>Parara</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_FEMALE_9">
+      <Text>Tatali</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_FEMALE_10">
+      <Text>Wintjiya</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_MALE_1">
+      <Text>James</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_MALE_2">
+      <Text>Luke</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_MALE_3">
+      <Text>Jackson</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_MALE_4">
+      <Text>Cody</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_MALE_5">
+      <Text>Mitch</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_MALE_6">
+      <Text>Blake</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_MALE_7">
+      <Text>Hugo</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_MALE_8">
+      <Text>Brenden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_MALE_9">
+      <Text>Jordan</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_MALE_10">
+      <Text>Michael</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_FEMALE_1">
+      <Text>Nicole</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_FEMALE_2">
+      <Text>Olivia</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_FEMALE_3">
+      <Text>Zoe</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_FEMALE_4">
+      <Text>Holly</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_FEMALE_5">
+      <Text>Paige</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_FEMALE_6">
+      <Text>Kathleen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_FEMALE_7">
+      <Text>Louisa</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_FEMALE_8">
+      <Text>Michele</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_FEMALE_9">
+      <Text>Elizabeth</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CITIZEN_AUSTRALIA_MODERN_FEMALE_10">
+      <Text>Alicia</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

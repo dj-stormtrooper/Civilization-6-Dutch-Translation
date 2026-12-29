@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_GITARJA">
+      <Text>Gedurfde Gitarja, koningin van Majapahit en van tienduizend eilanden, de zeeën van Indonesië zijn je grootste kracht. Als Verheven Godin van de Drie Werelden zul je je goddelijke invloed verspreiden over alle wateren die de zon raakt. Vertrouw op je trouwe vloot, moedige koningin! Ontketen een vreselijke storm over wie onrust naar de Indonesische kusten brengt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_INDONESIA_NAME">
+      <Text>Indonesië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_INDONESIA_DESCRIPTION">
+      <Text>Indonesische Rijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_KAMPUNG_NAME">
+      <Text>Kampung</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_KAMPUNG_DESCRIPTION">
+      <Text>Geeft de bouwer de mogelijkheid een kampung te bouwen, uniek voor Indonesië.[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] productie en +1 [ICON_Housing] huisvesting. +1 [ICON_FOOD] voedsel voor elke aangrenzende vissersboot. Extra [ICON_PRODUCTION] productie, [ICON_Housing] huisvesting en [ICON_TOURISM] toerisme naarmate je vordert in de technologie- en ontplooiingenboom. Moet op een kust- of meergebiedsdeel naast een zeehulpbron worden geplaatst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_GITARJA_NAME">
+      <Text>Gitarja</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_INDONESIAN_JONG_NAME">
+      <Text>Jong</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_INDONESIAN_JONG_DESCRIPTION">
+      <Text>Unieke Indonesische middeleeuwse zeevarende eenheid die het fregat vervangt. Eenheden in een formatie nemen de [ICON_Movement] verplaatsing van het escorte over. +5 [ICON_Strength] gevechtskracht in een formatie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_JAYAVARMAN">
+      <Text>Wijze Jayavarman, zevende van die naam, de Khmer bewonderen je toewijding aan hun welzijn. Doordat je het zoete water van het land beheerst, kun je je hongerige volk voeden en kom je steeds dichter bij de hemel. Ga voort, goddelijke architect! Bouw een rijk dat de perfectie nadert, en mogen je vijanden hun einde vinden onder je machtige oorlogsolifanten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_PRASAT_NAME">
+      <Text>Prasat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_PRASAT_DESCRIPTION">
+      <Text>Een gebouw dat uniek is voor de Khmer. Vervangt de tempel. Vereist om apostelen en inquisiteurs te kopen met [ICON_Faith] geloof. Missionarissen die in deze stad worden gekocht, krijgen de vaardigheid Martelaar: je krijgt een [ICON_GreatWork_Relic] relikwie als deze missionaris sterft in theologische strijd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_PRASAT_EXPANSION1_DESCRIPTION">
+      <Text>+6 [ICON_FAITH] geloof. Een gebouw dat uniek is voor de Khmer. Vervangt de tempel. Vereist om apostelen en inquisiteurs te kopen met [ICON_Faith] geloof. +0,5 [ICON_Culture] cultuur voor elke [ICON_CITIZEN] bevolking in deze stad. Zodra Luchtvaart is onderzocht: +10 [ICON_Tourism] toerisme als de [ICON_CITIZEN] bevolking van de stad 10 of hoger is en +20 [ICON_Tourism] toerisme als de [ICON_CITIZEN] bevolking van de stad 20 of hoger is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_BUILDING_PRASAT_EXPANSION2_DESCRIPTION">
+      <Text>+6 [ICON_FAITH] geloof. Een gebouw dat uniek is voor de Khmer. Vervangt de tempel. Vereist om apostelen en inquisiteurs te kopen met [ICON_Faith] geloof. +0,5 [ICON_Culture] cultuur voor elke [ICON_CITIZEN] bevolking in deze stad. Zodra Luchtvaart is onderzocht: +10 [ICON_Tourism] toerisme als de [ICON_CITIZEN] bevolking van de stad 10 of hoger is en +20 [ICON_Tourism] toerisme als de [ICON_CITIZEN] bevolking van de stad 20 of hoger is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_KHMER_NAME">
+      <Text>Khmer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_KHMER_DESCRIPTION">
+      <Text>Khmerrijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_JAYAVARMAN_NAME">
+      <Text>Jayavarman VII</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_KHMER_DOMREY_NAME">
+      <Text>Domrey</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_UNIT_KHMER_DOMREY_DESCRIPTION">
+      <Text>Unieke middeleeuwse belegeringseenheid van de Khmer die de trebuchet vervangt. Deze eenheid heeft een hogere [ICON_Strength] melee- en afstandskracht dan de trebuchet. Kan zich in dezelfde beurt verplaatsen en schieten en oefent een controlezone uit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAP_TSLEAST_ASIA_STANDARD_NAME">
+      <Text>Ware startlocatie Oost-Azië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAP_TSLEAST_ASIA_STANDARD_DESCRIPTION">
+      <Text>Beschavingen beginnen op de plek van hun historische hoofdstad op de kaart van Azië.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAP_EAST_ASIA_STANDARD_NAME">
+      <Text>Oost-Azië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAP_EAST_ASIA_STANDARD_DESCRIPTION">
+      <Text>Een weergave van Oost-Azië met hulpbronnen, terrein en landschapskenmerken op hun historische locaties.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_HA_LONG_BAY_NAME">
+      <Text>Hạ Longbaai</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_FEATURE_HA_LONG_BAY_DESCRIPTION">
+      <Text>Natuurlijk wonder van twee gebiedsdelen dat op kustterrein voorkomt en +3 [ICON_FOOD] voedsel, +1 [ICON_PRODUCTION] productie en +1 [ICON_CULTURE] cultuur geeft. +15 [ICON_Strength] gevechtskracht bij het verdedigen op dit gebiedsdeel.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

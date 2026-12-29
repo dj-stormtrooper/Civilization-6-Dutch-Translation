@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_RULESET_TITLE">
+      <Text>Piraten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_RULESET_TEASER">
+      <Text>Piraten draait om plundering, roem en avontuur op volle zee.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_VICTORY_TITLE">
+      <Text>Koning van de piraten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PIRATES_VICTORY_DESC">
+      <Text>Wees aan het einde van het spel de piraat met de meeste beruchtheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_PIRATES_SCENARIO_PIRATE_KING_NAME">
+      <Text>Piratenkoning</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_PIRATE_KING_NAME">
+      <Text>Piratenkoning</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_PIRATE_KING_DESCRIPTION">
+      <Text>De Admiraal van het Zwart. De Gesel van de Zeven Zeeën. De reden dat kinderen in havensteden stilvallen en hun groente opeten. De Piratenkoning.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_PIRATE_KING_ADJECTIVE">
+      <Text>Piraten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAP_PIRATE_ISLANDS">
+      <Text>Pirateneilanden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAP_PIRATE_ISLANDS_DESCRIPTION">
+      <Text>Een keten vervloekte eilanden vol schatten en verraad, met een dicht en rijk vasteland in het westen. Ik ruik goud op de golven. En bloed.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAP_PIRATES_CARIBBEAN">
+      <Text>Caribische eilanden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_MAP_PIRATES_CARIBBEAN_DESCRIPTION">
+      <Text>De Spaanse kust van Amerika en West-Indië op het hoogtepunt van de 17e eeuw. Schatvloten smokkelen Mexicaans goud naar Spanje, de zwarte zeilen net een ra-lengte voor.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_PIRATES_SCENARIO_DREAD_PIRATE_NAME">
+      <Text>Gevreesde piraat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_DREAD_PIRATE_NAME">
+      <Text>Gevreesde piraat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_DREAD_PIRATE_DESCRIPTION">
+      <Text>Gevreesde piraat</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_DREAD_PIRATE_ADJECTIVE">
+      <Text>Gevreesde piraten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_DREAD_PIRATE_SCENARIO">
+      <Text>Sommige kapers varen onder de vlag van een koning. Sommige varen om de zilverstukken in een kist te horen rinkelen. Sommige horen gewoon graag een kanonskogel over de golven rollen. Jij bent klaar met die kleinigheden. De oudste en machtigste munt is angst, en daar handel jij in.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DREAD_PIRATE_PASSIVE_ABILITY_NAME">
+      <Text>Vechten doen we 't best</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DREAD_PIRATE_PASSIVE_ABILITY_DESCRIPTION">
+      <Text>+10 [ICON_Gold] goud telkens als een eenheid een gevecht aangaat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DREAD_PIRATE_ACTIVE_ABILITY_NAME">
+      <Text>Over de plank</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_DREAD_PIRATE_ACTIVE_ABILITY_DESCRIPTION">
+      <Text>Elk marineschip heeft de actie Over de plank. Je kunt Over de plank op elk zwaar beschadigd vijandelijk schip gebruiken om het tot zinken te brengen, in ruil voor 5 beurten lang +3 [ICON_Movement] verplaatsing en +5 [Icon_Strength] gevechtskracht. Over de plank heeft 5 beurten nodig om op te laden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_PIRATES_SCENARIO_PRIVATEER_NAME">
+      <Text>Vrijbuiter</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_PRIVATEER_NAME">
+      <Text>Vrijbuiter</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_PRIVATEER_DESCRIPTION">
+      <Text>Vrijbuiter</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_PRIVATEER_ADJECTIVE">
+      <Text>Kapers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_PRIVATEER_SCENARIO">
+      <Text>De Royal Navy heeft doelen op zee: steden die geplunderd moeten worden, schepen die buitgemaakt moeten worden. Maar de Royal Navy heeft regels, wetten en verdragen, en haar officieren dragen pruiken. Daarom geven ze jou een kaperbrief, zodat jij kunt doen wat zij niet kunnen. Ga, en steek de vijanden van de Kroon in brand!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PRIVATEER_PASSIVE_ABILITY_NAME">
+      <Text>Kaperbrief</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PRIVATEER_PASSIVE_ABILITY_DESCRIPTION">
+      <Text>De kaper heeft een willekeurig toegewezen koloniale mogendheid als beschermheer. De kaper kent de ligging van alle havens van die beschermheer. Handelsroutes plunderen levert 100 [ICON_Gold] goud extra op.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PRIVATEER_ACTIVE_ABILITY_NAME">
+      <Text>Breng haar thuis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PRIVATEER_ACTIVE_ABILITY_DESCRIPTION">
+      <Text>Elk marineschip heeft de actie Breng haar thuis. Je kunt Breng haar thuis op zwaar beschadigde vijandelijke schepen gebruiken om het schip voor de beschermheer van de kaper buit te maken. Breng haar thuis geeft +5 punten voor beruchte piraat en +100 [ICON_Gold] goud, bovenop de gewone beloning voor een overwinning op zee. Breng haar thuis heeft 5 beurten nodig om op te laden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_PIRATES_SCENARIO_SWASHBUCKLER_NAME">
+      <Text>Zeeschuimer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_SWASHBUCKLER_NAME">
+      <Text>Zeeschuimer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_SWASHBUCKLER_DESCRIPTION">
+      <Text>Zeeschuimer</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_SWASHBUCKLER_ADJECTIVE">
+      <Text>Zeeschuimers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_SWASHBUCKLER_SCENARIO">
+      <Text>Misschien eindigt de reis aan de galg of op het executiedok, maar voorlopig ben je vrij. Je vaart uit om de horizon terug te dringen en op te eisen wat daar ligt, schat of gevaar. Aye, de wind trekt aan en je zeilen staan strak!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SWASHBUCKLER_PASSIVE_ABILITY_NAME">
+      <Text>Over de open zee</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SWASHBUCKLER_PASSIVE_ABILITY_DESCRIPTION">
+      <Text>De zeeschuimer krijgt +1 punt voor beruchte piraat voor elke 50 gebiedsdelen die op de kaart worden onthuld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SWASHBUCKLER_ACTIVE_ABILITY_NAME">
+      <Text>Tegen de wind in kruisen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_SWASHBUCKLER_ACTIVE_ABILITY_DESCRIPTION">
+      <Text>Alle zeevarende eenheden kunnen tegen de wind in kruisen om hun [ICON_Movement] verplaatsing een beurt lang te verdubbelen. Tegen de wind in kruisen heeft 6 beurten nodig om op te laden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_PIRATES_SCENARIO_HOARDER_NAME">
+      <Text>Potter</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_HOARDER_NAME">
+      <Text>Potter</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_HOARDER_DESCRIPTION">
+      <Text>Potter</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_HOARDER_ADJECTIVE">
+      <Text>Potters</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_HOARDER_SCENARIO">
+      <Text>Je vader was bankier, en jij bent ook een soort bankier. Jouw ruim is de kluis waar het goud in gaat, en bij de anderen valt genoeg op te nemen. De duivel en Jack Ketch zijn vast over te halen je nog een paar jaar te gunnen, voor de juiste prijs.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOARDER_PASSIVE_ABILITY_NAME">
+      <Text>Van mij! Van mij! Van mij!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOARDER_PASSIVE_ABILITY_DESCRIPTION">
+      <Text>De onderhoudskosten van eenheden zijn 3 lager. +10 schatpunten voor het begraven van een schat. De potter krijgt elke beurt 3% rente op de goudreserve.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOARDER_ACTIVE_ABILITY_NAME">
+      <Text>Kettingkogel</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOARDER_ACTIVE_ABILITY_DESCRIPTION">
+      <Text>Als vrije actie kunnen alle zeevarende eenheden met een kettingkogel een eenheid één beurt vastzetten. Kettingkogel heeft 5 beurten nodig om op te laden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_PIRATES_SCENARIO_SPAIN_NAME">
+      <Text>Spanje</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_SPAIN_NAME">
+      <Text>Spanje</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_SPAIN_DESCRIPTION">
+      <Text>Spanje</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_SPAIN_ABILITY_DESCRIPTION">
+      <Text>Het Spaanse Rijk was in de 17e eeuw op zijn hoogtepunt. Het haalde goud uit de resten van het Azteekse en het Incarijk en stuurde galjoenen oostwaarts naar de Filipijnen. Het Spanje van de Habsburgers was rijk, maar werd geplaagd door corruptie en ongelijkheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_SPAIN_ADJECTIVE">
+      <Text>Spaanse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_PIRATES_SCENARIO_ENGLAND_NAME">
+      <Text>Engeland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_ENGLAND_NAME">
+      <Text>Engeland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_ENGLAND_DESCRIPTION">
+      <Text>Engeland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_ENGLAND_ABILITY_DESCRIPTION">
+      <Text>Aan het einde van de 17e eeuw, na de Engelse Burgeroorlog, begon Engeland aan zijn eigen koloniale uitbreiding in het Caribisch gebied en Noord-Amerika. Een eeuw later zou Britannia over de golven heersen, maar nu staat zijn lot op het scherpst van de snede.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_ENGLAND_ADJECTIVE">
+      <Text>Engelse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_PIRATES_SCENARIO_NETHERLANDS_NAME">
+      <Text>Nederland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_NETHERLANDS_NAME">
+      <Text>Nederland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_NETHERLANDS_DESCRIPTION">
+      <Text>Nederland</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_NETHERLANDS_ABILITY_DESCRIPTION">
+      <Text>De 17e eeuw was de Gouden Eeuw van het Nederlandse rijk: de winst uit de handel met Oost-Indië en Japan kwam samen met welvaart thuis. In het Caribisch gebied speelde het maar een bijrol … maar het stond klaar om elke kans te grijpen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_NETHERLANDS_ADJECTIVE">
+      <Text>Nederlandse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_PIRATES_SCENARIO_FRANCE_NAME">
+      <Text>Frankrijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_FRANCE_NAME">
+      <Text>Frankrijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_FRANCE_DESCRIPTION">
+      <Text>Frankrijk</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_FRANCE_ABILITY_DESCRIPTION">
+      <Text>Frankrijk, met zijn absolute vorsten en rijke bezittingen in Quebec en Afrika, zou aan het einde van de 17e eeuw de rivaal van Engeland worden. Door de voortdurende oorlogen met zijn Nederlandse buren was het Franse leger gehard en bekwaam.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_SCENARIO_FRANCE_ADJECTIVE">
+      <Text>Franse</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOF_STAT_BUCCANEERS_KILLED">
+      <Text>Gedode boekaniers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOF_STAT_BUCCANEERS_FORTS">
+      <Text>Geplunderde boekaniersforten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_BUCCANEERS_KILLED">
+      <Text>Gedode boekaniers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_BUCCANEERS_FORTS">
+      <Text>Geplunderde boekaniersforten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_RELICS">
+      <Text>Gevonden relikwieën</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_COLONIAL_POWER_NAME">
+      <Text>Koloniale mogendheid</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PIRATES_COLONIAL_POWER_DESCRIPTION">
+      <Text>Koloniale mogendheden beheersen de havens in het gebied. Piraten kunnen een haven binnensluipen voor een bezoek aan de taveerne of de haven plunderen voor een grote buit. Koloniale mogendheden moeten niets van piraterij hebben.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

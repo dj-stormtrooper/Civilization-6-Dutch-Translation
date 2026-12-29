@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_RAMSES_NAME">
+      <Text>Ramses II</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_CLEOPATRA_ORIGINAL_NAME">
+      <Text>Cleopatra (Egyptisch)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_CLEOPATRA_ALT_NAME">
+      <Text>Cleopatra (Ptolemaeïsch)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LEADER_SUNDIATA_KEITA_NAME">
+      <Text>Sundiata Keita</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_RAMSES">
+      <Text>Ramses, farao van het zwarte land en het rode, geliefd als Horus, je heerszuchtige gelaat staart in talloze stenen beelden uit over de woestijn. Anderen beweren Gods boodschapper te zijn, maar jij beweert de vleesgeworden zon te zijn. Vanuit tempels die uit de levende rots van Egypte zijn gehouwen, roept jouw bevel je volk tot je. Heers nu, en moge niemand standhouden tegen de wassende vloed.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_SUNDIATA_KEITA">
+      <Text>Sundiata Keita, Leeuw van Mali, je griots zingen je lof! Je klom uit een nederig begin op om de profetie van je volk te vervullen. Je bent jager en tovenaar, en nu is het tijd om koning te zijn! Breng Mali van zijn nederige begin tot het rijk dat het moet worden.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

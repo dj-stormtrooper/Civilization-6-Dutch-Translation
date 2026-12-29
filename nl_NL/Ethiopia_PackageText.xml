@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_ETHIOPIA_MOD_TITLE">
+      <Text>Pakket Ethiopië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ETHIOPIA_MOD_TEASER">
+      <Text>Nieuwe beschaving en leider: Menelik II van Ethiopië</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_ETHIOPIA_MOD_DESCRIPTION">
+      <Text>Bevat een nieuwe beschaving en leider, een nieuwe wijk, 2 nieuwe gebouwen en de spelmodus Geheime genootschappen.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>
