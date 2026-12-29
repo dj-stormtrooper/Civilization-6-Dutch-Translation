@@ -62,7 +62,7 @@
       <Text>Moerasland</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_MAP_WETLANDS_DESCRIPTION">
-      <Text>Een continentenkaart vol rivieren en moerassen. Er zijn ook extra bossen, overstromingsvlaktes en regenwouden.</Text>
+      <Text>Een continentenkaart vol rivieren en moerassen. Er zijn ook extra bossen, overstromingsvlakten en regenwouden.</Text>
     </Replace>
   </LocalizedText>
 </GameData>

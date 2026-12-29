@@ -1385,7 +1385,7 @@
 			<Text>Jabal Haraz</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_JEBEL_ABYAD_PLATEAU_NAME">
-			<Text>Jebel-Abyadplateau</Text>
+			<Text>Jebel Abyadplateau</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_JEBEL_NAGASHUSH_NAME">
 			<Text>Jebel Nagashush</Text>
@@ -1568,7 +1568,7 @@
 			<Text>Raukumaragebergte</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_RED_SEA_HILLS_NAME">
-			<Text>Rode-Zeeheuvels</Text>
+			<Text>Rode Zeeheuvels</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAMED_MOUNTAIN_RHODOPES_NAME">
 			<Text>Rodopegebergte</Text>

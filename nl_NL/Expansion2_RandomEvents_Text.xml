@@ -20,7 +20,7 @@
 			<Text>Kolkend, troebel water raast tijdens een hevige overstroming over het land rond de rivier.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_FLOOD_1000_YEAR_NAME">
-			<Text>Duizendjarige overstroming</Text>
+			<Text>Overstroming van eens in de duizend jaar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RANDOM_EVENT_FLOOD_1000_YEAR_DESCRIPTION">
 			<Text>De rivier treedt buiten zijn oevers en het stijgende water bedekt het land tot in de verre omtrek. In geen duizend jaar is de rivier zo ver overstroomd!</Text>

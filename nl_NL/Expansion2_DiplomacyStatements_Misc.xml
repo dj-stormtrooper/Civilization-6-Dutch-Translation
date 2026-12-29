@@ -320,7 +320,7 @@
 			<Text>Dat is goed. Aan de andere kant van je landen is er nog genoeg wereld voor ons om te verkennen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_KUPE_ANY">
-			<Text>Grenzen bestaan met een reden. Blijf alsjeblieft aan jouw kant.</Text>
+			<Text>Grenzen zijn er niet voor niets. Blijf alsjeblieft aan jouw kant.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_KUPE_ANY">
 			<Text>Ik bied je open grenzen met de Maori, in ruil voor het recht om ongestoord door je land te trekken.</Text>
@@ -425,7 +425,7 @@
 			<Text>Aanvaard deze eenvoudige geschenken: indigostof, kinkélibathee en honderd dragers met zakken stofgoud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_MANSA_MUSA_ANY">
-			<Text>Slang! Verleider! Ellendeling! Zie uit naar het uur van je kastijding, want het komt spoedig!</Text>
+			<Text>Slang! Verleider! Ellendeling! Vrees het uur van je kastijding, want het komt spoedig!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_MANSA_MUSA_ANY">
 			<Text>O God, waarom staat u toe dat iemand met zo'n duister hart de macht van koningen heeft? Laat uw toorn neerdalen, o hemel! (Veroordeelt je.)</Text>

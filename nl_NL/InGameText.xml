@@ -4154,7 +4154,7 @@
 			<Text>Je hebt genoeg [ICON_GreatPerson] punten voor Belangrijke Personen van dit type verzameld en kunt nu {1_RecruitCost} punten besteden om deze [ICON_GreatPerson] Belangrijke Persoon te rekruteren. Die verschijnt onmiddellijk in je [ICON_Capital] hoofdstad, of, bij een Grote Admiraal, in je dichtstbijzijnde kuststad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_POINT_DETAILS">
-			<Text>{1_PointsPerTurn} {2_IconString} {3_GreatPersonClassName} {1_PointsPerTurn : plural 1?punt; other?punten;} deze beurt gekregen.[NEWLINE][NEWLINE]Punten komen vooral van wijken en gebouwen, maar ook van wereldwonderen, beleidskeuzes en stadsprojecten.</Text>
+			<Text>{1_PointsPerTurn} {1_PointsPerTurn : plural 1?punt; other?punten;} voor {2_IconString} {3_GreatPersonClassName} deze beurt gekregen.[NEWLINE][NEWLINE]Punten komen vooral van wijken en gebouwen, maar kunnen ook van wereldwonderen, beleid en stadsprojecten komen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_CANNOT_EARN_PERSON">
 			<Text>Rekruteren niet mogelijk</Text>

@@ -83,7 +83,7 @@
 			<Text>De gekozen speler krijgt 2 diplomatieke overwinningspunten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_IMPROVE_LUXURY_DESC">
-			<Text>Extra exemplaren van de gekozen luxehulpbron geven [ICON_Amenities] voorzieningen.</Text>
+			<Text>Extra exemplaren van de gekozen luxe hulpbron geven [ICON_Amenities] voorzieningen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_IMPROVE_TRADE_WTH_PLAYER_DESC">
 			<Text>[ICON_TradeRoute] Handelsroutes naar de gekozen speler leveren de afzender +4 [ICON_Gold] goud op. De gekozen speler krijgt +1 [ICON_TradeRoute] handelsroutecapaciteit.</Text>
@@ -107,7 +107,7 @@
 			<Text>De gekozen speler verliest 2 diplomatieke overwinningspunten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BAN_LUXURY_DESC">
-			<Text>De gekozen luxehulpbron geeft geen [ICON_Amenities] voorzieningen.</Text>
+			<Text>De gekozen luxe hulpbron geeft geen [ICON_Amenities] voorzieningen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_BAN_TRADE_WITH_PLAYER_DESC">
 			<Text>Annuleert alle internationale [ICON_TradeRoute] handelsroutes tussen andere beschavingen en de gekozen speler en verbiedt nieuwe.</Text>
@@ -248,7 +248,7 @@
 			<Text>De aankoop van eenheden met [ICON_Faith] geloof is verboden door een mandaat van het Wereldcongres.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WC_PROPOSAL_TYPE_AID_REQUEST_NAME">
-			<Text>Verzoek om hulp</Text>
+			<Text>Hulpverzoek</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WC_PROPOSAL_TYPE_COMPETITION_NAME">
 			<Text>Competities</Text>

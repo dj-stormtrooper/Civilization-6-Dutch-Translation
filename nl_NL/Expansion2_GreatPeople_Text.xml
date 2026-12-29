@@ -8,7 +8,7 @@
 			<Text>Creëert direct een slagschip met 1 promotieniveau. Geeft 1 [ICON_RESOURCE_Coal] steenkool per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_CHESTER_NIMITZ_EXPANSION2_ACTIVE">
-			<Text>Creëert direct een onderzeeër met 1 promotieniveau. Geeft 1 [ICON_RESOURCE_Oil] olie per beurt. +20% [ICON_Production] productie voor eenheden van de promotieklasse zeerovers.</Text>
+			<Text>Creëert direct een onderzeeër met 1 promotieniveau. Geeft 1 [ICON_RESOURCE_Oil] olie per beurt. +20% [ICON_Production] productie voor eenheden van de promotieklasse Kaperschip.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ZHENG_HE_EXPANSION2_ACTIVE">
 			<Text>Verleent deze stad een gratis handelaar en verhoogt de [ICON_TradeRoute] handelsroutecapaciteit met 1. Buitenlandse [ICON_TradeRoute] handelsroutes naar deze stad leveren beide steden +2 [ICON_Gold] goud op.</Text>
@@ -20,7 +20,7 @@
 			<Text>+1 zicht voor alle zeevarende eenheden. Alle zeevarende eenheden kunnen over oceaan varen zonder de normaal vereiste technologie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_CHING_SHIH_EXPANSION2_ACTIVE">
-			<Text>Verdien 500 [ICON_Gold] goud (op standaardsnelheid). Militaire eenheden krijgen +60% buit bij het plunderen van [ICON_TradeRoute] handelsroutes over zee.</Text>
+			<Text>Krijg 500 [ICON_Gold] goud (op standaardsnelheid). Militaire eenheden krijgen +60% buit bij het plunderen van [ICON_TradeRoute] handelsroutes over zee.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_THEMISTOCLES_EXPANSION2_ACTIVE">
 			<Text>Creëert direct een quadrireem. +20% [ICON_Production] productie voor eenheden van de promotieklasse zeevarende afstandseenheden.</Text>

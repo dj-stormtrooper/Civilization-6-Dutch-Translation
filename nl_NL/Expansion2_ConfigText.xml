@@ -32,7 +32,7 @@
 			<Text>Intensiteit van rampen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GAME_REALISM_DESCRIPTION">
-			<Text>Stel de intensiteit van natuurrampen in. Kies een waarde van 0 (minder vaak en minder zware natuurrampen) tot 4 (vaak en zware natuurrampen). Let op: bij 3 en 4 kunnen zware vulkaanuitbarstingen ook gebiedsdelen op twee vakken afstand beschadigen.</Text>
+			<Text>Stel de intensiteit van natuurrampen in. Kies een waarde van 0 (minder vaak en minder zware natuurrampen) tot 4 (frequente en zware natuurrampen). Let op: bij 3 en 4 kunnen zware vulkaanuitbarstingen ook gebiedsdelen op twee vakken afstand beschadigen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VICTORY_DIPLOMATIC_TT">
 			<Text>Je laat de wereld zien dat samenwerking tussen landen de enige weg is naar een duurzame en rechtvaardige vrede. Behaal deze overwinning met respect en via het Wereldcongres.</Text>
@@ -77,7 +77,7 @@
 			<Text>IJshockeybaan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ICE_HOCKEY_RINK_DESCRIPTION">
-			<Text>Ontsluit de mogelijkheid voor de bouwer om een ijshockeybaan te bouwen, uniek voor Canada.[NEWLINE][NEWLINE]+1 [ICON_AMENITIES] voorziening. +1 [ICON_CULTURE] cultuur voor elk aangrenzend gebiedsdeel met toendra, toendraheuvels, sneeuw of sneeuwheuvels. Levert [ICON_Tourism] toerisme uit cultuur op zodra Luchtvaart is ontsloten. +2 [ICON_FOOD] voedsel en [ICON_PRODUCTION] productie zodra de ontplooiing Profsporten is ontsloten. +4 [ICON_CULTURE] cultuur naast een stadion. Kan worden gebouwd op toendra, toendraheuvels, sneeuw en sneeuwheuvels. Eén per stad. +2 aantrekkingskracht.</Text>
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een ijshockeybaan te bouwen, uniek voor Canada.[NEWLINE][NEWLINE]+1 [ICON_AMENITIES] voorziening. +1 [ICON_CULTURE] cultuur voor elk aangrenzend gebiedsdeel met toendra, toendraheuvels, sneeuw of sneeuwheuvels. Levert [ICON_Tourism] toerisme uit cultuur op zodra Luchtvaart is ontsloten. +2 [ICON_FOOD] voedsel en [ICON_PRODUCTION] productie zodra de ontplooiing Profsport is ontsloten. +4 [ICON_CULTURE] cultuur naast een stadion. Kan worden gebouwd op toendra, toendraheuvels, sneeuw en sneeuwheuvels. Eén per stad. +2 aantrekkingskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_CANADA_MOUNTIE_NAME">
 			<Text>Mountie</Text>
@@ -158,7 +158,7 @@
 			<Text>Mandekalu-cavalerie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MALI_MANDEKALU_CAVALRY_DESCRIPTION">
-			<Text>Unieke Malinese eenheid uit de middeleeuwen die de ridder vervangt. Handelaren op land kunnen niet worden geplunderd binnen 4 gebiedsdelen van een Mandekalu-cavalerie. Gewonnen gevechten leveren [ICON_GOLD] goud op gelijk aan 100% van de [ICON_Strength] basisgevechtskracht van die eenheid.</Text>
+			<Text>Unieke Malinese eenheid uit de middeleeuwen die de ridder vervangt. Handelaren op land kunnen niet worden geplunderd binnen 4 gebiedsdelen van een Mandekalu-cavalerie. Gewonnen gevechten leveren [ICON_GOLD] goud op gelijk aan 100% van de [ICON_Strength] basisgevechtskracht van de verslagen eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MAORI_NAME">
 			<Text>Maori</Text>
@@ -173,7 +173,7 @@
 			<Text>Marae</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_MARAE_DESCRIPTION">
-			<Text>Een gebouw uniek voor de Maori. +1 [ICON_CULTURE] cultuur en [ICON_FAITH] geloof voor alle gebiedsdelen van deze stad met een toegankelijk landschapskenmerk of natuurlijk wonder. Na het onderzoek naar Luchtvaart +1 [ICON_TOURISM] toerisme voor alle gebiedsdelen van deze stad met een landschapskenmerk of natuurlijk wonder. Kost geen onderhoud. Heeft geen plaats voor Grootse Werken.</Text>
+			<Text>Een gebouw uniek voor de Maori. +1 [ICON_CULTURE] cultuur en [ICON_FAITH] geloof voor alle gebiedsdelen van deze stad met een begaanbaar landschapskenmerk of natuurlijk wonder. Na het onderzoek naar Luchtvaart +1 [ICON_TOURISM] toerisme voor alle gebiedsdelen van deze stad met een landschapskenmerk of natuurlijk wonder. Kost geen onderhoud. Heeft geen plaats voor Grootse Werken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MAORI_TOA_NAME">
 			<Text>Toa</Text>
@@ -203,13 +203,13 @@
 			<Text>Grote Bazaar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_GRAND_BAZAAR_DESCRIPTION">
-			<Text>Een gebouw uniek voor de Ottomanen. Verzamel 1 extra strategische hulpbron voor elk type strategische hulpbron dat deze stad heeft verbeterd. Ontvang 1 [ICON_AMENITIES] voorziening voor elke luxehulpbron die deze stad heeft verbeterd.</Text>
+			<Text>Een gebouw uniek voor de Ottomanen. Verzamel 1 extra strategische hulpbron voor elk type strategische hulpbron dat deze stad heeft verbeterd. Ontvang 1 [ICON_AMENITIES] voorziening voor elke luxe hulpbron die deze stad heeft verbeterd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_OTTOMAN_BARBARY_CORSAIR_NAME">
 			<Text>Barbarijse zeerover</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_OTTOMAN_BARBARY_CORSAIR_DESCRIPTION">
-			<Text>Unieke Ottomaanse zeevarende eenheid uit de middeleeuwen die de vrijbuiter vervangt. Kustovervallen kosten geen [ICON_Movement] verplaatsing. Is alleen zichtbaar voor andere zeerovers, tenzij ernaast. Onthult zeerovers binnen het zicht.</Text>
+			<Text>Unieke Ottomaanse zeevarende eenheid uit de middeleeuwen die de vrijbuiter vervangt. Kustovervallen kosten geen [ICON_Movement] verplaatsing. Is alleen zichtbaar voor andere kaperschepen, tenzij ernaast. Onthult kaperschepen binnen het zicht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SULEIMAN_JANISSARY_NAME">
 			<Text>Janitsaar</Text>
@@ -284,16 +284,16 @@
 			<Text>De wereld bevat wonderen waar oude profeten niet van konden dromen, en verschrikkingen erger dan elke apocalyps. Machines zoeken naar betekenis en nieuwe materie weeft droomachtige vormen. Keuzes van lang geleden hebben in dit tijdperk ernstige gevolgen en vragen om vastberaden antwoorden. Ga nu, en verwezenlijk je visie op de toekomst van de beschaving.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VICTORY_SCIENCE_TT_XP2">
-			<Text>Voltooi als eerste de exoplaneetexpeditie naar een ander sterrenstelsel om een wetenschapsoverwinning te behalen. Deze overwinning is rechttoe rechtaan, maar kan lastig te behalen zijn voordat de tijd om is.</Text>
+			<Text>Voltooi als eerste de exoplaneetexpeditie naar een ander planetenstelsel om een wetenschapsoverwinning te behalen. Deze overwinning is rechttoe rechtaan, maar kan lastig te behalen zijn voordat de tijd om is.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_WATER_STREET_CARNIVAL_EXPANSION2_NAME">
 			<Text>Copacabana</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_WATER_STREET_CARNIVAL_EXPANSION2_DESCRIPTION">
-			<Text>Een wijk die uniek is voor Brazilië. Vervangt het waterpark en geeft +2 [ICON_Amenities] voorzieningen. Ontgrendelt ook het project Carnaval, dat tijdens de uitvoering nog eens +1 [ICON_Amenities] voorziening geeft en na voltooiing diverse punten voor [ICON_GreatPerson] Belangrijke Personen oplevert. Kan niet worden gebouwd in een stad met een straatcarnaval. Kan niet op een rif worden gebouwd.</Text>
+			<Text>Een wijk die uniek is voor Brazilië. Vervangt het waterpark en geeft +2 [ICON_Amenities] voorzieningen. Ontsluit ook het project Carnaval, dat tijdens de uitvoering nog eens +1 [ICON_Amenities] voorziening geeft en na voltooiing diverse punten voor [ICON_GreatPerson] Belangrijke Personen oplevert. Kan niet worden gebouwd in een stad met een straatcarnaval. Kan niet op een rif worden gebouwd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_STREET_CARNIVAL_EXPANSION2_DESCRIPTION">
-			<Text>Een wijk die uniek is voor Brazilië. Vervangt het uitgaanscentrum en geeft +2 [ICON_Amenities] voorzieningen. Ontgrendelt ook het project Carnaval, dat tijdens de uitvoering nog eens +1 [ICON_Amenities] voorziening geeft en na voltooiing diverse punten voor [ICON_GreatPerson] Belangrijke Personen oplevert. Kan niet worden gebouwd in een stad met een Copacabana.</Text>
+			<Text>Een wijk die uniek is voor Brazilië. Vervangt het uitgaanscentrum en geeft +2 [ICON_Amenities] voorzieningen. Ontsluit ook het project Carnaval, dat tijdens de uitvoering nog eens +1 [ICON_Amenities] voorziening geeft en na voltooiing diverse punten voor [ICON_GreatPerson] Belangrijke Personen oplevert. Kan niet worden gebouwd in een stad met een Copacabana.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_GREAT_WALL_EXPANSION2_DESCRIPTION">
 			<Text>Ontsluit de mogelijkheid voor de bouwer om de Grote Muur te bouwen, uniek voor China.[NEWLINE][NEWLINE]+2 [ICON_GOLD] goud. Verhoogt de [ICON_Strength] verdediging. Bonus op [ICON_Gold] goud naast andere delen. Extra [ICON_Culture] cultuur en [ICON_Tourism] toerisme voor aangrenzende delen naarmate je verder komt in de technologieboom. Moet in een lijn langs de grenzen van je rijk worden gebouwd. Kan door natuurrampen alleen worden geplunderd (nooit verwoest).</Text>
@@ -305,16 +305,16 @@
 			<Text>Unieke Egyptische afstandseenheid uit de oudheid. 4 [ICON_Movement] verplaatsing bij een start in open terrein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ROYAL_NAVY_DOCKYARD_EXPANSION2_DESCRIPTION">
-			<Text>Een wijk die uniek is voor Engeland, voor zeevaartactiviteiten in je stad. Vervangt de haven. Heft ook de [ICON_Movement] verplaatsingsstraf op voor het in- en ontschepen op dit gebiedsdeel. Moet worden gebouwd op kust of meer grenzend aan land.[NEWLINE][NEWLINE]+1 [ICON_Movement] verplaatsing voor alle zeevarende eenheden die in de marinewerf zijn gebouwd[NEWLINE]+2 [ICON_Gold] goud en +4 loyaliteit per beurt indien gebouwd op een vreemd continent. Kan niet op een rif worden gebouwd</Text>
+			<Text>Een wijk die uniek is voor Engeland, voor zeevaartactiviteiten in je stad. Vervangt de haven. Heft ook de [ICON_Movement] verplaatsingsstraf op voor het in- en ontschepen op dit gebiedsdeel. Moet worden gebouwd op kust of meer grenzend aan land.[NEWLINE][NEWLINE]+1 [ICON_Movement] verplaatsing voor alle zeevarende eenheden die in de Royal Navy Dockyard zijn gebouwd[NEWLINE]+2 [ICON_Gold] goud en +4 loyaliteit per beurt indien gebouwd op een vreemd continent. Kan niet op een rif worden gebouwd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_CHATEAU_EXPANSION2_DESCRIPTION">
-			<Text>Ontsluit de mogelijkheid voor de bouwer om een château te bouwen, uniek voor Frankrijk.[NEWLINE][NEWLINE]+2 [ICON_Culture] cultuur. +1 aantrekkingskracht. +1 [ICON_Culture] cultuur voor elk aangrenzend wonder (wordt +2 na het onderzoek naar Luchtvaart). +1 [ICON_Gold] goud voor elke aangrenzende luxehulpbron. Levert [ICON_TOURISM] toerisme op na het onderzoek naar Luchtvaart. Kan alleen naast rivieren worden gebouwd.</Text>
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een château te bouwen, uniek voor Frankrijk.[NEWLINE][NEWLINE]+2 [ICON_Culture] cultuur. +1 aantrekkingskracht. +1 [ICON_Culture] cultuur voor elk aangrenzend wonder (wordt +2 na het onderzoek naar Luchtvaart). +1 [ICON_Gold] goud voor elke aangrenzende luxe hulpbron. Levert [ICON_TOURISM] toerisme op na het onderzoek naar Luchtvaart. Kan alleen naast rivieren worden gebouwd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_ORDU_EXPANSION2_DESCRIPTION">
 			<Text>Een gebouw uniek voor Mongolië. Geeft zware en lichte cavalerie die in deze stad wordt getraind een vaardigheid met +1 [ICON_MOVEMENT] verplaatsing. +25% gevechtservaring voor alle cavalerie-eenheden die in deze stad worden getraind.[NEWLINE]Voorraadruimte voor strategische hulpbronnen +10 (op standaardsnelheid).[NEWLINE][NEWLINE]Kan niet worden gebouwd in een kampement met een kazerne.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MISSION_EXPANSION2_DESCRIPTION">
-			<Text>Ontsluit de mogelijkheid voor de bouwer om een missie te bouwen, uniek voor Spanje.[NEWLINE][NEWLINE]+2 [ICON_Faith] geloof. +2 [ICON_Faith] geloof, +1 [ICON_PRODUCTION] productie en +1 [ICON_FOod] voedsel op een ander continent dan je [ICON_Capital] hoofdstad. +1 [ICON_Science] wetenschap voor elke aangrenzende campus en Heilige Plaats. Extra [ICON_SCIENCE] wetenschap na de ontdekking van Cultureel erfgoed.</Text>
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een missiepost te bouwen, uniek voor Spanje.[NEWLINE][NEWLINE]+2 [ICON_Faith] geloof. +2 [ICON_Faith] geloof, +1 [ICON_PRODUCTION] productie en +1 [ICON_FOod] voedsel op een ander continent dan je [ICON_Capital] hoofdstad. +1 [ICON_Science] wetenschap voor elke aangrenzende campus en Heilige Plaats. Extra [ICON_SCIENCE] wetenschap na de ontdekking van Cultureel erfgoed.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_HANSA_EXPANSION2_DESCRIPTION">
 			<Text>Een wijk uniek voor Duitsland voor industriële activiteiten. Vervangt het industriegebied en is goedkoper te bouwen.[NEWLINE][NEWLINE]+2 [ICON_Production] productie voor elk aangrenzend Commercieel centrum, aquaduct, kanaal en elke aangrenzende dam. +1 [ICON_Production] productie voor elke aangrenzende hulpbron. +1 [ICON_Production] productie voor elke twee aangrenzende wijkgebiedsdelen.</Text>

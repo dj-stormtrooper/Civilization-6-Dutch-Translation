@@ -101,49 +101,49 @@
 			<Text>Zeloot</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_ANGEVIN_EMPIRE_DESCRIPTION">
-			<Text>Bouwt dichtbevolkte steden. Houdt van beschavingen waarvan de nabijgelegen steden een grote [ICON_Citizen] bevolking hebben. Heeft een hekel aan beschavingen met kleine steden in de buurt die gemakkelijk ontrouw kunnen worden.</Text>
+			<Text>Bouwt dichtbevolkte steden. Houdt van beschavingen waarvan de nabijgelegen steden een grote [ICON_Citizen] bevolking hebben. Houdt niet van beschavingen met kleine steden in de buurt die gemakkelijk ontrouw kunnen worden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_CANADIAN_EXPEDITIONARY_DESCRIPTION">
-			<Text>Reageert op zoveel mogelijk noodsituaties en competities met score. Houdt van wie ook aan zulke activiteiten deelneemt en heeft een hekel aan wie zich afzijdig houdt.</Text>
+			<Text>Reageert op zoveel mogelijk noodsituaties en competities met score. Houdt van wie ook aan zulke activiteiten deelneemt en houdt niet van wie zich afzijdig houdt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_KAITIAKITANGA_DESCRIPTION">
-			<Text>Behoudt natuurlijke landschapskenmerken in het eigen rijk en bouwt nationale parken. Houdt van beschavingen die het milieu respecteren en heeft een hekel aan wie de planeet slecht behandelt.</Text>
+			<Text>Behoudt natuurlijke landschapskenmerken in het eigen rijk en bouwt nationale parken. Houdt van beschavingen die het milieu respecteren en houdt niet van wie de planeet slecht behandelt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_LAWGIVER_DESCRIPTION">
-			<Text>Houdt zijn burgers tevreden en loyaal. Is onder de indruk van wie dezelfde prioriteiten heeft, vooral als hun steden door veel verschillende spelers zijn gesticht. Heeft een hekel aan wie problemen heeft met tevredenheid of loyaliteit, of weinig steden heeft veroverd.</Text>
+			<Text>Houdt zijn burgers tevreden en loyaal. Is onder de indruk van leiders met dezelfde prioriteiten, vooral als hun steden door veel verschillende spelers zijn gesticht. Houdt niet van wie problemen heeft met tevredenheid of loyaliteit, of weinig steden heeft veroverd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_LORD_OF_MINES_DESCRIPTION">
-			<Text>Probeert zoveel mogelijk [ICON_Gold] goud uit steden en [ICON_TradeRoute] handelsroutes te halen. Respecteert beschavingen die hetzelfde doen en heeft een hekel aan wie dat niet doet.</Text>
+			<Text>Probeert zoveel mogelijk [ICON_Gold] goud uit steden en [ICON_TradeRoute] handelsroutes te halen. Respecteert beschavingen die hetzelfde doen en houdt niet van wie dat niet doet.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_RAVEN_BANNER_DESCRIPTION">
-			<Text>Vordert troepen van stadstaten. Houdt van beschavingen die ook troepen van stadstaten inzetten en heeft een hekel aan wie zulke huurlingen mijdt.</Text>
+			<Text>Vordert troepen van stadstaten. Houdt van beschavingen die ook troepen van stadstaten inzetten en houdt niet van wie zulke huurlingen mijdt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_PATRON_OF_ARTS_DESCRIPTION">
-			<Text>Wil meer Grootse Werken hebben dan wie dan ook. Houdt van wie de Grootse Werken aan haar overlaat en heeft een hekel aan wie ook veel Grootse Werken heeft.</Text>
+			<Text>Wil meer Grootse Werken hebben dan wie dan ook. Houdt van wie de Grootse Werken aan haar overlaat en houdt niet van wie ook veel Grootse Werken heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_SAPA_INCA_DESCRIPTION">
-			<Text>Wil zich bij bergen vestigen. Houdt van wie de gebieden bij bergen aan hem overlaat en heeft een hekel aan wie zich ook bij bergen vestigt.</Text>
+			<Text>Wil zich bij bergen vestigen. Houdt van wie de gebieden bij bergen aan hem overlaat en houdt niet van wie zich ook bij bergen vestigt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_SICILIAN_WARS_DESCRIPTION">
-			<Text>Wil steden aan de kust stichten. Houdt van wie zich in het binnenland vestigt. Heeft een hekel aan wie vooral kuststeden heeft.</Text>
+			<Text>Wil steden aan de kust stichten. Houdt van wie zich in het binnenland vestigt. Houdt niet van wie vooral kuststeden heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_DEMAGOGUE_DESCRIPTION">
-			<Text>Wil de beschaving zijn die de meeste [ICON_FAVOR] diplomatieke gunst verdient en heeft een hekel aan wie ook om [ICON_FAVOR] diplomatieke gunst strijdt.</Text>
+			<Text>Wil de beschaving zijn die de meeste [ICON_FAVOR] diplomatieke gunst verdient en houdt niet van wie ook om [ICON_FAVOR] diplomatieke gunst strijdt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_DESTINATION_CIV_DESCRIPTION">
-			<Text>Wil de beschaving met het meeste [ICON_Tourism] toerisme zijn en heeft een hekel aan wie ook om [ICON_Tourism] toerisme strijdt.</Text>
+			<Text>Wil de beschaving met het meeste [ICON_Tourism] toerisme zijn en houdt niet van wie ook om [ICON_Tourism] toerisme strijdt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_FLAT_EARTHER_DESCRIPTION">
 			<Text>Wil voorkomen dat de mensheid om de wereld vaart of de ruimte in gaat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_LIBERTARIAN_DESCRIPTION">
-			<Text>Heeft een hekel aan elke beschaving die serieus probeert een diplomatieke overwinning te behalen.</Text>
+			<Text>Houdt niet van beschavingen die serieus proberen een diplomatieke overwinning te behalen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_PILLAGER_DESCRIPTION">
 			<Text>Probeert zoveel mogelijk gebiedsdelen te plunderen. Respecteert andere beschavingen die plunderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_TURTLER_DESCRIPTION">
-			<Text>Wil veilig zijn voor verovering. Heeft een hekel aan wie de oorspronkelijke hoofdstad van andere spelers heeft veroverd.</Text>
+			<Text>Wil veilig zijn voor verovering. Houdt niet van wie de oorspronkelijke hoofdstad van andere spelers heeft veroverd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_ZEALOT_DESCRIPTION">
 			<Text>Probeert een religieuze overwinning te behalen. Houdt van beschavingen die zijn of haar religie al hebben overgenomen.</Text>
@@ -167,7 +167,7 @@
 			<Text>Suzereinbonus van Bologna</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_BOLOGNA_DESCRIPTION">
-			<Text>Je wijken met een gebouw geven +1 [ICON_GreatPerson] Belangrijk Persoon-punt van hun type ([ICON_GreatWriter] Grote Schrijver, [ICON_GreatArtist] Grote Kunstenaar en [ICON_GreatMusician] Grote Muzikant voor theaterpleinen met een gebouw).</Text>
+			<Text>Je wijken met een gebouw geven +1 punt voor [ICON_GreatPerson] Belangrijke Personen van hun type ([ICON_GreatWriter] Grote Schrijver, [ICON_GreatArtist] Grote Kunstenaar en [ICON_GreatMusician] Grote Muzikant voor theaterpleinen met een gebouw).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BOLOGNA_ADJECTIVE">
 			<Text>Bolognees</Text>

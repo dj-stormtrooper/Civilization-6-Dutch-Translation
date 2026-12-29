@@ -38,7 +38,7 @@
       <Text>Macedonië</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_NUBIA_SCENARIO_CIVILIZATION_ITERU_DESCRIPTION">
-      <Text>+15% [ICON_Production] productie voor wijken en wonderen als de stad aan een watergebiedsdeel grenst. Overstromingsvlaktes verhinderen de bouw van wijken en wonderen niet. Begin met de technologieën Visserij en Zeilkunst.</Text>
+      <Text>+15% [ICON_Production] productie voor wijken en wonderen als de stad aan een watergebiedsdeel grenst. Overstromingsvlakten verhinderen de bouw van wijken en wonderen niet. Begin met de technologieën Visserij en Zeilkunst.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_NUBIA_SCENARIO_CIVILIZATION_TA_SETI_DESCRIPTION">
       <Text>+50% [ICON_Production] productie voor afstandseenheden. Alle afstandseenheden krijgen +50% gevechtservaring. Begin met de technologie Mijnbouw. Mijnen op strategische hulpbronnen geven +1 [ICON_Production] productie. Mijnen op bonushulpbronnen en luxe hulpbronnen geven +2 [ICON_Gold] goud.</Text>

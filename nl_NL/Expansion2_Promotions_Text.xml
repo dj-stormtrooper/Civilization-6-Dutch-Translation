@@ -56,7 +56,7 @@
 			<Text>Treedt in uitgaanscentra op alsof de band 2 niveaus ervarener is.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GLAM_ROCK_DESCRIPTION">
-			<Text>Treedt op Theaterpleinen op alsof de band 2 niveaus ervarener is.</Text>
+			<Text>Treedt op theaterpleinen op alsof de band 2 niveaus ervarener is.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GOES_TO_DESCRIPTION">
 			<Text>Beschavingen binnen 10 gebiedsdelen ontvangen 50% van het [ICON_TOURISM] toerisme van dit concert.</Text>
@@ -74,7 +74,7 @@
 			<Text>Treedt in waterparken op alsof de band 2 niveaus ervarener is.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_RELIGIOUS_ROCK_DESCRIPTION">
-			<Text>Geeft een concert dat de meerderheidsreligie van die stad bekeert tot de religie die de speler heeft gesticht.</Text>
+			<Text>Geeft een concert dat de stad bekeert, zodat de religie die de speler heeft gesticht daar de meerderheidsreligie wordt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_ROADIES_DESCRIPTION">
 			<Text>+4 [ICON_Movement] verplaatsing.</Text>
@@ -119,7 +119,7 @@
 			<Text>Versterkte bepantsering</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_GDR_ARMOR_UPGRADE_DESCRIPTION">
-			<Text>+10 [ICON_Strength] gevechtskracht bij verdediging tegen land- en zeevarende eenheden.</Text>
+			<Text>+10 [ICON_Strength] gevechtskracht bij verdediging tegen landeenheden en zeevarende eenheden.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

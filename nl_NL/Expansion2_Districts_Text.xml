@@ -143,10 +143,10 @@
 			<Text>Exoplaneetexpeditie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_DESCRIPTION">
-			<Text>Ruimtewedloopproject dat met 1 lichtjaar per beurt door de verre ruimte reist om de mensheid naar een ander sterrenstelsel te brengen. Levert bij aankomst de wetenschapsoverwinning op. Kan door andere projecten worden versneld.</Text>
+			<Text>Ruimtewedloopproject dat met 1 lichtjaar per beurt door de verre ruimte reist om de mensheid naar een ander planetenstelsel te brengen. Levert bij aankomst de wetenschapsoverwinning op. Kan door andere projecten worden versneld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_POPUP">
-			<Text>Je zaadschip is onderweg naar een ander sterrenstelsel! Levert bij aankomst de wetenschapsoverwinning op. Reist 1 lichtjaar per beurt en kan door andere projecten worden versneld.</Text>
+			<Text>Je zaadschip is onderweg naar een ander planetenstelsel! Levert bij aankomst de wetenschapsoverwinning op. Reist 1 lichtjaar per beurt en kan door andere projecten worden versneld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_ORBITAL_LASER_NAME">
 			<Text>Lanceer Lagrange-laserstation</Text>
@@ -182,7 +182,7 @@
 			<Text>Project om punten te verdienen in de competities voor hulpverzoeken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_SEND_AID_POPUP">
-			<Text>Je hulppakket is bezorgd. Je score in de hulpcompetitie is gestegen.</Text>
+			<Text>Je hulppakket is bezorgd. Je score in de competitie Hulpverzoek is gestegen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_TRAIN_ATHLETES_NAME">
 			<Text>Train atleten</Text>

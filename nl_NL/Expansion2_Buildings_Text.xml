@@ -32,7 +32,7 @@
 			<Text>Groot Bad</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_GREAT_BATH_DESCRIPTION">
-			<Text>De overstromingsvlaktes langs de rivier met het Groot Bad zijn voortaan bestand tegen overstromingsschade (maar de bonussen op [ICON_FOOD] voedsel en [ICON_PRODUCTION] productie door overstromingen dalen met 50%). Overstromingsvlaktes van deze stad krijgen +1 [ICON_FAITH] geloof voor elke keer dat overstromingsschade wordt voorkomen.[NEWLINE][NEWLINE]Moet worden gebouwd op een overstromingsvlakte.</Text>
+			<Text>De overstromingsvlakten langs de rivier met het Groot Bad zijn voortaan bestand tegen overstromingsschade (maar de bonussen op [ICON_FOOD] voedsel en [ICON_PRODUCTION] productie door overstromingen dalen met 50%). Overstromingsvlakten van deze stad krijgen +1 [ICON_FAITH] geloof voor elke keer dat overstromingsschade wordt voorkomen.[NEWLINE][NEWLINE]Moet worden gebouwd op een overstromingsvlakte.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_MEENAKSHI_TEMPLE_NAME">
 			<Text>Meenakshitempel</Text>
@@ -86,7 +86,7 @@
 			<Text>Kerncentrale</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_POWER_PLANT_EXPANSION2_DESCRIPTION">
-			<Text>Zet elke beurt automatisch [ICON_RESOURCE_URANIUM] uranium om in [ICON_Power] stroom voor steden binnen 6 gebiedsdelen die dat nodig hebben:[NEWLINE][ICON_Bullet]1 [ICON_RESOURCE_URANIUM] uranium [ICON_PowerRight] 16 [ICON_Power] stroom[NEWLINE][ICON_Bullet]Minieme hoeveelheid CO2 in de atmosfeer[NEWLINE]Hoe ouder een kerncentrale wordt, hoe groter de kans op een kernongeval. De [ICON_Production] productie- en [ICON_Science] wetenschapsbonus geldt voor alle stadscentra binnen 6 gebiedsdelen die nog geen bonus van een elektriciteitscentrale hebben.</Text>
+			<Text>Zet elke beurt automatisch [ICON_RESOURCE_URANIUM] uranium om in [ICON_Power] stroom voor steden binnen 6 gebiedsdelen die dat nodig hebben:[NEWLINE][ICON_Bullet]1 [ICON_RESOURCE_URANIUM] uranium [ICON_PowerRight] 16 [ICON_Power] stroom[NEWLINE][ICON_Bullet]Minieme hoeveelheid CO2 in de atmosfeer[NEWLINE]Hoe ouder een kerncentrale wordt, hoe groter de kans op een kernongeluk. De [ICON_Production] productie- en [ICON_Science] wetenschapsbonus geldt voor alle stadscentra binnen 6 gebiedsdelen die nog geen bonus van een elektriciteitscentrale hebben.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_BIG_BEN_EXPANSION2_DESCRIPTION">
 			<Text>+1 plaats voor economisch beleid[NEWLINE][NEWLINE]Direct na voltooiing neemt het [ICON_GOLD] goud in je schatkist met 50% toe. Moet worden gebouwd aan een rivier, naast een Commercieel centrum met een bank.</Text>

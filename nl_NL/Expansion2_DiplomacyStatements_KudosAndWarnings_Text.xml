@@ -98,7 +98,7 @@
 			<Text>Geef je de strijd om de zeeën zo gemakkelijk op? Waarom zou je je soevereiniteit opzettelijk beperken? Ben je bang?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_LOW_FAVOR">
-			<Text>Het doet me genoegen dat je bereid bent mij als opperste leider van deze planeet te aanvaarden. Anderen fluisteren al dat mijn tijd is gekomen.</Text>
+			<Text>Het doet me genoegen dat je bereid bent mij als opperste leider van deze planeet te aanvaarden. Anderen fluisteren al dat mijn tijd nu aanbreekt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_HIGH_FAVOR">
 			<Text>Ik doorzie je honingzoete woorden en je gevlei. Je zoekt de ultieme macht voor jezelf en wilt dat de naties je die uit vrije wil geven.</Text>

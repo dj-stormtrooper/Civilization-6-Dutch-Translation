@@ -68,19 +68,19 @@
 			<Text>Zware storm!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_STORM_ARRIVED_SUMMARY">
-			<Text>Er is een storm ontstaan: {1_StormType} {2_StormName}. Hij trekt richting het {3_Direction} en zal de komende twee beurten verwoesting aanrichten. (Bij aankomst: {4_Tiles} {4_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {5_Pop} [ICON_CITIZEN] bevolking verloren, {6_Units} {6_Units: plural 1?eenheid; other?eenheden;} gedood, grond vruchtbaarder in {7_Yields} {7_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
+			<Text>Er is een storm ontstaan: {1_StormType} {2_StormName}. Richting: {3_Direction}. De storm zal de komende twee beurten verwoesting aanrichten. (Bij aankomst: {4_Tiles} {4_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {5_Pop} [ICON_CITIZEN] bevolking verloren, {6_Units} {6_Units: plural 1?eenheid; other?eenheden;} gedood, grond vruchtbaarder in {7_Yields} {7_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_STORM_ARRIVED_LOSSES_SUMMARY">
-			<Text>Er is een storm ontstaan: {1_StormType} {2_StormName}. Hij trekt richting het {3_Direction} en zal de komende twee beurten verwoesting aanrichten. (Bij aankomst: {4_Tiles} {4_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {5_Pop} [ICON_CITIZEN] bevolking verloren, {6_Units} {6_Units: plural 1?eenheid; other?eenheden;} gedood, grond minder vruchtbaar in {7_Yields} {7_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
+			<Text>Er is een storm ontstaan: {1_StormType} {2_StormName}. Richting: {3_Direction}. De storm zal de komende twee beurten verwoesting aanrichten. (Bij aankomst: {4_Tiles} {4_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {5_Pop} [ICON_CITIZEN] bevolking verloren, {6_Units} {6_Units: plural 1?eenheid; other?eenheden;} gedood, grond minder vruchtbaar in {7_Yields} {7_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_STORM_MOVED_MESSAGE">
 			<Text>Storm raast voort</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_STORM_MOVED_SUMMARY">
-			<Text>{1_StormType} {2_StormName} trekt verder en beweegt nu richting het {3_Direction}. (Deze beurt: {4_Tiles} {4_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {5_Pop} [ICON_CITIZEN] bevolking verloren, {6_Units} {6_Units: plural 1?eenheid; other?eenheden;} gedood, grond vruchtbaarder in {7_Yields} {7_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
+			<Text>{1_StormType} {2_StormName} trekt verder. Nieuwe richting: {3_Direction}. (Deze beurt: {4_Tiles} {4_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {5_Pop} [ICON_CITIZEN] bevolking verloren, {6_Units} {6_Units: plural 1?eenheid; other?eenheden;} gedood, grond vruchtbaarder in {7_Yields} {7_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_STORM_MOVED_LOSSES_SUMMARY">
-			<Text>{1_StormType} {2_StormName} trekt verder en beweegt nu richting het {3_Direction}. (Deze beurt: {4_Tiles} {4_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {5_Pop} [ICON_CITIZEN] bevolking verloren, {6_Units} {6_Units: plural 1?eenheid; other?eenheden;} gedood, grond minder vruchtbaar in {7_Yields} {7_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
+			<Text>{1_StormType} {2_StormName} trekt verder. Nieuwe richting: {3_Direction}. (Deze beurt: {4_Tiles} {4_Tiles: plural 1?gebiedsdeel; other?gebiedsdelen;} beschadigd, {5_Pop} [ICON_CITIZEN] bevolking verloren, {6_Units} {6_Units: plural 1?eenheid; other?eenheden;} gedood, grond minder vruchtbaar in {7_Yields} {7_Yields: plural 1?gebiedsdeel; other?gebiedsdelen;})</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_STORM_DISSIPATED_MESSAGE">
 			<Text>Storm gaat liggen</Text>
@@ -143,13 +143,13 @@
 			<Text>Kernwapens gelijkgetrokken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_WMD_POSITIVE_ADJUSTMENT_SUMMARY">
-			<Text>Door een besluit van het Wereldcongres is je kernarsenaal uitgebreid tot het niveau van dat van andere beschavingen.</Text>
+			<Text>Door een besluit van het Wereldcongres is je kernarsenaal uitgebreid tot het niveau van andere beschavingen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_WMD_NEGATIVE_ADJUSTMENT_MESSAGE">
 			<Text>Wapenvermindering</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYER_WMD_NEGATIVE_ADJUSTMENT_SUMMARY">
-			<Text>Door een besluit van het Wereldcongres ben je gedwongen je kernarsenaal te verkleinen tot het niveau van dat van andere beschavingen.</Text>
+			<Text>Door een besluit van het Wereldcongres ben je gedwongen je kernarsenaal te verkleinen tot het niveau van andere beschavingen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_BREACH_DAM_MESSAGE">
 			<Text>Dam doorbroken</Text>

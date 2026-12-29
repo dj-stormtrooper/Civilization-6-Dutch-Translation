@@ -35,7 +35,7 @@
 			<Text>Slimme materialen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_SMART_MATERIALS_DESCRIPTION">
-			<Text>Ontsluit verbetering voor de Gigantische Doodsrobot: Versterkte bepantsering[NEWLINE]+10 [ICON_Strength] gevechtskracht bij verdediging tegen land- en zeevarende eenheden.</Text>
+			<Text>Ontsluit verbetering voor de Gigantische Doodsrobot: Versterkte bepantsering[NEWLINE]+10 [ICON_Strength] gevechtskracht bij verdediging tegen landeenheden en zeevarende eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_PREDICTIVE_SYSTEMS_NAME">
 			<Text>Voorspellende systemen</Text>

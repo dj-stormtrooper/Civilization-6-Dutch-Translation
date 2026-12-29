@@ -2,7 +2,7 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SOURCE_HIGHLEVEL_SPY">
-			<Text>Je spion {1_Name} vond documenten waaruit blijkt dat</Text>
+			<Text>Je spion {1_Name} vond documenten waaruit blijkt:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SPY_DAM_BREACHED_DETECTED">
 			<Text>{LOC_GRAMMAR_CIVNAME &lt;&lt; {1_CivName}}: een dam in {2_CityName} is doorgebroken door het werk van een spion van {3_SpyPlayer}.</Text>

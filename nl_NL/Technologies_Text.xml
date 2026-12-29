@@ -161,7 +161,7 @@
 			<Text>bouw een aquaduct.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_CASTLES">
-			<Text>voer een regering in met 6 vaste plaatsen voor beleidsopties.</Text>
+			<Text>voer een regering in met 6 eigen beleidsplaatsen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_CARTOGRAPHY">
 			<Text>bouw twee havens.</Text>
@@ -248,7 +248,7 @@
 			<Text>bouw een oliebron.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_COMPUTERS">
-			<Text>voer een regering in met 8 vaste plaatsen voor beleidsopties.</Text>
+			<Text>voer een regering in met 8 eigen beleidsplaatsen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SYNTHETIC_MATERIALS">
 			<Text>bouw twee vliegvelden.</Text>

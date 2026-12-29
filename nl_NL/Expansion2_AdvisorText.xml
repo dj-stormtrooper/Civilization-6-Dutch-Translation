@@ -11,7 +11,7 @@
 			<Text>Het Wereldcongres is afgelopen. Het komt binnenkort weer bijeen, maar profiteer intussen van de nieuwe spelregels! Je kunt ze bekijken via Diplomatie, door op het bovenste pictogram links te klikken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_FLOODPLAIN_REVEAL">
-			<Text>Deze rivier heeft overstromingsvlaktes. Hij is dus al eens overstroomd en kan opnieuw buiten zijn oevers treden. Een overstroming kan in de toekomst op elk moment plaatsvinden. Dat brengt risico's mee, maar mogelijk ook voordelen.[NEWLINE][NEWLINE]Een overstroming kan elk gebiedsdeel langs de rivier treffen. Op een overstroomd gebiedsdeel worden landverbeteringen geplunderd of verwoest en wijken geplunderd, maar de opbrengst van het gebiedsdeel kan ook toenemen.</Text>
+			<Text>Deze rivier heeft overstromingsvlakten. Hij is dus al eens overstroomd en kan opnieuw buiten zijn oevers treden. Een overstroming kan in de toekomst op elk moment plaatsvinden. Dat brengt risico's mee, maar mogelijk ook voordelen.[NEWLINE][NEWLINE]Een overstroming kan elk gebiedsdeel langs de rivier treffen. Op een overstroomd gebiedsdeel worden landverbeteringen geplunderd of verwoest en wijken geplunderd, maar de opbrengst van het gebiedsdeel kan ook toenemen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_VOLCANO_REVEAL">
 			<Text>Deze vulkaan is nu rustig, maar kan ooit opnieuw uitbarsten. Hij kan een gevaar zijn voor ons volk, of een onverwachte zegen.[NEWLINE][NEWLINE]Een uitbarsting kan elk gebiedsdeel naast de vulkaan treffen. Landverbeteringen worden geplunderd of verwoest en wijken geplunderd, maar de opbrengst van het gebiedsdeel kan ook toenemen.</Text>
@@ -131,7 +131,7 @@
 			<Text>{LOC_TUTORIAL_XP2_INTRO_WORLD_CONGRESS_DETAILS_1}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP2_INTRO_WORLD_CONGRESS_DETAILS_2}[NEWLINE][NEWLINE]{LOC_TUTORIAL_XP2_INTRO_WORLD_CONGRESS_DETAILS_3}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_WORLD_CONGRESS_DETAILS_1">
-			<Text>Resoluties gelden voor alle beschavingen, zoals een verbod op een luxehulpbron of extra [ICON_Amenities] voorzieningen voor elk exemplaar van die hulpbron.</Text>
+			<Text>Resoluties gelden voor alle beschavingen, zoals een verbod op een luxe hulpbron of extra [ICON_Amenities] voorzieningen voor elk exemplaar van die hulpbron.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_XP2_INTRO_WORLD_CONGRESS_DETAILS_2">
 			<Text>Bespreekpunten zijn mogelijke competities met score of noodsituaties waaraan leden van het Wereldcongres kunnen meedoen, zoals Wereldspelen of een religieuze noodsituatie.</Text>

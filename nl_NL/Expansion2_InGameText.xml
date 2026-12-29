@@ -188,10 +188,10 @@
 			<Text>Geen grieven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GRIEVANCE_LOG_DESCRIPTION_POSITIVE">
-			<Text>Wereldleiders hebben gezien hoe je door {1_Target} hebt geleden. Ze zien de volgende [ICON_GRIEVANCE] {2_Grievances} grieven die je bij {1_Target} veroorzaakt door de vingers.</Text>
+			<Text>Wereldleiders hebben gezien hoe je door {1_Target} hebt geleden. Voor de volgende [ICON_GRIEVANCE] {2_Grievances} grieven die je bij {1_Target} veroorzaakt, knijpen ze een oogje toe.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GRIEVANCE_LOG_DESCRIPTION_NEGATIVE">
-			<Text>Wereldleiders hebben gezien hoe {1_Target} door jou heeft geleden. Ze zien de volgende [ICON_GRIEVANCE] {2_Grievances} grieven die {1_Target} bij jou veroorzaakt door de vingers.</Text>
+			<Text>Wereldleiders hebben gezien hoe {1_Target} door jou heeft geleden. Voor de volgende [ICON_GRIEVANCE] {2_Grievances} grieven die {1_Target} bij jou veroorzaakt, knijpen ze een oogje toe.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GRIEVANCE_LOG_DESCRIPTION_DEFAULT">
 			<Text>De leiders van de wereld letten goed op je relatie met {1_Target}. Op dit moment zijn er {2_Grievances} [ICON_GRIEVANCE] grieven genoteerd.</Text>
@@ -344,10 +344,10 @@
 			<Text>Onvoldoende hulpbronnen. Deze eenheid vereist nog {1_Amount} {3_ResourceIcon} {2_Resource} om te worden geproduceerd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_UPGRADE_REQUIRES_RESOURCE_AMOUNT">
-			<Text>Onvoldoende hulpbronnen. {1_Amount} {2_ResourceIcon} {3_Resource} vereist om dit type eenheid te verbeteren.</Text>
+			<Text>Onvoldoende hulpbronnen. {1_Amount} {2_ResourceIcon} {3_Resource} vereist om dit type eenheid te upgraden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_UPGRADE_REQUIRES_RESOURCE_AMOUNT_PARTIAL">
-			<Text>Onvoldoende hulpbronnen. Nog {1_Amount} {2_ResourceIcon} {3_Resource} vereist om dit type eenheid te verbeteren.</Text>
+			<Text>Onvoldoende hulpbronnen. Nog {1_Amount} {2_ResourceIcon} {3_Resource} vereist om dit type eenheid te upgraden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_INSUFFICIENT_FUEL_DESC">
 			<Text>[COLOR_RED]-{1_Value}[ENDCOLOR] Onvoldoende {2_ResourceName}</Text>
@@ -707,7 +707,7 @@
 			<Text>STORM[NEWLINE][NEWLINE]Bij deze gebeurtenis:[NEWLINE]- Ontstaat een van vier mogelijke stormen (sneeuwstorm, stofstorm, orkaan of tornado), afhankelijk van het terrein op de plek van oorsprong.[NEWLINE]- Trekt de storm nog twee beurten over de kaart. Hij beschadigt gebouwen en landverbeteringen en maakt getroffen gebiedsdelen mogelijk vruchtbaarder.[NEWLINE][NEWLINE]Naarmate de wereldtemperatuur door de uitstoot van broeikasgassen stijgt, neemt de kans op stormen toe. Met schonere energiebronnen stijgt de wereldtemperatuur minder en blijft de kans op stormen kleiner.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CLIMATE_RIVER_FLOOD_EVENT_DESCRIPTION_TOOLTIP">
-			<Text>RIVIEROVERSTROMING[NEWLINE][NEWLINE]Bij deze gebeurtenis:[NEWLINE]- Overstromen de overstromingsvlaktes langs de getroffen rivier, die daardoor mogelijk vruchtbaarder worden.[NEWLINE]- Kunnen gebouwen en landverbeteringen op overstroomde gebiedsdelen worden geplunderd of verwoest.[NEWLINE][NEWLINE]Voorkom overstromingsschade door een dam of het wonder Groot Bad langs de getroffen rivier te bouwen.</Text>
+			<Text>RIVIEROVERSTROMING[NEWLINE][NEWLINE]Bij deze gebeurtenis:[NEWLINE]- Overstromen de overstromingsvlakten langs de getroffen rivier, die daardoor mogelijk vruchtbaarder worden.[NEWLINE]- Kunnen gebouwen en landverbeteringen op overstroomde gebiedsdelen worden geplunderd of verwoest.[NEWLINE][NEWLINE]Voorkom overstromingsschade door een dam of het wonder Groot Bad langs de getroffen rivier te bouwen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CLIMATE_VOLCANO_EVENT_DESCRIPTION_TOOLTIP">
 			<Text>VULKAAN[NEWLINE][NEWLINE]Bij deze gebeurtenis:[NEWLINE]- Krijgen gebiedsdelen zonder berg naast de uitbarsting vulkanische grond, waardoor ze mogelijk vruchtbaarder worden.[NEWLINE]- Kunnen gebouwen en landverbeteringen op die gebiedsdelen worden geplunderd of verwoest.</Text>
@@ -719,13 +719,13 @@
 			<Text>SMELTEND POOLIJS[NEWLINE][NEWLINE]Klimaatverandering bepaalt hoeveel gebiedsdelen met poolijs verloren gaan.[NEWLINE][NEWLINE]Gesmolten poolijs kan gunstige vaarroutes openen, maar draagt ook bij aan de stijging van de zeespiegel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CLIMATE_POLAR_ICE_MELT_ALERT_TOOLTIP">
-			<Text>De hoeveelheid gesmolten poolijs is onlangs bijgewerkt door klimaatverandering.</Text>
+			<Text>Er is onlangs meer poolijs gesmolten door klimaatverandering.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SEA_LEVEL_RISE_DESCRIPTION_TOOLTIP">
 			<Text>STIJGENDE ZEESPIEGEL[NEWLINE][NEWLINE]De zeespiegel is door klimaatverandering {1_Num} meter gestegen.[NEWLINE][NEWLINE]Door de stijgende zeespiegel krijgen steeds meer gebiedsdelen te maken met overstroming van de kust.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CLIMATE_SEA_LEVEL_RISE_ALERT_TOOLTIP">
-			<Text>De zeespiegel is onlangs bijgewerkt door klimaatverandering.</Text>
+			<Text>De zeespiegel is onlangs gestegen door klimaatverandering.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CLIMATE_GLOBAL_CONTRIBUTIONS">
 			<Text>Wereldwijde bijdragen</Text>
@@ -1118,7 +1118,7 @@
 			<Text>"We moeten de slachtoffers van ongeremde agressie helpen."</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_REQUEST_MILITARY_AID">
-			<Text>{TargetName} is het doelwit van een ongerechtvaardigde oorlog door een macht waartegen veel grieven bestaan. Onze hulp draagt bij aan het herstel van de vrede.</Text>
+			<Text>{TargetName} is het doelwit van een ongerechtvaardigde oorlog door een macht waartegen het zelf veel grieven heeft. Onze hulp draagt bij aan het herstel van de vrede.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_SCORE_POSITION_AND_HOW_TO">
 			<Text>Je staat op plaats {1_Position}. Verdien punten door:</Text>
@@ -1349,7 +1349,7 @@
 			<Text>Deze stad krijgt +2 [ICON_Gold] goud van elk onverbeterd landschapskenmerk. Gebiedsdelen naast onverbeterde landschapskenmerken krijgen in deze stad +1 aantrekkingskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VICTORY_DIPLOMATIC_DESCRIPTION">
-			<Text>Voor een [COLOR:DiplomaticLabelCS]DIPLOMATIEKE[ENDCOLOR] overwinning moet je als eerste het vereiste aantal diplomatieke punten verzamelen. Als je bij een resolutie van het Wereldcongres stemt op de combinatie van doelwit en optie die wordt aangenomen, verdien je één diplomatiek punt. Extra punten verdien je met het voorstel Diplomatieke overwinning in het Wereldcongres, met de hoogste score bij hulpverzoeken, of door de technologie Drijvende nederzettingen, de ontplooiing Klimaatmaatregelen of een van de wonderen Vrijheidsbeeld, Mahabodhi tempel of Potalapaleis te voltooien.</Text>
+			<Text>Voor een [COLOR:DiplomaticLabelCS]DIPLOMATIEKE[ENDCOLOR] overwinning moet je als eerste het vereiste aantal diplomatieke punten verzamelen. Als je bij een resolutie van het Wereldcongres stemt op de combinatie van doelwit en optie die wordt aangenomen, verdien je één diplomatiek punt. Extra punten verdien je met het voorstel Diplomatieke overwinning in het Wereldcongres, met de hoogste score bij hulpverzoeken, of door de technologie Drijvende nederzettingen, de ontplooiing Klimaatmaatregelen of een van de wonderen Vrijheidsbeeld, Mahabodhitempel of Potalapaleis te voltooien.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VICTORY_DIPLOMATIC_BLURB">
 			<Text>Je eeuwenoude en eeuwige inzet voor een gezamenlijke vrede wordt het fundament van de wereld van morgen.</Text>
@@ -1517,7 +1517,7 @@
 			<Text>Opbouw van gunst</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_FAVOR_PER_TURN">
-			<Text>Verdien {1_FavorPerTurn} [ICON_FAVOR] diplomatieke gunst per [ICON_Turn] beurt.</Text>
+			<Text>Krijg {1_FavorPerTurn} [ICON_FAVOR] diplomatieke gunst per [ICON_Turn] beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_POLICY_REQUIRES_GOVERNMENT">
 			<Text>{1_NumGovernments : plural 1?VEREIST REGERINGSVORM; other?VEREIST REGERINGSVORM (een van deze);}</Text>
@@ -2006,7 +2006,7 @@
 			<Text>[ICON_Reward_None] Leden zonder score ontvangen geen beloning</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_TOURISMBOMB_DESCRIPTION">
-			<Text>Je manager verwacht op deze locatie {1_Tourism} [ICON_TOURISM] toerisme op te leveren.[NEWLINE][NEWLINE]De kans is {2_Death}% dat deze rockers hier hun laatste optreden geven en daarna stoppen.</Text>
+			<Text>Je manager verwacht dat een optreden op deze locatie {1_Tourism} [ICON_TOURISM] toerisme oplevert.[NEWLINE][NEWLINE]De kans is {2_Death}% dat deze rockers hier hun laatste optreden geven en daarna stoppen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_TOURISMBOMB_DIFFERENT_OWNER">
 			<Text>Moet op een gebiedsdeel van een andere grote beschaving zijn.</Text>
@@ -2054,13 +2054,13 @@
 			<Text>Voor een [COLOR:ResScienceLabelCS]WETENSCHAPS[ENDCOLOR]overwinning moet je 4 grote mijlpalen bereiken:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_SCIENCE_NO_LAUNCH">
-			<Text>Exoplaneetexpeditie is nog niet gelanceerd.</Text>
+			<Text>De exoplaneetexpeditie is nog niet gelanceerd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_SCIENCE_HAS_MOVED">
-			<Text>Exoplaneetexpeditie heeft {1_LightYearsTraveled} / {2_LightYearsTotalNeeded} {2_LightYearsTotalNeeded : plural 1?lichtjaar; other?lichtjaren;} afgelegd.</Text>
+			<Text>De exoplaneetexpeditie heeft {1_LightYearsTraveled} / {2_LightYearsTotalNeeded} {2_LightYearsTotalNeeded : plural 1?lichtjaar; other?lichtjaren;} afgelegd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_SCIENCE_IS_MOVING">
-			<Text>Exoplaneetexpeditie reist {1_LightYearsPerTurn} {1_LightYearsPerTurn : plural 1?lichtjaar; other?lichtjaren;} per beurt.</Text>
+			<Text>De exoplaneetexpeditie reist {1_LightYearsPerTurn} {1_LightYearsPerTurn : plural 1?lichtjaar; other?lichtjaren;} per beurt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_SCIENCE_LIGHT_YEARS">
 			<Text>lichtjaar.</Text>
