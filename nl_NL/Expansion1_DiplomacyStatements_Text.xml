@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_DECLARE_GOLDEN_AGE_WAR">
+			<Text>[SIZE_16]Verklaar Gouden Eeuw-oorlog[NEWLINE][SIZE_12]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_DECLARE_WAR_OF_RETRIBUTION">
+			<Text>[SIZE_16]Verklaar vergeldingsoorlog[NEWLINE][SIZE_12]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_DECLARE_IDEOLOGICAL_WAR">
+			<Text>[SIZE_16]Verklaar ideologische oorlog[NEWLINE][SIZE_12]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CASUS_BELLI_WAR_OF_RETRIBUTION_DESCRIPTION">
+			<Text>Het doelwit moet onlangs een belofte aan jou hebben gebroken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CASUS_BELLI_IDEOLOGICAL_WAR_DESCRIPTION">
+			<Text>Het doelwit moet een andere regeringsvorm van niveau 3 hebben dan jij.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CASUS_BELLI_GOLDEN_AGE_WAR_DESCRIPTION">
+			<Text>Je moet in een Gouden Eeuw zijn met "Te wapen!" als toewijding.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_RENEW_ALLIANCE_NOTIFICATION_MESSAGE_INITIAL">
+			<Text>Verzoek om verlenging van bondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_RENEW_ALLIANCE_NOTIFICATION_SUMMARY_INITIAL">
+			<Text>{1_name} heeft gevraagd het bondgenootschap tussen jullie beschavingen te verlengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_RENEW_ALLIANCE_NOTIFICATION_MESSAGE_POSITIVE">
+			<Text>Verlenging van bondgenootschap geaccepteerd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_RENEW_ALLIANCE_NOTIFICATION_SUMMARY_POSITIVE">
+			<Text>{1_name} heeft de verlenging van je bondgenootschap geaccepteerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_RENEW_ALLIANCE_NOTIFICATION_MESSAGE_NEGATIVE">
+			<Text>Verlenging van bondgenootschap geweigerd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_RENEW_ALLIANCE_NOTIFICATION_SUMMARY_NEGATIVE">
+			<Text>{1_name} heeft de verlenging van je bondgenootschap geweigerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_FROM_AI_ANY_ANY">
+			<Text>Ons bondgenootschap heeft onze beide volkeren veel voordeel gebracht. Ik stel voor het te verlengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_RENEW_ALLIANCE_FROM_AI_ANY_ANY">
+			<Text>Ik ben blij dat je het ermee eens bent.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_RENEW_ALLIANCE_FROM_AI_ANY_ANY">
+			<Text>Verdorie, ik dacht dat we voor altijd bondgenoten zouden zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_RENEW_ALLIANCE_FROM_HUMAN_ANY_ANY">
+			<Text>Dat klinkt als een geweldig idee. We gaan akkoord.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_RENEW_ALLIANCE_FROM_HUMAN_ANY_ANY">
+			<Text>We willen dit op dit moment niet met je voortzetten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_CHOICE_POSITIVE">
+			<Text>We verlengen ons bondgenootschap graag.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_CHOICE_NEGATIVE">
+			<Text>We willen dit bondgenootschap niet verlengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_AGREE_TO_PLAYER_1">
+			<Text>Ja, ter wille van onze toekomstige voorspoed.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_AGREE_TO_PLAYER_2">
+			<Text>Ja, dit heeft onze beide beschavingen voordeel gebracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_AGREE_TO_PLAYER_3">
+			<Text>Ja, laten we dit bondgenootschap verlengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_AGREE_TO_PLAYER_GILGAMESH">
+			<Text>Natuurlijk! Hebben we niet lang samen gevochten? Onze vijanden spreken onze namen met angst uit!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_AGREE_TO_PLAYER_ALEXANDER">
+			<Text>Natuurlijk! Hebben we niet lang samen gevochten? Onze vijanden spreken onze namen met angst uit!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_AGREE_TO_PLAYER_TEDDY">
+			<Text>Het is niet meer dan juist dat we ons bondgenootschap voortzetten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_AGREE_TO_PLAYER_CATHERINE">
+			<Text>Ja, ik zou het voordeel van je gezelschap niet graag opgeven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_AGREE_TO_PLAYER_CLEOPATRA">
+			<Text>Ja. Ik grijp elke kans aan om onze hechte band voort te zetten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_REFUSE_TO_PLAYER_1">
+			<Text>De zaken liggen nu anders dan vroeger. We kunnen het bondgenootschap niet verlengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_REFUSE_TO_PLAYER_2">
+			<Text>Nee. Dit bondgenootschap is niet langer in ons belang.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_REFUSE_TO_PLAYER_3">
+			<Text>Nee. Er is geen reden om dit bondgenootschap te verlengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_REFUSE_TO_PLAYER_GILGAMESH">
+			<Text>Nee. Het kan niet meer zijn zoals het was.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_REFUSE_TO_PLAYER_ALEXANDER">
+			<Text>Nee. Het kan niet meer zijn zoals het was.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_REFUSE_TO_PLAYER_TEDDY">
+			<Text>Amerika gaat zijn eigen weg, zoals een eersterangs mogendheid betaamt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_REFUSE_TO_PLAYER_CATHERINE">
+			<Text>Ik moet je nauwe gezelschap afwijzen. Voorlopig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_AI_REFUSE_TO_PLAYER_CLEOPATRA">
+			<Text>Nee. Mijn liefde voor dit bondgenootschap is bekoeld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_PROPOSE_ALLIANCE_AI_TO_PLAYER_1">
+			<Text>Ons bondgenootschap heeft onze beschavingen vrede en voorspoed gebracht. Laten we het verlengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_PROPOSE_ALLIANCE_AI_TO_PLAYER_2">
+			<Text>We moeten het bondgenootschap verlengen dat onze beide beschavingen zoveel voordeel heeft gebracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_PROPOSE_ALLIANCE_AI_TO_PLAYER_3">
+			<Text>Zullen we ons bondgenootschap verlengen? We hebben er allebei baat bij.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_PROPOSE_ALLIANCE_AI_TO_PLAYER_GILGAMESH">
+			<Text>Verleng ons bondgenootschap, vriend! Samen zullen we vreugde vinden in het verslaan van onze vijanden!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_PROPOSE_ALLIANCE_AI_TO_PLAYER_ALEXANDER">
+			<Text>Verleng ons bondgenootschap, vriend! Samen zullen we vreugde vinden in het verslaan van onze vijanden!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_PROPOSE_ALLIANCE_AI_TO_PLAYER_TEDDY">
+			<Text>Laten we ons bondgenootschap verlengen! En laten we dat vieren met een stevig potje worstelen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_PROPOSE_ALLIANCE_AI_TO_PLAYER_CATHERINE">
+			<Text>Zullen we ons bondgenootschap voortzetten? Je zou er spijt van krijgen als je mijn feesten miste.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_PROPOSE_ALLIANCE_AI_TO_PLAYER_CLEOPATRA">
+			<Text>We zijn zo naar elkaar toe gegroeid in dit bondgenootschap. Je keert je nu toch niet van me af?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_AGREE_TO_AI_1">
+			<Text>Uitstekend. Onze beide beschavingen worden hier sterker van.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_AGREE_TO_AI_2">
+			<Text>Heel goed. Vrede en voorspoed zullen voortduren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_AGREE_TO_AI_3">
+			<Text>Ik ben blij dat je inziet welke voordelen dit bondgenootschap ons heeft gebracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_AGREE_TO_AI_GILGAMESH">
+			<Text>Laten we juichen om onze gebundelde kracht! Ik hoor de tanden van onze vijanden klapperen van angst!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_AGREE_TO_AI_ALEXANDER">
+			<Text>Laten we juichen om onze gebundelde kracht! Ik hoor de tanden van onze vijanden klapperen van angst!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_AGREE_TO_AI_TEDDY">
+			<Text>Kranig!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_AGREE_TO_AI_CATHERINE">
+			<Text>O, mooi. Ik zou het vreselijk vinden als je iets belangrijks miste.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_AGREE_TO_AI_CLEOPATRA">
+			<Text>Ik ben tevreden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_REFUSE_TO_AI_1">
+			<Text>Een teleurstellende beslissing, dat is zeker.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_REFUSE_TO_AI_2">
+			<Text>Ik hoop dat je geen spijt krijgt van deze beslissing.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_REFUSE_TO_AI_3">
+			<Text>Jammer dat je er zo over denkt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_REFUSE_TO_AI_GILGAMESH">
+			<Text>Geeft niet. Ik heb kracht genoeg zonder jou.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_REFUSE_TO_AI_ALEXANDER">
+			<Text>Geeft niet. Ik heb kracht genoeg zonder jou.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_REFUSE_TO_AI_TEDDY">
+			<Text>De macht van Amerika groeit alleen maar. Je had er verstandig aan gedaan mijn aanbod te aanvaarden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_REFUSE_TO_AI_CATHERINE">
+			<Text>Wat teleurstellend en kortzichtig van je.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_PLAYER_REFUSE_TO_AI_CLEOPATRA">
+			<Text>Ongetwijfeld heeft een andere beschaving je oog getrokken. Zoek dan maar troost bij hen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_BUTTON_REJECT">
+			<Text>Beëindig bondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_ANY_GOLDEN_AGE_WAR">
+			<Text>(Verklaart een Gouden Eeuw-oorlog tegen je)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_ANY_EMERGENCY_WAR">
+			<Text>(Neemt deel aan een noodsituatie tegen je)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_ANY_WAR_OF_RETRIBUTION">
+			<Text>(Verklaart een vergeldingsoorlog tegen je)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_ANY_IDEOLOGICAL_WAR">
+			<Text>(Verklaart een ideologische oorlog tegen je)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_ANY_JOINT_GOLDEN_AGE_WAR">
+			<Text>(Verklaart een gezamenlijke Gouden Eeuw-oorlog tegen je)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_ANY_JOINT_WAR_OF_RETRIBUTION">
+			<Text>(Verklaart een gezamenlijke vergeldingsoorlog tegen je)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_ANY_JOINT_IDEOLOGICAL_WAR">
+			<Text>(Verklaart een gezamenlijke ideologische oorlog tegen je)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_GOSSIP_POSITIVE">
+			<Text>Het is goed dat onze relatie berust op de kracht van het kennen van andermans geheimen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_PERICLES_REASON_AGENDA_GOSSIP_POSITIVE">
+			<Text>Jij geniet vast net zo van de rapporten van je gezanten en spionnen als ik!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_VICTORIA_REASON_AGENDA_GOSSIP_POSITIVE">
+			<Text>De volgende keer dat ik je een delegatie stuur, heeft de leider een lekker dik dossier vol goede geheimen bij zich. Zorg dat er niemand in de buurt is als je het opent.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_CATHERINE_DE_MEDICI_REASON_AGENDA_GOSSIP_POSITIVE">
+			<Text>Misschien heb je horen fluisteren dat ik je als een van mijn beste bronnen beschouw. Maar wie luistert er nu naar wat mensen zeggen? Behalve jij en ik, natuurlijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_GOSSIP_NEGATIVE">
+			<Text>Ik vraag me vaak af waarom je zo weinig zegt. Ik denk dat je niets interessants te vertellen hebt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_SYCOPHANT_GOLDEN_AGE">
+			<Text>Onze dichters en filosofen noemen jouw beschaving het licht van de wereld, en ik moet ze gelijk geven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_QIN_REASON_AGENDA_SYCOPHANT_GOLDEN_AGE">
+			<Text>Je persoonlijke grootsheid wordt weerspiegeld in de glorie van je beschaving!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_T_ROOSEVELT_REASON_AGENDA_SYCOPHANT_GOLDEN_AGE">
+			<Text>De mensen van elke beschaving kijken vol verwondering naar je. Je bent een inspiratie voor de wereld!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_PEDRO_REASON_AGENDA_SYCOPHANT_GOLDEN_AGE">
+			<Text>Ik bekijk je beschaving en haar werken en begrijp waarom je volk over de hele wereld in lied en verhaal wordt geprezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_PETER_GREAT_REASON_AGENDA_SYCOPHANT_GOLDEN_AGE">
+			<Text>Jouw beschaving is het model waarnaar ik het nieuwe Rusland zal bouwen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_PHILIP_II_REASON_AGENDA_SYCOPHANT_GOLDEN_AGE">
+			<Text>Wat is er mooier dan je te omringen met zulke dichters en toneelschrijvers, heiligen en wetenschappers? Ik heb altijd gevonden dat een grote natie een blijk is van de zegeningen van de Almachtige.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_GORGO_REASON_AGENDA_SYCOPHANT_GOLDEN_AGE">
+			<Text>Ja! Jouw voortreffelijkheid, jouw Arete, is echt navolging waard!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_SYCOPHANT_DARK_AGE">
+			<Text>Streef ernaar een waardiger voorbeeld voor de rest van de wereld te zijn! Je volk zal van je houden als je het naar glorie leidt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_SYMPATHIZER_DARK_AGE">
+			<Text>Onze beschaving bewondert hoe je je huidige problemen met kracht en vastberadenheid draagt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_VICTORIA_REASON_AGENDA_SYMPATHIZER_DARK_AGE">
+			<Text>Je draagt het leed van je Donkere Eeuw zo waardig! Ik wou dat mijn onderdanen zo standvastig waren als jij!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_CATHERINE_DE_MEDICI_REASON_AGENDA_SYMPATHIZER_DARK_AGE">
+			<Text>Ik stuur je een geschenk: een ring met de inscriptie “Ook dit gaat voorbij”. Moge hij je troosten in moeilijke tijden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_PETER_GREAT_REASON_AGENDA_SYMPATHIZER_DARK_AGE">
+			<Text>Een mindere leider zou niet kunnen wat jij doet: je beschaving in een crisistijd stevig in de hand houden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_GENGHIS_KHAN_REASON_AGENDA_SYMPATHIZER_DARK_AGE">
+			<Text>Ik bewonder hoe je heerst. Fijn dat ik geen ingewikkelde strategie hoef te bedenken om je beschaving te veroveren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_JADWIGA_REASON_AGENDA_SYMPATHIZER_DARK_AGE">
+			<Text>Je hart moet pijn doen om het leed van je volk. Polen begrijpt je benarde toestand, en we bidden voor je.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_LAUTARO_REASON_AGENDA_SYMPATHIZER_DARK_AGE">
+			<Text>Ook jij weet wat het is om je te verzetten tegen de wreedheid van de machtigen. De Mapuche respecteren wat je doet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_JAYAVARMAN_REASON_AGENDA_SYMPATHIZER_DARK_AGE">
+			<Text>Je bent nu gebonden aan de kringloop van samsara. Ik bid onophoudelijk dat je snel bevrijd wordt en vrede vindt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_SYMPATHIZER_GOLDEN_AGE">
+			<Text>De "glorieuze eeuw" van je volk lijkt mij vooral op opschepperij. Ik kijk uit naar de dag van je val.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_REASON_FROM_AI_LEADER_ANY_REASON_AGENDA_GOSSIP_NEGATIVE">
+			<Text>(Je roddelt niet genoeg.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_REASON_FROM_AI_LEADER_ANY_REASON_AGENDA_SYCOPHANT_DARK_AGE">
+			<Text>(Je bent in een Donkere Eeuw.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_REASON_FROM_AI_LEADER_ANY_REASON_AGENDA_SYMPATHIZER_DARK_AGE">
+			<Text>(Je bent in een Gouden Eeuw.)</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

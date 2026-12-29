@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ANTIOCH_NAME">
+			<Text>Antiochië</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_NAME_ANTIOCH">
+			<Text>Antiochië</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ANTIOCH_DESCRIPTION">
+			<Text>Stadstaat Antiochië</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_ANTIOCH_NAME">
+			<Text>Suzereinbonus van Antiochië</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_ANTIOCH_DESCRIPTION">
+			<Text>Je [ICON_TradeRoute] handelsroutes naar buitenlandse steden leveren +1 [ICON_Gold] goud op voor elke luxegoederenbron op de bestemming.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ANTIOCH_ADJECTIVE">
+			<Text>Antiocheense</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BABYLON_NAME">
+			<Text>Babylon</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BABYLON_DESCRIPTION">
+			<Text>Stadstaat Babylon</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_BABYLON_NAME">
+			<Text>Suzereinbonus van Babylon</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_BABYLON_DESCRIPTION">
+			<Text>+2 [ICON_SCIENCE] wetenschap van elk [ICON_GreatWork_WRITING] Groots Werk van literatuur. +1 [ICON_SCIENCE] wetenschap van elke [ICON_GreatWork_RELIC] relikwie en elk [ICON_GreatWork_Artifact] artefact.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BABYLON_ADJECTIVE">
+			<Text>Babylonische</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_CAVALRY_COMBAT_BONUS_PREVIEW_TEXT">
+			<Text>+{1_Amount} Mongoolse Horde</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_FREE_CITIES_NAME">
+			<Text>Vrije Steden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_FREE_CITIES_DESCRIPTION">
+			<Text>Vrije Steden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_FREE_CITIES_1_CHAPTER_CONTENT_TITLE">
+			<Text>Vrije Steden</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

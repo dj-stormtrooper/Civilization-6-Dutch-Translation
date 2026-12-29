@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_GOVERNMENT_NAME">
+			<Text>Regeringsplein</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_WATER_ENTERTAINMENT_COMPLEX_NAME">
+			<Text>Waterpark</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_GOVERNMENT_DESCRIPTION">
+			<Text>Een wijk die je één keer in je rijk plaatst om je regeringskeuzes te gedenken. Geeft deze stad +8 loyaliteit per beurt en verhoogt de nabijheidsbonussen van aangrenzende wijken met +1. Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_WATER_ENTERTAINMENT_COMPLEX_DESCRIPTION">
+			<Text>Een wijk op een kustgebiedsdeel die je volk gelukkig houdt door de [ICON_Amenities] voorzieningen te verhogen. Kan niet worden gebouwd in een stad met een uitgaanscentrum. Kan niet op een rif worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_COMMERCIAL_HUB_EXPANSION1_DESCRIPTION">
+			<Text>Een wijk in je stad die gespecialiseerd is in financiën en handel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_HARBOR_EXPANSION1_DESCRIPTION">
+			<Text>Een wijk voor zeevaartactiviteiten in je stad. Heft ook de [ICON_Movement] verplaatsingsstraf op voor het in- en ontschepen op dit gebiedsdeel. Moet worden gebouwd op kust of meer grenzend aan land. Kan niet op een rif worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ENTERTAINMENT_COMPLEX_EXPANSION1_DESCRIPTION">
+			<Text>Een wijk in je stad die je volk gelukkig houdt door de [ICON_Amenities] voorzieningen te verhogen. Kan niet worden gebouwd in een stad met een waterpark.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_RIVER_CULTURE">
+			<Text>+{1_num} [ICON_Culture] cultuur van de aangrenzende rivier.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_RIVER_PRODUCTION">
+			<Text>+{1_num} [ICON_Production] productie van de aangrenzende rivier.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_RIVER_SCIENCE">
+			<Text>+{1_num} [ICON_Science] wetenschap van de aangrenzende rivier.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_BASE_DISTRICT_SCIENCE">
+			<Text>+{1_num} [ICON_Science] wetenschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_NEGATIVE_DISTRICT_SCIENCE">
+			<Text>{1_num: number +#,###;-#,###} [ICON_Science] wetenschap van aangrenzende wijken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_GOVERNMENT_CULTURE">
+			<Text>+{1_num} [ICON_Culture] cultuur van het aangrenzende regeringsplein.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_GOVERNMENT_FAITH">
+			<Text>+{1_num} [ICON_Faith] geloof van het aangrenzende regeringsplein.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_GOVERNMENT_GOLD">
+			<Text>+{1_num} [ICON_Gold] goud van het aangrenzende regeringsplein.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_GOVERNMENT_PRODUCTION">
+			<Text>+{1_num} [ICON_Production] productie van het aangrenzende regeringsplein.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_GOVERNMENT_SCIENCE">
+			<Text>+{1_num} [ICON_Science] wetenschap van het aangrenzende regeringsplein.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_WATER_CARNIVAL_NAME">
+			<Text>Carnaval</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_WATER_CARNIVAL_SHORT_NAME">
+			<Text>Carnaval (kust)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_WATER_CARNIVAL_DESCRIPTION">
+			<Text>Uniek Braziliaans project dat +1 [ICON_Amenities] voorziening geeft zolang het actief is. Na voltooiing levert het punten voor [ICON_GreatPerson] Belangrijke Personen op: [ICON_GreatEngineer] Grote Ingenieurs, [ICON_GreatMerchant] Grote Koopmannen, [ICON_GreatWriter] Grote Schrijvers, [ICON_GreatArtist] Grote Kunstenaars en [ICON_GreatMusician] Grote Muzikanten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_BREAD_AND_CIRCUSES_NAME">
+			<Text>Brood en spelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_BREAD_AND_CIRCUSES_SHORT_NAME">
+			<Text>Brood en spelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_WATER_BREAD_AND_CIRCUSES_SHORT_NAME">
+			<Text>Brood en spelen (kust)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_BREAD_AND_CIRCUSES_DESCRIPTION">
+			<Text>Stadsproject dat de loyaliteitsdruk verhoogt die deze stad op zichzelf en op nabije steden uitoefent.[NEWLINE][NEWLINE]Zolang het actief is, oefent elk van je [ICON_Citizen] burgers hier +0,5 loyaliteitsdruk uit op deze stad. Deze druk werkt ook op andere steden binnen 9 gebiedsdelen, maar is 10% minder effectief per gebiedsdeel. Na voltooiing krijgt deze stad direct +20 loyaliteit.[NEWLINE][NEWLINE]Vereist: uitgaanscentrum.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_BREAD_AND_CIRCUSES_DESCRIPTION_ALT">
+			<Text>Stadsproject dat de loyaliteitsdruk verhoogt die deze stad op zichzelf en op nabije steden uitoefent.[NEWLINE][NEWLINE]Zolang het actief is, oefent elk van je [ICON_Citizen] burgers hier +1 loyaliteitsdruk uit op deze stad. Deze druk werkt ook op andere steden binnen 9 gebiedsdelen, maar is 10% minder effectief per gebiedsdeel. Na voltooiing krijgt deze stad direct +20 loyaliteit.[NEWLINE][NEWLINE]Vereist: waterpark.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_FERDINAND_MAGELLAN_NAME">
+			<Text>Ferdinand Magellaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_FERDINAND_MAGELLAN_ACTIVE">
+			<Text>Geeft deze stad +4 loyaliteit per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_CULTURE_BOMB_TRIGGER_INDUSTRIAL_ZONE">
+			<Text>Cultuurbom op aangrenzende gebiedsdelen bij het voltooien van een industriegebied in een willekeurige stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_TIMUR_NAME">
+			<Text>Timur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_TIMUR_ACTIVE">
+			<Text>Geeft een militaire landeenheid 1 promotieniveau en +25% gevechtservaring.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_GOVERNOR_POINTS">
+			<Text>Verkrijg 1 [ICON_Governor] gouverneurstitel of werf een nieuwe [ICON_Governor] gouverneur.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

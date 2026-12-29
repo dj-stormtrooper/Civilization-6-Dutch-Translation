@@ -29,7 +29,7 @@
 			<Text>Steden moeten worden gebouwd op locaties met veel [ICON_Food] Voedsel en [ICON_Production] -productie en met toegang tot strategische, luxe en bonusbronnen. Het is vaak een goed idee om een stad te bouwen aan een rivier of kuststrook, omdat waterbronnen erg belangrijk zijn voor een groeiende [ICON_Citizen] bevolking. Steden gebouwd op heuvels krijgen een verdedigingsbonus, waardoor het moeilijker wordt voor vijanden om ze te vangen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_3_CHAPTER_CONTENT_PARA_2">
-			<Text>Met een geselecteerde Kolonist worden ideale stadslocaties op de kaart getoond met een pictogram. Bovendien toont elke Kolonist na je eerste de Kolonist-lens, zodat je een idee krijgt van waar op de kaart de beste bron van water voor je stad te vinden is en niet-beschikbare gebiedsdelen wordt aangegeven.</Text>
+			<Text>Als je een kolonist selecteert, toont de kaart ideale stadslocaties met een pictogram. Bovendien toont elke kolonist na je eerste de kolonistenlens. Daarop zie je welke plekken op de kaart de beste waterbron voor je stad bieden en welke gebiedsdelen niet beschikbaar zijn. Pas op voor locaties met een negatieve loyaliteitsmarkering, want die zijn loyaal aan andere beschavingen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_12_CHAPTER_CONTENT_TITLE">
 			<Text>Groei</Text>
@@ -116,7 +116,7 @@
 			<Text>De aantrekkingskracht van een gebiedsdeel staat in de tooltip en wordt beïnvloed door het volgende:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_9">
-			<Text>+2: elk aangrenzend natuurwonder</Text>
+			<Text>+2: elk aangrenzend natuurwonder en stadspark</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_10">
 			<Text>+1: elke aangrenzende Heilige Plaats, elk theaterplein, uitgaanscentrum of wonder</Text>
@@ -128,7 +128,7 @@
 			<Text>+1: als het gebiedsdeel aan een rivier of meer ligt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_13">
-			<Text>+1: elk kasteel en sfinx.</Text>
+			<Text>+1: elke aangrenzende golfbaan, sfinx en elk aangrenzend kasteel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_14">
 			<Text>-1: elk aangrenzend industriegebied, kampement, vliegveld of elke ruimtehaven</Text>
@@ -284,7 +284,7 @@
 			<Text>Lenzen zijn een hulpmiddel dat je kunt gebruiken om je kijk op de wereld te veranderen. Elke lens legt belangrijke informatie over die je zal helpen strategische beslissingen te nemen in het spel. Sommige lenzen worden automatisch geactiveerd, bijvoorbeeld wanneer je ervoor kiest om een wijk te plaatsen in het Productiemenu van een stad. Anderen kunnen handmatig worden geactiveerd via de knop Lenzen op de minikaart. Dit zijn de lenzen die je in het spel kunt gebruiken en wat ze doen:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_7_CHAPTER_CONTENT_PARA_2">
-			<Text>Aantrekkingskracht. Toont de aantrekkingskracht van elk gebiedsdeel.[NEWLINE][NEWLINE]Continent. Toont de geografische omvang van elk continent.[NEWLINE][NEWLINE]Wijkplaatsing. Toont geldige locaties voor wonderen en wijken, evenals eventuele nabijheidsbonussen voor wijken. Dit verschijnt alleen als je probeert een wijk of een wonder te bouwen.[NEWLINE][NEWLINE]Regering. Toont de verdeling van regeringen op de kaart.[NEWLINE][NEWLINE]Politiek. Toont de eigenaar van elk gebiedsdeel.[NEWLINE][NEWLINE]Religie. Toont de meerderheidsreligie en religieuze volgersdistributie op de kaart. Dit verschijnt wanneer een religieuze eenheid wordt geselecteerd.[NEWLINE][NEWLINE]Kolonist. Toont de aanbevolen plaatsen in de stad en de beschikbaarheid van water op elk gebiedsdeel.[NEWLINE][NEWLINE]Toerisme. Toont het aantal [ICON_Tourism] toeristen dat een gebiedsdeel aantrekt.</Text>
+			<Text>Aantrekkingskracht. Toont de aantrekkingskracht van elk gebiedsdeel.[NEWLINE][NEWLINE]Continent. Toont de geografische omvang van elk continent.[NEWLINE][NEWLINE]Wijkplaatsing. Toont geldige locaties voor wonderen en wijken, en de nabijheidsbonussen die wijken daar kunnen krijgen. Dit verschijnt alleen als je een wijk of wonder probeert te bouwen.[NEWLINE][NEWLINE]Regering. Toont de verdeling van regeringen op de kaart.[NEWLINE][NEWLINE]Politiek. Toont de eigenaar van elk gebiedsdeel.[NEWLINE][NEWLINE]Religie. Toont de meerderheidsreligie en de verdeling van aanhangers op de kaart. Dit verschijnt als er een religieuze eenheid is geselecteerd.[NEWLINE][NEWLINE]Kolonist. Toont aanbevolen stadslocaties en de beschikbaarheid van water, en ook eventuele loyaliteitsstraffen op elk gebiedsdeel.[NEWLINE][NEWLINE]Toerisme. Toont het aantal [ICON_Tourism] toeristen dat een gebiedsdeel aantrekt.[NEWLINE][NEWLINE]Rijk. Toont je stadsgrenzen en de locaties van wijken met nabijheidsbonussen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGEGROUP_COMBAT_NAME">
 			<Text>gevecht</Text>
@@ -317,10 +317,10 @@
 			<Text>warmongering</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_11_CHAPTER_CONTENT_PARA_1">
-			<Text>Oorlogszuchtig zijn is meer dan alleen een diplomatiek gevolg; het kan een gemoedstoestand zijn, vanuit een bepaald oogpunt beschouwd als een zeer eervolle zaak. Er wordt aangenomen dat een soldaat in de eerste veroveringsdagen van Napoleon de voortdurende tegenslag van zijn generaal en keizer zag als een rechtvaardige zaak! Er zijn echter enkele strenge straffen voor het lanceren van een niet-gerechtvaardigd, of een gebrek aan Casus Belli, oorlog.</Text>
+			<Text>Als je een andere beschaving de oorlog verklaart, krijg je een straf in je omgang met de andere beschavingen in het spel: de straf voor oorlogszucht. Die weerspiegelt het wantrouwen of de angst van andere leiders. De meest gebruikelijke manier om de oorlog te verklaren, en de basis waarop alle straffen voor oorlogszucht worden berekend, is de formele oorlog. Daarbij veroordeelt een beschaving eerst een andere beschaving en verklaart ze daarna een formele oorlog.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_11_CHAPTER_CONTENT_PARA_2">
-			<Text>Een speler die een niet-Casus Belli-oorlog lanceert (zie het gedeelte over Casus Belli onder diplomatie) zal diplomatieke oorlogsstraffen gaan opheffen van andere beschavingen waarmee de speler in contact is gekomen, bovenop eventuele oorlogsleedheid die al is opgelopen. Het lanceren van een verrassingsoorlog, het vangen van vijandige beschavingssteden, het vernietigen van gevangen steden en het gebruik van nucleaire apparaten verhoogt de diplomatieke straf op basis van het tijdperk waarin de speler zich bevindt.</Text>
+			<Text>De straf voor oorlogszucht wordt met elk tijdperk zwaarder, omdat oorlog een steeds minder aanvaardbare oplossing wordt voor geschillen tussen beschavingen. De straf hangt ook af van het soort oorlog dat je verklaart. Meestal krijg je voor een oorlogsverklaring en voor het veroveren van een vijandelijke stad de straf van dat tijdperk, en voor het verwoesten van een stad drie keer die straf. Bepaalde casus belli (zie het gedeelte over casus belli onder Diplomatie) kunnen deze straffen veranderen: voor sommige acties worden ze lager, voor andere juist hoger. Ook andere acties, zoals het gebruik van kernwapens, beïnvloeden je straf voor oorlogszucht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_11_CHAPTER_CONTENT_PARA_3">
 			<Text>De andere benadering is om eerst de tegengestelde beschaving te veroordelen en vervolgens de oorlog formeel te verklaren. Met deze weg naar oorlog worden de oorlogsboeten niet verhoogd en is er de mogelijkheid om een Casus Belli te gebruiken om die straffen te verminderen. Omdat je je tegenstander eerst moet veroordelen, wordt een dergelijk plan echter 'aangekondigd' voor het doelwit en heb je niet het voordeel van verrassing.</Text>
@@ -473,7 +473,7 @@
 			<Text>Wetenschap verdienen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SCIENCE_2_CHAPTER_CONTENT_PARA_1">
-			<Text>[ICON_Science] Wetenschap komt uit verschillende bronnen, waaronder je [ICON_Citizen] Citizens (0.7 per [ICON_Citizen]), je Palace, sommige policies, enkele religieuze overtuigingen, sommige bronnen, wonderen, handel, en natuurlijk de campus en zijn gebouwen. Kijk door de Civilopedia om bronnen van [ICON_Science] Science te vinden.</Text>
+			<Text>[ICON_Science] Wetenschap komt uit allerlei bronnen: je [ICON_Citizen] burgers (0,5 per [ICON_Citizen]), je paleis, sommige beleidskaarten, sommige geloofsovertuigingen, sommige hulpbronnen, wonderen, handel en natuurlijk de campus en zijn gebouwen. Blader door de Civilopedia om bronnen van [ICON_Science] wetenschap te vinden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SCIENCE_3_CHAPTER_CONTENT_TITLE">
 			<Text>Eureka Moments</Text>
@@ -647,7 +647,7 @@
 			<Text>Elke andere leider in het spel heeft een mening over jou. Hun mening kan positief zijn of negatief. het is constant in beweging door gebeurtenissen in het spel. Je kunt vertellen wat je relatie met een andere leider is door het pictogram op hun leidersportret, of door Onze relatie met die leider in het diplomatiepanel te selecteren. De volgende relatie staten zijn er in het spel:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_12_CHAPTER_CONTENT_PARA_2">
-			<Text>Bondgenoten. Wanneer je in een alliantie met een leider bent, mag je misschien geen formele oorlog tegen elkaar verklaren, deel je automatisch open grenzen, kun je onderzoeksovereenkomsten en verdedigingspacten maken en deals die je met elkaar maakt waarschijnlijk zeer gunstig zijn. Het territorium dat eigendom is van de andere beschaving in de Alliantie wordt beschouwd als 'Vriendelijk', waardoor dezelfde privileges als je eigen territorium mogelijk zijn.[NEWLINE][NEWLINE]Aangewezen vriend. Wanneer je ervoor kiest je vriendschap met een leider te verklaren, mag je geen formele oorlog tegen elkaar verklaren, mag je onderzoeksovereenkomsten sluiten en zullen deals die je met elkaar maakt gunstiger zijn. Deze relatiestatus is vereist om een alliantie te maken.[NEWLINE][NEWLINE]Vriendelijk. Dit betekent dat de leider positief over je denkt en dat je een betere kans hebt om gunstige deals met hen te sluiten.[NEWLINE][NEWLINE]Neutraal. Je hebt niets gedaan om de leider van streek te maken of er indruk op te maken, en je interacties met hen zullen standaard zijn.[NEWLINE][NEWLINE]Onvriendelijk. Om een of andere reden heb je iets gedaan om deze leider van streek te maken, en de behandeling ervan zal waarschijnlijk ongunstig voor je zijn, of je kunt ervoor kiezen om eisen aan hen te stellen.[NEWLINE][NEWLINE]Opgezegd. Deze leider heeft de andere leiders in de wereld laten weten dat je iets hebt gedaan om hen te beledigen. Je deals met hen zullen ongunstig zijn als ze ze helemaal zullen maken, maar je kunt een formele oorlog tegen hen uitroepen en eisen stellen.[NEWLINE][NEWLINE]At War. Open vijandelijkheden zijn uitgebroken tussen jou, en je kunt deze leider aanvallen of binnenvallen, maar je zult oorlogszuchtige en oorlogsvermogende straffen verdienen.</Text>
+			<Text>Bondgenoten. Bondgenootschappen hebben hun eigen gedeelte in de Civilopedia, waar ze uitgebreid worden beschreven. Ze kunnen alleen worden gesloten tussen verklaarde vrienden en geven de partners, naast de voordelen van het bondgenootschap zelf, open grenzen en een defensief pact. Beschavingen in een bondgenootschap kunnen elkaar niet de oorlog verklaren. Je hebt de ontplooiing Ambtenarij nodig om een bondgenootschap te sluiten. [NEWLINE][NEWLINE]Verklaarde vriend. Als je een leider je vriendschap verklaart, mogen jullie elkaar niet formeel de oorlog verklaren en zijn deals die jullie met elkaar sluiten gunstiger. Deze relatie is vereist om een bondgenootschap te sluiten.[NEWLINE][NEWLINE]Vriendelijk. De leider denkt positief over je en je hebt een betere kans op gunstige deals.[NEWLINE][NEWLINE]Neutraal. Je hebt niets gedaan om de leider te ergeren of indruk te maken, en jullie contacten verlopen normaal.[NEWLINE][NEWLINE]Onvriendelijk. Om een of andere reden heb je deze leider geërgerd. Deals zijn waarschijnlijk ongunstig voor je, maar je kunt er ook voor kiezen om eisen te stellen. [NEWLINE][NEWLINE]Veroordeeld. Deze leider heeft de andere leiders in de wereld laten weten dat je iets aanstootgevends hebt gedaan. Als er al deals mogelijk zijn, zijn ze ongunstig, maar je kunt wel een formele oorlog verklaren en eisen stellen.[NEWLINE][NEWLINE]In oorlog. Er zijn openlijke vijandelijkheden uitgebroken. Je kunt deze leider aanvallen of het land binnenvallen, maar je loopt straffen op voor oorlogszucht en oorlogsmoeheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_7_CHAPTER_CONTENT_TITLE">
 			<Text>Handel, vraag en bespreek</Text>
@@ -701,7 +701,7 @@
 			<Text>Defensief pact</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_11_CHAPTER_CONTENT_PARA_1">
-			<Text>Een defensief pact is een overeenkomst tussen twee leiders om elkaar te helpen wanneer het doelwit is van een Declaration of War. Als een van de leden van het Defensieve Pact het doelwit is, zal het andere lid ook de oorlog verklaren tegen de agressor. Verdedigingspacten zijn beschikbaar via de dealentabel Make Deal. De twee leiders moeten in een bondgenootschap zitten om de deal te sluiten.</Text>
+			<Text>Een defensief pact is een overeenkomst tussen twee leiders om elkaar te hulp te komen als een van hen een oorlogsverklaring krijgt. Als een van de leden van het defensieve pact het doelwit is, verklaart het andere lid ook de oorlog aan de agressor. Twee leiders met een bondgenootschap hebben automatisch een defensief pact met elkaar. Defensieve pacten zijn niet meer beschikbaar als onderdeel van diplomatieke deals.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_14_CHAPTER_CONTENT_TITLE">
 			<Text>Gezamenlijke oorlog</Text>
@@ -728,7 +728,7 @@
 			<Text>Casus Belli</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_1">
-			<Text>Casus Belli vertegenwoordigen redenen om naar oorlog te gaan waar de normale straf van Warmonger voor een oorlogsverklaring of het vangen van steden wordt verminderd of geëlimineerd. Zodra je de civic diplomatic service van de renaissance bereikt, kun je Casus Belli tegen andere machten verzamelen. Zie de onderstaande tabel voor de voorwaarden voor elke Casus Belli, de burger die hen ontsluit en het percentage van de gebruikelijke oorlogsstraf die wordt toegepast.[NEWLINE][NEWLINE]Heilige oorlog: als een van je steden wordt omgezet in de religie van de vijand[NEWLINE](diplomatieke dienst, 50% oorlogszucht)[NEWLINE][NEWLINE]Oorlog van bevrijding: als een vriend of bondgenoot steden had veroverd[NEWLINE](diplomatieke dienst, geen straf voor het opheffen van de macht bij het bevrijden van veroverde steden)[NEWLINE][NEWLINE]War of Reconquest: Als je steden had veroverd in een vorige oorlog[NEWLINE](diplomatieke dienst, geen oorlogsstraf bij herovering van je vorige steden)[NEWLINE][NEWLINE]Protectoraat Oorlog: als een stadstaat ben je Suzerain van wordt aangevallen[NEWLINE](diplomatieke dienst, geen straf voor het opheffen van een doel in de stadstaat)[NEWLINE][NEWLINE]Koloniale oorlog: als doelwitbeschaving twee tijdperken achter de rug is in technologie[NEWLINE](nationalisme, 50% oorlogszucht)[NEWLINE][NEWLINE]War of Territorial Expansion: if target beschaving grenst aan jouw land[NEWLINE](Mobilisatie, 75% oorlogszucht)</Text>
+			<Text>Casus belli is Latijn voor “een reden voor oorlog”. In het recht zijn dit wettelijk erkende redenen voor landen om met elkaar in oorlog te gaan. In Civilization VI zijn het de redenen die je opgeeft om een andere beschaving de oorlog te verklaren. Ze beïnvloeden de houding van andere beschavingen tegenover jou, wat je terugziet in de straf voor oorlogszucht in de diplomatie (zie ook het gedeelte over oorlogszucht onder Gevechten).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_13_CHAPTER_CONTENT_TITLE">
 			<Text>agenda</Text>
@@ -746,7 +746,7 @@
 			<Text>Diplomatic Visibility stelt je in staat om Gossip te ontvangen, informatie over de acties van een andere speler. Je krijgt meer gedetailleerde geruchten op basis van je zichtbaarheidsniveau, waarvan er 5 zijn: Geen, Beperkt, Open, Geheim en Topgeheim. For example, when you have just met a civilization, you will receive information about their declarations of war, denouncements, friendships, alliances, and when they do something like found a Pantheon or complete a wonder. If you gain Limited Diplomatic Visibility, you will find out some information about their opinion of you and what government they have. At the Open level, you will have access to that civilization's diplomatic agendas, their relationships with other civilizations, and know when they have launched an inquisition.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_4_CHAPTER_CONTENT_PARA_2">
-			<Text>Je moet diplomatieke zichtniveaus individueel verzamelen voor elke beschaving. Niveaus kunnen worden verkregen door verschillende bronnen van geruchten te verzamelen, waaronder:</Text>
+			<Text>Je moet het niveau van diplomatieke zichtbaarheid voor elke beschaving apart opbouwen. Je krijgt een gevechtsbonus als jouw zichtbaarheid op je tegenstander hoger is dan die van je tegenstander op jou. Je kunt niveaus verdienen met verschillende bronnen van geruchten, waaronder:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_4_CHAPTER_CONTENT_PARA_3">
 			<Text>Traders. Breng een [ICON_TradeRoute] handelsroute naar een beschaving tot stand om de zichtbaarheid met één niveau te verhogen.[NEWLINE][NEWLINE]Een delegatie verzenden. Stuur een delegatie naar een beschaving om de zichtbaarheid met één niveau te verhogen. Zodra ambassades beschikbaar zijn, zal het installeren van een ambassade dit vervangen.[NEWLINE][NEWLINE]Stuur een spion op een luistermissie. Het uitvoeren van de Luister Post-missie in de stad van een andere beschaving verhoogt de zichtbaarheid met één niveau.[NEWLINE][NEWLINE]Een alliantie vormen. Als alternatief voor spionage kun je een alliantie vormen met een vriendelijke beschaving. Deze twee acties voegen geen afzonderlijke diplomatieke zichtniveaus toe - het is niet goed om je bondgenoten te bespioneren![NEWLINE][NEWLINE]Onderzoek de technologie van de drukpers. Dit zal je zichtbaarheid met ALLE beschavingen op één niveau vergroten.[NEWLINE][NEWLINE]Speel als Catherine de Medici. Ze geeft Frankrijk altijd een niveau van toegang boven het normale niveau met beschavingen die ze heeft ontmoet.</Text>
@@ -845,7 +845,7 @@
 			<Text>Toenemende handelsroutes</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_2_CHAPTER_CONTENT_PARA_1">
-			<Text>Een speler kan slechts een beperkt aantal actieve [ICON_TradeRoute] handelsroutes behouden. Deze capaciteit wordt voornamelijk bepaald door het aantal commerciële centra en havens dat ze hebben, maar kan ook op andere manieren worden verhoogd. Houd er rekening mee dat [ICON_TradeRoute] handelsroutes van commerciële centra en havens niet in dezelfde stad zijn gestapeld - het voordeel is alleen van toepassing op de eerste die je bouwt.</Text>
+			<Text>Een speler kan maar een beperkt aantal actieve [ICON_TradeRoute] handelsroutes onderhouden. Deze capaciteit wordt vooral bepaald door het aantal markten en vuurtorens, maar kan ook op andere manieren worden verhoogd. Let op: [ICON_TradeRoute] handelsroutes van een markt en een vuurtoren in dezelfde stad worden niet bij elkaar opgeteld. Alleen het eerste van deze gebouwen geeft het voordeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_3_CHAPTER_CONTENT_TITLE">
 			<Text>Handelsbereik</Text>
@@ -890,7 +890,7 @@
 			<Text>Regeringen stellen je in staat om je beschaving aan te passen aan je speelstijl door verschillende combinaties van slots aan te bieden om verschillende soorten beleid te kiezen, evenals verschillende bonussen aan te bieden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_1_CHAPTER_CONTENT_PARA_2">
-			<Text>Ontgrendeld door de Ontplooiingenboom, zullen de beschikbare regeringen veranderen naarmate je verder komt in de tijd. In het begin heb je een eenvoudige regering met slechts een handvol slots. Maar als je later tijdperken bereikt, zullen meer slots in verschillende combinaties worden ontgrendeld. Daar bovenop hebben regeringen hun eigen speciale bonussen; de regering van de Theocratie, bijvoorbeeld, zal je toestaan landeenheden te kopen bij [ICON_Faith] Geloof en biedt korting op [ICON_Faith] Geloofsaankopen wanneer actief.</Text>
+			<Text>Je ontgrendelt regeringsvormen via de ontplooiingenboom, en welke er beschikbaar zijn verandert in de loop van de tijd. In het begin heb je een eenvoudige regering met maar een paar plaatsen. In latere tijdperken komen er meer plaatsen in verschillende combinaties bij. Bovendien hebben regeringsvormen hun eigen speciale bonussen. De theocratie geeft bijvoorbeeld extra religieuze [ICON_Strength] kracht in theologische gevechten en [ICON_Faith] geloof per burger in steden met [ICON_GOVERNOR] gouverneurs. Ook kun je er landeenheden mee kopen met [ICON_Faith] geloof en krijg je korting op aankopen met [ICON_Faith] geloof zolang ze actief is.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_1_CHAPTER_CONTENT_PARA_3">
 			<Text>Ten slotte hebben alle regeringen Legacy-bonussen op basis van hoe lang die regering actief was in je rijk. Hoewel je misschien voorbij de regering van Theocracy bent gekomen, ontvang je een Legacy-bonus van [ICON_Faith] Geloof-kortingen op basis van hoe lang die regering actief was in de geschiedenis van je imperium. Je kunt op elk moment van je regering overschakelen. Als je overschakelt naar een eerder aangenomen regering, ga je naar een staat van anarchie.</Text>
@@ -914,7 +914,7 @@
 			<Text>Beleidstypen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_4_CHAPTER_CONTENT_PARA_1">
-			<Text>Er zijn 4 verschillende beleidstypen om te verkennen, elk toegeschreven aan een andere stijl van de overheid. Alle typen moeten worden toegepast op een leeg slot van hetzelfde type in de overheid, maar een jokerteken kan elk type beleid bevatten.</Text>
+			<Text>Er zijn 6 verschillende beleidstypen en 4 soorten beleidsplaatsen. Elk type moet op een lege plaats van hetzelfde type in de regering worden gelegd, maar op een plaats voor vrije keuze past elk type beleid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_4_CHAPTER_CONTENT_PARA_2">
 			<Text>Militair: dit beleid is het beste voor spelers die een sterk leger willen hebben op land en in zee.</Text>

@@ -1,0 +1,647 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_LEADERS_TITLE">
+			<Text>Beschavingen/leiders</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNORS_TITLE">
+			<Text>Gouverneurs</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNORS_PAGEGROUP_GOVERNORS_NAME">
+			<Text>Gouverneurs</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVERNORS_1_CHAPTER_CONTENT_TITLE">
+			<Text>Gouverneurs</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_MOMENTS_TITLE">
+			<Text>Historische momenten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_PRIDE_MOMENTS_1_CHAPTER_CONTENT_TITLE">
+			<Text>Historische momenten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGEGROUP_CIVILIZATIONS_NAME">
+			<Text>Beschavingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGEGROUP_LEADERS_NAME">
+			<Text>Leiders</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNORS_PAGEGROUP_PROMOTIONS_NAME">
+			<Text>Titels {1_GovernorShortTitle}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_MOMENTS_PAGEGROUP_MAJOR_NAME">
+			<Text>Grote momenten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_MOMENTS_PAGEGROUP_MINOR_NAME">
+			<Text>Kleine momenten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_TITLES">
+			<Text>Titels:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_ERA_SCORE">
+			<Text>Tijdperkscore: {1_Amount}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_INTEREST_LEVEL">
+			<Text>Belangstellingsniveau: {1_Amount}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_MIN_ERA">
+			<Text>Vroegste tijdperk: {1_Name}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_MAX_ERA">
+			<Text>Laatste tijdperk: {1_Name}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_REQUIRES_DARK_AGE">
+			<Text>Donkere Eeuw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_PROMOTION_BASE">
+			<Text>Niveau: basis</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_PROMOTION_LEVEL">
+			<Text>Niveau: {1_Level}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_LEADS_TO_GOVERNOR_PROMOTIONS">
+			<Text>Leidt tot titels</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_5_CHAPTER_CONTENT_PARA_4">
+			<Text>De Inlichtingendienst, een gebouw op het regeringsplein, geeft ook een extra spion en spionnencapaciteit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITYSTATES_4_CHAPTER_CONTENT_PARA_3">
+			<Text>Als je de spionagemissie Verzin een schandaal met succes voltooit, worden de [ICON_ENVOY] gezanten van een rivaal uit de betreffende stadstaat verwijderd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_11_CHAPTER_CONTENT_PARA_2">
+			<Text>In sommige gevallen raakt een leider door een defensief pact niet automatisch betrokken bij een oorlog. Stel dat Gilgamesh en Cleopatra een defensief pact hebben, en Pedro en Peter ook. Gilgamesh verklaart Pedro de oorlog, en door het defensieve pact verklaart Peter Gilgamesh de oorlog. Cleopatra verklaart echter niet automatisch de oorlog aan Pedro of Peter. Ook noodsituaties activeren geen defensief pact. In hetzelfde voorbeeld: als er een noodsituatie tegen Pedro is en Gilgamesh tegen hem ten strijde trekt, verklaart Peter niet automatisch de oorlog aan Gilgamesh.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_7_CHAPTER_CONTENT_PARA_3">
+			<Text>Loyaliteit. Toont de loyaliteit van steden en de bronnen die deze beïnvloeden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_4_CHAPTER_CONTENT_PARA_6">
+			<Text>Regering: deze beleidskaarten geven krachtige nalatenschapsbonussen voor verschillende regeringsvormen. Je ontgrendelt ze door een regeringsplein te bouwen en een van de gebouwen die bij het niveau van een regeringsvorm horen. Als je bijvoorbeeld de klassieke republiek invoert en daarna een Troon van de krijgsheer, Voorouderzaal of Audiëntiezaal bouwt, ontgrendel je het beleid Republikeinse nalatenschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_4_CHAPTER_CONTENT_PARA_7">
+			<Text>Donkere Eeuw: als je in een Donkere Eeuw belandt, krijg je toegang tot speciaal beleid dat alleen tijdens een Donkere Eeuw geldt. Het aanbod verandert naarmate de tijdperken vorderen. Dit beleid kan je een bijzonder voordeel geven, maar heeft een prijs die je op andere manieren kan beperken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_2">
+			<Text>Een casus belli is een reden voor oorlog waarbij de normale straf voor oorlogszucht bij het verklaren van oorlog of het veroveren van steden lager is of vervalt. De eerste casus belli komt beschikbaar na de ontplooiing Vroeg rijk, andere volgen met latere ontplooiingen. Je moet de andere macht veroordelen voordat je een casus belli kunt gebruiken. Hieronder worden ze allemaal beschreven, met de bijbehorende straffen voor oorlogszucht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_3">
+			<Text>Formele oorlog: je kunt een formele oorlog verklaren nadat je een vijand hebt veroordeeld en 5 beurten hebt gewacht. Daarna staat de optie in het diplomatiescherm van je doelwit. Voor het verklaren van de oorlog en het veroveren van vijandelijke steden geldt de standaardstraf van het huidige tijdperk (die in de loop van het spel oploopt). Een vijandelijke stad platbranden geeft drie keer de straf van het veroveren ervan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_4">
+			<Text>Verrassingsoorlog: je kunt bijna altijd een verrassingsoorlog verklaren, maar dat levert zware straffen voor oorlogszucht op, meestal 50% meer dan bij een formele oorlog in het huidige tijdperk. Ook voor het veroveren van steden geldt 50% extra straf, en het platbranden van een vijandelijke stad tijdens een verrassingsoorlog is bijzonder verwerpelijk: dat geeft een straf voor oorlogszucht van 450% voor het tijdperk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_5">
+			<Text>Heilige oorlog: je kunt een heilige oorlog verklaren als je religie verschilt van die van je doelwit, je de ontplooiing Diplomatieke dienst hebt onderzocht en je het doelwit hebt veroordeeld en 5 beurten hebt gewacht. Tijdens een heilige oorlog geldt maar 50% van de straf voor oorlogszucht van het tijdperk voor het verklaren van de oorlog en het veroveren of platbranden van steden. Als je vijandelijke steden wilt platbranden, is dit diplomatiek gezien een van de goedkoopste manieren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_6">
+			<Text>Gezamenlijke oorlog: je kunt samen met een andere beschaving een gezamenlijke oorlog tegen een doelwit verklaren. Beide partners moeten de ontplooiing Buitenlandse handel hebben onderzocht. De overeenkomst duurt 30 beurten en geeft dezelfde straffen voor oorlogszucht als een formele oorlog in dat tijdperk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_7">
+			<Text>Heroveringsoorlog: je kunt een heroveringsoorlog verklaren als een andere beschaving een door jou gestichte stad heeft veroverd en je de ontplooiing Diplomatieke dienst hebt onderzocht. Je moet het doelwit veroordelen en 5 beurten wachten voordat je de oorlog verklaart. Deze casus belli is uniek omdat er geen straf voor oorlogszucht op staat. Je mag de heroverde stad ook zonder straf platbranden. Misschien kun je de aanblik van je heroverde stad niet verdragen? Jij bent de onverbiddelijke tiran; doe wat je wilt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_8">
+			<Text>Beschermingsoorlog: je kunt een beschermingsoorlog verklaren als een grote beschaving een van je bondgenoten onder de stadstaten aanvalt en je de ontplooiing Diplomatieke dienst hebt onderzocht. Je moet het doelwit veroordelen en 5 beurten wachten voordat je de oorlog verklaart. Op het verklaren van de oorlog staat geen straf voor oorlogszucht, maar voor het veroveren van een vijandelijke stad krijg je dezelfde straf als bij een formele oorlog in dat tijdperk. Een vijandelijke stad platbranden geeft drie keer die straf. Je kunt de agressie van een andere beschaving tegen een derde niet gebruiken als rechtvaardiging voor landjepik.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_9">
+			<Text>Bevrijdingsoorlog: je kunt een bevrijdingsoorlog verklaren als steden van een vriend of bondgenoot zijn veroverd en je de ontplooiing Diplomatieke dienst hebt onderzocht. Je moet het doelwit veroordelen en 5 beurten wachten voordat je de oorlog verklaart. Op het verklaren van de oorlog staat geen straf voor oorlogszucht. Als je een andere vijandelijke stad verovert, krijg je dezelfde straf als bij een formele oorlog, en als je een vijandelijke stad platbrandt, krijg je 600% van de straf van het tijdperk! Dit is diplomatiek gezien de zwaarste straf, want steden verbranden in naam van de vrijheid vinden de andere beschavingen bijzonder afschuwelijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_10">
+			<Text>Koloniale oorlog: je kunt een koloniale oorlog verklaren aan een beschaving die 2 technologieën op je achterloopt, als je de ontplooiing Nationalisme hebt onderzocht. Je moet het doelwit veroordelen en 5 beurten wachten voordat je de oorlog verklaart. Deze casus belli geeft maar 50% van de straf voor oorlogszucht van het tijdperk voor het verklaren van de oorlog en het veroveren van steden. Als je een stad platbrandt, krijg je de volledige straf van een formele oorlog, want de wereld trapt niet langer in je smoes dat je je doelwit “verlichting brengt”.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_11">
+			<Text>Territoriale oorlog: je kunt een territoriale oorlog verklaren als je de ontplooiing Mobilisatie hebt onderzocht. Het doelwit moet 2 steden hebben binnen 10 gebiedsdelen van 2 van jouw steden. Je moet het doelwit veroordelen en 5 beurten wachten. Deze casus belli verlaagt de straf voor oorlogszucht van een formele oorlog met 25% voor het verklaren van de oorlog en het veroveren van steden. Steden platbranden geeft 50% van de straf die daarvoor bij een formele oorlog geldt. Deze casus belli is nuttig als je vijandelijke steden wilt uitschakelen in gebieden waar je wilt uitbreiden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_12">
+			<Text>Gouden Eeuw-oorlog: je kunt een Gouden Eeuw-oorlog verklaren als je de toewijding Te wapen! hebt gekozen en je doelwit hebt veroordeeld. Na het veroordelen hoef je niet te wachten. De straffen voor het verklaren van de oorlog en het veroveren van steden zijn maar 25% van de straf voor oorlogszucht van het tijdperk. Daarmee is dit diplomatiek gezien een van de goedkoopste manieren om gebied van je rivalen af te pakken. De straf voor het platbranden van een stad is gelijk aan die bij een formele oorlog: 300% van de normale straf van het tijdperk. Een Gouden Eeuw geeft je recht op het respect van andere naties, maar geen vrijbrief om ongestraft je gang te gaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_13">
+			<Text>Vergeldingsoorlog: je kunt een vergeldingsoorlog verklaren als je de ontplooiing Vroeg rijk hebt onderzocht en een andere beschaving in de afgelopen 30 beurten een belofte aan jou heeft gebroken. Je moet het doelwit veroordelen en 5 beurten wachten voordat je de oorlog verklaart. Tijdens een vergeldingsoorlog is de straf voor oorlogszucht van een formele oorlog 50% lager voor het verklaren van de oorlog en het veroveren van steden, maar steden platbranden geeft 200% van de straf van het huidige tijdperk. Dat een vijand zijn belofte aan jou heeft gebroken, geeft je niet het recht uit wraak zijn steden plat te branden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_14">
+			<Text>Ideologische oorlog: je kunt een ideologische oorlog verklaren als je de ontplooiing Ideologie hebt onderzocht en een andere regeringsvorm van niveau 3 hebt dan je doelwit. Je moet het doelwit veroordelen en 5 beurten wachten. Tijdens een ideologische oorlog zijn de straffen voor oorlogszucht van het tijdperk 50% lager voor het verklaren van de oorlog en het veroveren en platbranden van steden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGEGROUP_EXPANSION_NAME">
+			<Text>Rise and Fall</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_PRIDE_MOMENTS_1_CHAPTER_CONTENT_PARA_1">
+			<Text>Historische momenten zijn belangrijke gebeurtenissen in de loop van het spel, zoals als eerste een nieuwe regeringsvorm kiezen, een unieke eenheid bouwen of natuurwonderen ontdekken. Er zijn tientallen van deze momenten, voor prestaties die een primeur voor de wereld of voor de speler zelf zijn. Ze verschillen per tijdperk. Een barbarenkamp opruimen is in de oudheid bijvoorbeeld een belangrijke mijlpaal, maar in de moderne tijd niet eens het vermelden waard. Je kunt je historische momenten altijd bekijken via de Tijdlijn van de geschiedenis in de werkbalk linksboven. [NEWLINE][NEWLINE]Elk historisch moment telt mee voor je tijdperkscore, die bepaalt of je in het volgende tijdperk een Gouden Eeuw of een Donkere Eeuw krijgt. Als je in een tijdperk veel historische momenten verdient, krijg je in het volgende waarschijnlijk een Gouden Eeuw. Als je als eerste speler ter wereld een historisch moment bereikt, verdien je meer tijdperkscore.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOLDEN_AGES_1_CHAPTER_CONTENT_PARA_1">
+			<Text>Naarmate het spel van tijdperk naar tijdperk gaat, kan je beschaving een Gouden Eeuw of een Donkere Eeuw krijgen. Als je het beter doet dan de andere beschavingen of veel historische momenten voltooit, is de kans groot dat je in het volgende tijdperk een Gouden Eeuw krijgt. Als je achterop raakt, kun je in een Donkere Eeuw belanden. [NEWLINE][NEWLINE]Een Gouden Eeuw is een tijd van grote voorspoed voor je volk. Je loyaliteit daalt langzamer dan normaal. Niet alleen blijven je steden eerder bij je beschaving, maar misschien weet je zelfs nabije steden voor je beschaving te winnen. Bovendien kun je een toewijding voor het volgende tijdperk kiezen. Toewijdingen zijn krachtige bonussen voor een specifiek onderdeel van je beschaving. Houd er wel rekening mee dat het na een Gouden Eeuw moeilijker is om de volgende Gouden Eeuw te verdienen, en makkelijker om in een Donkere Eeuw te belanden.[NEWLINE][NEWLINE]Donkere Eeuwen zijn moeilijke tijden voor je volk. Je loyaliteit daalt sneller dan normaal, waardoor steden aan de rand van je beschaving kunnen vertrekken en onafhankelijk worden, of door andere spelers worden veroverd en bij hun beschaving gevoegd. Je kunt dit helpen voorkomen door je [ICON_GOVERNOR] gouverneurs in te zetten, of door er strategisch voor te kiezen steden te verliezen (en ze later hopelijk te heroveren).[NEWLINE][NEWLINE]Wees niet te bezorgd als je in een Donkere Eeuw belandt, want je maakt kans op een Heroïsche Eeuw. In een Donkere Eeuw is je drempel voor een Gouden Eeuw lager, en als je die drempel haalt, krijg je een Heroïsche Eeuw. Daarin mag je drie toewijdingen voor het volgende tijdperk kiezen! Als je je vaardigheden goed benut, kun je zo zelfs een speler voorbijstreven die van Gouden Eeuw naar Gouden Eeuw gaat.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOLDEN_AGES_1_CHAPTER_CONTENT_PARA_2">
+			<Text>Als je tijdperkscore boven de drempel voor een Donkere Eeuw ligt, maar niet hoog genoeg is voor een Gouden Eeuw, krijg je een Normale Tijd. In een Normale Tijd mag je ook een toewijding kiezen, maar krijg je geen andere bonussen of straffen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOLDEN_AGES_1_CHAPTER_CONTENT_PARA_3">
+			<Text>In een Donkere Eeuw krijg je ook toegang tot speciaal beleid voor een Donkere Eeuw. Deze beleidskaarten voor vrije keuze kunnen je helpen uit een Donkere Eeuw te komen, maar hebben een prijs. Het beleid Isolationisme geeft bijvoorbeeld bonussen op binnenlandse [ICON_TradeRoute] handelsroutes, maar je kunt geen kolonisten bouwen of kopen en geen nieuwe steden stichten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOLDEN_AGES_1_CHAPTER_CONTENT_PARA_4">
+			<Text>In een Normale Tijd en een Donkere Eeuw kun je toewijdingen vervullen om je tijdperkscore te verhogen, zodat je meer kans maakt op een Gouden Eeuw in de toekomst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_LOYALTY_1_CHAPTER_CONTENT_PARA_1">
+			<Text>Loyaliteit geeft aan hoe toegewijd een stad aan je beschaving is. Elke stad heeft een loyaliteit van 0 tot 100, die weergeeft hoe graag de [ICON_Citizen] burgers van de stad bij je beschaving willen blijven. Als de loyaliteit onder 75 zakt, gaan de opbrengsten en groei van de stad met 25% omlaag. Onder 25 gaan de opbrengsten met 50% en de groei met 75% omlaag. Bij 0 komt de stad in opstand tegen haar eigenaar en wordt ze een Vrije Stad. Vrije Steden horen bij geen enkele beschaving en verdedigen zich tegen militaire indringers. Als de loyaliteit van een Vrije Stad tot 0 daalt, mislukt haar poging tot onafhankelijkheid en zoekt ze aansluiting bij een beschaving. Welke dat is, hangt af van wie tijdens haar onafhankelijkheid de meeste druk heeft uitgeoefend. Zo kun je een Vrije Stad vreedzaam bij je beschaving voegen (of terugkrijgen).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_LOYALTY_1_CHAPTER_CONTENT_PARA_2">
+			<Text>Loyaliteit verandert elke beurt door veel factoren, maar de belangrijkste is de druk van [ICON_Citizen] burgers in of bij de stad. Als de druk van je eigen [ICON_Citizen] burgers sterker is dan die van andere beschavingen, stijgt de loyaliteit van de stad (tot +20 per beurt). Als de druk van andere beschavingen sterker is, daalt de loyaliteit (tot -20 per beurt). Elke [ICON_Citizen] burger oefent een basisdruk van 1 uit, maar die kan veranderen. [ICON_Citizen] Burgers in een hoofdstad oefenen bijvoorbeeld 1 extra druk uit. Een Gouden of Heroïsche Eeuw geeft 0,5 extra voor alle [ICON_Citizen] burgers, een Donkere Eeuw 0,5 minder. Deze druk van [ICON_Citizen] burgers werkt op steden binnen 9 gebiedsdelen, maar is 10% minder effectief per gebiedsdeel afstand.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_LOYALTY_1_CHAPTER_CONTENT_PARA_3">
+			<Text>De [ICON_GOVERNOR] gouverneur en het geluksniveau van de stad zijn andere sterke factoren voor de loyaliteit per beurt. Met militair geweld veroverde steden krijgen bovendien een straf op hun loyaliteit, maar die kun je beperken door een garnizoenseenheid in de stad te houden. Met de loyaliteitslens zie je welke factoren meespelen, waaronder de druk van andere nabije steden. Een volledig overzicht staat onder Loyaliteit en gouverneurs in het paneel met stadsdetails.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_LOYALTY_1_CHAPTER_CONTENT_PARA_4">
+			<Text>Voor spelers die een religie hebben gesticht, krijgen steden +3 loyaliteit als ze die religie volgen, maar -3 loyaliteit per beurt als ze de religie van een andere speler volgen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVERNORS_1_CHAPTER_CONTENT_PARA_1">
+			<Text>Met gouverneurs [ICON_GOVERNOR] kunnen spelers de steden in hun beschaving op de volgende manieren beheren:[NEWLINE][ICON_BULLET] Gouverneurs met unieke sterke punten en vaardigheden benoemen om hun beschaving te dienen.[NEWLINE][ICON_BULLET] Benoemde gouverneurs bevorderen om nieuwe vaardigheden en effecten te ontgrendelen.[NEWLINE][ICON_BULLET] Een benoemde gouverneur toewijzen aan een bepaalde stad binnen hun beschaving.[NEWLINE][ICON_BULLET] De speciale vaardigheden van toegewezen gouverneurs gebruiken voor diverse unieke effecten in die stad.[NEWLINE][ICON_BULLET] Toegewezen gouverneurs gebruiken om de loyaliteit in de stad sneller te versterken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVERNORS_1_CHAPTER_CONTENT_PARA_2">
+			<Text>Er zijn 7 verschillende gouverneurs die je kunt werven en bevorderen:[NEWLINE][ICON_BULLET] {LOC_GOVERNOR_THE_AMBASSADOR_NAME}  '{LOC_GOVERNOR_THE_AMBASSADOR_TITLE}'[NEWLINE][ICON_BULLET] {LOC_GOVERNOR_THE_BUILDER_NAME}  '{LOC_GOVERNOR_THE_BUILDER_TITLE}'[NEWLINE][ICON_BULLET] {LOC_GOVERNOR_THE_RESOURCE_MANAGER_NAME}  '{LOC_GOVERNOR_THE_RESOURCE_MANAGER_TITLE}'[NEWLINE][ICON_BULLET] {LOC_GOVERNOR_THE_CARDINAL_NAME}  '{LOC_GOVERNOR_THE_CARDINAL_TITLE}'[NEWLINE][ICON_BULLET] {LOC_GOVERNOR_THE_EDUCATOR_NAME}  '{LOC_GOVERNOR_THE_EDUCATOR_TITLE}'[NEWLINE][ICON_BULLET] {LOC_GOVERNOR_THE_MERCHANT_NAME}  '{LOC_GOVERNOR_THE_MERCHANT_TITLE}'[NEWLINE][ICON_BULLET] {LOC_GOVERNOR_THE_DEFENDER_NAME}  '{LOC_GOVERNOR_THE_DEFENDER_TITLE}'</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVERNORS_1_CHAPTER_CONTENT_PARA_3">
+			<Text>Een gouverneur benoemen:[NEWLINE] Je krijgt gouverneurs en hun promoties door gouverneurstitels te gebruiken. Gouverneurstitels verdien je het hele spel door, vooral via de ontplooiingenboom, maar ook door de wijk Regeringsplein en de bijbehorende gebouwen te bouwen, en door het wonder Casa de Contratación te bouwen. Een benoemde gouverneur kun je aan een stad toewijzen om er zijn taken uit te voeren. Je kunt in je beschaving maar één gouverneur van elk type hebben, en aan een stad kan maar één gouverneur tegelijk zijn toegewezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVERNORS_1_CHAPTER_CONTENT_PARA_4">
+			<Text>Een gouverneur bevorderen:[NEWLINE]Je kunt gouverneurstitels ook gebruiken om eerder benoemde gouverneurs te bevorderen. Elk type gouverneur heeft een unieke promotieboom. Elke gekozen promotie ontgrendelt een nieuwe vaardigheid, die de gouverneur kan gebruiken zodra hij gevestigd is in de stad waaraan hij is toegewezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVERNORS_1_CHAPTER_CONTENT_PARA_5">
+			<Text>Effecten van gouverneurs:[NEWLINE]Gouverneurs kunnen de stad waaraan ze zijn toegewezen op verschillende manieren beïnvloeden:[NEWLINE][ICON_BULLET] Ze versterken de band van de stad met hun beschaving, waardoor de loyaliteit van de [ICON_Citizen] burgers toeneemt.[NEWLINE][ICON_BULLET] Ze passen hun speciale vaardigheden in de stad toe zodra ze er gevestigd zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVERNORS_1_CHAPTER_CONTENT_PARA_6">
+			<Text>Gevestigd raken:[NEWLINE]Als een gouverneur in een stad wordt geplaatst, duurt het even voordat die daar aan de macht komt. In die tijd stelt de gouverneur beleid en wetten op, doet voorstellen voor veranderingen en bouwt macht en invloed in de stad op. Hoe lang deze overgang duurt, hangt af van de gouverneur. Als een gevestigde gouverneur de stad verlaat, neemt de opgebouwde vestigingstijd daar geleidelijk af. Na de vereiste tijd gaan de speciale vaardigheden van de gouverneur gelden, dus zowel de basisvaardigheid als alle verkregen promoties. Deze vaardigheden zijn passief: je hoeft ze niet te activeren en ze zijn niet eenmalig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVERNORS_1_CHAPTER_CONTENT_PARA_7">
+			<Text>Gouverneurs opnieuw toewijzen:[NEWLINE]Soms moet je de plaats van je gouverneurs tijdens het spel veranderen. Je kunt een gouverneur altijd aan een andere stad toewijzen, maar houd er rekening mee dat het tijd kost voordat hij daar gevestigd is. Als je een gouverneur toewijst aan een stad die er al een heeft, wordt de zittende gouverneur uit de stad gehaald en teruggezet bij je beschikbare gouverneurs, klaar om ergens anders te worden toegewezen.[NEWLINE][NEWLINE]Gouverneurs kunnen alleen aan steden binnen hun eigen beschaving worden toegewezen, met één uitzondering. De gouverneur 'Diplomaat' is uniek omdat die behalve aan de steden van de eigen beschaving ook aan een stadstaat kan worden toegewezen. De 'Diplomaat' kan niet worden toegewezen aan een stadstaat waarmee je in oorlog bent.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ALLIANCES_1_CHAPTER_CONTENT_PARA_1">
+			<Text>Een bondgenootschap is een relatie tussen twee beschavingen, een wederzijdse afspraak om op een bepaalde manier samen te werken. Om een bondgenootschap te sluiten, moet je eerst een vriendschap met de beschaving hebben verklaard, en beide beschavingen moeten de ontplooiing Ambtenarij hebben onderzocht.[NEWLINE][NEWLINE]Er zijn verschillende soorten bondgenootschappen, elk met eigen wederzijdse voordelen. De effecten van de niveaus stapelen: in een bondgenootschap van niveau 3 krijg je dus ook de effecten van niveau 1 en 2. Als je een bondgenootschap met een andere speler hebt, krijg je elke beurt bondgenootschapspunten. Met genoeg punten stijgt je bondgenootschapsniveau en levert het bondgenootschap meer voordelen op. Je krijgt sneller bondgenootschapspunten door met je bondgenoot te handelen.[NEWLINE][NEWLINE]Elk bondgenootschap, van welke soort ook, geeft beide partijen open grenzen en een defensief pact. Leden van een bondgenootschap kunnen elkaar niet de oorlog verklaren.[NEWLINE][NEWLINE]Je kunt met een andere beschaving maar één soort bondgenootschap hebben. Zodra je dat hebt gesloten, kun je die soort niet meer met een andere beschaving hebben, maar wel een andere soort. Stel dat je een onderzoeksbondgenootschap met Korea hebt. Dan kun je geen nieuw onderzoeksbondgenootschap met de Cree sluiten, maar wel een militair, cultureel, religieus of economisch bondgenootschap. Je kunt dus in een spel in totaal hooguit vijf bondgenootschappen hebben.[NEWLINE][NEWLINE]Onderzoeksbondgenootschap[NEWLINE][ICON_BULLET]Niveau 1: [ICON_TradeRoute] handelsroutes tussen bondgenoten geven extra [ICON_Science] wetenschap.[NEWLINE][ICON_BULLET]Niveau 2: bondgenoten delen elke 30 beurten 1 technologieboost (op standaardsnelheid).[NEWLINE][ICON_BULLET]Niveau 3: geeft extra [ICON_Science] wetenschap als je dezelfde technologie onderzoekt als je bondgenoot of een die je bondgenoot al heeft voltooid, en als je bondgenoot een technologie onderzoekt die jij al hebt voltooid.[NEWLINE][NEWLINE]Cultureel bondgenootschap[NEWLINE][ICON_BULLET]Niveau 1: bondgenoten oefenen geen loyaliteitsdruk op elkaar uit, en [ICON_TradeRoute] handelsroutes tussen bondgenoten geven extra [ICON_CULTURE] cultuur.[NEWLINE][ICON_BULLET]Niveau 2: als je steden [ICON_TradeRoute] handelsroutes met je bondgenoot hebben, krijgen de steden van herkomst extra punten voor [ICON_GreatPerson] Belangrijke Personen op basis van hun wijken.[NEWLINE][ICON_BULLET]Niveau 3: je krijgt een deel van het [ICON_Tourism] toerisme en de [ICON_CULTURE] cultuur uit de steden van je bondgenoot.[NEWLINE][NEWLINE]Militair bondgenootschap[NEWLINE][ICON_BULLET]Niveau 1: bondgenoten krijgen extra [ICON_Strength] gevechtskracht tegen beschavingen waaraan ze beide de oorlog hebben verklaard.[NEWLINE][ICON_BULLET]Niveau 2: bondgenoten delen hun zicht en krijgen extra [ICON_Production] productie voor militaire eenheden als een van beide in oorlog is.[NEWLINE][ICON_BULLET]Niveau 3: eenheden beginnen met een extra promotie.[NEWLINE][NEWLINE]Religieus bondgenootschap[NEWLINE][ICON_BULLET]Niveau 1: steden van bondgenoten oefenen geen religieuze druk op elkaar uit, en [ICON_TradeRoute] handelsroutes tussen bondgenoten geven extra [ICON_Faith] geloof.[NEWLINE][ICON_BULLET]Niveau 2: bondgenoten krijgen [ICON_Religion] religieuze gevechtskracht tegen religies die geen van beide heeft gesticht.[NEWLINE][ICON_BULLET]Niveau 3: je krijgt geloof op basis van het aantal van je [ICON_Citizen] burgers dat de religie van je bondgenoot volgt, en extra religieuze druk in steden zonder volgelingen van de religie van je bondgenoot.[NEWLINE][NEWLINE]Economisch bondgenootschap[NEWLINE][ICON_BULLET]Niveau 1: [ICON_TradeRoute] handelsroutes tussen bondgenoten geven extra [ICON_Gold] goud.[NEWLINE][ICON_BULLET]Niveau 2: je krijgt een punt voor een [ICON_ENVOY] gezant voor elke stadstaat waarvan je bondgenoot suzerein is.[NEWLINE][ICON_BULLET]Niveau 3: bondgenoten delen de suzereinbonus van alle stadstaten waarvan ze suzerein zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_EMERGENCY_ALLIANCES_1_CHAPTER_CONTENT_TITLE">
+			<Text>Noodsituaties</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_EMERGENCY_ALLIANCES_1_CHAPTER_CONTENT_PARA_1">
+			<Text>Een noodsituatie ontstaat als een beschaving iets ernstigs doet, zoals een stadstaat veroveren, een Heilige Stad bekeren of een kernaanval uitvoeren. De andere beschavingen in het spel krijgen dan de kans mee te doen tegen de speler die de noodsituatie heeft veroorzaakt. Beschavingen die een verklaarde vriend of bondgenoot van het doelwit zijn, worden alleen uitgenodigd bij noodsituaties door verraad.[NEWLINE][NEWLINE]De deelnemende beschavingen werken aan een specifiek doel dat ze binnen een tijdslimiet moeten halen. De leden kunnen ook bonussen krijgen die hen daarbij helpen. Als het doel wordt gehaald, krijgen alle leden een speciale beloning en een bedrag aan [ICON_Gold] goud ineens. Als de tijd eerder om is, krijgen ze een straf en gaat het [ICON_Gold] goud naar het doelwit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_EMERGENCY_ALLIANCES_1_CHAPTER_CONTENT_PARA_2">
+			<Text>Dit zijn de noodsituaties in het spel:[NEWLINE][NEWLINE][ICON_BULLET]Militaire noodsituatie: een beschaving die voorop ligt bij een van de overwinningssoorten, heeft zojuist een stad van een andere beschaving veroverd. De leden moeten steden van het doelwit veroveren. De leden krijgen extra [ICON_Movement] verplaatsing in het gebied van het doelwit en hebben vrede, open grenzen en gedeeld zicht met elkaar. Alle leden raken in oorlog met het doelwit, en de [ICON_Strength] kracht van het doelwit is lager als het tegen hen vecht. Als ze slagen, genezen ze voortaan extra in het gebied van het doelwit. Als de leden aan het einde van de noodsituatie niet genoeg steden hebben veroverd, wint het doelwit en krijgt het een blijvende bonus op de [ICON_Strength] kracht van de afstandsaanval van zijn steden. [NEWLINE][NEWLINE][ICON_BULLET]Stadstaat in nood: een beschaving heeft een stadstaat veroverd en houdt die bezet. De leden moeten de stadstaat bevrijden. Alle leden raken in oorlog met het doelwit en hebben vrede, open grenzen en gedeeld zicht met elkaar. Als de leden de stadstaat bevrijden, krijgen ze per beurt [ICON_GOLD] goud voor elk van hun [ICON_ENVOY] gezanten daar. Als het doelwit de stadstaat in handen houdt, wint het en krijgt het per beurt extra [ICON_GOLD] goud voor elk van zijn [ICON_TradeRoute] handelsroutes daar. [NEWLINE][NEWLINE][ICON_BULLET]Religieuze noodsituatie: een beschaving heeft de Heilige Stad van een andere religie bekeerd door haar religie te verspreiden. De leden moeten de Heilige Stad voor een aantal beurten van haar nieuwe religie afbrengen voordat de noodsituatie afloopt. Als dat lukt, krijgt elk lid een relikwie. Het doelwit wint als de leden de stad niet het vereiste aantal beurten van de nieuwe religie af konden houden voor het einde van de noodsituatie. De druk van de nieuwe religie neemt dan sterk toe.[NEWLINE][NEWLINE][ICON_BULLET]Nucleaire noodsituatie: een beschaving heeft een kernwapen tegen een stad gebruikt. De leden moeten steden van het doelwit veroveren. De leden krijgen extra [ICON_Movement] verplaatsing in het gebied van het doelwit en hebben vrede, open grenzen en gedeeld zicht met elkaar. Alle leden raken in oorlog met het doelwit, en de [ICON_Strength] kracht van het doelwit is lager als het tegen hen vecht. Als de leden slagen, krijgen de militaire eenheden van het doelwit een nog grotere en blijvende straf op hun [ICON_Strength] kracht als ze tegen de leden vechten. Als ze falen, daalt de loyaliteit van alle steden van de leden. [NEWLINE][NEWLINE][ICON_BULLET]Noodsituatie door verraad: een beschaving heeft de oorlog verklaard aan een andere beschaving waarmee ze een bondgenootschap van hoog niveau had. De leden moeten steden van het doelwit veroveren. De leden krijgen extra [ICON_Movement] verplaatsing in het gebied van het doelwit en hebben vrede, open grenzen en gedeeld zicht met elkaar. Alle leden raken in oorlog met het doelwit, en de [ICON_Strength] kracht van het doelwit is lager als het tegen hen vecht. [ICON_TradeRoute] Handelsroutes tussen de leden en het doelwit worden geannuleerd, en [ICON_TradeRoute] handelsroutes tussen leden geven ook [ICON_PRODUCTION] productie. Als de leden winnen, krijgen de militaire eenheden van het doelwit een blijvende straf op hun [ICON_Strength] kracht tegen de leden. Als de leden aan het einde van de noodsituatie niet genoeg steden hebben veroverd, wint het doelwit en heeft het blijvend minder oorlogsmoeheid als het tegen de leden vecht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_EMERGENCY_ALLIANCES_1_CHAPTER_CONTENT_PARA_3">
+			<Text>Of een beschaving aan een noodsituatie kan deelnemen, hangt af van haar diplomatieke relatie met de andere beschavingen en stadstaten in het spel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_FREE_CITIES_1_CHAPTER_CONTENT_PARA_1">
+			<Text>Een Vrije Stad is een stad die haar oorspronkelijke beschaving heeft verlaten door verlies van loyaliteit. Het zijn geen stadstaten, want ze zullen zich waarschijnlijk weer bij een van de grote beschavingen in het spel willen aansluiten. Een Vrije Stad heeft net als een gewone stad loyaliteit en is gevoelig voor de loyaliteitsdruk van andere beschavingen. Als haar loyaliteit 0 bereikt, sluit ze zich aan bij de beschaving die sinds haar onafhankelijkheid de meeste loyaliteitsdruk op haar heeft uitgeoefend. Wil je een Vrije Stad voor je beschaving winnen, dan is dat dus een wedloop met andere beschavingen. Hoe groter je loyaliteitsdruk, hoe groter de kans dat je de meeste loyaliteit opbouwt en de stad krijgt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_FREE_CITIES_1_CHAPTER_CONTENT_PARA_2">
+			<Text>Een Vrije Stad repareert geplunderde verbeteringen, brengt eenheden voort om zich te verdedigen en kan daarvoor ook muren bouwen. Als een beschaving haar aanvalt, probeert de Vrije Stad terug te slaan tegen een van de steden van die beschaving. Verder gaan haar burgers hun eigen gang en wachten ze af welke beschaving ter wereld hun het meest aantrekt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_TITLE">
+			<Text>Toewijdingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_1">
+			<Text>Met toewijdingen geef je vanaf de klassieke tijd aan het begin van elk tijdperk richting aan de groei van je beschaving. De lijst met beschikbare toewijdingen verandert in de loop van het spel, en sommige zijn in meerdere tijdperken beschikbaar. In een Donkere Eeuw zijn toewijdingen een betrouwbare manier om je tijdperkscore te verhogen op weg naar een Heroïsche Eeuw. Als je een Gouden Eeuw ingaat, worden deze toewijdingen krachtiger: ze geven dan geen tijdperkscore meer, maar aanzienlijke bonussen voor je beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_2">
+			<Text>Pen, penseel en stem: +1 tijdperkscore telkens als je een [ICON_CivicBoosted] inspiratie activeert. +1 tijdperkscore voor het bouwen van een gebouw met een plaats voor een Groots Werk. Indien gekozen aan het begin van een Gouden Eeuw: [ICON_CivicBoosted] inspiraties leveren 10% extra van de kosten van een ontplooiing op. Elke stad krijgt +1 [ICON_Culture] cultuur voor elke specialistische wijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_3">
+			<Text>Hervorming van de munt: +1 tijdperkscore telkens als je een [ICON_TradeRoute] handelsroute voltooit. Indien gekozen aan het begin van een Gouden Eeuw: je handelaren kunnen niet worden geplunderd. Internationale [ICON_TradeRoute] handelsroutes geven +3 [ICON_Gold] goud per specialistische wijk in de buitenlandse stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_4">
+			<Text>Hic Sunt Dracones: +3 tijdperkscore telkens als je een nieuw continent of natuurwonder ontdekt. +1 tijdperkscore telkens als je een niet-barbaarse marine-eenheid in een gevecht doodt. Indien gekozen aan het begin van een Gouden Eeuw: +3 [ICON_Citizen] beginbevolking voor steden die op een ander continent dan je eerste stad worden gesticht. +2 [ICON_Movement] verplaatsing voor marine-eenheden en ingescheepte eenheden. +2 loyaliteit per beurt voor steden die niet op het continent van je oorspronkelijke [ICON_Capital] hoofdstad liggen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_5">
+			<Text>Hartslag van stoom: +2 tijdperkscore voor elk gebouw uit het industriële tijdperk of later dat je bouwt. Indien gekozen aan het begin van een Gouden Eeuw: +10% [ICON_Production] productie voor wonderen uit het industriële tijdperk en later. De nabijheidsbonus voor [ICON_SCIENCE] wetenschap van campussen geeft ook [ICON_PRODUCTION] productie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_6">
+			<Text>Monumentaliteit: +1 tijdperkscore telkens als je een nieuwe specialistische wijk bouwt. Indien gekozen aan het begin van een Gouden Eeuw: +2 [ICON_Movement] verplaatsing voor alle bouwers. Je kunt burgereenheden kopen met [ICON_Faith] geloof. Bouwers en kolonisten zijn 30% goedkoper om te kopen met [ICON_FAITH] geloof en [ICON_GOLD] goud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_7">
+			<Text>Te wapen!: +1 tijdperkscore telkens als je een niet-barbaars korps in een gevecht doodt en +2 tijdperkscore telkens als je een niet-barbaars leger in een gevecht doodt. Indien gekozen aan het begin van een Gouden Eeuw: ontgrendelt een speciale casus belli die 75% minder straf voor oorlogszucht geeft dan een formele oorlog en direct na het veroordelen van het doelwit kan worden gebruikt. +15% [ICON_Production] productie voor militaire eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_8">
+			<Text>Uittocht van de evangelisten: +2 tijdperkscore telkens als je een stad voor het eerst bekeert tot de religie die je hebt gesticht. Indien gekozen aan het begin van een Gouden Eeuw: +2 [ICON_Movement] verplaatsing voor alle missionarissen, apostelen en inquisiteurs. Nieuw opgeleide eenheden van deze typen krijgen bovendien +2 ladingen. +4 punten voor [ICON_GreatProphet] Grote Profeten per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_9">
+			<Text>Vrij onderzoek: +1 tijdperkscore telkens als je een [ICON_TechBoosted] Eureka activeert. +1 tijdperkscore voor het bouwen van een gebouw dat wetenschap als basisopbrengst geeft. Indien gekozen aan het begin van een Gouden Eeuw: [ICON_TechBoosted] Eureka's leveren 10% extra van de kosten van een technologie op. De nabijheidsbonus voor [ICON_GOLD] goud van commerciële centra en havens geeft ook [ICON_Science] wetenschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_10">
+			<Text>Lucht en sterren: +1 tijdperkscore voor elk gebouw op een vliegveld dat je bouwt. +1 tijdperkscore telkens als je een [ICON_GreatPerson] Belangrijk Persoon verdient of koopt. Indien gekozen aan het begin van een Gouden Eeuw in het atoomtijdperk: ontgrendelt de [ICON_TechBoosted] Eureka's voor Moderne luchtvaart, Kernsplitsing en Rakettechniek. In het informatietijdperk worden de Eureka's voor Satellieten, Robottechniek, Kernfusie en Nanotechnologie ontgrendeld. +100% XP voor alle luchteenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_11">
+			<Text>Lijfwacht van leugens: +1 tijdperkscore voor elke geslaagde offensieve spionageoperatie. Indien gekozen aan het begin van een Gouden Eeuw: spionnen hebben geen tijd nodig om zich in een vijandelijke stad te vestigen. De duur van alle offensieve missies is 25% korter.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_12">
+			<Text>Was je maar hier: +1 tijdperkscore voor elk opgegraven artefact. Indien gekozen aan het begin van een Gouden Eeuw: steden met een [ICON_Governor] gouverneur krijgen +50% [ICON_Tourism] toerisme van wereldwonderen. +100% [ICON_Tourism] toerisme voor alle nationale parken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_FEATURES_PAGE_FEATURE_REEF_CHAPTER_HISTORY_PARA_1">
+			<Text>Riffen ontstaan onder het oppervlak van open water en werken als verkeersdrempels voor schepen. Sommige bestaan uit niet-levend materiaal zoals zand, rots of scheepswrakken die zich daarop hebben opgehoopt, maar de levendigste zijn de koraalriffen in tropische wateren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_RESOURCES_PAGE_RESOURCE_TURTLES_CHAPTER_HISTORY_PARA_1">
+			<Text>Omdat schildpadden moeilijk te vangen zijn en hun vlees lastig te bereiden is, werden ze van oudsher met de elite van samenlevingen geassocieerd, wat tot overbejaging leidde. De laatste jaren worden deze dieren echter beschermd met wetten voor wilde schildpadden en met kwekerijen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_RESOURCES_PAGE_RESOURCE_OLIVES_CHAPTER_HISTORY_PARA_1">
+			<Text>De olie en de vrucht van de olijf zijn al sinds de bronstijd belangrijk voor de mens. De Romeinen verspreidden het gebruik en de teelt ervan echter tussen de eerste en derde eeuw n.Chr. Ze gingen zelfs zover dat ze olijfolie als deel van de belasting eisten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_RESOURCES_PAGE_RESOURCE_AMBER_CHAPTER_HISTORY_PARA_1">
+			<Text>Barnsteen wordt al sinds het neolithicum gewaardeerd als versiering en speelde ook een belangrijke rol in religieuze gebruiken. Het is niet alleen een glanzende steen: door zijn geur was barnsteen tijdens de Reformatie geliefde handelswaar voor Europese katholieken, die hem als een zegen van God zagen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_DISTRICTS_PAGE_DISTRICT_GOVERNMENT_CHAPTER_HISTORY_PARA_1">
+			<Text>Een regering mag dan bestaan in het hart, het hoofd en de instemming van de geregeerden, maar om echt te regeren heb je bureaus nodig om aan te werken, archieven om stukken te bewaren en vergaderzalen om staatszaken te bespreken. Het helpt als de regering ergens ruimte kan vrijmaken waar toegewijde schrijvers, ambtenaren, bekleders van erebaantjes en politici efficiënt kunnen werken, zodat de staatszaken op tijd worden afgehandeld. In de loop van de geschiedenis hebben veel beschavingen hun bureaucratie op een centrale plek samengebracht. Zo ontstonden regeringspleinen met groepen kantoren die aan het bestuur waren gewijd. Westminster in Londen, het Kremlin in Moskou en de Eixo Monumental in Brazilië zijn allemaal voorbeelden van zo'n regeringsplein.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_DISTRICTS_PAGE_DISTRICT_WATER_STREET_CARNIVAL_CHAPTER_HISTORY_PARA_1">
+			<Text>Copacabana is met recht een van de beroemdste strandwijken ter wereld (en is opvallend genoeg vernoemd naar een plaats in de hooglanden van Bolivia). De wijk is erg belangrijk voor het beeld van Brazilië, zowel in eigen land als in de rest van de wereld. Ze ligt officieel tussen het fort van Copacabana in het zuiden en het fort Duque de Caxias in het noorden, en was lange tijd een luxe wijk voor de elite van Rio de Janeiro, met het Copacabana Palace Hotel als grootste blikvanger. In de jaren 70 werd het smalle strand verbreed en werd de wijk een razend populaire bestemming voor zonaanbidders en toeristen van alle rangen en standen. Er zijn enorme concerten en oudejaarsfeesten gehouden, en zelfs een pauselijke mis.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_DISTRICTS_PAGE_DISTRICT_WATER_ENTERTAINMENT_COMPLEX_CHAPTER_HISTORY_PARA_1">
+			<Text>Door de hele geschiedenis heen was een van de populairste bezigheden in een stad om die te verlaten zodra het zomers heet werd. Toen het openbaar vervoer tijdens de industriële revolutie koelere oorden voor een breder publiek bereikbaar maakte, werden badplaatsen razend populair. Naast het strand (of een meer, een grote rivier of welk water er ook maar in de buurt was) en het varen boden ze voortaan ook vermaak zoals boulevards en kermisattracties. Wat ooit alleen voor rijken en machtigen was, is nu voor miljoenen mensen bereikbaar. En als de zon opkomt, gaat het waterpark open om de mensen te vermaken en af te koelen in de zomerzon.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_FOOD_MARKET_CHAPTER_HISTORY_PARA_1">
+			<Text>De eerste openluchtmarkten leken in niets op de met tl-buizen verlichte commerciële voedselcentra van nu. Het waren plekken waar boeren hun overtollige oogst en vee kwijt konden. De klanten konden op hun beurt controleren of het voedsel (betrekkelijk) schoon was.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_FOOD_MARKET_CHAPTER_HISTORY_PARA_2">
+			<Text>Voedselmarkten werden onmisbaar in steden die steeds verder van de landbouwgebieden kwamen te liggen: deels handel, deels een publieke taak om de bevolking te voeden. Sommige markten ontstonden tegelijk met de stad zelf. Zo verkopen kooplui al sinds 969 n.Chr. kaas en vlees op de Suq Bab al-Lūq in Caïro.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_TALL_CHAPTER_HISTORY_PARA_1">
+			<Text>Met de opkomst van monarchieën en andere regeringsvormen die om een heerser draaien, kregen de staatszaken van de heerser een ritueel karakter. Dat was terug te zien in de architectuur, want er zaten veel concrete voordelen aan speciale ruimtes waar de heerser als staatshoofd kon zien en gezien worden. Om te beginnen kon je de ruimte opvallend weelderig of rijk versierd maken, zodat iedereen die er binnenstapte al onder de indruk was voordat hij je iets begon te vragen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_TALL_CHAPTER_HISTORY_PARA_2">
+			<Text>Een audiëntiezaal is een ruimte die speciaal bedoeld is om de heerser in zijn rol als heerser te ontmoeten. Er kan een troon staan (dan heet het een troonzaal), of juist niet (al is er meestal wel iets waaruit blijkt wie de baas is). Of de heerser is zo belangrijk dat hij gewoon lakeien stuurt om namens hem te spreken terwijl hij in de echte troonzaal zit, om te laten zien dat hij het op dit moment veel te druk heeft om wie dan ook te ontvangen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_WIDE_CHAPTER_HISTORY_PARA_1">
+			<Text>De voorouderzaal is een gebouw waar voorouders worden vereerd. De beste voorbeelden komen uit China (hoewel er in de loop van de geschiedenis ook elders varianten zijn gebouwd). Het is een plek waar de levenden hun respect en eer kunnen betonen aan de vorige generaties van hun geslacht, en waar belangrijke familieplechtigheden zoals huwelijken en begrafenissen plaatsvinden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_WIDE_CHAPTER_HISTORY_PARA_2">
+			<Text>Als zetel van een geslacht is de zaal een belangrijk ankerpunt voor de identiteit van een familie. Hoe ver een familie ook weg verhuist, ze weet dat ze naar haar voorouderzaal kan terugkeren om weer echt contact te maken met haar plaats van herkomst. Die verankering van hun identiteit geeft deze mensen kracht en laat hen zich deel voelen van een ononderbroken keten van menselijk streven en presteren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_CONQUEST_CHAPTER_HISTORY_PARA_1">
+			<Text>Het Engelse woord "warlord" is betrekkelijk jong (het duikt voor het eerst op in de jaren 1850), maar het idee van een legerleider met buitensporig veel macht binnen een beschaving is al oeroud. Vergelijkbare termen, zoals het Latijnse "Dux Bellorum" (de oorsprong van de adellijke titel "duc" of hertog) en het Chinese junfa uit de 20e eeuw, zijn in de loop van de geschiedenis meermaals onafhankelijk van elkaar ontstaan. Ze verwijzen steevast naar een militaire leider die in werkelijkheid meer macht heeft dan zijn officiële heersers. De koning mag dan op de troon zitten, vaak is het de krijgsheer die regeert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_CONQUEST_CHAPTER_HISTORY_PARA_2">
+			<Text>Een succesvolle krijgsheer weet succes op het slagveld om te zetten in politiek kapitaal. Daarom zie je in de geschiedenis veel succesvolle krijgsheren monumenten voor hun eigen glorie oprichten (zoals de Zuil van Trajanus), bestaande monumenten aanpassen (zoals de Naald van Cleopatra, met een geschiedenis die even interessant is als de naam misleidend), lofschrijvers meenemen (zoals Alexander de Grote) of zich omringen met een eigen hof van volgelingen (zoals Cao Cao, stichter van het koninkrijk Wei). Soms betekent dit dat er een gebouw moet komen waar de krijgsheer militaire en politieke campagnes kan plannen en met zijn vertrouwde adviseurs kan overleggen, uiteraard alleen in het belang van de staat.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_FAITH_CHAPTER_HISTORY_PARA_1">
+			<Text>Religieuze militaire ordes zijn zeldzaam, maar vormen een interessant raakvlak tussen het geestelijke en het aardse. De beste bestonden uit elitesoldaten en spreken veel meer tot de verbeelding dan hun historische invloed rechtvaardigt. In het westen waren er kruisridderorden zoals de tempeliers, de hospitaalridders en de Duitse Orde. Japan kende de sohei, een orde van militaire boeddhistische monniken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_FAITH_CHAPTER_HISTORY_PARA_2">
+			<Text>In het westen heet de leider van een religieuze militaire orde meestal grootmeester. In zijn persoon en functie verenigde hij de geestelijke en militaire leiding. Van een grootmeester werd verwacht dat hij een toonbeeld was van de idealen van zijn volgelingen, maar hij kreeg ook bepaalde voorrechten. Zo kon hij een eigen plek voor eredienst en gebed hebben, waar hij zich kon terugtrekken om na te denken en kracht op te doen om de hemelse strijdkrachten op aarde naar de overwinning te leiden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_CITYSTATES_CHAPTER_HISTORY_PARA_1">
+			<Text>De betrekkingen tussen beschavingen en naties worden al heel lang gekenmerkt door formaliteiten, want goede manieren helpen misverstanden te sussen en oorlogen te voorkomen. Daarom werven beschavingen vanzelfsprekend mensen als diplomaat, en ontvangen andere beschavingen die diplomaten. Naarmate alles ingewikkelder wordt, komt er zelfs een hele klasse ambtenaren bij die namens de regering met de diplomaten omgaat.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_CITYSTATES_CHAPTER_HISTORY_PARA_2">
+			<Text>Het ministerie van Buitenlandse Zaken gaat over alles wat met diplomaten, ambassadeurs, geloofsbrieven en de erkenning van andere regeringen en hun ministers te maken heeft. Het wordt vaak gezien als een van de belangrijkste diensten van het staatshoofd, zo niet de belangrijkste, omdat het de natie of beschaving op het wereldtoneel vertegenwoordigt. Ministers en ambtenaren van Buitenlandse Zaken worden meestal streng getest en gescreend, want goede betrekkingen tussen volkeren zijn vandaag nog net zo belangrijk als toen Egypte en Babylon in de oudheid diplomatieke groeten uitwisselden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_SPIES_CHAPTER_HISTORY_PARA_1">
+			<Text>Veel staatszaken moeten discreet worden afgehandeld. Soms strookt de praktische oplossing niet met het beeld dat de staat en zijn leiders naar buiten willen brengen. Daarom vertrouwen heersers van oudsher op een kleine groep vakmensen die discreet genoeg zijn en een sterke maag hebben voor de geheime zaken van de staat.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_SPIES_CHAPTER_HISTORY_PARA_2">
+			<Text>De geschiedenis kent talloze beroemde voorbeelden. In het Oude Testament staan al verhalen over spionnen. In het klassieke India en China werden verhandelingen geschreven over de beste methoden voor spionage, bedrog en misleiding. De Kunst van het Oorlogvoeren van Sun Tzu bevat een heel hoofdstuk over inlichtingen en spionage, en de Arthashastra heeft er een over spioneren, contraspionage en informatieoorlog. Koning David IV van Georgië had mstovaris die hem op de hoogte hielden van allerlei complotten in zijn rijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_SPIES_CHAPTER_HISTORY_PARA_3">
+			<Text>De moderne inlichtingendienst is echter terug te voeren op het werk van Francis Walsingham, de geduchte spionnenmeester en trouwe dienaar van koningin Elizabeth I. Aan hem en zijn medewerkers danken we methodische werkwijzen voor het coderen en kraken van codes, het aansturen van veldagenten en het lezen van andermans post. We kunnen bevestigen noch ontkennen dat hij een heel team had dat slimme snufjes voor spionnen maakte, zoals laserpennen en sportwagens met schietstoelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_MILITARY_CHAPTER_HISTORY_PARA_1">
+			<Text>Het ministerie van Oorlog (of zijn eufemistisch genoemde tegenhanger, het ministerie van Defensie) strijdt met Buitenlandse Zaken om de titel "belangrijkste dienst van het staatshoofd". Het is ontstaan door een samenloop van ontwikkelingen: regeren werd steeds ingewikkelder, er kwamen beroepslegers en stafofficieren, en men besefte dat een ongecontroleerde, charismatische krijgsheer aan het hoofd van het leger slecht kan aflopen voor het voortbestaan van de regering. Wie militaire geschiedenis bestudeert, vindt het opmerkelijk dat het ooit omstreden idee van burgerlijk gezag over het leger nu bij alle grote naties ter wereld is vastgelegd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_MILITARY_CHAPTER_HISTORY_PARA_2">
+			<Text>Het Amerikaanse ministerie van Defensie is tegenwoordig het grootste van deze ministeries. Het zetelt in het gigantische Pentagon aan de rand van Washington D.C., is de grootste werkgever ter wereld, leidt het grootste leger ter wereld en heeft het grootste militaire budget van alle landen (meer dan dat van de volgende twaalf of zo samen).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_CULTURE_CHAPTER_HISTORY_PARA_1">
+			<Text>Als een natie een eigen identiteit begint te ontwikkelen, zoekt ze manieren om die te vieren en de historische elementen die eraan bijdragen te bewaren. Zo ontstaat het nationaal historisch museum. Het is bedoeld om het verhaal van de natie en haar volk te vertellen door belangrijke voorwerpen en documenten te verzamelen en te bewaren, en ze vervolgens voor burgers en bezoekers uit te leggen en tentoon te stellen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_CULTURE_CHAPTER_HISTORY_PARA_2">
+			<Text>Op zijn best viert het nationaal historisch museum de historische en culturele prestaties van de natie en alle groepen die er deel van uitmaken. Nu er meer erkenning is voor etnische en culturele minderheden, worden de verhalen van die groepen vaker en uitgebreider verteld. Dat zet geruststellende nationale mythen op losse schroeven, maar de toewijding aan de waarheid en de herontdekking van vergeten mensen geven een nauwkeuriger beeld van het verleden van de natie, en hopelijk een heldere blik op de weg naar een betere toekomst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_SCIENCE_CHAPTER_HISTORY_PARA_1">
+			<Text>Een verlichte heerser is zich bewust van de grenzen van zijn of haar kennis. Een bijzonder schrandere heerser houdt daarom een groep geleerden en filosofen bij de hand om die tekortkomingen te verhelpen, en weet hen er van tijd tot tijd toe te bewegen aan wetenschappelijke kwesties te werken die het koninkrijk of de staat praktisch voordeel opleveren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_SCIENCE_CHAPTER_HISTORY_PARA_2">
+			<Text>De oorspronkelijke Royal Society werd in Engeland opgericht met een oorkonde van koning Karel II. De leden kwamen van tijd tot tijd bijeen om proeven op het gebied van natuurfilosofie of fysiologie te doen. Dit gebeurde precies aan het begin van de vroegmoderne tijd, toen grootheden als Isaac Newton en Robert Hooke leefden. Het gevolg was een van de vruchtbaarste bloeiperiodes van de wetenschap ooit. Nog steeds plukken we de vruchten van het werk van de Royal Society.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GOV_SCIENCE_CHAPTER_HISTORY_PARA_3">
+			<Text>Sinds die eerste Royal Society zijn er over de hele wereld nationale wetenschappelijke genootschappen opgericht, met de beste geleerden van elk vakgebied, die in een geest van vrij onderzoek de geheimen van de natuur en het heelal onderzoeken. Allemaal houden ze zich aan het motto van de oorspronkelijke Royal Society: "Nullius in verba", oftewel: neem niemand zomaar op zijn woord.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_SHOPPING_MALL_CHAPTER_HISTORY_PARA_1">
+			<Text>Het moderne winkelcentrum is een voortzetting van de openbare markten van het oude Rome, maar dan met meer keuze uit versgebakken pretzelhotdogs.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_SHOPPING_MALL_CHAPTER_HISTORY_PARA_2">
+			<Text>Winkelcentra of passages brengen allerlei winkels op één plek samen. Sommige, zoals de Al-Hamidiyah-soek in het 19e-eeuwse Damascus, waren in wezen overdekte markten. De Grote Gostiny Dvor in Sint-Petersburg bood in 1785 al een 'traditioneel' winkelcentrum.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_SHOPPING_MALL_CHAPTER_HISTORY_PARA_3">
+			<Text>Halverwege de twintigste eeuw, in 1955, verscheen het overdekte winkelcentrum zoals wij dat kennen, met het Valley Fair Shopping Center in Appleton, Wisconsin, en het door Ralph Erskine ontworpen winkelcentrum in het Zweedse Luleå. Kraampjes met yoghurtijs volgden niet veel later.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_FERRIS_WHEEL_CHAPTER_HISTORY_PARA_1">
+			<Text>Het vernuft van een bruggenbouwer, twee motoren van 1000 pk en een beetje dynamiet: dat was er nodig voor het eerste reuzenrad, een van de kroonjuwelen van de Wereldtentoonstelling van 1893 in Chicago.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_FERRIS_WHEEL_CHAPTER_HISTORY_PARA_2">
+			<Text>Het eerste reuzenrad, tegenwoordig een vaste attractie op kermissen en in pretparken, was een idee van de Chicagose ingenieur George Washington Gale Ferris jr., als antwoord op de Eiffeltoren (een blikvanger van de Wereldtentoonstelling van 1889).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_FERRIS_WHEEL_CHAPTER_HISTORY_PARA_3">
+			<Text>In de twintigste eeuw namen kermissen het ontwerp van Ferris over (samen met andere attracties), waardoor dit vermaak niet langer alleen voor de hogere klassen was.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_AQUARIUM_CHAPTER_HISTORY_PARA_1">
+			<Text>In het moderne aquarium kun je genieten van de grote dieren uit de diepzee zonder je ledematen op het spel te zetten. Aquaria slaan een brug tussen spektakel en educatie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_AQUARIUM_CHAPTER_HISTORY_PARA_2">
+			<Text>De Romeinen waren er vroeg bij, met marmeren aquaria met één glazen ruit rond 50 n.Chr. Het eerste openbare aquarium kwam er echter pas in 1853, met de bouw van het 'Fish House' in de dierentuin van Londen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_AQUARIUM_CHAPTER_HISTORY_PARA_3">
+			<Text>Tegenwoordig beschikt Atlanta in de Amerikaanse staat Georgia over het grootste aquarium ter wereld, met een gigantisch haaienbassin van zo'n 90 miljoen liter.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_AQUATICS_CENTER_CHAPTER_HISTORY_PARA_1">
+			<Text>Er valt iets te zeggen voor samen genieten van waterpret zonder dat gevaarlijke zee- en meerdieren het plezier verstoren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_AQUATICS_CENTER_CHAPTER_HISTORY_PARA_2">
+			<Text>Zwembaden en watersportcentra horen al heel lang bij steden. Neem het 'Grote Bad' in Pakistan, een van de oudst bekende zwembaden. Het werd ergens rond 3000 v.Chr. gebouwd en had waarschijnlijk een religieus doel (te oordelen naar het ontbreken van glijbanen en duikplanken).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_AQUATICS_CENTER_CHAPTER_HISTORY_PARA_3">
+			<Text>Vergelijk dat bescheiden bad van 11,88 bij 7,01 meter met het enorme, 40 meter diepe zwembad Y-40 in Italië (geopend in 2014), en je ziet hoe breed en diep de zwemervaring kan zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_DRONE_CHAPTER_HISTORY_PARA_1">
+			<Text>Met de overgang van de 20e naar de 21e eeuw veranderde ook het gezicht van moderne oorlogvoering en spionage. Met drones (ook wel “onbemande luchtvaartuigen” of “UAV's”) kan een leger een vijand observeren en aanvallen zonder zijn eigen soldaten in gevaar te brengen. Er zit niemand aan boord van een drone, maar ze heeft wel een piloot nodig, in de vorm van vooraf geprogrammeerde vluchtpatronen of een mens die via een satelliet opdrachten geeft. Drones zijn “ogen in de lucht” boven gevaarlijke gebieden, of dat nu een slagveld of een rampgebied is, en kunnen zelfs de alledaagste klusjes doen, zoals pizza's en pakketjes bezorgen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_DRONE_CHAPTER_HISTORY_PARA_2">
+			<Text>Verrassend genoeg zijn deze wapens geen nieuwe uitvinding, al waren de bruikbaarheid en doeltreffendheid van eerdere pogingen op zijn best twijfelachtig. (Het plan met “bomdragende vleermuizen”, dat een Amerikaanse tandarts tijdens de Tweede Wereldoorlog voorstelde, werd nooit echt een doeltreffend wapen voor de geallieerden.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_PIKE_AND_SHOT_CHAPTER_HISTORY_PARA_1">
+			<Text>Na hun rampzalige ervaring in de Slag bij Seminara ontwikkelden de Spaanse legers een veelzijdige verdedigingstactiek. De eenheid bestond uit piekeniers en haakbusschutters (infanterie met vroege vuurwapens) en bewoog als één samenhangend blok: piekeniers in het midden, omringd door groepen haakbusschutters. De haakbusschutters konden vijanden binnen bereik beschieten en zich dan achter de “muur” van piekeniers terugtrekken als vijandelijke infanterie of cavalerie dreigde. Dat pakte goed uit voor de Spaanse haakbusschutters, die hun berucht ingewikkelde wapens konden laden zonder al te bang te zijn door paarden vertrapt te worden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_SUPPLY_CONVOY_CHAPTER_HISTORY_PARA_1">
+			<Text>Met de komst van gemechaniseerde infanterie werd de logistiek steeds ingewikkelder. Een gemotoriseerd leger komt niet verder dan zijn brandstof reikt, en daarom werden bevoorradingskonvooien de levensader van de moderne oorlogvoering. Gemotoriseerd vervoer kon voedsel, brandstof en medische voorraden betrouwbaarder en efficiënter aanvoeren dan karren met trekdieren. Ook konden veldhospitalen en brandstofdepots sneller worden verplaatst als het front in beweging was.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_SPEC_OPS_CHAPTER_HISTORY_PARA_1">
+			<Text>Sommige militaire problemen lopen grote kans verkeerd af te lopen als je ze alleen met militaire middelen oplost: denk aan gevoelige politieke gevolgen, extreme weersomstandigheden of gevaren in de natuur, of een woedende plaatselijke bevolking die zich verzet. Speciale eenheden zijn speciaal opgeleid voor zulke moeilijke situaties, van gevechten en verkenning tot politieke en civiele zaken. Dankzij hun betere vaardigheden, tactiek en uitrusting voltooien ze klussen die voor grotere eenheden onmogelijk zouden zijn. Ze leren de talen en gebruiken van de gebieden waar ze worden ingezet. Hun kracht is dat ze een vijand op creatieve wijze benaderen en zonder aarzelen handelen, hoe ongebruikelijk of gevaarlijk de situatie ook is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_ANTIOCH_CHAPTER_HISTORY_PARA_1">
+			<Text>Zoals het een echte Macedonische stad betaamt, hielp een door de goden gezonden adelaar bij het kiezen van de plek voor Antiochië. Gelukkig voor Seleukos, de stichter van de stad (en oud-generaal van Alexander de Grote), koos de adelaar een plek in een dal langs de rivier de Orontes, in het huidige Turkije. De rivier was een tweesnijdend zwaard voor de groeiende stad: een zegen voor vervoer, verdediging en visserij, maar ook een onvoorspelbare ramp als ze buiten haar oevers trad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_ANTIOCH_CHAPTER_HISTORY_PARA_2">
+			<Text>Na de annexatie in 64 v.Chr. werd Antiochië de hoofdstad van de Romeinse provincie Syria. In de loop der jaren groeide het uit tot een echte Romeinse stad, met tempels, aquaducten, amfitheaters, paleizen en badhuizen. Naarmate het christendom zich verspreidde, kwamen er kerken in plaats van de heiligdommen van de oude goden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_ANTIOCH_CHAPTER_HISTORY_PARA_3">
+			<Text>De heilige stad Antiochië bleef bloeien tot rampen, hongersnood en aanvallen van verschillende indringers (Hunnen in de 5e eeuw en Arabieren in de 7e) uiteindelijk tot haar verval leidden. Van de oude stad is nu nog maar weinig over; het meeste ligt vergeten onder de rivier begraven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_BABYLON_CHAPTER_HISTORY_PARA_1">
+			<Text>De vroegste geschiedenis van Babylon is in de nevelen der tijd verdwenen en alleen bekend uit documenten van latere beschavingen. Die zijn het eens over de opkomst van Hammurabi in de 18e eeuw v.Chr., die Babylon ingrijpend veranderde. Hij verstevigde zijn macht langs de Eufraat, en zijn Codex Hammurabi is een van de oudste geschreven teksten ter wereld. De codex bevatte wetten voor de economie en de behandeling van misdadigers en legde regels vast voor het huwelijk (en de echtscheiding).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_BABYLON_CHAPTER_HISTORY_PARA_2">
+			<Text>Dit vroege rijk stierf met Hammurabi. Tijdens het verval werd Babylon meermaals veroverd, door Hettieten, Kassieten en uiteindelijk Assyriërs. Onder Nebukadnezar II werd Babylon herbouwd en versterkt. Hij liet de beroemde Hangende Tuinen aanleggen en legde de basis voor latere heersers.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_BABYLON_CHAPTER_HISTORY_PARA_3">
+			<Text>Babylon kwam uiteindelijk onder Perzisch en Macedonisch bestuur, maar na de verovering in 331 v.Chr. liet Alexander de Grote de tempels herbouwen en legde hij nieuwe handelsroutes aan. Het geluk leek de stad gunstig gezind, tot Alexander stierf en zijn generaals gingen “overleggen” over wie de stad zou regeren, af en toe met de speer in de hand. De meeste burgers van Babylon wisten hoe vreselijk een opvolgingscrisis kon zijn en vluchtten naar het (betrekkelijk) minder met bloed bevlekte Seleucia. Babylon verloor abrupt zijn betekenis.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_FISHERY_CHAPTER_HISTORY_PARA_1">
+			<Text>Culturen die van de visvangst leven, krijgen vroeg of laat te maken met het gevaar van overbevissing. Hoe meer vis er uit de zee wordt gehaald, hoe minder er overblijft om voor nieuwe vis te zorgen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_FISHERY_CHAPTER_HISTORY_PARA_2">
+			<Text>Een beproefde oplossing is de bescheiden viskwekerij, waar de vis in gevangenschap wordt grootgebracht voor een enigszins voorspelbare opbrengst. Culturen doen al duizenden jaren aan deze “duurzame aquacultuur”, van de karperkwekerijen van het oude China tot de moderne zalmkooien langs de kust. Daar heeft iedereen baat bij, behalve natuurlijk de vissen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_CITY_PARK_CHAPTER_HISTORY_PARA_1">
+			<Text>Een stad biedt de mens veel voordelen, maar kan op den duur ook stress veroorzaken bij haar inwoners. Daarom bieden openbare, onderhouden ruimtes een kans om meer natuur in de stad te brengen. Romantische ideeën over de natuur en vooruitstrevende opvattingen over openbare recreatie in de 19e en 20e eeuw leidden tot de aanleg van enkele van de beroemdste parken (zoals Central Park in New York) en tot de openstelling van parken die daarvoor besloten waren (zoals Regent's Park in Londen en de Casa de Campo in Madrid).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_CITY_PARK_CHAPTER_HISTORY_PARA_2">
+			<Text>De burgers zullen dol zijn op het stadspark, omdat het zoveel biedt: een oase van natuur, een plek om elkaar te ontmoeten en soms een podium voor de kunsten. Hier, onder de bomen, kunnen mensen even gewoon mens zijn, en niet alleen de rol die ze in hun dagelijkse bezigheden spelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_TIMUR_CHAPTER_HISTORY_PARA_1">
+			<Text>Timoer (in het westen vaak "Timoer de Lamme" of "Tamerlane" genoemd) was een Turks-Mongoolse krijgsheer uit de 14e eeuw, een geduchte, meedogenloze heerser die van eenvoudige komaf was en tegen het einde van zijn leven een dynastie in Iran en Centraal-Azië had gevestigd, wat daarna tot een culturele bloeiperiode leidde.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_TIMUR_CHAPTER_HISTORY_PARA_2">
+			<Text>Hij werd in 1336 bij Samarkand geboren, in een onrustig deel van de wereld en in een onrustige tijd. Minder dan een eeuw eerder waren Genghis Khan en het Mongoolse Rijk door Centraal-Azië getrokken en was het gebied in opvolgerstaten verdeeld. Timoer werd geboren in het kanaat van Chagatai en stamde af van een Mongoolse groep die zich in het huidige Oezbekistan had gevestigd. Hij begon als leider van een kleine groep nomaden. Met dezelfde mix van ongebruikelijke oorlogvoering te paard, politieke intriges, diplomatieke onderhandelingen en een angstaanjagende reputatie als Genghis Khan wist hij voor zijn veertigste heel Transoxanië in handen te krijgen. De rest van zijn leven voerde hij oorlog.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_TIMUR_CHAPTER_HISTORY_PARA_3">
+			<Text>Timoer beweerde dat hij het Mongoolse Rijk in ere herstelde, en zijn lijst met veroveringen en geslaagde veldtochten is indrukwekkend. Hij begon tegen Perzië en trok daarna door Noord-India, Rusland, Georgië, Mesopotamië, Syrië en Egypte, tot hij in 1405 aan het begin van zijn veldtocht tegen China stierf. Maar hij was geen grootmoedige veroveraar: Timoers veldtochten zijn berucht om hun wreedheid en bloedvergieten. Hij maakte alle ambachtslieden van de stad Aleppo tot slaaf en sleepte hen geketend mee naar zijn hoofdstad Samarkand. Van de steden Delhi en Bagdad liet hij alleen ruïnes over. Schrijvers uit zijn tijd beschuldigen hem ervan torens en piramides van de schedels van zijn vijanden te hebben gebouwd, wat niet onaannemelijk klinkt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_TIMUR_CHAPTER_HISTORY_PARA_4">
+			<Text>Tijdens zijn leven had hij zijn hoofdstad Samarkand rijkelijk verfraaid, hoewel hij er maar heel weinig was. Na zijn dood werd de stad een centrum van kunst en cultuur, verrijkt met bijdragen van de Seltsjoeken (zoals architectuur) en Perzië (zoals kunst en letteren), naast de lange handelstraditie van de stad. Zijn nakomelingen hielden het veroverde gebied bijna een eeuw in handen, tot het Timoeridische Rijk ten onder ging aan broedermoord en interne strijd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_TIMUR_CHAPTER_HISTORY_PARA_5">
+			<Text>In de wijsheidsverhalen van Nasreddin duikt Timoer soms op als de wrede, machtige tegenpool van Nasreddins eenvoudige, volkse wijsheid. Geïnteresseerden worden aangemoedigd ze te lezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_FERDINAND_MAGELLAN_CHAPTER_HISTORY_PARA_1">
+			<Text>Magellaan, een bekwame Portugese kapitein en navigator in Spaanse dienst, is beroemd als leider van de eerste expeditie rond de wereld, al kwam hij zelf voor het einde van de reis gewelddadig om het leven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_FERDINAND_MAGELLAN_CHAPTER_HISTORY_PARA_2">
+			<Text>Hij werd in 1480 in een adellijke Portugese familie geboren en was korte tijd page aan het hof. Hij voer naar India met de groep die de Portugese onderkoning installeerde en woonde daar bijna tien jaar, tot hij uit Portugese dienst werd ontslagen omdat hij zonder toestemming een eigen handeltje dreef. Kort daarvoor had het Verdrag van Tordesillas de wereld tussen Spanje en Portugal verdeeld, wat de ondernemende Magellaan de kans gaf om als ontdekkingsreiziger voor Spanje te werken. In maart 1518 gaf Karel I van Spanje Magellaan een flink bedrag om via het westen een route naar de Specerijeneilanden te vinden, en in september 1519 vertrok Magellaan met vijf schepen en 270 man.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_FERDINAND_MAGELLAN_CHAPTER_HISTORY_PARA_3">
+			<Text>De expeditie verliep moeizaam. De oversteek van de Atlantische Oceaan duurde langer dan verwacht en leidde bijna tot muiterij. Eén schip ging verloren bij het zoeken naar een doorgang door Patagonië, en een ander verliet de expeditie gewoon. Toen er een zeestraat door de punt van Zuid-Amerika was ontdekt en in kaart gebracht en de expeditie de Stille Oceaan bereikte, dacht Magellaan dat het nog maar een paar dagen varen was naar de Specerijeneilanden. Hij onderschatte de omvang van de Stille Oceaan volkomen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_FERDINAND_MAGELLAN_CHAPTER_HISTORY_PARA_4">
+			<Text>Magellaan sneuvelde in een schermutseling op het eiland Mactan in de Filipijnen, nadat hij betrokken was geraakt bij een plaatselijke oorlog tussen stammen. Op 6 september 1522 keerden slechts 18 overlevende bemanningsleden en één schip (het kleinste van de oorspronkelijke vloot) terug in Spanje. De overlevenden kregen nooit hun volledige loon.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_FERDINAND_MAGELLAN_CHAPTER_HISTORY_PARA_5">
+			<Text>De expeditie leverde een aantal wetenschappelijke ontdekkingen op (waaronder een bevestiging van de juiste omvang van de aarde), maar bewees vooral dat het mogelijk was om rond de wereld te varen. De Europese tijd van de grote ontdekkingen was nu in volle bloei.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_THE_CARDINAL_CHAPTER_HISTORY_PARA_1">
+			<Text>Kardinaal is een van de hoogste priesterrangen in de rooms-katholieke kerk, al bestaan er in veel andere religies vergelijkbare geestelijke rangen, zoals sommige metropolieten in de orthodoxe kerken en de lama in het vajrayana-boeddhisme. Het ambt kan het toezicht op grote bezittingen omvatten, of op grote groepen die voor belangrijke onderdelen van het geloof verantwoordelijk zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_THE_AMBASSADOR_CHAPTER_HISTORY_PARA_1">
+			<Text>Diplomaten vertegenwoordigen hun volk in andere delen van de wereld en vervullen een van de oudste en meest gerespecteerde functies in dienst van de staat. Diplomaten krijgen van oudsher voorrechten en respect, en tonen zich op hun beurt beleefd en hoffelijk tegenover hun gastheer.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_THE_DEFENDER_CHAPTER_HISTORY_PARA_1">
+			<Text>Een slotvoogd is een officier die de dagelijkse leiding heeft over een kasteel of vesting en het gebied er direct omheen. Omdat kastelen enorm veel geld kostten en belangrijke militaire machtspunten waren, moest de slotvoogd zowel bekwaam als politiek betrouwbaar zijn. In oorlogstijd kon een bekwame slotvoogd het verloop van veldtochten bepalen, en daarmee de loop van de geschiedenis.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_THE_RESOURCE_MANAGER_CHAPTER_HISTORY_PARA_1">
+			<Text>De titel van rentmeester stamt uit de vroege middeleeuwen en wordt gegeven aan de vertegenwoordiger van een landheer, die bij diens afwezigheid namens hem kan handelen. Het is een functie met veel vertrouwen en gewicht, en een goede rentmeester zorgt ervoor dat het landgoed rijker wordt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_THE_BUILDER_CHAPTER_HISTORY_PARA_1">
+			<Text>Een oude grap luidt: "Investeer in land; het wordt niet meer gemaakt." In werkelijkheid is goed landgebruik belangrijk werk, en wie ruimte efficiënt wil gebruiken, moet eerst met metingen en kaarten begrijpen wat er is. Landmeten is ook zo'n vak dat teruggaat tot de oudheid en veel steun kreeg van wie de waarde van land begreep.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_THE_EDUCATOR_CHAPTER_HISTORY_PARA_1">
+			<Text>Onderwijzers zijn meer dan leraren: ze zijn de hoeders van de kennis der eeuwen en wijden hun leven aan het bewaren en verspreiden van informatie. Nu onderwijs breder beschikbaar en uitgebreider is, zoeken onderwijzers ook steeds vaker naar nieuwe en doeltreffende manieren om de verzamelde wijsheid der eeuwen op hun leerlingen over te brengen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_THE_MERCHANT_CHAPTER_HISTORY_PARA_1">
+			<Text>Een financier is een functionaris die begrotings- en geldzaken moet oplossen, en die daarvoor veel inzicht moet hebben in de economie en de psychologie van markten. Spelen met het geld van de staat is niets voor bangeriken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_ESPIONAGE_FABRICATE_SCANDAL_CHAPTER_HISTORY_PARA_1">
+			<Text>Een politiek leider zonder volgelingen vormt geen bedreiging, en een van de beste manieren om die volgelingen weg te krijgen is de leider onverteerbaar te maken voor het publiek. Een goed schandaal doet meestal wonderen, en schandalen onthullen of verzinnen hoort bij het vaste repertoire van een bekwame inlichtingendienst. Zelfs als het schandaal volledig verzonnen is, moet het doelwit kostbaar politiek kapitaal verspillen om het te weerleggen. Er bestaat een rijke woordenschat voor deze praktijk, met termen als kompromat, honeytrap en oppositieonderzoek. Een geslaagde lastercampagne kan niet alleen een leider ten val brengen, maar ook de hele partij in diskrediet brengen en haar de macht kosten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_ESPIONAGE_FOMENT_UNREST_CHAPTER_HISTORY_PARA_1">
+			<Text>Over bestuurszaken zijn er altijd afwijkende meningen. Soms gaat het om echt marginale opvattingen van randgroepen, die toch buitensporig veel gewicht krijgen in het politieke debat. En soms komt dat doordat die groepen een beetje hulp van buitenaf krijgen. Inlichtingenagenten leren vaak om andersdenkenden te zoeken die steun kunnen gebruiken, contact te leggen en die groepen meer slagkracht te geven dan ze met hun eigen middelen zouden hebben. Meestal is de bedoeling om het beleid en de werkwijze van de betreffende regering te ontregelen of te ondermijnen. Er bestaat zelfs een vakterm voor een inlichtingenofficier die hier goed in is: de agent-provocateur.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_ESPIONAGE_NEUTRALIZE_GOVERNOR_CHAPTER_HISTORY_PARA_1">
+			<Text>Een van de betreurenswaardigste vormen van spionage is het uitschakelen van sleutelfiguren, eufemistisch "neutraliseren" genoemd. Deze droevige praktijk is zo oud dat ze in de 2e of 3e eeuw v.Chr. al werd vastgelegd in de Arthashastra, een Indiaas handboek voor staatsmanschap. Verschillende leiders in Civilization VI zijn doelwit geweest van pogingen tot neutralisatie. Aan de loopbaan van veel leiders is door neutralisatie voortijdig een einde gekomen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_ESPIONAGE_NEUTRALIZE_GOVERNOR_CHAPTER_HISTORY_PARA_2">
+			<Text>In dit spel is een poging tot neutralisatie echter nooit fataal voor de gouverneur. Die krijgt een verdovingspijltje en doet een tijdlang een dutje, of schrikt zich een ongeluk en moet een poosje bijkomen met een lekker kopje thee.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_SPY_LICENSE_TO_KILL_CHAPTER_HISTORY_PARA_1">
+			<Text>In spionageliteratuur komt vaak de “licentie om te doden” voor: toestemming om in naam van de staat iemand zonder proces te executeren. In die verhalen krijgen alleen de allerbeste agenten zo'n licentie, voor de gevaarlijkste missies. In werkelijkheid is er veel toezicht op executies zonder proces en op dodelijk geweld, omdat de betrokken diensten deze macht zouden kunnen misbruiken. Tenminste, zo hoort het te gaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_SPY_SMEAR_CAMPAIGN_CHAPTER_HISTORY_PARA_1">
+			<Text>Een lastercampagne is een gecoördineerde poging om het aanzien of de populariteit van een persoon of organisatie te schaden door ongunstige informatie naar buiten te brengen. Het helpt als die informatie klopt (en schandalig is), maar uit hun verband gerukte citaten of vergeten feiten uit het verleden van het slachtoffer werken ook. Soms wordt er iets verzonnen en als waarheid gepresenteerd, omdat de ontkenningen van het slachtoffer vaak alleen maar meer aandacht op de laster vestigen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_SPY_COVERT_ACTION_CHAPTER_HISTORY_PARA_1">
+			<Text>Een geheime actie is een politieke actie die een staat niet opeist, of die hij zou ontkennen als er bewijs van aan het licht kwam. Daaronder vallen de meeste actieve spionagemissies en contraspionageoperaties, en allerlei andere activiteiten. Slechts een klein aantal mensen weet van de missie, bereidt haar voor of voert haar uit, om de kans zo klein mogelijk te maken dat de geheime actie uitlekt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_AIR_DEFENSE_INITIATIVE_CHAPTER_HISTORY_PARA_1">
+			<Text>De opkomst van strategische bombardementen op steden leidde in de 20e eeuw tot luchtverdedigingssystemen voor stadscentra. De echte bloei van de luchtverdediging van steden begon in de Eerste Wereldoorlog met zoeklichten en geschut, en duurde met radarnetwerken en raketinstallaties tot ver in de vroege Koude Oorlog voort. Uiteindelijk werden kernwapens en intercontinentale ballistische raketten zo krachtig dat het hele idee van luchtverdediging een gevecht tegen windmolens werd, en de belangstelling ervoor nam af.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_AMBASSADOR_AFFLUENCE_CHAPTER_HISTORY_PARA_1">
+			<Text>Overvloed is een toestand van grote rijkdom, meestal gedefinieerd als zoveel bezit dat de eigenaar zich geen zorgen meer hoeft te maken over overleven en zijn geld aan vrije tijd kan besteden. Geld maakt misschien niet gelukkig, maar mooie spullen maken verdriet wel iets draaglijker.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_AMBASSADOR_EMISSARY_CHAPTER_HISTORY_PARA_1">
+			<Text>Een afgezant is een vertegenwoordiger die op een specifieke diplomatieke of politieke missie wordt gestuurd. Vaak heeft hij een duidelijke opdracht, zoals een vredesverdrag sluiten of getuige zijn van een troonopvolging. Het is een rol die diplomatie en tact vereist. Een afgezant krijgt niet altijd de onschendbaarheid die diplomaten genieten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_AMBASSADOR_MESSENGER_CHAPTER_HISTORY_PARA_1">
+			<Text>Een officieel erkende boodschapper mag namens de heersers van de staat een boodschap overbrengen. Dat lijkt simpel, maar de rol van boodschapper werd zo belangrijk gevonden dat veel religies een boodschappersgod in hun pantheon opnamen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_AMBASSADOR_PRESTIGE_CHAPTER_HISTORY_PARA_1">
+			<Text>Prestige is het respect en de invloed die uit succes voortkomen. Prestige moet je met daden verdienen; je krijgt het niet cadeau. Vaak worden diplomaten ingezet om het prestige van hun natie op het wereldtoneel op te poetsen, wat bij latere onderhandelingen politiek voordeel kan opleveren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_AMBASSADOR_PROMOTER_CHAPTER_HISTORY_PARA_1">
+			<Text>Een promotor maakt een evenement of plaats bekend en probeert er mensen naartoe te trekken. Promotie is een kunst, want de promotor moet zijn zaak zo aantrekkelijk maken dat mensen hun natuurlijke luiheid overwinnen en komen kijken naar datgene waarover ze zoveel hebben gehoord.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_AMBASSADOR_PUPPETEER_CHAPTER_HISTORY_PARA_1">
+			<Text>De poppenspeler gebruikt mensen als werktuigen voor zijn eigen doel, maar zo dat zijn rol te ontkennen valt (of in elk geval niet opvalt bij het publiek). De poppenspeler moet een meesterlijk politicus zijn, of genoeg belastend materiaal over anderen hebben om hun medewerking en stilzwijgen af te dwingen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_AQUACULTURE_CHAPTER_HISTORY_PARA_1">
+			<Text>Al in enkele van de vroegste culturen van jager-verzamelaars maakten kustbewoners gebruik van natuurlijke visgronden door visweren en visvijvers te bouwen. Nu landbouw op het land duurder is geworden en natuurlijke visgronden worden bedreigd, zoekt de aquacultuur naar manieren om duurzame, beheerde bestanden van vis en zeevruchten op te bouwen. Een steeds groter deel van alle vis en zeevruchten ter wereld is tegenwoordig gekweekt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_ARCHITECT_CHAPTER_HISTORY_PARA_1">
+			<Text>Openbaar vermaak is voor een leider een gebruikelijke manier om populair te worden bij de bevolking. Wie met succes openbaar vermaak kan organiseren en beheren, wordt al minstens sinds de dagen van Rome zeer gewaardeerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_BUILDER_GUILDMASTER_CHAPTER_HISTORY_PARA_1">
+			<Text>De gildemeester staat aan het hoofd van een ambachtsgilde. Hij moet ervoor zorgen dat het gilde belangrijk blijft in het politieke en economische leven van de stad, en dat de geheimen en werkwijzen van het gilde goed van meester op leerling overgaan. De meeste gildemeesters worden door hun vakgenoten gekozen, en dus is het een functie met veel prestige en maatschappelijk belang.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_CARDINAL_BISHOP_CHAPTER_HISTORY_PARA_1">
+			<Text>De titel “bisschop” wordt vooral gebruikt voor christelijke leiders die verantwoordelijk zijn voor de kerkelijke zaken in een gebied dat een bisdom heet. De meeste bisdommen hebben een stad als middelpunt, een ontwikkeling die in het Romeinse Rijk begon. Bisschoppen verwierven in de loop van de geschiedenis naast hun geestelijke gezag ook veel wereldlijke politieke macht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_CARDINAL_CITADEL_OF_GOD_CHAPTER_HISTORY_PARA_1">
+			<Text>Een echt kasteel kan een geestelijke betekenis krijgen als het conflict waarin het wordt gebouwd een religieuze kant heeft. De Mont Saint-Michel is een uitstekend voorbeeld van wat je een “citadel van God” zou kunnen noemen, net als de vesting van Masyaf, de beroemde thuisbasis van de assassijnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_CARDINAL_DIVINE_ARCHITECT_CHAPTER_HISTORY_PARA_1">
+			<Text>Over de hele wereld bestaan er tradities van goddelijk geïnspireerd bouwen en ontwerpen. Zo worden de dzongs in de Himalaya (enorme, versterkte kloostercomplexen) van oudsher zonder bouwtekeningen gebouwd: de lama geeft een goddelijk geïnspireerd visioen en zijn arbeiders maken dat werkelijkheid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_CARDINAL_GRAND_INQUISITOR_CHAPTER_HISTORY_PARA_1">
+			<Text>Een grootinquisiteur is een religieuze inquisiteur van bijzonder hoge rang, of een die als een soort hof van beroep over de vonnissen van inquisiteurs optreedt. Hij kan ook onderhandelen tussen wereldlijke en religieuze instanties over de vraag wie bevoegd is bij misdaden met een religieus aspect. Het is moeilijk voor te stellen dat iemand blij zou zijn met een oproep om voor een grootinquisiteur te verschijnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_CARDINAL_LAYING_ON_OF_HANDS_CHAPTER_HISTORY_PARA_1">
+			<Text>Handoplegging is een oud religieus gebaar dat staat voor zegening, zalving tot bijzondere heiligheid of wonderbaarlijke genezing. Veel grote religies kennen vormen van handoplegging, en hebben die in meer of mindere mate vastgelegd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_CARDINAL_PATRON_SAINT_CHAPTER_HISTORY_PARA_1">
+			<Text>Veel religies prijzen heilige personen en verbinden hun leven met plaatsen en gebruiken. De heilige kan dan bemiddelen voor mensen uit die plaats of met dat beroep. Er is een duizelingwekkend aantal en scala aan beschermheiligen, zoals Guan Yu (die in Hongkong zowel door gangsters als door de politie wordt opgeëist), de heilige Dionysius, beschermheilige van Parijs (afgebeeld met zijn eigen afgehakte hoofd in de handen), en de heilige Gertrudis van Nijvel, beschermheilige van de katten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_DEFENSE_LOGISTICS_CHAPTER_HISTORY_PARA_1">
+			<Text>Een oud militair gezegde luidt: “Amateurs bestuderen strategie, experts bestuderen logistiek.” Een leger zonder kogels of brood kan niet vechten, dus een generaal besteedt veel tijd aan de gestage aanvoer daarvan. Als dat goed gaat, kan zelfs een kleine troepenmacht zegevieren. Gaat het slecht, dan is de oorlog al voorbij voordat hij begint.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_EDUCATOR_ARMS_RACE_PROPONENT_CHAPTER_HISTORY_PARA_1">
+			<Text>Een wapenwedloop wordt meestal gezien als een dure, ongewenste en gevaarlijke zaak voor staten, omdat hij de schatkist snel kan uitputten en per ongeluk tot oorlog kan leiden. Maar sommige politieke denkers wijzen erop dat de laatste natie die in een wapenwedloop overeind blijft de winnaar is, en als je je tegenstander onderweg failliet kunt laten gaan, des te beter. Dat leidde onder meer tot de wedloop met slagschepen voor de Eerste Wereldoorlog en het Strategic Defense Initiative van de Koude Oorlog. Achteraf gezien waren dat niet de verstandigste bestemmingen voor ieders belastinggeld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_EDUCATOR_CONNOISSEUR_CHAPTER_HISTORY_PARA_1">
+			<Text>Een connaisseur waardeert subtiele verschillen in kwaliteit, bijvoorbeeld van eten, wijn of kunst. Filosofieën die het genot centraal stellen, zoals het epicurisme, prijzen het vermogen om de kwaliteit van geneugten te onderscheiden en onder woorden te brengen. Chagrijnige zeurpieten en ongeschoolden maken de gewoonten en verfijnde smaak van de connaisseur eerder belachelijk. Wat een lomperiken!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_EDUCATOR_GRANTS_CHAPTER_HISTORY_PARA_1">
+			<Text>Een subsidie is een gift van overheidsgeld voor een onderzoeksproject. Regeringen betalen fundamenteel onderzoek in de hoop dat het tot toepassingen leidt, en daarmee tot een betere levenskwaliteit of nieuwe producten en diensten. Het internet is een prachtig voorbeeld van een gesubsidieerd onderzoeksproject dat de geschiedenis ingrijpend heeft veranderd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_EDUCATOR_LIBRARIAN_CHAPTER_HISTORY_PARA_1">
+			<Text>Een bibliothecaris onderhoudt de boeken van een bibliotheek en schaft nieuwe aan die aan de eisen van de bibliotheek voldoen. Het is een vrij oud beroep, waarvoor de zeldzame kunst van het lezen en beoordelen van teksten nodig was. Bibliothecarissen zijn ook archivarissen en bewaren waardevolle kennis voor toekomstige generaties.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_EDUCATOR_RESEARCHER_CHAPTER_HISTORY_PARA_1">
+			<Text>Het Engelse woord “research” komt van het Franse “rechercher”, dat “op zoek gaan” betekent, en onderzoek komt voort uit het verlangen de menselijke kennis te vergroten. Onderzoek schept nieuwe kennis door waarneming of nieuwe analyse. De titel en rol van onderzoekers verschillen per tijd en cultuur, maar de geschiedenis zit vol mensen die toegewijd naar kennis zochten en hun ontdekkingen openlijk deelden. We hebben veel aan deze mensen te danken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_EDUCATOR_SPACE_INITIATIVE_CHAPTER_HISTORY_PARA_1">
+			<Text>Ruimtevaartprogramma's zijn vaak razend populair bij de bevolking, en die steun is belangrijk gezien de kosten en risico's. Een goed ruimtevaartinitiatief laat het publiek zien wat het wetenschappelijke programma oplevert en kan opleveren, en verzekert zich zo van steun. De laatste tijd zijn zelfs burgers en studenten gevraagd om een zinvolle bijdrage aan het lopende onderzoek te leveren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_EMBRASURE_CHAPTER_HISTORY_PARA_1">
+			<Text>Technisch gezien is een schietgat een opening in een vestingwerk waardoor je afstandswapens kunt gebruiken terwijl de schutter beschermd blijft. In ruimere zin kan het gaan om de plaatsing van vuurzones binnen een verdedigingssysteem, die elkaar vaak slim overlappen en het de aanvaller erg gevaarlijk maken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_GARRISON_COMMANDER_CHAPTER_HISTORY_PARA_1">
+			<Text>Een garnizoen is een vaste groep soldaten die aan een vestingwerk is toegewezen. De garnizoenscommandant leidt deze troepen en is ook verantwoordelijk voor het onderhoud van de vesting. In vredestijd kan dat een erg saaie post zijn. Maar in oorlogstijd kan de garnizoenscommandant een veel grotere troepenmacht krijgen en de militaire operaties in de omgeving leiden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_INFRASTRUCTURE_CHAPTER_HISTORY_PARA_1">
+			<Text>Infrastructuur is de tastbare ondergrond waarop het leven is gebouwd: wegen, bruggen, havens enzovoort. Misschien is ze niet vreselijk spannend, maar voor de gezondheid van een samenleving is ze van cruciaal belang. Goede infrastructuur maakt het goedkoper om goederen naar de markt te brengen, waardoor markten beter werken en de prijzen dalen. Beschavingen met goede infrastructuur kunnen snel in verval raken als die begint af te brokkelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_MERCHANT_CONTRACTOR_CHAPTER_HISTORY_PARA_1">
+			<Text>Regeringen besteden taken vaak uit met contracten, in de hoop dat de uitvoerders de details efficiënt en voordelig regelen. Dat heeft onvermijdelijk geleid tot gespecialiseerde ambtenaren die deze contracten opstellen en bewaken, de aannemers lastigvallen om nieuws en eindeloze verslagen indienen over hoe de contracten verlopen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_MERCHANT_CURATOR_CHAPTER_HISTORY_PARA_1">
+			<Text>Een curator is gespecialiseerd in het duiden van kunst en voorwerpen en presenteert ze zo aan het publiek dat het ervan leert en ze begrijpt. Het is een belangrijke en dankbare functie, die de verbeelding van de volgende generatie onderzoekers en curatoren kan prikkelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_MERCHANT_FOREIGN_EXCHANGE_CHAPTER_HISTORY_PARA_1">
+			<Text>Al sinds de uitvinding van muntgeld is men het erover eens dat niet ieders munten evenveel waard zijn. Zo ontstond het wisselkantoor, waar handelaren plaatselijk geaccepteerd geld konden krijgen in ruil voor de munten waarmee ze aankwamen. Meestal hield de wisselaar een percentage. Het woord “bank” komt van het Italiaanse “banca”, de naam van de toonbanken waaraan middeleeuwse geldwisselaars hun werk deden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_MERCHANT_HARBORMASTER_CHAPTER_HISTORY_PARA_1">
+			<Text>De havenmeester houdt toezicht op de dagelijkse gang van zaken in de haven, registreert binnenkomende schepen en hun lading en int de verschuldigde heffingen. Hij moet ervoor zorgen dat de haven soepel en regelmatig draait. Anders verliest ze haar goede naam en zoekt de waardevolle handel andere, vriendelijkere havens op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_MERCHANT_LAND_ACQUISITION_CHAPTER_HISTORY_PARA_1">
+			<Text>De staat heeft land nodig, en de staat zal land krijgen. De manieren waarop de staat aan land komt, zijn oeroud, en de meeste moderne staten kennen een vorm van “onteigening”: particulieren kunnen worden gedwongen hun land aan de staat af te staan, in ruil voor de eerlijke marktwaarde ervan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_MERCHANT_TAX_COLLECTOR_CHAPTER_HISTORY_PARA_1">
+			<Text>Belastingen zijn een van de slechts twee zekerheden in het leven, en belastinginners horen daarom bij de belangrijkste en minst populaire werknemers van de staat. Zonder de inkomsten om de staat te betalen, zouden veel publieke voorzieningen niet mogelijk zijn. De manieren om belasting te innen liepen in de loop van de geschiedenis uiteen van vrij onschuldig tot schandalig. Ga er maar van uit dat je gouverneur met deze vaardigheid het doet zonder de woede van het volk te wekken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_PARKS_RECREATION_CHAPTER_HISTORY_PARA_1">
+			<Text>Het groeiende besef van het belang van openbaar land en openbare recreatie (vooral rond het begin van de 20e eeuw) leidde tot overheidsinstanties die toezien op een goed gebruik van deze publieke goederen. Een druk stadspark op een mooie dag is bedoeld om iedereen op te vrolijken: niet alleen de Commissie voor Parken en Recreatie, maar elke betrokken burger.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_REDOUBT_CHAPTER_HISTORY_PARA_1">
+			<Text>Een redoute is een klein fort, een plaatselijk steunpunt binnen een groter verdedigingssysteem. Pogingen om een redoute in te nemen (of te behouden) waren vaak beslissend in de militaire geschiedenis en vormden het toneel van uitzonderlijke moed.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_RESOURCE_MANAGER_BLACK_MARKETEER_CHAPTER_HISTORY_PARA_1">
+			<Text>Op een “zwarte markt” worden illegale of niet-vergunde goederen gekocht en verkocht. Sommige regeringen gedogen bepaalde zwarte markten, vooral als ze denken dat de goederen de staat niet snel ten val zullen brengen. Het kan voor een regering zelfs handig zijn om toegang te hebben tot sommige van die goederen, als die in het geheim moeten worden aangeschaft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_RESOURCE_MANAGER_EXPEDITION_CHAPTER_HISTORY_PARA_1">
+			<Text>Bevoorraden betekent iets voorzien van de basisgereedschappen en materialen die nodig zijn om te slagen. Oorspronkelijk ging het om voedsel, maar nu in ruimere zin om alle basisbenodigdheden. Goede bevoorrading geeft nieuwe ondernemingen in hun kwetsbare groeifase een grotere kans van slagen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_RESOURCE_MANAGER_GROUNDBREAKER_CHAPTER_HISTORY_PARA_1">
+			<Text>De “eerste spade in de grond” is het begin van de bouw van een gebouw, en in ruimere zin het begin van elk project. Het is het moment waarop een plan niet langer theorie is maar tastbaar wordt, en daarom heeft het een grote ceremoniële betekenis.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_RESOURCE_MANAGER_INDUSTRIALIST_CHAPTER_HISTORY_PARA_1">
+			<Text>Een industrieel bouwt een bedrijfstak op of breidt die uit, laat fabrieken bouwen en neemt tientallen arbeiders aan. Slimme industriëlen herkennen kansen zodra ze op de markt ontstaan, en zorgen ervoor dat er aan de vraag naar hun goederen wordt voldaan (of dat die vraag ontstaat!).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_RESOURCE_MANAGER_SURPLUS_LOGISTICS_CHAPTER_HISTORY_PARA_1">
+			<Text>Te veel van het goede kan verspilling zijn. Het is nuttig om je overschot aan goede dingen naar plekken te brengen waar ze schaars zijn, maar het kost veel werk om alles te organiseren en te vervoeren naar waar het het hardst nodig is. Gelukkig zijn er mensen die hier aanleg voor hebben. En dat is een goed ding.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_RESOURCE_MANAGER_VERTICAL_INTEGRATION_CHAPTER_HISTORY_PARA_1">
+			<Text>In het bedrijfsleven betekent verticale integratie dat je de productie en distributie van een product op veel punten in de keten zelf beheert. Het klassieke voorbeeld is een autofabrikant die staalfabrieken bezit voor het staal van zijn auto's. Het voordeel is een betrouwbare aanvoer van materiaal. Maar als het te ver gaat, leidt verticale integratie tot monopolies.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_SECURITY_EXPERT_CHAPTER_HISTORY_PARA_1">
+			<Text>Sleutelfiguren en cruciale kennis beschermen tegen vijandelijke partijen is belangrijk werk. Je moet nadenken over onwaarschijnlijke gevaren en risico's, en die behandelen alsof ze onvermijdelijk zijn. Goede beveiligingsexperts voorzien wat de vijand doet en zijn hem voor, nemen zwakke plekken weg en lokken kwaadwillenden in slimme vallen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_ZONING_COMMISSIONER_CHAPTER_HISTORY_PARA_1">
+			<Text>Met bestemmingsplannen wordt bepaald hoe land wordt gebruikt, om ongewenste situaties te voorkomen, zoals mensen die naast gevaarlijke of stinkende industrie wonen. De commissaris beslist over de bestemmingsregels en heeft daardoor veel macht over waar welke activiteiten zijn toegestaan. Hij moet alle mogelijke vormen van landgebruik beoordelen en de toekomstige behoeften van de gemeenschap afwegen tegen die van nu.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_LIMITANEI_CHAPTER_HISTORY_PARA_1">
+			<Text>Limitanei waren de grensgarnizoenen van het late West-Romeinse Rijk en het vroege Byzantijnse Rijk. Hun naam heeft dezelfde oorsprong als het woord voor een militair grensgebied: limes. In de loop der tijd werden deze troepen een plaatselijk geworven burgerwacht onder Romeinse wapens, en verloren ze een deel van het prestige en de vakkundigheid van de andere troepen van het rijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_AFTER_ACTION_REPORTS_CHAPTER_HISTORY_PARA_1">
+			<Text>Soldaten kijken van oudsher terug op hun successen, en in allerlei tijden en culturen zijn er voorbeelden van oorlogsgeschiedenissen die door deelnemers zijn geschreven. Het moderne evaluatieverslag is echter een product van de groeiende professionaliteit van stafofficieren. Zo'n verslag is een formele zaak, met een analyse van de doelen, de resultaten en de aanbevelingen voor de toekomst. Evaluatieverslagen zijn een cruciaal onderdeel van de moderne officiersopleiding.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_SECOND_STRIKE_CAPABILITY_CHAPTER_HISTORY_PARA_1">
+			<Text>De eerste aanval in een kernoorlog is het openingssalvo. Een tweede aanval is het vermogen om een nucleaire aanvaller met een vergeldingsaanval te vernietigen, zelfs als de eerste aanval het eigen land heeft verwoest. Het is kortom een manier om vanuit het graf terug te slaan. In de kille, onmenselijke, rationele rekensom van de nucleaire afschrikking zorgt dit vermogen ervoor dat de natie niet door een overweldigende eerste aanval zal worden vernietigd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_WISSELBANKEN_CHAPTER_HISTORY_PARA_1">
+			<Text>Toen Nederlandse steden in de vroegmoderne tijd centra van het bankwezen werden, groeide ook de behoefte om wissels tussen kooplieden op een stabiele, betrouwbare manier te verwerken. De Wisselbank was een soort commerciële geldschieter en makelaar, die eigen papieren uitgaf om het handelsverkeer te vergemakkelijken en daarvoor een eigen voorraad edelmetaal aanhield. Het bankgeld is een van de vroegste voorbeelden van fiduciair geld in Europa.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_PRAETORIUM_CHAPTER_HISTORY_PARA_1">
+			<Text>Het “praetorium” was oorspronkelijk de tent van de Romeinse praetor in een legioenskamp, maar werd later in ruimere zin de naam voor het gebouw waar de Romeinse rechtspraak zetelde. Er vonden zowel rechtszaken als bestuurszaken plaats, en het had zijn eigen rituelen en tradities bij het uitvoeren van de wet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_COMMUNICATIONS_OFFICE_CHAPTER_HISTORY_PARA_1">
+			<Text>Waar moderne diplomatie en massamedia elkaar ontmoeten, komt de afdeling communicatie in beeld. Die is dag en nacht bezig de publieke stemming te beïnvloeden, kritiek voor te zijn, negatieve gebeurtenissen te bagatelliseren en de moderne diplomaat altijd wijs en onverstoorbaar te laten lijken. Deze teams van vakmensen bepalen de boodschap bij elke nieuwe gebeurtenis.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CIVIL_PRESTIGE_CHAPTER_HISTORY_PARA_1">
+			<Text>Openbare werken uit eigen zak betalen is een manier om je prestige te vergroten, en was gebruikelijk in het Rome van de late republiek en het vroege keizerrijk. Wie openbare voorzieningen zoals badhuizen, basilieken en aquaducten schonk, won de steun van de bevolking. Als de weldoener zich dan verkiesbaar stelde voor een hoger ambt, kon hij op een betrouwbare achterban rekenen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_MONASTICISM_CHAPTER_HISTORY_PARA_1">
+			<Text>Monniken, in hun klooster afgezonderd van de wereld, hebben soms kennis bewaard die anders in tijden van maatschappelijke onrust verloren was gegaan. In de vroege middeleeuwen in Europa, na de val van het West-Romeinse Rijk, kopieerden en bewaarden kloosters op veel plaatsen bijvoorbeeld teksten die in wereldlijke bibliotheken of privéverzamelingen verloren waren gegaan. In die tijd werden de teksten misschien niet breder verspreid, maar de inspanningen van deze religieuze gemeenschappen konden voorkomen dat de kennis helemaal verdween. Toch was het fijn geweest als er een exemplaar van Aristoteles' tweede boek van de “Poëtica” bewaard was gebleven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_TWILIGHT_VALOR_CHAPTER_HISTORY_PARA_1">
+			<Text>Men zegt dat niets de aandacht zo scherpt en zo tot heldendaden inspireert als een nabije, zekere dood. Het laatste verzet van ten dode opgeschreven troepen is het onderwerp van talloze heldendichten, droevige liederen en andere literaire werken, van de Rokugo-opstand tot de Alamo en Masada. Misschien winnen de gedoemde soldaten tijd om hun kameraden te redden, of hebben ze alleen hun plicht en hun wapenbroeders als troost. En misschien, als ze geluk hebben, worden ze in latere tijden herinnerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_INQUISITION_CHAPTER_HISTORY_PARA_1">
+			<Text>Bij een krachtige contrareformatie tegen verraderlijke ketterijen kan het nodig zijn dat religieuze en wereldlijke gezagsdragers samenwerken om ketters als misdadigers te vervolgen, en dat inquisiteurs oordelen over misdadigers met religieus getinte misdaden. De Spaanse Inquisitie is het beroemdst (of beter gezegd: het beruchtst), maar tijdens de Reformatie kwamen er in heel Europa en de Nieuwe Wereld vergelijkbare inquisities. Het proces verliep over het algemeen ongunstig voor de beschuldigde. In landen waar de inquisitie het actiefst was, werd het vrije onderzoek daardoor in bredere zin onderdrukt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_ISOLATIONISM_CHAPTER_HISTORY_PARA_1">
+			<Text>Als handel wordt gezien als een nulsomspel waar vooral buitenlanders van profiteren, en het economisch ook nog eens slechter gaat, wordt economische afzondering een erg aantrekkelijke politieke oplossing. De afsluiting van Japan door het Tokugawa-shogunaat, die ongeveer 250 jaar duurde, is een van de beroemdste voorbeelden van isolationisme uit de geschiedenis. Maar zonder buitenlandse handel kan een economie stilstaan en niet meer groeien, en uiteindelijk een schok krijgen als ze weer aansluiting zoekt bij de wereld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_LETTERS_OF_MARQUE_CHAPTER_HISTORY_PARA_1">
+			<Text>Een kaperbrief is een document dat namens een regering wordt uitgegeven en de houder het recht geeft om in oorlogstijd handelsschepen van een vijandige natie buit te maken. Wie zo'n brief heeft, is een kaper en geen piraat (want piraterij zonder een natie achter je is illegaal). Kaperbrieven waren eind 18e en begin 19e eeuw een enorm populair militair middel, en konden voor geldschieters van een succesvolle kaper een lucratieve investering zijn. De waarde van een buitgemaakt schip werd verdeeld onder de geldschieter en de bemanning van de kaper. Dat kon een enorm bedrag zijn, en dat trok ervaren zeelui aan, die hoopten op één zonnige middag een jaarloon te verdienen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_LETTERS_OF_MARQUE_CHAPTER_HISTORY_PARA_2">
+			<Text>Tijdens de Oorlog van 1812 wist de brutale Amerikaanse bemanning van de brik “Chasseur” Britse schepen in het Kanaal buit te maken. Ze verklaarde zelfs openlijk dat ze met één schip een blokkade van het eiland handhaafde. In de praktijk stelde dat niets voor, maar het maakte de Royal Navy razend, joeg de Londense kooplieden angst aan en verrukte de inwoners van Baltimore. Indirect leidden hun acties er ook toe dat het Witte Huis werd platgebrand, maar dat laten we even terzijde om het lef van de daad te bewonderen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_COLLECTIVISM_CHAPTER_HISTORY_PARA_1">
+			<Text>Collectivisme geldt van oudsher als de politiek-filosofische tegenpool van individualisme. Het legt de nadruk op gedeelde arbeid, gedeeld bezit en een gedeelde groepsidentiteit. Het kan hiërarchisch zijn (waarbij mensen worden geprezen als ze goed in de rangorde passen) of juist horizontaal (waarbij de gelijkheid van de groepsleden vooropstaat). Door de eeuwen heen zijn er allerlei collectivistische economische en maatschappelijke experimenten gedaan, met wisselend succes. De gedwongen collectivisatie van boerderijen in de Sovjet-Unie rond 1930 was een regelrechte ramp. De ubuntu-theologie uit Zuid-Afrika lag mede ten grondslag aan de Waarheids- en Verzoeningscommissie en de ontmanteling van de apartheid. Over de voordelen en gevaren van collectief handelen wordt nog altijd fel gediscussieerd, en dat zal voorlopig wel zo blijven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_ROGUE_STATE_CHAPTER_HISTORY_PARA_1">
+			<Text>Net als mensen houden naties zich aan bepaalde politieke normen om goed met elkaar om te gaan. Een natie kan die normen negeren om er voordeel uit te halen, en als dat herhaaldelijk of openlijk gebeurt, wordt ze een “schurkenstaat” genoemd. Het regime raakt daardoor vaak politiek geïsoleerd, maar soms komt de afvallige natie ermee weg, omdat de gemeenschap van naties de prijs van een straf te hoog vindt. Schurkenstaten kunnen volledige verschoppelingen zijn, of een handjevol beschermers hebben die hen overeind houden (soms is een mislukte schurkenstaat gevaarlijker dan een stabiele). De rest van de wereld vindt ze op zijn best om gek van te worden, en een onaangename herinnering aan hoe kwetsbaar diplomatieke normen zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_ROBBER_BARONS_CHAPTER_HISTORY_PARA_1">
+			<Text>In een vrije economie komen soms mensen op die met vastberadenheid, meedogenloosheid, sluwheid, dwang, inzicht, stom geluk en vaak minder nette methoden buitensporig veel macht over handel en industrie krijgen. De naam “roofbaron” sloeg eerst op edelen in het Heilige Roomse Rijk die hun land als uitvalsbasis voor roofpraktijken gebruikten, en later op mannen als Carnegie, Rockefeller, Stanford, Cooke en Duke in het zakenleven van de Amerikaanse Gilded Age. Uiteindelijk dwong de publieke verontwaardiging regeringen om hun praktijken aan banden te leggen. Veel van deze baronnen gebruikten een deel van hun enorme fortuin om hun imago met liefdadigheid op te poetsen.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -53,7 +53,7 @@
 			<Text>+1 [ICON_Production] productie van de mijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_SCIENTIFIC_THEORY_DESCRIPTION">
-			<Text>Maakt een onderzoek overeenkomst mogelijk als een diplomatieke actie. +1 [ICON_Food] voedsel van plantages.</Text>
+			<Text>+1 [ICON_Food] voedsel van plantages.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_SANITATION_DESCRIPTION">
 			<Text>Trapputten ontvangen +1 [ICON_Housing] huisvesting.</Text>
@@ -230,7 +230,7 @@
 			<Text>bouw een nationaal park.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_CHEMISTRY">
-			<Text>voltooi onderzoek overeenkomst.</Text>
+			<Text>Sluit een bondgenootschap dat niveau 2 bereikt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_COMBUSTION">
 			<Text>graaf een artefact uit.</Text>

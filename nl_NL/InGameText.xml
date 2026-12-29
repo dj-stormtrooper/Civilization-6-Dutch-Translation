@@ -1055,7 +1055,7 @@
 			<Text>Groei in</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_GROWTH_OCCUPIED">
-			<Text>Bezet : geen groei</Text>
+			<Text>Bezet</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_HAPPINESS_GROWTH_BONUS">
 			<Text>Bonus voorzieningengroei</Text>
@@ -2768,10 +2768,10 @@
 			<Text>+{1_Amount} reikwijdte gebiedsdeel van modificatoren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNMENT_INHERENT_BONUS">
-			<Text>Inherente bonus</Text>
+			<Text>Grote bonus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNMENT_ACCUMULATED_BONUS">
-			<Text>Verervingsbonus</Text>
+			<Text>Kleine bonus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNMENT_INFLUENCE_BONUS">
 			<Text>Invloedsontwikkeling</Text>

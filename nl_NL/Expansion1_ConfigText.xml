@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_EXPANSION1_NAME">
+			<Text>Uitbreiding: Rise and Fall</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EXPANSION1_DESCRIPTION">
+			<Text>Dit is een spel met de uitbreiding Rise and Fall, met Grote Tijdperken, loyaliteit, gouverneurs en noodsituaties. Leid jij je volk naar een Gouden Eeuw van voorspoed? Of krijgt je rijk te maken met de beproevingen van een Donkere Eeuw?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_ARCHIPELAGO_NAME">
+			<Text>Archipel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TSLEUROPE_NAME">
+			<Text>Europa met echte startlocaties</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TSLEUROPE_DESCRIPTION">
+			<Text>Beschavingen beginnen op de locatie van hun historische hoofdstad op de kaart van Europa.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_EUROPE_NAME">
+			<Text>Europa</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_EUROPE_DESCRIPTION">
+			<Text>Een weergave van Europa met hulpbronnen, terrein en landschapskenmerken op hun historische locaties.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_WATER_STREET_CARNIVAL_NAME">
+			<Text>Copacabana</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_WATER_STREET_CARNIVAL_DESCRIPTION">
+			<Text>Een wijk die uniek is voor Brazilië. Vervangt het waterpark en geeft +2 [ICON_Amenities] voorzieningen. Ontgrendelt ook het project Carnaval, dat tijdens de uitvoering nog eens +1 [ICON_Amenities] voorziening geeft en na voltooiing diverse punten voor [ICON_GreatPerson] Belangrijke Personen oplevert. Kan niet worden gebouwd in een stad met een straatcarnaval. Kan niet op een rif worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_STREET_CARNIVAL_EXPANSION1_DESCRIPTION">
+			<Text>Een wijk die uniek is voor Brazilië. Vervangt het uitgaanscentrum en geeft +2 [ICON_Amenities] voorzieningen. Ontgrendelt ook het project Carnaval, dat tijdens de uitvoering nog eens +1 [ICON_Amenities] voorziening geeft en na voltooiing diverse punten voor [ICON_GreatPerson] Belangrijke Personen oplevert. Kan niet worden gebouwd in een stad met een Copacabana.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_ZULU_IMPI_NAME">
+			<Text>Impi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_ZULU_IMPI_DESCRIPTION">
+			<Text>Unieke eenheid van de Zoeloes uit de middeleeuwen die de piekenier vervangt. Verhoogde flankeerbonus, lage kosten en laag onderhoud. Verdient sneller ervaring.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_KOREAN_HWACHA_NAME">
+			<Text>Hwacha</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_KOREAN_HWACHA_DESCRIPTION">
+			<Text>Unieke Koreaanse eenheid uit de renaissance die het veldkanon vervangt. Hoge [ICON_Ranged] aanvalskracht van afstand. Kan niet in dezelfde beurt verplaatsen en aanvallen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_SCOTTISH_HIGHLANDER_NAME">
+			<Text>Highlander</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_SCOTTISH_HIGHLANDER_DESCRIPTION">
+			<Text>Unieke Schotse eenheid uit het industriële tijdperk die de commando vervangt. Sterke verkenningseenheid. +5 [ICON_Strength] gevechtskracht bij gevechten in heuvels en bossen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_DE_ZEVEN_PROVINCIEN_NAME">
+			<Text>De Zeven Provinciën</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_DE_ZEVEN_PROVINCIEN_DESCRIPTION">
+			<Text>Unieke Nederlandse eenheid uit de renaissance die het fregat vervangt. +7 [ICON_Strength] gevechtskracht bij aanvallen op verdedigbare wijken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_MONGOLIAN_KESHIG_NAME">
+			<Text>Keshig</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_MONGOLIAN_KESHIG_DESCRIPTION">
+			<Text>Unieke Mongoolse bereden afstandseenheid uit de middeleeuwen. Kan burger- en ondersteuningseenheden begeleiden, die dan de hogere [ICON_Movement] verplaatsingssnelheid van de Keshig krijgen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_GEORGIAN_KHEVSURETI_NAME">
+			<Text>Khevsur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_GEORGIAN_KHEVSURETI_DESCRIPTION">
+			<Text>Unieke Georgische eenheid uit de middeleeuwen. +7 [ICON_Strength] gevechtskracht bij gevechten in heuvels. Geen [ICON_Movement] verplaatsingsstraf in heuvels.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_MAPUCHE_MALON_RAIDER_NAME">
+			<Text>Malón-plunderaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_MAPUCHE_MALON_RAIDER_DESCRIPTION">
+			<Text>Unieke eenheid van de Mapuche uit de renaissance. +5 [ICON_Strength] gevechtskracht binnen 4 gebiedsdelen van bevriend gebied. Plunderen kost 1 [ICON_Movement] verplaatsing.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_CREE_OKIHTCITAW_NAME">
+			<Text>Okihtcitaw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_CREE_OKIHTCITAW_DESCRIPTION">
+			<Text>Unieke eenheid van de Cree uit de oudheid die de verkenner vervangt. Sterke verkenningseenheid. Begint met 1 gratis promotie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_FOUNDING_FATHERS_EXPANSION1_DESCRIPTION">
+			<Text>Alle diplomatieke beleidsplaatsen in de huidige regeringsvorm worden omgezet in plaatsen voor vrije keuze.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DYNASTIC_CYCLE_EXPANSION1_DESCRIPTION">
+			<Text>[ICON_TechBoosted] Eureka's en [ICON_CivicBoosted] inspiraties leveren 50% van technologieën en ontplooiingen op in plaats van 40%.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_MEDITERRANEAN_EXPANSION1_DESCRIPTION">
+			<Text>Je [ICON_TradeRoute] handelsroutes naar andere beschavingen leveren Egypte +4 [ICON_Gold] goud op. [ICON_TradeRoute] Handelsroutes van andere beschavingen naar Egypte leveren hun +2 [ICON_Food] voedsel en Egypte +2 [ICON_Gold] goud op. Handel met bondgenoten levert twee keer zoveel extra bondgenootschapspunten op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_CHANDRAGUPTA_NAME">
+			<Text>Chandragupta</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CHANDRAGUPTA_TITLE">
+			<Text>Chandragupta</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_ARTHASHASTRA_NAME">
+			<Text>Arthashastra</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_ARTHASHASTRA_DESCRIPTION">
+			<Text>Kan een oorlog van territoriale expansie verklaren na het verkrijgen van de ontplooiing Militaire training. +2 [ICON_Movement] verplaatsing en +5 [ICON_Strength] gevechtskracht gedurende de eerste 10 beurten na het verklaren van een oorlog van territoriale expansie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ROYAL_NAVY_DOCKYARD_EXPANSION1_DESCRIPTION">
+			<Text>Een wijk die uniek is voor Engeland, voor zeevaartactiviteiten in je stad. Vervangt de haven. Heft ook de [ICON_Movement] verplaatsingsstraf op voor het in- en ontschepen op dit gebiedsdeel. Moet worden gebouwd op kust of meer grenzend aan land.[NEWLINE][NEWLINE]+1 [ICON_Movement] verplaatsing voor alle zeevarende eenheden die in de marinewerf zijn gebouwd[NEWLINE]+2 [ICON_Gold] goud en +4 loyaliteit per beurt indien gebouwd op een vreemd continent. Kan niet op een rif worden gebouwd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MAPUCHE_NAME">
+			<Text>Mapuche</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MAPUCHE_ADJECTIVE">
+			<Text>Mapuche</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MAPUCHE_DESCRIPTION">
+			<Text>Mapucherijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_MAPUCHE_TOQUI_NAME">
+			<Text>Toqui</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_MAPUCHE_TOQUI_DESCRIPTION">
+			<Text>Alle eenheden die zijn opgeleid in steden met een gevestigde [ICON_Governor] gouverneur krijgen 25% meer gevechtservaring. +10 [ICON_Strength] gevechtskracht tegen beschavingen in een Gouden Eeuw.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_TOQUI_COMBAT_BONUS_VS_GOLDEN_AGE_CIV_DESCRIPTION">
+			<Text>+{1_Amount} tegen beschavingen in een Gouden Eeuw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_LAUTARO_NAME">
+			<Text>Lautaro</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_LAUTARO_TITLE">
+			<Text>Lautaro</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_LAUTARO_ABILITY_NAME">
+			<Text>Snelle Havik</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_LAUTARO_ABILITY_DESCRIPTION">
+			<Text>Als een eenheid van de Mapuche een vijandelijke eenheid verslaat binnen de grenzen van een vijandelijke stad, verliest die stad 5 loyaliteit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_LAUTARO_ABILITY_DESCRIPTION_ALT">
+			<Text>Als een eenheid van de Mapuche een vijandelijke eenheid verslaat binnen de grenzen van een vijandelijke stad, verliest die stad 20 loyaliteit. Door een gebiedsdeel in een vijandelijke stad te plunderen verliest die stad 5 loyaliteit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_CHEMAMULL_NAME">
+			<Text>Chemamull</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_CHEMAMULL_DESCRIPTION">
+			<Text>Stelt bouwers in staat een Chemamull te bouwen, uniek voor de Mapuche.[NEWLINE][NEWLINE]Levert [ICON_CULTURE] cultuur op gelijk aan 75% van de aantrekkingskracht van het gebiedsdeel. Extra [ICON_TOURISM] toerisme na onderzoek van Luchtvaart. Vereist minimaal een adembenemende aantrekkingskracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_ADVENTURES_ENKIDU_EXPANSION1_DESCRIPTION">
+			<Text>Kan zonder straffen voor oorlogszucht de oorlog verklaren aan iedereen die in oorlog is met zijn bondgenoten. In een oorlog tegen een gemeenschappelijke vijand deelt hij met zijn bondgenoten plunderbuit en ook gevechtservaring binnen 5 gebiedsdelen. Zijn bondgenootschappen krijgen bondgenootschapspunten voor het voeren van oorlog tegen een gemeenschappelijke vijand.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CREE_NAME">
+			<Text>Cree</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CREE_ADJECTIVE">
+			<Text>Cree</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CREE_DESCRIPTION">
+			<Text>Creerijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_CREE_TRADE_GAIN_TILES_NAME">
+			<Text>Nîhithaw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_CREE_TRADE_GAIN_TILES_DESCRIPTION">
+			<Text>+1 capaciteit voor [ICON_TradeRoute] handelsroutes en een gratis handelaar met de technologie Pottenbakken. Vrije gebiedsdelen binnen 3 gebiedsdelen van een stad van de Cree komen onder hun beheer zodra een handelaar er voor het eerst komt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_POUNDMAKER_NAME">
+			<Text>Poundmaker</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_POUNDMAKER_ABILITY_NAME">
+			<Text>Gunstige voorwaarden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_POUNDMAKER_ABILITY_DESCRIPTION">
+			<Text>Alle soorten bondgenootschappen geven gedeeld zicht.[NEWLINE]Je uitgaande [ICON_TradeRoute] handelsroutes leveren Poundmaker +1 [ICON_Food] voedsel op per kamp of wei op de bestemming. [ICON_TradeRoute] Handelsroutes naar jouw steden leveren Poundmaker +1 [ICON_Gold] goud op per kamp of wei op de bestemming.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MEKEWAP_NAME">
+			<Text>Mekewap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MEKEWAP_DESCRIPTION">
+			<Text>Stelt bouwers in staat een Mekewap te bouwen, uniek voor de Cree.[NEWLINE][NEWLINE]Geeft +1 [ICON_PRODUCTION] productie en +1 [ICON_Housing] huisvesting. +1 [ICON_GOLD] goud als deze grenst aan een luxegoederenbron. +1 [ICON_FOOD] voedsel voor elke 2 aangrenzende bonushulpbronnen. Extra [ICON_PRODUCTION] productie, [ICON_GOLD] goud, [ICON_FOOD] voedsel en [ICON_HOUSING] huisvesting naarmate je vordert in de ontplooiingen- en technologieboom. Moet grenzen aan een bonushulpbron of luxegoederenbron. Kan niet naast een andere Mekewap worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCOTLAND_NAME">
+			<Text>Schotland</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCOTLAND_ADJECTIVE">
+			<Text>Schotse</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SCOTLAND_DESCRIPTION">
+			<Text>Schotse Rijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_SCOTTISH_ENLIGHTENMENT_NAME">
+			<Text>Schotse Verlichting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_SCOTTISH_ENLIGHTENMENT_DESCRIPTION">
+			<Text>Gelukkige steden krijgen nog eens +5%  [ICON_SCIENCE] wetenschap en +5%  [ICON_PRODUCTION] productie. Gelukkige steden leveren +1  [ICON_GreatScientist] punt voor Grote Wetenschappers op per campus en +1 [ICON_GreatEngineer] punt voor Grote Ingenieurs per industriegebied. In extatische steden verdubbelen al deze waarden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_ROBERT_THE_BRUCE_NAME">
+			<Text>Robert the Bruce</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ROBERT_THE_BRUCE_TITLE">
+			<Text>Robert the Bruce</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_BANNOCKBURN_NAME">
+			<Text>Bannockburn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_BANNOCKBURN_DESCRIPTION">
+			<Text>Kan een bevrijdingsoorlog verklaren na het verkrijgen van de ontplooiing Defensieve tactiek. +100% [ICON_Production] productie en +2 [ICON_Movement] verplaatsing gedurende de eerste 10 beurten na het verklaren van een bevrijdingsoorlog.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_GOLF_COURSE_NAME">
+			<Text>Golfbaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_GOLF_COURSE_DESCRIPTION">
+			<Text>Stelt bouwers in staat een golfbaan te bouwen, uniek voor Schotland.[NEWLINE][NEWLINE]+1 [ICON_AMENITIES] voorziening en +2 [ICON_GOLD] goud. +1 [ICON_CULTURE] cultuur als deze grenst aan een stadscentrum en +1 [ICON_CULTURE] cultuur als deze grenst aan een uitgaanscentrum. Extra [ICON_TOURISM] toerisme en [ICON_HOUSING] huisvesting naarmate je vordert in de ontplooiingen- en technologieboom. Kan niet op woestijn of woestijnheuvels worden geplaatst. Eén per stad. Gebiedsdelen met golfbanen kunnen niet worden geruild. +1 aantrekkingskracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_KOREA_NAME">
+			<Text>Korea</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_KOREA_ADJECTIVE">
+			<Text>Koreaanse</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_KOREA_DESCRIPTION">
+			<Text>Koreaanse Rijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_THREE_KINGDOMS_NAME">
+			<Text>Drie Koninkrijken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_THREE_KINGDOMS_DESCRIPTION">
+			<Text>Mijnen krijgen +1 [ICON_SCIENCE] wetenschap als er een Seowon aan grenst. Boerderijen krijgen +1 [ICON_FOOD] voedsel als er een Seowon aan grenst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_SEONDEOK_NAME">
+			<Text>Seondeok</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SEONDEOK_TITLE">
+			<Text>Seondeok</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_HWARANG_NAME">
+			<Text>Hwarang</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_HWARANG_DESCRIPTION">
+			<Text>[ICON_Governor] Gouverneurs die in een stad gevestigd zijn, geven +3% [ICON_Culture] cultuur en [ICON_Science] wetenschap voor elke promotie die ze hebben verdiend, inclusief de eerste.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_SEOWON_NAME">
+			<Text>Seowon</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_SEOWON_DESCRIPTION">
+			<Text>Een wijk die uniek is voor Korea, voor wetenschappelijke activiteiten. Vervangt de campus. +4 [ICON_SCIENCE] wetenschap. Moet op heuvels worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_SEOWON_DESCRIPTION_ADJACENCY">
+			<Text>Nabijheid: -1 [ICON_SCIENCE] wetenschap voor elke aangrenzende wijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MONGOLIA_NAME">
+			<Text>Mongolië</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MONGOLIA_ADJECTIVE">
+			<Text>Mongoolse</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MONGOLIA_DESCRIPTION">
+			<Text>Mongoolse Rijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_MONGOLIAN_ORTOO_NAME">
+			<Text>Örtöö</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_MONGOLIAN_ORTOO_DESCRIPTION">
+			<Text>Als je een [ICON_TradeRoute] handelsroute begint, ontstaat er direct een [ICON_TradingPost] handelspost in de stad van bestemming. Krijg een extra niveau [ICON_VisLimited] diplomatiek zicht als je een [ICON_TradingPost] handelspost hebt in een stad van een beschaving. Alle Mongoolse eenheden krijgen het dubbele van de gebruikelijke [ICON_Strength] gevechtsbonus voor een hoger niveau [ICON_VisLimited] diplomatiek zicht dan de tegenstander.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_GENGHIS_KHAN_NAME">
+			<Text>Genghis Khan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_GENGHIS_KHAN_TITLE">
+			<Text>Genghis Khan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_GENGHIS_KHAN_ABILITY_NAME">
+			<Text>Mongoolse Horde</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_GENGHIS_KHAN_ABILITY_DESCRIPTION">
+			<Text>Alle cavalerie-eenheden krijgen +3 [ICON_Strength] gevechtskracht en een kans om verslagen vijandelijke cavalerie-eenheden gevangen te nemen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_ORDU_NAME">
+			<Text>Ordu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_ORDU_DESCRIPTION">
+			<Text>Een gebouw dat uniek is voor Mongolië. Geeft zware en lichte cavalerie die in deze stad is opgeleid +1 [ICON_MOVEMENT] verplaatsing. +25% gevechtservaring voor alle cavalerie-eenheden die in deze stad zijn opgeleid. Kan niet worden gebouwd in een kampement dat al een kazerne heeft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ZULU_NAME">
+			<Text>Zoeloe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ZULU_ADJECTIVE">
+			<Text>Zoeloe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ZULU_DESCRIPTION">
+			<Text>Zoeloerijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_ZULU_ISIBONGO_NAME">
+			<Text>Isibongo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_ZULU_ISIBONGO_DESCRIPTION">
+			<Text>Steden met een garnizoenseenheid krijgen +3 loyaliteit per beurt, of +5 als het een korps of leger is. Een eenheid die een stad verovert, wordt opgewaardeerd tot korps of leger als de juiste ontplooiingen zijn ontgrendeld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_SHAKA_NAME">
+			<Text>Shaka</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SHAKA_TITLE">
+			<Text>Shaka</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_AMABUTHO_NAME">
+			<Text>Amabutho</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_AMABUTHO_DESCRIPTION">
+			<Text>Kan eerder korpsen (ontplooiing Huurlingen) en legers (ontplooiing Nationalisme) vormen. Nog eens +5 [ICON_STRENGTH] basisgevechtskracht voor zowel korpsen als legers.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_IKANDA_NAME">
+			<Text>Ikanda</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_IKANDA_DESCRIPTION">
+			<Text>Een wijk die uniek is voor de Zoeloes en het kampement vervangt. Geeft +1 [ICON_Housing] huisvesting. Zodra aan de vereiste ontplooiing of technologie is voldaan, kunnen korpsen en legers direct worden gebouwd. Snellere vorming van korpsen en legers.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_TREASURE_FLEET_EXPANSION1_DESCRIPTION">
+			<Text>Kan eerder dan normaal vloten en armada's vormen (Mercantilisme). [ICON_TradeRoute] Handelsroutes tussen meerdere continenten krijgen extra [ICON_Gold] goud voor routes naar andere beschavingen, en extra [ICON_Food] voedsel en [ICON_Production] productie voor routes tussen je eigen steden. +2 loyaliteit per beurt voor steden met een missie naast het stadscentrum die niet op het continent van je oorspronkelijke [ICON_Capital] hoofdstad liggen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GEORGIA_NAME">
+			<Text>Georgië</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GEORGIA_ADJECTIVE">
+			<Text>Georgische</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GEORGIA_DESCRIPTION">
+			<Text>Georgische Rijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_GOLDEN_AGE_QUESTS_NAME">
+			<Text>Eendracht maakt macht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_GOLDEN_AGE_QUESTS_DESCRIPTION">
+			<Text>Bij toewijdingen aan het begin van een Gouden Eeuw of Heroïsche Eeuw krijg je naast de andere bonus ook de bonus van de Normale Tijd om je tijdperkscore te verbeteren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TAMAR_NAME">
+			<Text>Tamar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_RELIGION_CITY_STATES_NAME">
+			<Text>Glorie van de wereld, koninkrijk en geloof</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_RELIGION_CITY_STATES_DESCRIPTION">
+			<Text>+100% [ICON_FAITH] geloof gedurende 10 beurten na het verklaren van een beschermingsoorlog. Elke [ICON_ENVOY] gezant die je naar een stadstaat met jouw meerderheidsreligie stuurt, telt als twee [ICON_ENVOY] gezanten. (Je moet een meerderheidsreligie hebben.)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_TSIKHE_NAME">
+			<Text>Tsikhe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_TSIKHE_DESCRIPTION">
+			<Text>Een gebouw dat uniek is voor Georgië. Lagere [ICON_Production] productiekosten dan renaissancemuren. Verhoogt de kracht van je buitenste verdediging tot het hoogst mogelijke niveau. Geeft +3 [ICON_TOURISM] toerisme na het bereiken van de ontplooiing Natuurbehoud. Geeft +3 [ICON_Faith] geloof.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NETHERLANDS_ADJECTIVE">
+			<Text>Nederlandse</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NETHERLANDS_DESCRIPTION">
+			<Text>Nederlandse Rijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_GROTE_RIVIEREN_NAME">
+			<Text>Grote Rivieren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_GROTE_RIVIEREN_DESCRIPTION">
+			<Text>Grote nabijheidsbonus voor campussen, theaterpleinen en industriegebieden naast een rivier. Cultuurbom op aangrenzende gebiedsdelen bij het voltooien van een haven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_WILHELMINA_NAME">
+			<Text>Wilhelmina</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WILHELMINA_TITLE">
+			<Text>Wilhelmina</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_RADIO_ORANJE_NAME">
+			<Text>Radio Oranje</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRAIT_RADIO_ORANJE_DESCRIPTION">
+			<Text>Je [ICON_TradeRoute] handelsroutes naar je eigen steden geven de stad van vertrek +1 loyaliteit per beurt. [ICON_TradeRoute] Handelsroutes naar of vanuit buitenlandse steden leveren je +1 [ICON_Culture] cultuur op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_POLDER_NAME">
+			<Text>Polder</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_POLDER_DESCRIPTION">
+			<Text>Stelt bouwers in staat een polder aan te leggen, uniek voor Nederland.[NEWLINE][NEWLINE]+1 [ICON_FOOD] voedsel, +1 [ICON_Production] productie en +0,5 [ICON_Housing] huisvesting. +1 [ICON_FOOD] voedsel als deze grenst aan een andere polder. Extra [ICON_PRODUCTION] productie, [ICON_GOLD] goud en [ICON_FOOD] voedsel naarmate je vordert in de ontplooiingen- en technologieboom. Moet op een kust- of meergebiedsdeel liggen dat grenst aan 3 of meer begaanbare landgebiedsdelen. Verhoogt de [ICON_Movement] verplaatsingskosten van het gebiedsdeel tot 3.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_TSIKHE_DESCRIPTION_XP2">
+			<Text>Een gebouw dat uniek is voor Georgië. Lagere [ICON_Production] productiekosten en een sterkere buitenste verdediging dan renaissancemuren. Geeft +3 [ICON_TOURISM] toerisme na het bereiken van de ontplooiing Natuurbehoud. Geeft +4 [ICON_Faith] geloof. In een Gouden Eeuw zijn [ICON_TOURISM] toerisme en [ICON_FAITH] geloof +100%.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_CHANDRAGUPTA_NEIGHBOR">
+			<Text>Chandragupta is ontstemd dat jouw rijk zo dicht bij het zijne ligt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_CHANDRAGUPTA_NOT_NEIGHBOR">
+			<Text>Chandragupta is verheugd dat jouw rijk ver van het zijne ligt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_CHEOMSEONGDAE_HIGH_SCIENCE">
+			<Text>Seondeok is verheugd over je inspanningen voor de wetenschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_CHEOMSEONGDAE_LOW_SCIENCE">
+			<Text>Seondeok is teleurgesteld dat je de wetenschap negeert</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_FLOWER_SCOTLAND_PEACEFUL">
+			<Text>Robert the Bruce is verheugd dat je de vrede met je buren hebt bewaard</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_FLOWER_SCOTLAND_WARLIKE">
+			<Text>Robert the Bruce is ontzet dat je tegen je buren vecht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_IRON_CONFEDERACY_MANY_ALLIANCES">
+			<Text>Poundmaker waardeert het dat je bondgenootschappen sluit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_IRON_CONFEDERACY_FEW_ALLIANCES">
+			<Text>Poundmaker is ontevreden dat je zo weinig bondgenootschappen hebt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_NARIKALA_FORTRESS_HIGH_WALLS">
+			<Text>Tamar is blij dat je je steden versterkt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_NARIKALA_FORTRESS_LOW_WALLS">
+			<Text>Tamar is ontzet over het gebrek aan muren in je steden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_SPIRIT_OF_TUCAPEL_GAINING_CITIES">
+			<Text>Lautaro waardeert het als land door loyaliteit wordt gewonnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_SPIRIT_OF_TUCAPEL_LOSING_CITIES">
+			<Text>Lautaro heeft een hekel aan wie de loyaliteit van zijn volk niet weet te behouden</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

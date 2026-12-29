@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SOURCE_VENDOR">
+			<Text>Een verkoper bij je handelspost hoorde dat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_TRADING_POST_TRAIT">
+			<Text>Örtöö-effect van Mongolië</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_ACTION_TRADING_POST_TRAIT">
+			<Text>Vestig [ICON_TradingPost] handelsposten als Mongolië</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SPY_FOMENT_UNREST_DETECTED">
+			<Text>{LOC_GRAMMAR_CIVNAME &lt;&lt; {1_CivName}} verloor loyaliteit in {2_CityName} door het werk van een spion van {3_SpyPlayer}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SPY_FOMENT_UNREST_UNDETECTED">
+			<Text>{LOC_GRAMMAR_CIVNAME &lt;&lt; {1_CivName}} verloor loyaliteit in {2_CityName} door het werk van een onbekende spion.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SPY_NEUTRALIZE_GOVERNOR_DETECTED">
+			<Text>De gouverneur van {LOC_GRAMMAR_CIVNAME &lt;&lt; {1_CivName}} in {2_CityName} werd uitgeschakeld door een spion van {3_SpyPlayer}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SPY_NEUTRALIZE_GOVERNOR_UNDETECTED">
+			<Text>De gouverneur van {LOC_GRAMMAR_CIVNAME &lt;&lt; {1_CivName}} in {2_CityName} werd uitgeschakeld door een onbekende spion.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_DELICATE_ARCH_NAME">
+			<Text>Delicate Arch</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_DELICATE_ARCH_DESCRIPTION">
+			<Text>Onbegaanbaar natuurwonder van één gebiedsdeel. Geeft aangrenzende gebiedsdelen +2 [ICON_FAITH] geloof en +1 [ICON_GOLD] goud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_DELICATE_ARCH_QUOTE">
+			<Text>"Als Delicate Arch enige betekenis heeft, ligt die, durf ik te beweren, in de kracht van het vreemde en onverwachte om de zintuigen op te schrikken en de geest uit de sleur van de gewoonte te halen."[NEWLINE]–Edward Abbey</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_EYE_OF_THE_SAHARA_NAME">
+			<Text>Oog van de Sahara</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_EYE_OF_THE_SAHARA_DESCRIPTION">
+			<Text>Natuurwonder van drie gebiedsdelen. Geeft +1 [ICON_PRODUCTION] productie. Vanaf het atoomtijdperk geeft het nog eens +1 [ICON_PRODUCTION] productie en +3 [ICON_SCIENCE] wetenschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_EYE_OF_THE_SAHARA_QUOTE">
+			<Text>"Vreemd genoeg blijkt het niet het litteken van een meteoriet te zijn, maar een diep geërodeerde koepel, met een op de regenboog geïnspireerd kleurenschema."[NEWLINE]–Chris Hadfield</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_MATTERHORN_NAME">
+			<Text>Matterhorn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_MATTERHORN_DESCRIPTION">
+			<Text>Onbegaanbaar natuurwonder van één gebiedsdeel. Verschijnt als berg en geeft aangrenzende gebiedsdelen +1 [ICON_CULTURE] cultuur. Landgevechtseenheden die naast de Matterhorn komen, negeren de rest van het spel heuvels en krijgen +3[ICON_Strength] gevechtskracht bij gevechten in heuvels.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_MATTERHORN_QUOTE">
+			<Text>"Sta mij dan toe een blijk van respect en bewondering te brengen aan de eens zo begeerde Matterhorn, voordat zijn top de laatste stralen verliest van een zon die vertrekt om hogere en verdere bergketens te vergulden."[NEWLINE]–F. Crauford Grove</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_RORAIMA_NAME">
+			<Text>Roraima</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_RORAIMA_DESCRIPTION">
+			<Text>Onbegaanbaar natuurwonder van vier gebiedsdelen. Verschijnt als berg en geeft aangrenzende gebiedsdelen +1 [ICON_FAITH] geloof en +1 [ICON_SCIENCE] wetenschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_RORAIMA_QUOTE">
+			<Text>"Het was een fantastisch landschap, want overal stonden rotsen in de vreemdste vormen in schijnbaar onmogelijke posities, sommige op of naast andere, op manieren die elke wet van de zwaartekracht leken te tarten."[NEWLINE]–Goldthwaite’s Geographical Magazine</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_UBSUNUR_HOLLOW_NAME">
+			<Text>Oevs Noer-bekken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_UBSUNUR_HOLLOW_DESCRIPTION">
+			<Text>Natuurwonder van vier gebiedsdelen. Verschijnt als moeras en geeft +2 [ICON_FAITH] geloof, +1 [ICON_FOOD] voedsel en +1 [ICON_PRODUCTION] productie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_UBSUNUR_HOLLOW_QUOTE">
+			<Text>"De rijzende wereld van donkere, diepe wateren, gewonnen op het lege en vormeloze oneindige."[NEWLINE]–John Milton</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_ZHANGYE_DANXIA_NAME">
+			<Text>Zhangye Danxia</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_ZHANGYE_DANXIA_DESCRIPTION">
+			<Text>Onbegaanbaar natuurwonder van drie gebiedsdelen. Verschijnt als berg en geeft 2 [ICON_GREATGENERAL] punten voor Grote Generaals en 2 [ICON_GREATMERCHANT] punten voor Grote Koopmannen als je ten minste één van deze gebiedsdelen bezit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_ZHANGYE_DANXIA_QUOTE">
+			<Text>"Met de zon die helder schijnt en dan de vallende schemernevel verandert het landschap bij elke bocht als bij toverslag."[NEWLINE]–Fan Zhongyan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_LAKE_RETBA_NAME">
+			<Text>Retbameer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_LAKE_RETBA_DESCRIPTION">
+			<Text>Natuurwonder van twee gebiedsdelen. Verschijnt als meer en geeft +2 [ICON_CULTURE] cultuur, +2 [ICON_GOLD] goud en +1 [ICON_PRODUCTION] productie. Geeft geen zoet water.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_LAKE_RETBA_QUOTE">
+			<Text>"Water, water, overal, en nergens een druppel te drinken."[NEWLINE]–Samuel Taylor Coleridge, The Ancient Mariner</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

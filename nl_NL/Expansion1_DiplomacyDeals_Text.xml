@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_THIRD_PARTY_WAR_NAME">
+			<Text>Neem deel aan lopende oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_THIRD_PARTY_WAR_DESCRIPTION">
+			<Text>Neem deel aan de oorlog van een andere speler tegen een doelwit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_GOLDEN_AGE_WAR_NAME">
+			<Text>Verklaar Gouden Eeuw-oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_GOLDEN_AGE_WAR_DESCRIPTION">
+			<Text>Verklaar een speler de oorlog terwijl je in een Gouden Eeuw bent met de toewijding "Te wapen!". Kan direct na het veroordelen van een beschaving, zonder het normale aantal beurten te wachten. Geen beperkingen op welke steden je mag veroveren. Straffen voor oorlogszucht verminderd met 75%.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_WAR_OF_RETRIBUTION_NAME">
+			<Text>Verklaar vergeldingsoorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_WAR_OF_RETRIBUTION_DESCRIPTION">
+			<Text>Verklaar de oorlog aan een speler die in de afgelopen 30 beurten een belofte aan jou heeft gebroken. Geen beperkingen op welke steden je mag veroveren. Straffen voor oorlogszucht verminderd met 50%.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_IDEOLOGICAL_WAR_NAME">
+			<Text>Verklaar ideologische oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_IDEOLOGICAL_WAR_DESCRIPTION">
+			<Text>Verklaar de oorlog aan een speler met een andere regeringsvorm van niveau 3. Geen beperkingen op welke steden je mag veroveren. Straffen voor oorlogszucht verminderd met 50%.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

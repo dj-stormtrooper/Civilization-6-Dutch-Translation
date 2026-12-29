@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_TALL_NAME">
+			<Text>Audiëntiezaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_WIDE_NAME">
+			<Text>Voorouderzaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_CONQUEST_NAME">
+			<Text>Troon van de krijgsheer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_FAITH_NAME">
+			<Text>Kapel van de grootmeester</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_CITYSTATES_NAME">
+			<Text>Ministerie van Buitenlandse Zaken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_SPIES_NAME">
+			<Text>Inlichtingendienst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_MILITARY_NAME">
+			<Text>Ministerie van Oorlog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_CULTURE_NAME">
+			<Text>Nationaal historisch museum</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_SCIENCE_NAME">
+			<Text>Koninklijk Genootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_TALL_DESCRIPTION">
+			<Text>+1 [ICON_Amenities] voorziening en +3 [ICON_Housing] huisvesting in steden met een [ICON_Governor] gouverneur[NEWLINE]-2 loyaliteit in steden zonder [ICON_Governor] gouverneur.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_WIDE_DESCRIPTION">
+			<Text>50% meer [ICON_Production] productie voor kolonisten in deze stad.[NEWLINE]Nieuwe steden krijgen een gratis bouwer.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_CONQUEST_DESCRIPTION">
+			<Text>Het veroveren van een vijandelijke stad geeft gedurende 5 beurten 20% extra [ICON_Production] productie in alle steden.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_CITYSTATES_DESCRIPTION">
+			<Text>Het oproepen van troepen van stadstaten kost de helft aan [ICON_Gold] goud.[NEWLINE]Eenheden van een stadstaat krijgen +4 [ICON_Strength] gevechtskracht als jij de suzerein van die stadstaat bent (ook opgeroepen eenheden).[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="GOV_CITYSTATES_LEVIED_COMBAT_STRENGTH_DESCRIPTION">
+			<Text>+4 van ministerie van Buitenlandse Zaken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="GOV_CITYSTATES_COMBAT_STRENGTH_DESCRIPTION">
+			<Text>+4 van ministerie van Buitenlandse Zaken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_SPIES_DESCRIPTION">
+			<Text>+1 spion en spionnencapaciteit.[NEWLINE]Alle spionageoperaties hebben een grotere kans van slagen.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_FAITH_DESCRIPTION">
+			<Text>Maakt het mogelijk landeenheden te kopen met [ICON_Faith] geloof.[NEWLINE]Het plunderen van landverbeteringen en wijken levert extra [ICON_Faith] geloof op.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_MILITARY_DESCRIPTION">
+			<Text>Alle eenheden herstellen tot 20 gezondheidspunten als ze een eenheid uitschakelen.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_CULTURE_DESCRIPTION">
+			<Text>Biedt 4 plaatsen voor elk soort Groots Werk.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_SCIENCE_DESCRIPTION">
+			<Text>Bouwers kunnen al hun bouwacties gebruiken om een wijkproject extra [ICON_Production] productie te geven. Eén keer per stad per beurt.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_FERRIS_WHEEL_NAME">
+			<Text>Reuzenrad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_FERRIS_WHEEL_DESCRIPTION">
+			<Text>+2 [ICON_Tourism] toerisme.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_AQUARIUM_NAME">
+			<Text>Aquarium</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_AQUARIUM_DESCRIPTION">
+			<Text>De bonus van [ICON_Amenities] voorzieningen geldt voor elk stadscentrum binnen 9 gebiedsdelen. Deze bonus geldt één keer per stad; meerdere exemplaren van dit gebouw binnen 9 gebiedsdelen van een stadscentrum geven geen extra bonus. +1 [ICON_SCIENCE] wetenschap voor elke hulpbron aan de kust, elk scheepswrak en elk rif in deze stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_AQUATICS_CENTER_NAME">
+			<Text>Zwemstadion</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_AQUATICS_CENTER_DESCRIPTION">
+			<Text>De bonus van [ICON_Amenities] voorzieningen geldt voor elk stadscentrum binnen 9 gebiedsdelen. Deze bonus geldt één keer per stad; meerdere exemplaren van dit gebouw binnen 9 gebiedsdelen van een stadscentrum geven geen extra bonus. +2 [ICON_Tourism] toerisme voor elk wonder dat in deze stad op of naast een kustgebiedsdeel is gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_ARENA_EXPANSION1_DESCRIPTION">
+			<Text>Geeft 1 [ICON_TOURISM] toerisme na het bereiken van de ontplooiing Natuurbehoud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_TLACHTLI_EXPANSION1_DESCRIPTION">
+			<Text>Geeft 1 [ICON_TOURISM] toerisme na het bereiken van de ontplooiing Natuurbehoud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_ZOO_EXPANSION1_DESCRIPTION">
+			<Text>De bonus van [ICON_Amenities] voorzieningen geldt voor elk stadscentrum binnen 6 gebiedsdelen. Deze bonus geldt één keer per stad; meerdere exemplaren van dit gebouw binnen 6 gebiedsdelen van een stadscentrum geven geen extra bonus. +1 [ICON_SCIENCE] wetenschap voor elk regenwoud- en moerasgebiedsdeel in deze stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_STADIUM_EXPANSION1_DESCRIPTION">
+			<Text>De bonus van [ICON_Amenities] voorzieningen geldt voor elk stadscentrum binnen 6 gebiedsdelen. Deze bonus geldt één keer per stad; meerdere exemplaren van dit gebouw binnen 6 gebiedsdelen van een stadscentrum geven geen extra bonus. +2 [ICON_Tourism] toerisme als de [ICON_CITIZEN] bevolking van de stad 10 of hoger is en +5 [ICON_Tourism] toerisme als de [ICON_CITIZEN] bevolking van de stad 20 of hoger is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_FOOD_MARKET_NAME">
+			<Text>Voedselmarkt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_FOOD_MARKET_DESCRIPTION">
+			<Text>Kan maar één keer per stad worden gebouwd, ook als de stad meerdere woonwijken heeft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_SHOPPING_MALL_NAME">
+			<Text>Winkelcentrum</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_SHOPPING_MALL_DESCRIPTION">
+			<Text>+4 [ICON_Tourism] toerisme. Kan maar één keer per stad worden gebouwd, ook als de stad meerdere woonwijken heeft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_AMUNDSEN_SCOTT_RESEARCH_STATION_NAME">
+			<Text>Amundsen-Scott-onderzoeksstation</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_AMUNDSEN_SCOTT_RESEARCH_STATION_DESCRIPTION">
+			<Text>+20% [ICON_SCIENCE] wetenschap en 10% [ICON_PRODUCTION] productie in alle steden. Als er binnen 3 gebiedsdelen van een stad 5 gebiedsdelen met sneeuw of sneeuwheuvels van deze speler liggen, worden deze opbrengsten verdubbeld. Moet worden gebouwd op sneeuw of sneeuwheuvels naast een campus met een laboratorium.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_CASA_DE_CONTRATACION_NAME">
+			<Text>Casa de Contratación</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_CASA_DE_CONTRATACION_DESCRIPTION">
+			<Text>Verkrijg 3 [ICON_Governor] gouverneurspromoties. Al je steden met een [ICON_Governor] gouverneur die niet op het continent van je oorspronkelijke [ICON_Capital] hoofdstad liggen, krijgen +15% [ICON_Production] productie, +15% [ICON_Faith] geloof en +15% [ICON_Gold] goud. Moet naast een regeringsplein worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_KILWA_KISIWANI_NAME">
+			<Text>Kilwa Kisiwani</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_KILWA_KISIWANI_DESCRIPTION">
+			<Text>+3 [ICON_ENVOY] gezanten na voltooiing. Als je de suzerein van een stadstaat bent, krijgt deze stad +15% op de typebonussen van die stadstaat. Als je de suzerein van 2 of meer stadstaten van dat type bent, krijgen al je steden nog eens +15%. Moet op een vlak gebiedsdeel naast de kust worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_KOTOKU_IN_NAME">
+			<Text>Kotoku-in</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_KOTOKU_IN_DESCRIPTION">
+			<Text>+20% [ICON_Faith] geloof in deze stad. Levert 4 oorlogsmonniken op.[NEWLINE][NEWLINE]Moet naast een Heilige Plaats met een tempel worden gebouwd. Je krijgt de oorlogsmonniken alleen als je een religie hebt gesticht of als jij of deze stad een meerderheidsreligie heeft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_ST_BASILS_CATHEDRAL_NAME">
+			<Text>Basiliuskathedraal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_ST_BASILS_CATHEDRAL_DESCRIPTION">
+			<Text>+100% [ICON_Tourism] religieus toerisme uit deze stad. +1 [ICON_Food] voedsel, +1 [ICON_Production] productie en +1 [ICON_Culture] cultuur op alle toendragebiedsdelen van deze stad. Moet naast een stadscentrum worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_STATUE_LIBERTY_NAME">
+			<Text>Vrijheidsbeeld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_STATUE_LIBERTY_DESCRIPTION">
+			<Text>Levert 2 kolonisten op. Al je steden binnen 6 gebiedsdelen zijn altijd 100% loyaal. Moet aan de kust worden gebouwd, grenzend aan land en een haven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_TAJ_MAHAL_NAME">
+			<Text>Taj Mahal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_TAJ_MAHAL_DESCRIPTION">
+			<Text>+1 tijdperkscore van elk historisch moment na voltooiing van dit wonder, als dat moment normaal 2 of meer tijdperkscore waard is. Moet naast een rivier worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_TEMPLE_ARTEMIS_NAME">
+			<Text>Tempel van Artemis</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_TEMPLE_ARTEMIS_DESCRIPTION">
+			<Text>Elk kamp, elke wei en elke plantage binnen 4 gebiedsdelen van dit wonder geeft +1 [ICON_AMENITIES] voorziening. Moet naast een kamp worden geplaatst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_MARKET_EXPANSION1_DESCRIPTION">
+			<Text>+1 capaciteit voor [ICON_TradeRoute] handelsroutes, als deze stad nog geen vuurtoren heeft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_LIGHTHOUSE_EXPANSION1_DESCRIPTION">
+			<Text>+25% gevechtservaring voor alle zeevarende eenheden die in deze stad zijn opgeleid. +1 [ICON_FOOD] voedsel op alle kustgebiedsdelen van deze stad. +1 capaciteit voor [ICON_TradeRoute] handelsroutes, als deze stad nog geen markt heeft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_MONUMENT_EXPANSION1_DESCRIPTION">
+			<Text>Geeft +1 loyaliteit per beurt in deze stad. Als de stad al maximale loyaliteit heeft, geeft het ook nog eens +1 [ICON_Culture] cultuur.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

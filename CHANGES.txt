@@ -1,3 +1,22 @@
+CHANGES IN TEST VERSION 4 (text of 2026-12-29)
+Not tested in the game yet.
+Added, in new files (3,592 entries):
+- Rise and Fall: all 3,249 entries that were still missing, compared with a June 2020
+  copy of the English text: governors, loyalty, eras, alliances, emergencies, policies,
+  the new leaders and civilizations, and the Civilopedia (Expansion1_*.xml).
+- Poland (Jadwiga): all 161 entries. The pack had no Dutch text for this DLC.
+- Names and descriptions of the leader and civilization abilities of the other DLC packs
+  and Gathering Storm, including the abilities that Gathering Storm replaces
+  (182 entries, Leader_Abilities_Text.xml).
+Changed (77 entries):
+- 62 base-game descriptions now follow the Rise and Fall rules, for example city-state
+  bonuses, some policy cards and some Great People. A game with the original rules shows
+  the Rise and Fall text for these too.
+- 15 names of base-game abilities that were still English.
+Clear mistakes in the English Civilopedia, such as wrong years, were corrected in Dutch.
+Not done yet: the other Gathering Storm text, and the other text (Civilopedia, dialogue,
+scenarios) of the DLC packs other than Poland.
+
 CHANGES IN TEST VERSION 3 (text of 2026-12-29)
 983 entries changed compared with the test 1 text. Not tested in the game yet.
 - Fixed names and game terms now follow the approved glossary (for example Krijger,

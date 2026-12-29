@@ -1,0 +1,1817 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_DESCRIPTOR_PREVIEW_TEXT">
+			<Text>(Gouverneur)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_DESCRIPTOR_PREVIEW_TEXT">
+			<Text>(Bondgenootschap)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_DIPLOMATIC_BONUS">
+			<Text>+{1_Value} recente diplomatieke verandering</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_ESPIONAGE_BONUS">
+			<Text>+{1_Value} informatie over bewegingen van tegenstander</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_CITY_COMBAT_BONUS">
+			<Text>+{1_Value} garnizoenscommandant</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_ALLIANCE_MILITARY_BUFF">
+			<Text>+{1_Value} van militair bondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_EMERGENCY_MILITARY_BUFF">
+			<Text>[COLOR_RED]{1_Value: number +#;-#}[ENDCOLOR] van noodsituatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_ALLIANCE_RELIGIOUS_COMBAT_BUFF">
+			<Text>+{1_Value} van religieus bondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_ANTI_AIR_DEFENSE_BONUS_DESC">
+			<Text>+{1_Value} versterkte luchtafweer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_RELIGIOUS_CITY_BONUS">
+			<Text>+{1_Value} gouverneurspromotie Grootinquisiteur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_LESS_EFFECTIVE_VS_LAND_UNITS_DESC">
+			<Text>-{1_Value} minder effectief tegen landeenheden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_LESS_EFFECTIVE_VS_NAVAL_UNITS_DESC">
+			<Text>-{1_Value} minder effectief tegen zeevarende eenheden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_LOYALTY">
+			<Text>Loyaliteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_LOYALTY_SUBSECTION">
+			<Text>Loyaliteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CULTURAL_IDENTITY_LENS">
+			<Text>Loyaliteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_LOYALTY_1_CHAPTER_CONTENT_TITLE">
+			<Text>Loyaliteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_GOVERNOR">
+			<Text>Gouverneur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_GOVERNOR">
+			<Text>Gouverneur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOMENT_DATA_GOVERNOR">
+			<Text>Gouverneur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POST_COMBAT_LOYALTY_PLUS">
+			<Text>[COLOR_LIGHTBLUE]+{1_Num} loyaliteit[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POST_COMBAT_LOYALTY_MINUS">
+			<Text>[COLOR_RED]{1_Num} loyaliteit[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_AMENITIES_LOST_FROM_GOVERNORS">
+			<Text>Voorzieningen van gouverneurs:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_OCCUPIED_LOYALITY_STATUS">
+			<Text>Bezet: {1_LoyalityStatus}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NO_GOVERNORS_TITLE_AVAILABLE">
+			<Text>Geen gouverneurstitels beschikbaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_PANEL_UNMET_CIV">
+			<Text>Onbekende beschaving</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_PATRONAGE_FAITH_OFF">
+			<Text>[COLOR_RED]Je kunt geen [ICON_Faith] geloof uitgeven aan patronage door een van je huidige beleidskaarten.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_PATRONAGE_GOLD_OFF">
+			<Text>[COLOR_RED]Je kunt geen [ICON_Gold] goud uitgeven aan patronage door een van je huidige beleidskaarten.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATIONS_CANNOT_REPAIR_BLOCKED_BY_POLICY">
+			<Text>Kan in dit gebied niet herstellen vanwege het gekozen beleid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_INVALID_REASON_YOU_HAVE_THIS_ALLIANCE">
+			<Text>Je hebt al een bondgenootschap van dit type met een andere beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_INVALID_REASON_THEY_HAVE_THIS_ALLIANCE">
+			<Text>{1_OtherCiv} heeft al een bondgenootschap van dit type met een andere beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCE_LEVEL_COLON_INPUT">
+			<Text>Bondgenootschapsniveau: {1_AllianceLevel}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCE_LEVEL_COLON">
+			<Text>Bondgenootschapsniveau:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCE_LEVEL">
+			<Text>Bondgenootschapsniveau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCE_POINTS_COLON">
+			<Text>Bondgenootschapspunten:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCE_POINTS_PER_TURN">
+			<Text>+{1_PointsPerTurn}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCE_POINTS_NEEDED">
+			<Text>/ {1_PointsNeeded}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCE_CURRENT">
+			<Text>Huidig bondgenootschap: {1_AllianceTypeName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCE_LEVEL_BUTTON_TOOLTIP">
+			<Text>Bekijk belangrijke informatie over je bondgenootschapsniveau met deze leider, waaronder de voordelen die je krijgt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCE_SCIENCE_NAME_LEVEL">
+			<Text>Onderzoeksbondgenootschap niveau {1_AllianceLevel}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCE_CULTURAL_NAME_LEVEL">
+			<Text>Cultureel bondgenootschap niveau {1_AllianceLevel}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCE_ECONOMIC_NAME_LEVEL">
+			<Text>Economisch bondgenootschap niveau {1_AllianceLevel}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCE_MILITARY_NAME_LEVEL">
+			<Text>Militair bondgenootschap niveau {1_AllianceLevel}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCE_RELIGIOUS_NAME_LEVEL">
+			<Text>Religieus bondgenootschap niveau {1_AllianceLevel}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_RESEARCH">
+			<Text>Onderzoeksbondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_CULTURAL">
+			<Text>Cultureel bondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_MILITARY">
+			<Text>Militair bondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_ECONOMIC">
+			<Text>Economisch bondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_RELIGIOUS">
+			<Text>Religieus bondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_ALLIANCE_RESEARCH">
+			<Text>Sluit een onderzoeksbondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_ALLIANCE_CULTURAL">
+			<Text>Sluit een cultureel bondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_ALLIANCE_MILITARY">
+			<Text>Sluit een militair bondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_ALLIANCE_ECONOMIC">
+			<Text>Sluit een economisch bondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_ALLIANCE_RELIGIOUS">
+			<Text>Sluit een religieus bondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_RENEW_ALLIANCE">
+			<Text>Verleng bondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_RENEW_ALLIANCE_BUTTON_ACCEPT">
+			<Text>Verleng bondgenootschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCES">
+			<Text>Bondgenootschappen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ALLIANCES_1_CHAPTER_CONTENT_TITLE">
+			<Text>Bondgenootschappen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCES_TT">
+			<Text>Stel een bondgenootschap met deze macht voor</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_RENEW_ALLIANCE_TT">
+			<Text>Stel voor om je huidige bondgenootschap met deze macht te verlengen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCES_CURRENT_BENEFITS_HEADER">
+			<Text>Je huidige bondgenootschap geeft deze voordelen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ALLIANCES_LEVEL_UP_BENEFITS_HEADER">
+			<Text>Op het volgende bondgenootschapsniveau krijgt je bondgenootschap deze extra voordelen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_CULTURE_TOURIST_TOOLTIP_ALLIANCES">
+			<Text>{1_Tooltip}[NEWLINE]Totaal [ICON_Tourism] toerisme verhoogd met +{2_Percent} door bondgenootschappen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_SCIENCE_MODIFIER_FROM_ALLIANCES">
+			<Text>{Value : number +#;-#}% ({ActualValue : number +#.#;-#.#}) van bondgenootschappen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_CULTURE_FROM_ALLIANCES">
+			<Text>{Value : number +#.#;-#.#}% ({ActualValue : number +#.#;-#.#}) van bondgenootschappen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_FAITH_FROM_ALLIANCES">
+			<Text>{Value : number +#.#;-#.#} van religieuze bondgenootschappen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_SHARED_VIS_EFFECT">
+			<Text>Gedeeld zicht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_NO_CULTURE_PRESSURE_EFFECT">
+			<Text>De steden van je bondgenoot oefenen geen loyaliteitsdruk uit op die van jou, en andersom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_NO_RELIGIOUS_PRESSURE_EFFECT">
+			<Text>De religie van je bondgenoot oefent geen religieuze druk uit op steden waar jouw religie overheerst, en andersom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV1_MILITARY_EFFECT_1">
+			<Text>+5 [ICON_Strength] gevechtskracht tegen eenheden van spelers die in oorlog zijn met jou en je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV1_ECONOMIC_EFFECT_1">
+			<Text>+4 [ICON_GOLD] goud van [ICON_TradeRoute] handelsroutes naar je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV1_ECONOMIC_EFFECT_2">
+			<Text>+2 [ICON_GOLD] goud van [ICON_TradeRoute] handelsroutes van je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV1_RELIGIOUS_EFFECT_1">
+			<Text>+2 [ICON_FAITH] geloof van [ICON_TradeRoute] handelsroutes naar je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV1_RELIGIOUS_EFFECT_2">
+			<Text>+1 [ICON_FAITH] geloof van [ICON_TradeRoute] handelsroutes van je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV1_CULTURAL_EFFECT_1">
+			<Text>+2 [ICON_Culture] cultuur van [ICON_TradeRoute] handelsroutes naar je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV1_CULTURAL_EFFECT_2">
+			<Text>+1 [ICON_Culture] cultuur van [ICON_TradeRoute] handelsroutes van je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV1_RESEARCH_EFFECT_1">
+			<Text>+2 [ICON_SCIENCE] wetenschap van [ICON_TradeRoute] handelsroutes naar je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV1_RESEARCH_EFFECT_2">
+			<Text>+1 [ICON_SCIENCE] wetenschap van [ICON_TradeRoute] handelsroutes van je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV2_ECONOMIC_EFFECT_1">
+			<Text>Extra [ICON_Envoy] gezantpunt voor elke stadstaat waarvan je bondgenoot suzerein is</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV2_MILITARY_EFFECT_1">
+			<Text>+15% [ICON_PRODUCTION] productie voor militaire eenheden als jij of je bondgenoot in oorlog is</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV2_RELIGIOUS_EFFECT_1">
+			<Text>+10 religieuze gevechtskracht tegen religies die niet van je bondgenoot zijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV2_RESEARCH_EFFECT_1">
+			<Text>Elke 30 beurten (op standaardsnelheid) krijg je een [ICON_TechBoosted] Eureka voor een technologie die je bondgenoot wel heeft onderzocht of geboost, maar jij niet</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV2_CULTURAL_EFFECT_1">
+			<Text>Elk van je [ICON_District] wijken geeft een extra [ICON_GreatPerson] punt voor Belangrijke Personen per beurt als je een [ICON_TradeRoute] handelsroute hebt van die stad naar je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV3_MILITARY_EFFECT_1">
+			<Text>Eenheden beginnen met een gratis promotie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV3_RELIGIOUS_EFFECT_1">
+			<Text>+1 [ICON_FAITH] geloof voor elk van je [ICON_Citizen] burgers die de religie van je bondgenoot aanhangt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV3_RELIGIOUS_EFFECT_2">
+			<Text>Extra religieuze druk in steden zonder aanhangers van de religie van je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV3_RESEARCH_EFFECT_1">
+			<Text>+10% [ICON_SCIENCE] wetenschap als jij of je bondgenoot een technologie onderzoekt die de ander al heeft voltooid, of als jullie dezelfde technologie onderzoeken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV3_CULTURAL_EFFECT_1">
+			<Text>Je krijgt +20% van het [ICON_Tourism] toerisme uit de steden van je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV3_CULTURAL_EFFECT_2">
+			<Text>Je krijgt +10% van de [ICON_Culture] cultuur uit de steden van je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_LV3_ECONOMIC_EFFECT">
+			<Text>Deel de unieke suzereinbonussen met je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_POINTS_FROM_DEFAULT">
+			<Text>{1_Amount} punten omdat jullie bondgenoten zijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_POINTS_FROM_TRADE_ROUTES_TO_THEM">
+			<Text>[NEWLINE]{1_Amount} punten voor een [ICON_TradeRoute] handelsroute naar je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_POINTS_FROM_TRADE_ROUTES_FROM_THEM">
+			<Text>[NEWLINE]{1_Amount} punten voor een [ICON_TradeRoute] handelsroute van je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_POINTS_FROM_COMMON_ENEMY">
+			<Text>[NEWLINE]{1_Amount} punten voor het verklaren van oorlog aan een gemeenschappelijke vijand</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_POINTS_FROM_YOUR_MODIFIER">
+			<Text>[NEWLINE]{1_Amount} punten van je overige bronnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ALLIANCE_POINTS_FROM_THEIR_MODIFIER">
+			<Text>[NEWLINE]{1_Amount} punten van de overige bronnen van je bondgenoot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_POLICY_TYPE_DARKAGE">
+			<Text>Beleid voor Donkere Eeuw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGEGROUP_DARKAGE_POLICIES_NAME">
+			<Text>Beleid voor Donkere Eeuw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_AUTOCRACY_XP1">
+			<Text>+1 op alle opbrengsten voor elk regeringsgebouw en paleis in een stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_OLIGARCHY_XP1">
+			<Text>Alle melee-, anticavalerie- en zeevarende melee-eenheden krijgen +4 [ICON_Strength] gevechtskracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_CLASSREP_XP1">
+			<Text>Alle steden met een wijk krijgen +1 [ICON_Housing] huisvesting en +1 [ICON_Amenities] voorziening.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_MONARCHY_XP1">
+			<Text>+1 [ICON_Housing] huisvesting per niveau van de muren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_THEOCRACY_XP1">
+			<Text>+5 [ICON_Religion] religieuze kracht in theologische strijd.[NEWLINE]+0,5 [ICON_Faith] geloof per [ICON_Citizen] burger in steden met [ICON_Governor] gouverneurs.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_MERCHREP_XP1">
+			<Text>+10% [ICON_GOLD] goud in alle steden met een gevestigde  [ICON_Governor] gouverneur.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_FASCISM_XP1">
+			<Text>Alle eenheden krijgen +5 [ICON_Strength] gevechtskracht. Oorlogsmoeheid verminderd met 15%.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_COMMUNISM_XP1">
+			<Text>+0,6 [ICON_Production] productie per [ICON_Citizen] burger in steden met [ICON_Governor] gouverneurs.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_DEMOCRACY_XP1">
+			<Text>+1 [ICON_Production] productie en +1 [ICON_Housing] huisvesting per wijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_AUTOCRACY_XP1">
+			<Text>+10% productie voor wonderen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_OLIGARCHY_XP1">
+			<Text>+20% ervaring voor eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_CLASSREP_XP1">
+			<Text>+15% punten voor Belangrijke Personen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_MONARCHY_XP1">
+			<Text>+50% invloedspunten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_THEOCRACY_XP1">
+			<Text>15% korting op aankopen met [ICON_Faith] geloof.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_MERCHREP_XP1">
+			<Text>+15% productie voor wijken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_FASCISM_XP1">
+			<Text>+50% productie voor eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_COMMUNISM_XP1">
+			<Text>+15% productie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_DEMOCRACY_XP1">
+			<Text>25% korting op aankopen met [ICON_Gold] goud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_UNLOCKS_POLICY_CARD">
+			<Text>Ontgrendelt de beleidskaart {1_PolicyName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_OLIGARCHY_LEGACY_MELEE_BUFF_MODIFIER_DESCRIPTION">
+			<Text>+4 van oligarchische nalatenschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_THEOCRACY_LEGACY_RELIGIOUS_BUFF_MODIFIER_DESCRIPTION">
+			<Text>+5 van theocratische nalatenschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_FASCISM_LEGACY_ATTACK_BUFF_MODIFIER_DESCRIPTION">
+			<Text>+5 van fascistische nalatenschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_DETAILS">
+			<Text>Details</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_PROMOTE">
+			<Text>Bevorder</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTE">
+			<Text>Bevorder</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_VIEW_PROMOTIONS">
+			<Text>Bekijk promoties</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_GOVERNOR_ESTABLISHED_IN">
+			<Text>Gevestigd in:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_GOVERNOR_TRANSITIONING_TO">
+			<Text>Vestigt politieke macht in:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_GOVERNOR_NEEDS_ASSIGNMENT">
+			<Text>Nog niet toegewezen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_ASSIGNMENT_REPLACES">
+			<Text>Vervangt:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_ASSIGNMENT_CONFIRM_REPLACEMENT">
+			<Text>GOUVERNEUR VERVANGEN? Als je deze gouverneur plaatst, vervangt die de gouverneur in deze stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_ASSIGNMENT_PLUS_PRESSURE">
+			<Text>{1_Pressure: number +#;-#}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_ASSIGNMENT_IS_ESTABLISHED">
+			<Text>{1_Name} ({2_Type}) is gevestigd in deze stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_ASSIGNMENT_IS_ESTABLISHING">
+			<Text>{1_Name} ({2_Type}) vestigt zich in deze stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_ASSIGNMENT_NO_GOVERNOR">
+			<Text>Geen gouverneur toegewezen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_ASSIGNMENT_CURRENT_IDENTITY_PRESSURE_TOOLTIP">
+			<Text>Huidige loyaliteit per beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_ASSIGNMENT_FUTURE_IDENTITY_PRESSURE_TOOLTIP">
+			<Text>Loyaliteit per beurt als deze gouverneur gevestigd is</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_GOVERNOR_TRANSITION_TURNS">
+			<Text>{1_NumTurns} beurten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_GOVERNOR_TURNS_UNTIL_ESTABLISHED">
+			<Text>{1_NumTurns} beurten tot vestiging</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_GOVERNOR_NAME_WITH_TURNS">
+			<Text>{1_GovernorName} ({2_Turns} {2_Turns : plural 1?beurt; other?beurten;})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_NEUTRALIZED">
+			<Text>Uitgeschakeld:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_NEUTRALIZED_TURNS_REMAINING">
+			<Text>(nog {1_Turns} {1_Turns : plural 1?beurt; other?beurten;})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_GOVERNOR_CANDIDATE">
+			<Text>Kandidaat-gouverneur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_GOVERNOR_ASSIGN_TO">
+			<Text>Wijs {1_GovernorName} toe aan:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_BASE_ABILITY_HEADER_TEXT">
+			<Text>Basisvaardigheid:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_PROMOTIONS_HEADER_TEXT">
+			<Text>Promoties:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_CHANGE_ASSIGNMENT">
+			<Text>Wijs andere stad toe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_GRANT_PROMOTION">
+			<Text>Ken promotie toe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_GOVERNOR_NEUTRALIZED">
+			<Text>Buiten dienst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_CANCEL_PROMOTE_PROMPT">
+			<Text>De gekozen promotie wordt niet toegepast als je dit scherm verlaat. Wil je doorgaan?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_DEFENDER_NAME">
+			<Text>Victor</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_AMBASSADOR_NAME">
+			<Text>Amani</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_CARDINAL_NAME">
+			<Text>Moksha</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_RESOURCE_MANAGER_NAME">
+			<Text>Magnus</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_BUILDER_NAME">
+			<Text>Liang</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_EDUCATOR_NAME">
+			<Text>Pingala</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_MERCHANT_NAME">
+			<Text>Reyna</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_DEFENDER_SHORT_TITLE">
+			<Text>Slotvoogd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_AMBASSADOR_SHORT_TITLE">
+			<Text>Diplomaat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_CARDINAL_SHORT_TITLE">
+			<Text>Kardinaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_RESOURCE_MANAGER_SHORT_TITLE">
+			<Text>Rentmeester</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_BUILDER_SHORT_TITLE">
+			<Text>Landmeter</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_EDUCATOR_SHORT_TITLE">
+			<Text>Onderwijzer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_MERCHANT_SHORT_TITLE">
+			<Text>Financier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_DEFENDER_DESCRIPTION">
+			<Text>{LOC_GOVERNOR_THE_DEFENDER_NAME} is militair ingesteld en speelt, eenmaal gevestigd in een stad, een sleutelrol bij het versterken, behouden en verdedigen ervan tegen buitenlandse dreigingen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_AMBASSADOR_DESCRIPTION">
+			<Text>Bedreven in het winnen van steun voor je beschaving en het verspreiden van haar invloed naar nabije steden. {LOC_GOVERNOR_THE_AMBASSADOR_NAME} is de enige gouverneur die in het buitenland, in een stadstaat, kan worden geplaatst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_CARDINAL_DESCRIPTION">
+			<Text>Spiritueel en religieus leider die de [ICON_Religion] religieuze kracht kan verhogen van een stad en van de religieuze eenheden die er gestationeerd zijn. {LOC_GOVERNOR_THE_CARDINAL_NAME} is een baken van [ICON_FAITH] geloof in je rijk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_RESOURCE_MANAGER_DESCRIPTION">
+			<Text>De ondernemende en bekwame {LOC_GOVERNOR_THE_RESOURCE_MANAGER_NAME} weet waardevolle hulpbronnen te bemachtigen wanneer dat nodig is. Hij is ook zeer bedreven in het optimaliseren van de totale [ICON_PRODUCTION] productie in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_EDUCATOR_DESCRIPTION">
+			<Text>{LOC_GOVERNOR_THE_EDUCATOR_NAME} legt zich toe op het bevorderen van [ICON_SCIENCE] wetenschap en [ICON_Culture] cultuur in de stad. Hij is ook zeer bedreven in het aantrekken van [ICON_GreatPerson] Belangrijke Personen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_MERCHANT_DESCRIPTION">
+			<Text>De gewiekste en financieel onderlegde {LOC_GOVERNOR_THE_MERCHANT_NAME} kan de economische macht van een stad versterken en met geld meer bereiken dan normaal mogelijk is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_BUILDER_DESCRIPTION">
+			<Text>{LOC_GOVERNOR_THE_BUILDER_NAME} is een expert in efficiëntie en bedreven in alles wat met bouwen te maken heeft. Als deskundig planner kan ze ook toezien op de ontwikkeling van bijzondere landverbeteringen in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_REDOUBT_NAME">
+			<Text>Redoute</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_REDOUBT_DESCRIPTION">
+			<Text>Verhoogt de [ICON_Strength] gevechtskracht van het stadsgarnizoen met +5.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_GARRISON_COMMANDER_NAME">
+			<Text>Garnizoenscommandant</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_GARRISON_COMMANDER_DESCRIPTION">
+			<Text>Eenheden die verdedigen binnen het gebied van de stad krijgen +5 [ICON_Strength] gevechtskracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EMBRASURE_NAME">
+			<Text>Schietgat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EMBRASURE_DESCRIPTION">
+			<Text>De stad krijgt per beurt een extra [ICON_Ranged] aanval van afstand.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_DEFENSE_LOGISTICS_NAME">
+			<Text>Defensielogistiek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_SECURITY_EXPERT_NAME">
+			<Text>Veiligheidsexpert</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_SECURITY_EXPERT_DESCRIPTION">
+			<Text>Vijandelijke spionnen opereren in deze stad 2 niveaus lager dan normaal.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_DEFENSE_LOGISTICS_DESCRIPTION">
+			<Text>De stad kan niet worden belegerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AIR_DEFENSE_INITIATIVE_NAME">
+			<Text>Luchtverdedigingsinitiatief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AIR_DEFENSE_INITIATIVE_DESCRIPTION">
+			<Text>+25 [ICON_Strength] gevechtskracht voor luchtafweereenheden binnen het gebied van de stad bij verdediging tegen vliegtuigen en intercontinentale raketten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_MESSENGER_NAME">
+			<Text>Boodschapper</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_MESSENGER_DESCRIPTION">
+			<Text>Kan worden toegewezen aan een stadstaat, waar ze telt als 2 [ICON_Envoy] gezanten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLER_LOYALTY_WARNING_TOOLTIP">
+			<Text>De invloed van nabije steden zou een nieuwe stad op deze plek {1_LoyaltyPerTurnAmount} loyaliteit per beurt geven. Overweeg een [ICON_Governor] gouverneur in de nieuwe stad te plaatsen of vestig je ergens anders.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_EMISSARY_NAME">
+			<Text>Emissaris</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_EMISSARY_DESCRIPTION">
+			<Text>Andere steden binnen 9 gebiedsdelen die niet van jou zijn, verliezen 2 loyaliteit per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_PRESTIGE_NAME">
+			<Text>Prestige</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_PRESTIGE_DESCRIPTION">
+			<Text>Je andere steden binnen 9 gebiedsdelen krijgen +2 loyaliteit per beurt jegens je beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_AFFLUENCE_NAME">
+			<Text>Rijkdom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_AFFLUENCE_DESCRIPTION">
+			<Text>Geeft je een kopie van de luxegoederen van een stadstaat zolang ze daar gevestigd is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_PROMOTER_NAME">
+			<Text>Promotor</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_PROMOTER_DESCRIPTION">
+			<Text>+4 [ICON_Amenities] voorzieningen in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_PUPPETEER_NAME">
+			<Text>Poppenspeler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_PUPPETEER_DESCRIPTION">
+			<Text>Verdubbelt het aantal [ICON_Envoy] gezanten dat je in een stadstaat hebt zolang ze daar gevestigd is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_BISHOP_NAME">
+			<Text>Bisschop</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_GRAND_INQUISITOR_NAME">
+			<Text>Grootinquisiteur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_DIVINE_ARCHITECT_NAME">
+			<Text>Goddelijke architect</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_LAYING_ON_OF_HANDS_NAME">
+			<Text>Handoplegging</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_CITADEL_OF_GOD_NAME">
+			<Text>Citadel van God</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_PATRON_SAINT_NAME">
+			<Text>Beschermheilige</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_BISHOP_DESCRIPTION">
+			<Text>De religieuze druk van deze stad op aangrenzende steden is 100% sterker.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_GRAND_INQUISITOR_DESCRIPTION">
+			<Text>+10 [ICON_Religion] religieuze kracht in theologische strijd in gebiedsdelen van deze stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_DIVINE_ARCHITECT_DESCRIPTION">
+			<Text>+20% [ICON_Production] productie voor gebouwen van de Heilige Plaats in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_LAYING_ON_OF_HANDS_DESCRIPTION">
+			<Text>Religieuze eenheden van de speler van deze [ICON_Governor] gouverneur genezen in één beurt volledig in gebiedsdelen van deze stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_CITADEL_OF_GOD_DESCRIPTION">
+			<Text>De stad negeert druk en gevechtseffecten van religies die niet door de speler van deze [ICON_Governor] gouverneur zijn gesticht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_PATRON_SAINT_DESCRIPTION">
+			<Text>Apostelen en oorlogsmonniken die in de stad zijn opgeleid, krijgen 1 extra promotie bij hun eerste promotie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_GROUNDBREAKER_NAME">
+			<Text>Pionier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_GROUNDBREAKER_DESCRIPTION">
+			<Text>+50% opbrengst van het oogsten van hulpbronnen en verwijderen van landschapskenmerken in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_SURPLUS_LOGISTICS_NAME">
+			<Text>Overschotlogistiek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_SURPLUS_LOGISTICS_DESCRIPTION">
+			<Text>+20% [ICON_Food] groei in de stad. Je [ICON_TradeRoute] handelsroutes die hier eindigen, leveren de stad van vertrek +2 [ICON_Food] voedsel op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_EXPEDITION_NAME">
+			<Text>Bevoorrading</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_EXPEDITION_DESCRIPTION">
+			<Text>+20% [ICON_Production] voor gebouwen van het industriegebied in de stad. Kolonisten die in de stad worden opgeleid, kosten geen [ICON_Citizen] bevolking.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_INDUSTRIALIST_NAME">
+			<Text>Industrieel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_INDUSTRIALIST_DESCRIPTION">
+			<Text>+1 [ICON_Production] productie per beurt van elke strategische hulpbron in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_BLACK_MARKETEER_NAME">
+			<Text>Zwarthandelaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_BLACK_MARKETEER_DESCRIPTION">
+			<Text>In deze stad zijn geen strategische hulpbronnen nodig om eenheden te bouwen die daarvan afhankelijk zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_VERTICAL_INTEGRATION_NAME">
+			<Text>Verticale integratie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_RESOURCE_MANAGER_VERTICAL_INTEGRATION_DESCRIPTION">
+			<Text>Deze stad krijgt [ICON_Production] productie van alle industriegebieden binnen 6 gebiedsdelen, niet alleen van het eerste.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_BUILDER_GUILDMASTER_NAME">
+			<Text>Gildemeester</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_BUILDER_GUILDMASTER_DESCRIPTION">
+			<Text>Alle bouwers die in de stad zijn opgeleid, krijgen +1 bouwactie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_INFRASTRUCTURE_NAME">
+			<Text>Infrastructuur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_INFRASTRUCTURE_DESCRIPTION">
+			<Text>+30% [ICON_Production] productie voor gebouwen van het stadscentrum en het regeringsplein.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AQUACULTURE_NAME">
+			<Text>Aquacultuur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_AQUACULTURE_DESCRIPTION">
+			<Text>De unieke landverbetering visserij kan in de stad op kustgebiedsdelen worden gebouwd. Levert 1 [ICON_Food] voedsel op en +1 [ICON_Food] voedsel als deze grenst aan een hulpbron op zee.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_PARKS_RECREATION_NAME">
+			<Text>Parken en recreatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_PARKS_RECREATION_DESCRIPTION">
+			<Text>De unieke landverbetering stadspark kan in de stad worden gebouwd. Levert 2 aantrekkingskracht en 1 [ICON_Culture] cultuur op. +1 [ICON_Amenities] voorziening indien grenzend aan water.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_ZONING_COMMISSIONER_NAME">
+			<Text>Stedelijk planoloog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_ZONING_COMMISSIONER_DESCRIPTION">
+			<Text>+20% [ICON_Production] productie voor de bouw van wijken in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_ARCHITECT_NAME">
+			<Text>Vermaak</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_ARCHITECT_DESCRIPTION">
+			<Text>+30% [ICON_Production] productie voor gebouwen van het uitgaanscentrum en waterpark in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_LIBRARIAN_NAME">
+			<Text>Bibliothecaris</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_LIBRARIAN_DESCRIPTION">
+			<Text>15% meer [ICON_Science] wetenschap en [ICON_Culture] cultuur uit de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_CONNOISSEUR_NAME">
+			<Text>Kunstkenner</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_CONNOISSEUR_DESCRIPTION">
+			<Text>+20% [ICON_Production] productie voor gebouwen van het theaterplein in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_RESEARCHER_NAME">
+			<Text>Onderzoeker</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_RESEARCHER_DESCRIPTION">
+			<Text>+20% [ICON_Production] productie voor gebouwen van de campus in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_GRANTS_NAME">
+			<Text>Beurzen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_GRANTS_DESCRIPTION">
+			<Text>+100% punten voor [ICON_GreatPerson] Belangrijke Personen per beurt in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_ARMS_RACE_PROPONENT_NAME">
+			<Text>Voorstander van de wapenwedloop</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_ARMS_RACE_PROPONENT_DESCRIPTION">
+			<Text>30% meer [ICON_Production] productie voor alle kernwapenprojecten in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_SPACE_INITIATIVE_NAME">
+			<Text>Ruimtevaartinitiatief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_SPACE_INITIATIVE_DESCRIPTION">
+			<Text>30% meer [ICON_Production] productie voor alle ruimtevaartprojecten in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_LAND_ACQUISITION_NAME">
+			<Text>Grondverwerving</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_LAND_ACQUISITION_DESCRIPTION">
+			<Text>Verkrijgt sneller nieuwe gebiedsdelen in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_HARBORMASTER_NAME">
+			<Text>Havenmeester</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_HARBORMASTER_DESCRIPTION">
+			<Text>Dubbele nabijheidsbonussen van commerciële centra en havens in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_FOREIGN_EXCHANGE_NAME">
+			<Text>Valutahandel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_FOREIGN_EXCHANGE_DESCRIPTION">
+			<Text>+3 [ICON_Gold] goud per beurt van elke buitenlandse [ICON_TradeRoute] handelsroute die door de stad loopt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_TARIFFS_NAME">
+			<Text>Tarieven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_TARIFFS_DESCRIPTION">
+			<Text>+3 [ICON_Gold] goud per beurt van alle [ICON_TradeRoute] handelsroutes van en naar de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_TAX_COLLECTOR_NAME">
+			<Text>Belastinginner</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_TAX_COLLECTOR_DESCRIPTION">
+			<Text>+2 [ICON_Gold] goud per beurt voor elke [ICON_Citizen] burger in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_CONTRACTOR_NAME">
+			<Text>Aannemer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_CONTRACTOR_DESCRIPTION">
+			<Text>Maakt het mogelijk wijken in de stad te kopen met [ICON_Gold] goud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_CURATOR_NAME">
+			<Text>Conservator</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_CURATOR_DESCRIPTION">
+			<Text>+100% [ICON_Tourism] toerisme van Grootse Werken van kunst, muziek en literatuur in de stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_ACTION_AVAILABLE">
+			<Text>Je kunt een [ICON_Governor] gouverneur bevorderen of toewijzen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_HORN_CHEST_LOINS">
+			<Text>Is gesteld op beschavingen met veel korpsen en legers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_HORSE_LORD">
+			<Text>Is gesteld op beschavingen die niet met hem wedijveren in cavalerie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_CULTURAL_ID">
+			<Text>Is gesteld op beschavingen met een hoge loyaliteit, maar niet op die met een lage</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ALPINE_TRAINING_NAME">
+			<Text>Alpentraining</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ALPINE_TRAINING__DESCRIPTION">
+			<Text>Alpentraining: +3 [ICON_Strength] gevechtskracht bij gevechten in heuvels en geen verplaatsingsstraf in heuvels.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ALPINE_TRAINING_COMBAT_HILLS_MODIFIER_DESCRIPTION">
+			<Text>+3 [ICON_Strength] gevechtskracht bij gevechten in heuvels</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_RECEIVE_BOMBARD_STRENGTH_BUFF_DESCRIPTION">
+			<Text>+5 [ICON_Bombard] bombardeerkracht van assisterende eenheid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_SCOTTISH_HIGHLANDER_DESCRIPTION">
+			<Text>+5 [ICON_Strength] gevechtskracht in heuvels en bossen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_MONGOLIAN_KESHIG_DESCRIPTION">
+			<Text>Kan burger- en ondersteuningseenheden begeleiden, die dan de hogere [ICON_Movement] verplaatsingssnelheid van deze eenheid krijgen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GEORGIAN_KHEVSURETI_DESCRIPTION">
+			<Text>+7 [ICON_Strength] gevechtskracht bij gevechten in heuvels.[NEWLINE][ICON_Bullet]Geen [ICON_Movement] verplaatsingsstraf in heuvels.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_MAPUCHE_MALON_RAIDER_DESCRIPTION">
+			<Text>+5 [ICON_Strength] gevechtskracht binnen 4 gebiedsdelen van bevriend gebied.[NEWLINE][ICON_Bullet]Plunderen kost 1 [ICON_Movement] verplaatsing.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_PREVIEW_ZEVEN_PROVINCIEN_DESCRIPTION">
+			<Text>+7 [ICON_Strength] gevechtskracht tegen verdedigbare wijken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_DUTCH_ZEVEN_PROVINCIEN_DESCRIPTION">
+			<Text>+7 [ICON_Strength] gevechtskracht bij aanvallen op verdedigbare wijken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_CREE_OKIHTCITAW_DESCRIPTION">
+			<Text>Begint met 1 gratis promotie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ZULU_IMPI_DESCRIPTION">
+			<Text>+100% flankeerbonus.[NEWLINE][ICON_Bullet]Verdient 25% sneller ervaring.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ORDU_INCREASED_MOVEMENT_NAME">
+			<Text>Mongoolse steppe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ORDU_INCREASED_MOVEMENT_DESCRIPTION">
+			<Text>+1 [ICON_Movement] verplaatsing</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ORDU_TRAINED_UNIT_XP_DESCRIPTION">
+			<Text>+25% gevechtservaring van Ordu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ECONOMIC_GOLDEN_AGE_PLUNDER_IMMUNITY_NAME">
+			<Text>Economische Gouden Eeuw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ECONOMIC_GOLDEN_AGE_PLUNDER_IMMUNITY_DESCRIPTION">
+			<Text>De [ICON_TradeRoute] handelsroute van deze eenheid kan niet door vijandelijke eenheden worden geplunderd. Verkregen als onderdeel van een economische Gouden Eeuw.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_INQUISITION_FRIENDLY_TERRITORY_BONUS_NAME">
+			<Text>Inquisitie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_INQUISITION_NAME">
+			<Text>Inquisitie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_INQUISITION_FRIENDLY_TERRITORY_BONUS_DESCRIPTION">
+			<Text>+15 religieuze gevechtskracht in bevriend gebied.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_TWILIGHT_VALOR_ATTACK_BONUS_NAME">
+			<Text>Laatste glorie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_TWILIGHT_VALOR_NAME">
+			<Text>Laatste glorie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_TWILIGHT_VALOR_ATTACK_BONUS_DESCRIPTION">
+			<Text>+5 [ICON_Strength] gevechtskracht voor alle melee-eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GRANT_MOVEMENT_BONUS_DESCRIPTION">
+			<Text>Geeft +1 [ICON_Movement] verplaatsing aan eenheden die hun verplaatsing maximaal 1 gebiedsdeel verderop beginnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_PARADROP_DESCRIPTION">
+			<Text>Kan vanaf een bevriend gebiedsdeel per parachute landen op een locatie tot 7 gebiedsdelen verderop (12 vanaf een vliegveld of landingsbaan).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_TOQUI_XP_FROM_GOVERNOR_DESCRIPTION">
+			<Text>+25% ervaring uit gevechten (Toqui)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_TOQUI_COMBAT_BUFF_VS_GOLDEN_AGE_DESCRIPTION">
+			<Text>+10 [ICON_Strength] gevechtskracht tegen beschavingen in een Gouden Eeuw.[NEWLINE]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_TIMUR_BONUS_EXPERIENCE_DESCRIPTION">
+			<Text>+25% ervaring uit gevechten (Timur)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_DRONE_GRANT_SIEGE_BONUS_DESCRIPTION">
+			<Text>Geeft belegeringseenheden binnen 1 gebiedsdeel +5 [ICON_Bombard] bombardeerkracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GENGHIS_KHAN_CAVALRY_BONUS_DESCRIPTION">
+			<Text>+3 [ICON_Strength] gevechtskracht (Mongoolse Horde).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GENGHIS_KHAN_CAVALRY_CAPTURE_CAVALRY_DESCRIPTION">
+			<Text>Kan verslagen cavalerie-eenheden gevangennemen (Mongoolse Horde).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_REEF_NAME">
+			<Text>Rif</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_ACCUMULATED_IDENTITY_SUBSECTION">
+			<Text>Opgebouwde loyaliteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_SOURCE_DISTANCE_FROM_CAPITAL">
+			<Text>Nabijheid van je [ICON_Capital] hoofdstad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_LOYALTY">
+			<Text>[SIZE:16]{1_Loyalty} [SIZE:12]loyaliteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_OF">
+			<Text>van</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_TOTAL_LOYALTY">
+			<Text>[SIZE:16]{1_Loyalty} [SIZE:12]mogelijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_STATUS">
+			<Text>Status:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_LOYALTY_LINE">
+			<Text>Loyaliteit per beurt:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_OWNERSHIP">
+			<Text>Eigendom van deze stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_POPULATION">
+			<Text>[ICON_Citizen] Burgers die hier wonen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_MARTIAL_LAW">
+			<Text>Garnizoenseenheid tijdens bezetting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_OCCUPATION">
+			<Text>Bezetting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_STARVATION">
+			<Text>Hongersnood</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_TRADE_ROUTES">
+			<Text>[ICON_TradeRoute] Handelsroutes</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_SOURCE_TRADE_ROUTES">
+			<Text>[ICON_TradeRoute] Handelsroutes</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_GOVERNOR">
+			<Text>Hier geplaatste [ICON_Governor] gouverneur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_GOVERNORS_PRESSURE_TOOLTIP">
+			<Text>Hier geplaatste [ICON_Governor] gouverneur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_HAPPINESS">
+			<Text>Geluksniveau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_HAPPINESS_PRESSURE_TOOLTIP">
+			<Text>Geluksniveau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_RELIGION_MATCHING_FOUNDED">
+			<Text>Volgt de door jou gestichte [ICON_Religion] religie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_RELIGION_MISMATCHING_FOUNDED">
+			<Text>Volgt de door jou gestichte [ICON_Religion] religie niet</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_MODIFIERS">
+			<Text>Andere effecten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_ORIGINAL_OWNERSHIP">
+			<Text>Oorspronkelijke eigenaar van de stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_OWNERSHIP_BEFORE_OCCUPATION">
+			<Text>Eigenaar van de stad vóór de bezetting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_FREE_CITIES">
+			<Text>Verlangen naar onafhankelijkheid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_INDEPENDENCE_PRESSURE_TOOLTIP">
+			<Text>Verlangen naar onafhankelijkheid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_ALWAYS_LOYAL">
+			<Text>Altijd volledig loyaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_NEARBY_CITIZEN_PRESSURE">
+			<Text>Druk van nabije [ICON_Citizen] burgers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_POPULATION_PRESSURE_TOOLTIP">
+			<Text>Druk van nabije [ICON_Citizen] burgers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_NEARBY_OWNED_CITIES">
+			<Text>Nabije [ICON_Citizen] burgers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_NEARBY_FOREIGN_CITIES">
+			<Text>Nabije rivaliserende [ICON_Citizen] burgers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_NEARBY_OWNED_GOVERNORS">
+			<Text>Nabije [ICON_Governor] gouverneur (Diplomaat)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PER_TURN_NEARBY_FOREIGN_GOVERNORS">
+			<Text>Nabije rivaliserende [ICON_Governor] gouverneurs (Diplomaat)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PRESSURE_OWNERSHIP">
+			<Text>{1_IdentityPressureAmount} van eigendom van de stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PRESSURE_POPULATION">
+			<Text>{1_IdentityPressureAmount} van [ICON_Citizen] burgers van de stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PRESSURE_AGES">
+			<Text>{1_IdentityPressureAmount} van Gouden of Donkere Eeuwen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PRESSURE_GOVERNOR">
+			<Text>{1_IdentityPressureAmount} van [ICON_Governor] gouverneur (Diplomaat)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_PRESSURE_MODIFIERS">
+			<Text>{1_IdentityPressureAmount} van andere effecten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_SOURCE_OWN_CITIES">
+			<Text>Je [ICON_Citizen] burgers binnen 9 gebiedsdelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_SOURCE_MARTIAL_LAW">
+			<Text>Krijgsrecht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_SOURCE_OCCUPATION">
+			<Text>[COLOR_RED]Bezetting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_SOURCE_GOVERNOR">
+			<Text>[ICON_Governor] Gevestigde gouverneur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_SOURCE_BASE_DECAY">
+			<Text>Basisverval</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_SOURCE_HAPPINESS">
+			<Text>Geluk van burgers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_SOURCE_UNHAPPINESS">
+			<Text>[COLOR_RED]Ontevredenheid van burgers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_SOURCE_GOLDEN_AND_DARK_AGES">
+			<Text>Gouden en Donkere Eeuwen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOLDEN_AGES_1_CHAPTER_CONTENT_TITLE">
+			<Text>Gouden en Donkere Eeuwen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_SOURCE_MISC">
+			<Text>Overige factoren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_SOURCE_INDEPENDENCE_DESIRE">
+			<Text>[COLOR_RED]Algemene onrust</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_SOURCE_FOREIGN_CITIES">
+			<Text>[COLOR_RED][ICON_Citizen] Burgers van andere beschavingen binnen 9 gebiedsdelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_SOURCE_STARVATION">
+			<Text>[COLOR_RED]De stad lijdt honger</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_SOURCE_ADDITIONAL">
+			<Text>Aanvullende bronnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_LOYALTY_NO_GROWTH_PENALTY">
+			<Text>Geen straf</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CULTURAL_IDENTITY_LENS_TOOLTIP">
+			<Text>Toon de loyaliteit van steden en de bronnen die deze beïnvloeden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISLOYAL_CITY_HEADER">
+			<Text>STAD IN OPSTAND</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISLOYAL_CITY_NAME_LABEL">
+			<Text>Naam van de stad:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISLOYAL_CITY_POPULATION_LABEL">
+			<Text>Bevolking:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISLOYAL_CITY_DISTRICTS_LABEL">
+			<Text>Aantal aanwezige wijken:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISLOYAL_CITY_CHOOSER_KEEP_BUTTON_LABEL">
+			<Text>Houd stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISLOYAL_CITY_CHOOSER_KEEP_EXPLANATION">
+			<Text>Houd deze stad. Je kunt er het best een [ICON_Governor] gouverneur plaatsen om de loyaliteit van deze nieuwe burgers in je rijk te versterken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISLOYAL_CITY_CHOOSER_REFUSE_BUTTON_LABEL">
+			<Text>Weiger stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISLOYAL_CITY_CHOOSER_REFUSE_EXPLANATION">
+			<Text>Weiger deze stad in je rijk op te nemen. Het blijft een Vrije Stad.[NEWLINE][NEWLINE]Deze stad wordt immuun voor loyaliteitsdruk van jouw steden en gouverneurs en zal niet nogmaals vragen zich bij je beschaving aan te sluiten. Een andere beschaving kan de stad nog wel voor zich winnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_YIELD_FROM_LOYALTY_TOOLTIP">
+			<Text>{Value : number +#;-#}% ({ActualValue : number +#.#;-#.#}) van {1_LoyaltyLevelName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_YIELD_MODIFIER_PER_GOVERNOR_TITLE_TOOLTIP">
+			<Text>{Value : number +#;-#}% ({ActualValue : number +#.#;-#.#}) van Hwarang ([ICON_Governor] gouverneur met {1} {1 : plural 1?promotie; other?promoties;})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_LEVEL_3_NAME">
+			<Text>Loyaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_LEVEL_2_NAME">
+			<Text>Wankelende loyaliteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_LEVEL_1_NAME">
+			<Text>Niet loyaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_LEVEL_0_NAME">
+			<Text>Onrust</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_LEVEL_3_DESCRIPTION">
+			<Text>De burgers zijn loyaal aan je beschaving</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_LEVEL_2_DESCRIPTION">
+			<Text>De loyaliteit van de burgers aan je beschaving wankelt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_LEVEL_1_DESCRIPTION">
+			<Text>De burgers zijn niet loyaal aan je beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_LEVEL_0_DESCRIPTION">
+			<Text>Er heerst onrust onder de burgers.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GLORY_SCORE_BREAKDOWN">
+			<Text>{1_Icon}({2_Score}/{3_threshold})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_AMBER_NAME">
+			<Text>Barnsteen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_OLIVES_NAME">
+			<Text>Olijven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RESOURCE_TURTLES_NAME">
+			<Text>Schildpadden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_POPULATION_GRAPH_TOOLTIP">
+			<Text>{1_Amount} {2_CivName} {1_Amount : plural 1?burger; other?burgers;}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_LOYALTY">
+			<Text>{1_LoyaltyAmount} loyaliteit ({2_LoyaltyPerTurn : number +#.#;-#.#} per beurt)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_FULL_LOYALTY">
+			<Text>Volledige loyaliteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_GAINING_LOYALTY">
+			<Text>Volledige loyaliteit over {1_Turns} {1_Turns : plural 1?beurt; other?beurten;}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_LOSING_LOYALTY">
+			<Text>Opstand over {1_Turns} {1_Turns : plural 1?beurt; other?beurten;}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_GET_UNIT_PRODUCTION_MODIFIER">
+			<Text>{Value : number +#.#;-#.#}% voor eenheden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_GET_BUILDING_PRODUCTION_MODIFIER">
+			<Text>{Value : number +#.#;-#.#}% voor gebouwen en wonderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_GET_BUILDING_NON_WONDER_PRODUCTION_MODIFIER">
+			<Text>{Value : number +#.#;-#.#}% voor gebouwen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_STABLE_LOYALTY">
+			<Text>De loyaliteit van de burgers verandert niet</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_CULTURAL_EFFECT">
+			<Text>Geen positieve of negatieve effecten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CIVICS_TREE_AWARD_GOVERNOR">
+			<Text>Levert 1 [Icon_Governor] gouverneurstitel op</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_LAUNCHBAR_HISTORIAN_BUTTON">
+			<Text>Tijdlijn van de geschiedenis[NEWLINE][NEWLINE]Bekijk de tijdlijn met de historische momenten van je beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_CULTURE_TOOLTIP">
+			<Text>Loyaliteit en gouverneurs</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_GOVERNOR_ESTABLISHED">
+			<Text>Gevestigd in stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_GOVERNOR_ASSIGNED_SPECIFIC">
+			<Text>[ICON_Governor] Gouverneur {1_GovernorName} toegewezen aan stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_GOVERNOR_ESTABLISHED_SPECIFIC">
+			<Text>[ICON_Governor] Gouverneur {1_GovernorName} gevestigd in stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_NO_GOVERNOR">
+			<Text>Geen [ICON_Governor] gouverneur toegewezen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_NO_GOVERNOR_EFFECT">
+			<Text>...</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_GOVERNOR_TURNS">
+			<Text>{1_num} {1_Num : plural 1?beurt; other?beurten;}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_GOLD_FROM_POPULATION">
+			<Text>{Value : number +#.#;-#.#} van extra belastingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_STATUS_LOYAL">
+			<Text>[COLOR_GREEN]Loyaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_STATUS_DISLOYAL">
+			<Text>[COLOR_RED]Niet loyaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_PER_TURN_STATUS_GAINING">
+			<Text>[COLOR_GREEN][ICON_PressureUp] Stijgend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_PER_TURN_STATUS_STABLE">
+			<Text>Stabiel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_PER_TURN_STATUS_LOSING">
+			<Text>[COLOR_RED][ICON_PressureDown] Dalend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_EFFECT_NONE">
+			<Text>Deze stad is loyaal aan jou en er zijn geen nadelige effecten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_EFFECT_DANGER_OF_REBELLION_TO_PLAYER">
+			<Text>[COLOR_RED]Als de loyaliteit tot 0 daalt, komt de stad in opstand en sluit deze zich aan bij {1_PlayerName}, die hier de meeste loyaliteit heeft opgebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_EFFECT_DANGER_OF_REBELLION_TIED_PLAYERS">
+			<Text>[COLOR_RED]Als de loyaliteit tot 0 daalt, komt de stad in opstand en sluit deze zich aan bij de andere beschaving die hier de meeste loyaliteit heeft opgebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_GROWTH_AND_YIELD_EFFECTS_TEXT">
+			<Text>De groei van de stad staat op {1_GrowthReduction}%[NEWLINE]De opbrengsten van de stad zijn verlaagd met {2_YieldPercentage}%</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_PARTICIPANTS">
+			<Text>DEELNEMERS:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_PENDING">
+			<Text>In afwachting: {1_TypeEmergency}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_ONGOING">
+			<Text>Lopend: {1_TypeEmergency}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_COMPLETED">
+			<Text>Voltooid: {1_TypeEmergency}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET">
+			<Text>Doelwit: {1_Target}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_YOU_ARE_TARGET">
+			<Text>Jij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_JOIN">
+			<Text>Accepteer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_REJECT">
+			<Text>Weiger</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TURNS_REMAINING">
+			<Text>Nog [ICON_Turn] {1_Turns : plural 1?{1_Turns} beurt; other?{1_Turns} beurten;}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_NO_TURNS_REMAINING">
+			<Text>Eindigt [ICON_Turn] deze beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TURNS_OVER">
+			<Text>Noodsituatie beëindigd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_BUFFS_EXPLANATION">
+			<Text>Tijdens deze noodsituatie:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_REWARDS_EXPLANATION">
+			<Text>Als de leden slagen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET_REWARDS_EXPLANATION">
+			<Text>Als de leden falen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBERS_HAVE_WON_REWARDS">
+			<Text>Door de overwinning van de leden:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET_HAS_WON_REWARDS">
+			<Text>Door de overwinning van het doelwit:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_COMPLETE_THESE_GOALS">
+			<Text>Voltooi deze doelen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_PENDING_EXPLANATION">
+			<Text>Je kunt deelnemen aan een noodsituatie tegen dit doelwit.[NEWLINE]{1_GoalsExplanation}[NEWLINE]Bij succes word je beloond. Bij een mislukking wordt het doelwit sterker. Je moet deze noodsituatie accepteren of weigeren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_PENDING_EXPLANATION_DEFENDER">
+			<Text>Er is een noodsituatie tegen je uitgeroepen![NEWLINE]{1_GoalsExplanation}[NEWLINE]Als je voorkomt dat de leden deze doelen halen, word je beloond. Lukt dat niet, dan worden de leden sterker.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_PENDING_SHORT_DESCRIPTION">
+			<Text>IN AFWACHTING: ACCEPTEER OF WEIGER</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_COMPLETE_MEMBERS_WIN">
+			<Text>De leden hebben gewonnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_COMPLETE_TARGET_WIN">
+			<Text>Het doelwit heeft gewonnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_GOLD_REWARD">
+			<Text>De leden verdelen een pot van {1_Amount} [ICON_Gold] goud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET_GOLD_REWARD">
+			<Text>Het doelwit krijgt [ICON_Gold] {1_Amount} goud per lid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET_BUFF_DESCRIPTION_IDENTITY_IN_CITY">
+			<Text>Het doelwit krijgt +20 loyaliteit per beurt in de betreffende stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_TENTATIVE_CAPTURE_CITIES">
+			<Text>Wie deelneemt aan de noodsituatie, moet binnen [ICON_Turn] {Turns} beurten bepaalde steden van {TargetName} veroveren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_TENTATIVE_CAPTURE_SPECIFIC_CITY">
+			<Text>Wie deelneemt aan de noodsituatie, moet binnen [ICON_Turn] {Turns} beurten {CityName} op {TargetName} veroveren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_CAPTURE_CITIES">
+			<Text>De leden van de noodsituatie moeten bepaalde steden van {TargetName} veroveren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_CAPTURE_SPECIFIC_CITY">
+			<Text>De leden van de noodsituatie moeten {CityName} op {TargetName} veroveren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_SHORT_CAPTURE_CITIES">
+			<Text>Verover {1_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_SHORT_CAPTURE_CITIES_DEFENSE">
+			<Text>Verdedig {1_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_SHORT_LIBERATE_CITY_DEFENSE">
+			<Text>Verdedig {1_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_LIST_CAPTURE_CITY_DEFENSE">
+			<Text>Verdedig {1_CityName} tot het einde van de noodsituatie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_LIST_LIBERATE_CITY_DEFENSE">
+			<Text>Verdedig {1_CityName} tot het einde van de noodsituatie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_LIST_CAPTURE_CITIES">
+			<Text>Verover {1_CityName} voor het einde van de noodsituatie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_TENTATIVE_UNCONVERT_CITY">
+			<Text>Wie deelneemt aan de noodsituatie, moet voorkomen dat {CityName} gedurende {HalfTurns} van de volgende [ICON_Turn] {Turns} beurten de religie van {TargetName} volgt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_UNCONVERT_CITY">
+			<Text>De leden van de noodsituatie moeten voorkomen dat {CityName} gedurende [ICON_Turn] {HalfTurns} beurten de religie van {TargetName} volgt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_SHORT_UNCONVERT_CITY">
+			<Text>Bestrijd {NewReligion}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_SHORT_UNCONVERT_CITY_DEFENSE">
+			<Text>Verdedig {NewReligion}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_LIST_UNCONVERT_CITY_DEFENSE">
+			<Text>Maak {NewReligion} de dominante religie in {1_CityName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_LIST_UNCONVERT_CITY">
+			<Text>Voorkom dat {NewReligion} de dominante religie in {1_CityName} is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_TENTATIVE_LIBERATE_CITY">
+			<Text>Wie deelneemt aan de noodsituatie, moet {CityName} binnen [ICON_Turn] {Turns} beurten bevrijden van de heerschappij van {TargetName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_LIBERATE_CITY">
+			<Text>De leden van de noodsituatie moeten {CityName} bevrijden van {TargetName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_SHORT_LIBERATE_CITY">
+			<Text>Bevrijd {1_CityName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_LIST_LIBERATE_CITY">
+			<Text>Bevrijd {1_CityName} voor het einde van de noodsituatie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_NAME_MILITARY">
+			<Text>Militaire noodsituatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_FLAVOR_MILITARY">
+			<Text>"Als we niet eensgezind zijn, treft het lot van deze ene stad ons op den duur allemaal."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_MILITARY">
+			<Text>{TargetName} behoort al tot de top van de wereldbeschavingen en heeft {OldCityName} veroverd. Het ongeremde succes van {TargetName} baart grote zorgen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_EXTRA_EFFECTS_MILITARY">
+			<Text>Daarnaast hebben alle leden onderling vrede, open grenzen en gedeeld zicht. Alle leden verklaren het doelwit de oorlog.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_EXTRA_EFFECTS_NUCLEAR">
+			<Text>Daarnaast hebben alle leden onderling vrede, open grenzen en gedeeld zicht. Alle leden verklaren het doelwit de oorlog.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_EXTRA_EFFECTS_BACKSTAB">
+			<Text>Daarnaast hebben alle leden onderling vrede, open grenzen en gedeeld zicht. Alle leden verklaren het doelwit de oorlog.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_BUFF_DESCRIPTION_MILITARY_MOVEMENT">
+			<Text>Eenheden van leden krijgen +1 [ICON_Movement] verplaatsing in het gebied van het doelwit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_BUFF_DESCRIPTION_MILITARY_COMBAT_STRENGTH">
+			<Text>Eenheden van het doelwit hebben -2 [ICON_Strength] gevechtskracht in gevechten met eenheden van leden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_REWARD_DESCRIPTION_MILITARY_INCREASED_HEALING">
+			<Text>Eenheden van leden krijgen +5 genezing in het gebied van het doelwit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET_REWARD_DESCRIPTION_MILITARY_CITY_STRIKE">
+			<Text>Het doelwit krijgt +2 [ICON_Strength] gevechtskracht bij een stadsaanval op een eenheid van een lid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_BUFF_DESCRIPTION_SETTLEMENT_MOVEMENT">
+			<Text>Eenheden van leden krijgen +1 [ICON_Movement] verplaatsing.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET_BUFF_DESCRIPTION_SETTLEMENT_MOVEMENT">
+			<Text>Eenheden van het doelwit krijgen +1 [ICON_Movement] verplaatsing.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_REWARD_DESCRIPTION_SETTLEMENT_GOLD_PER_TURN">
+			<Text>Leden krijgen +1 goud per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET_REWARD_DESCRIPTION_SETTLEMENT_GOLD_PER_TURN">
+			<Text>Het doelwit krijgt +1 goud per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_NAME_CITY_STATE">
+			<Text>Stadstaatnoodsituatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_FLAVOR_CITY_STATE">
+			<Text>"Wij respecteren de onafhankelijkheid van stadstaten en zullen niet wegkijken bij deze verovering."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_CITY_STATE">
+			<Text>{TargetName} heeft {OldCityName} veroverd. De verovering van {OldCityName} baart grote zorgen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_EXTRA_EFFECTS_CITY_STATE">
+			<Text>Alle leden hebben onderling vrede, open grenzen en gedeeld zicht. Alle leden verklaren het doelwit de oorlog.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_REWARD_DESCRIPTION_CITY_STATE_GOLD_PER_ENVOY">
+			<Text>Leden krijgen +1 [ICON_Gold] goud per beurt voor elk van hun [ICON_Envoy] gezanten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET_REWARD_DESCRIPTION_CITY_STATE_GOLD_FOR_TRADE_ROUTES">
+			<Text>[ICON_TradeRoute] Handelsroutes van het doelwit naar stadstaten leveren +2 [ICON_Gold] goud per beurt op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_NAME_RELIGIOUS">
+			<Text>Religieuze noodsituatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_FLAVOR_RELIGIOUS">
+			<Text>"De kreten van de gelovigen stijgen op naar de hemel, en op aarde worden wij bewogen tot rechtvaardige woede."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_RELIGIOUS">
+			<Text>{TargetName} heeft {OldCityName}, de Heilige Stad van {OldReligion}, bekeerd tot {NewReligion}. Het lijkt erop dat {TargetName} niet vreedzaam wil samenleven met de andere grote wereldreligies.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_REWARD_DESCRIPTION_RELIGIOUS_RELICS">
+			<Text>Elk lid krijgt een relikwie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET_REWARD_DESCRIPTION_RELIGIOUS_PRESSURE">
+			<Text>De religie van het doelwit geeft een golf van druk in alle nabije steden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_NAME_SPYING">
+			<Text>Spionagenoodsituatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_SPYING">
+			<Text>Iedereen spioneert, maar deze is betrapt! Laten we daar iets aan doen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_GOAL_SPYING">
+			<Text>Neem een spion van het doelwit gevangen met Zet val in een stad waar het doelwit een operatie uitvoert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_BUFF_DESCRIPTION_SPYING_ACTION">
+			<Text>Spionnen van leden krijgen een nieuwe actie in steden van leden: Zet val. Als een spion van het doelwit een operatie in deze stad probeert, loopt die in de val.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_REWARD_DESCRIPTION_SPYING_SPY_KILLER">
+			<Text>De gevangen spion wordt gedood.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_REWARD_DESCRIPTION_SPYING_FORTITUDE">
+			<Text>Het wordt moeilijker voor het doelwit om spionageoperaties in steden van leden te voltooien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET_REWARD_DESCRIPTION_SPYING_FREE_SPY">
+			<Text>Het doelwit krijgt 1 extra spion.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_NAME_NUCLEAR">
+			<Text>Nucleaire noodsituatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_FLAVOR_NUCLEAR">
+			<Text>"Afschuwelijke krachten, gebruikt voor afschuwelijke doeleinden. Dit nooit weer!"</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_NUCLEAR">
+			<Text>{TargetName} heeft het machtigste wapen ter wereld gebruikt en de nucleaire geest is uit de fles. Is ons einde nabij?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_BUFF_DESCRIPTION_NUCLEAR_MOVEMENT">
+			<Text>Eenheden van leden krijgen +1 [ICON_Movement] verplaatsing in het gebied van het doelwit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_BUFF_DESCRIPTION_BACKSTAB_MOVEMENT">
+			<Text>Eenheden van leden krijgen +1 [ICON_Movement] verplaatsing in het gebied van het doelwit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_BUFF_DESCRIPTION_NUCLEAR_COMBAT_STRENGTH">
+			<Text>Eenheden van het doelwit hebben -2 [ICON_Strength] gevechtskracht in gevechten met eenheden van leden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_REWARD_DESCRIPTION_NUCLEAR_COMBAT_STRENGTH">
+			<Text>Eenheden van het doelwit hebben -3 [ICON_Strength] gevechtskracht in gevechten met eenheden van leden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_BUFF_DESCRIPTION_BACKSTAB_COMBAT_STRENGTH">
+			<Text>Eenheden van het doelwit hebben -3 [ICON_Strength] gevechtskracht in gevechten met eenheden van leden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_REWARD_DESCRIPTION_MILITARY_COMBAT_STRENGTH">
+			<Text>Eenheden van het doelwit hebben -3 [ICON_Strength] gevechtskracht in gevechten met eenheden van leden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET_REWARD_DESCRIPTION_NUCLEAR_CULTURE_SCARE">
+			<Text>Steden van leden oefenen één loyaliteitsdruk minder uit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_NAME_BACKSTAB">
+			<Text>Verraadnoodsituatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_FLAVOR_BACKSTAB">
+			<Text>"Een open, eerlijke oorlog is toch minder verfoeilijk dan deze bedrieglijke diplomatie."</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_DESCRIPTION_BACKSTAB">
+			<Text>{TargetName} heeft verraderlijk toegeslagen en de oorlog verklaard aan {OldPlayerName}, een oude vriend! Het lijkt erop dat niemand veilig is voor de agressie van {TargetName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_BUFF_DESCRIPTION_BACKSTAB_CANCEL_TRADE_ROUTES">
+			<Text>Alle handelsroutes tussen de leden en het doelwit worden geannuleerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_MEMBER_BUFF_DESCRIPTION_BACKSTAB_TRADING">
+			<Text>Alle handelsroutes tussen leden leveren +2 [ICON_Production] productie op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TARGET_REWARD_DESCRIPTION_MILITARY_WAR_WEARINESS">
+			<Text>Het doelwit krijgt minder oorlogsmoeheid in een oorlog met leden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EMERGENCY_TAB_COMPLETED">
+			<Text>Voltooid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_SPY_FABRICATE_SCANDAL_DESCRIPTION">
+			<Text>Verzin een schandaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_SPY_FOMENT_UNREST_DESCRIPTION">
+			<Text>Stook onrust</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_SPY_NEUTRALIZE_GOVERNOR_DESCRIPTION">
+			<Text>Schakel gouverneur uit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_FABRIRCATE_SCANDAL_REWARD">
+			<Text>verwijderen van vijandelijke gezanten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_FOMENT_UNREST_REWARD">
+			<Text>verlagen van hun loyaliteit en verhogen van de onze</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_NEUTRALIZE_GOVERNOR_REWARD">
+			<Text>uitschakelen van de vijandelijke [ICON_Governor] gouverneur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_FABRICATE_SCANDAL">
+			<Text>Laat de grootste concurrenten {1_EnvoyString} verliezen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_FOMENT_UNREST">
+			<Text>Verlaag vijandelijke loyaliteit met {1_LoyaltyString}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_NEUTRALIZE_GOVERNOR">
+			<Text>Schakel de vijandelijke [ICON_Governor] gouverneur uit gedurende {1_TurnString}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_FABRICATE_SCANDAL_ESTIMATE">
+			<Text>{1_Amount} [ICON_Envoy] gezanten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_FOMENT_UNREST_ESTIMATE">
+			<Text>{1_Amount}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_NEUTRALIZE_GOVERNOR_ESTIMATE">
+			<Text>{1_Amount} beurten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPY_SMEAR_CAMPAIGN_NAME">
+			<Text>Lastercampagne</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPY_COVERT_ACTION_NAME">
+			<Text>Geheime actie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPY_LICENSE_TO_KILL_NAME">
+			<Text>Vergunning om te doden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPY_SMEAR_CAMPAIGN_DESCRIPTION">
+			<Text>Verzin een schandaal alsof je ervaring 2 niveaus hoger ligt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPY_COVERT_ACTION_DESCRIPTION">
+			<Text>Stook onrust alsof je ervaring 2 niveaus hoger ligt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROMOTION_SPY_LICENSE_TO_KILL_DESCRIPTION">
+			<Text>Schakel een gouverneur uit alsof je ervaring 2 niveaus hoger ligt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_BROKEN_PLEDGE">
+			<Text>Brak een belofte om troepen van hun grens weg te halen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_KEPT_PLEDGE">
+			<Text>Kwam een belofte na om troepen van hun grens weg te halen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_NO_PLEDGE">
+			<Text>Besloot niet te beloven troepen weg te halen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_PARADROP_DESCRIPTION">
+			<Text>Parachutelanding</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_PARADROP_FAILURE_IN_ZOC">
+			<Text>In vijandelijke controlezone</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_PARADROP_FAILURE_FRIENDLY_TERRITORY">
+			<Text>Moet zich in bevriend gebied bevinden of grenzen aan een landingsbaan of vliegveld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_PARADROP_FAILURE_REQUIRES_FULL_MOVEMENT">
+			<Text>Vereist volledige verplaatsing</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_PROJECT_PRODUCTION_DESCRIPTION">
+			<Text>Voeg [ICON_Production] productie toe aan een project. Slechts één keer per stad per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_PRIORITY_TARGET_DESCRIPTION">
+			<Text>Prioritair doelwit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_IDENTITY_PRESSURE">
+			<Text>Loyaliteit per beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_DETAILS_TURNS_TO_ESTABLISH">
+			<Text>Beurten tot vestiging</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_IDENTITY_PRESSURE_TOOLTIP">
+			<Text>De hoeveelheid loyaliteit per beurt jegens je beschaving die deze gouverneur de stad geeft.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_TRANSITION_STRENGTH">
+			<Text>Vestigingssnelheid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_TRANSITION_STRENGTH_TOOLTIP">
+			<Text>De snelheid waarmee deze gouverneur zich in een stad vestigt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_ASSIGN_GOVERNOR_TO">
+			<Text>Wijs gouverneur toe aan...</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_SELECT_A_CITY">
+			<Text>Selecteer een stad...</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_NO_PREVIOUS_GOVERNOR">
+			<Text>Geen vorige gouverneur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_TURNS_TO_ESTABLISH">
+			<Text>Aantal beurten tot de gouverneur gevestigd is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_SKILL_TREE">
+			<Text>Vaardighedenboom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_BUTTON_ASSIGN_GOVERNOR">
+			<Text>Wijs toe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_BUTTON_REASSIGN_GOVERNOR">
+			<Text>Wijs opnieuw toe</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_ABILITIES">
+			<Text>VAARDIGHEDEN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_GOVERNOR_ABILITIES">
+			<Text>VAARDIGHEDEN VAN GOUVERNEUR</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_GOVERNOR_ABILITIES_SUBTEXT">
+			<Text>Besteed gouverneurstitels aan promoties</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_GOVERNOR_TITLES">
+			<Text>Gouverneurstitels: {1_PointsAvailable}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_GOVERNOR_TITLES_AVAILABLE">
+			<Text>GOUVERNEURSTITELS BESCHIKBAAR: {1_PointsAvailable}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_GOVERNOR_TITLES_SPENT">
+			<Text>BESTEED: {1_PointsSpent}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HISTORY_TIMELINE_TITLE">
+			<Text>Geschiedenis van {1_PlayerCiv}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HISTORY_NEW_MOMENT">
+			<Text>{1_PlayerCiv} schrijft geschiedenis</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HISTORY_MOMENT_EFFECTS">
+			<Text>{1_MomentDate}    \|    Beurt {2_MomentTurn}    \|    {3_MomentScore} tijdperkscore</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HISTORY_MOMENT_EFFECTS_NO_SCORE">
+			<Text>{1_MomentDate}    \|    Beurt {2_MomentTurn}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_LOYALTY_PERCENTAGE">
+			<Text>Loyaliteit: {1_CurrentLoyalty}/{2_MaxLoyalty} ({3_LoyaltyIcon}{4_LoyaltyPerTurn})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_POSITIVE_PRESSURE">
+			<Text>+{1_Value}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_MY_CITIES_PRESSURE_TOOLTIP">
+			<Text>[ICON_Citizen] Burgers van de eigenaar binnen 9 gebiedsdelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_THEIR_CITIES_PRESSURE_TOOLTIP">
+			<Text>[ICON_Citizen] Burgers van andere beschavingen binnen 9 gebiedsdelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_OTHER_PRESSURE_TOOLTIP">
+			<Text>Andere effecten hier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_CITY_STATES_PRESSURE_TOOLTIP">
+			<Text>Basiskracht als stadstaat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_FREE_CITIES_PRESSURE_TOOLTIP">
+			<Text>Basiskracht als Vrije Stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_POPULATION_PRESSURE_TOOLTIP_MAJOR_CIVS">
+			<Text>Varieert van +20 tot -20, op basis van de vergelijking tussen de druk van nabije [ICON_Citizen] burgers van de eigenaar van de stad en die van nabije [ICON_Citizen] burgers van een andere beschaving.[NEWLINE][ICON_Bullet]Normaal 1 druk per [ICON_Citizen] burger[NEWLINE][ICON_BULLET]Verhoogd in de [ICON_Capital] hoofdstad[NEWLINE][ICON_BULLET]Kan worden beïnvloed door Gouden Eeuwen, Donkere Eeuwen en het stadsproject Brood en spelen[NEWLINE][ICON_BULLET]Geldt ook voor andere steden binnen 9 gebiedsdelen, maar is 10% minder effectief per gebiedsdeel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_IDENTITY_POPULATION_PRESSURE_TOOLTIP_MINOR_CIVS">
+			<Text>Varieert van +20 tot -20, op basis van de vergelijking tussen de druk van nabije [ICON_Citizen] burgers van de eigenaar van de stad en die van nabije [ICON_Citizen] burgers van een andere beschaving.[NEWLINE][ICON_Bullet]Normaal 1 druk per [ICON_Citizen] burger[NEWLINE][ICON_BULLET]Verhoogd in de [ICON_Capital] hoofdstad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_BOOST_DEDICATION_NOTIFICATION">
+			<Text>Je hebt een [ICON_TechBoosted] Eureka behaald.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_BOOST_DEDICATION_NOTIFICATION">
+			<Text>Je hebt een [ICON_CivicBoosted] inspiratie behaald.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RELIGIOUS_CONVERSION_DEDICATION_NOTIFICATION">
+			<Text>Je hebt voor het eerst een stad bekeerd tot de door jou gestichte religie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_COMPLETION_DEDICATION_NOTIFICATION">
+			<Text>Je hebt een nieuwe wijk gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TRADE_ROUTE_DEDICATION_NOTIFICATION">
+			<Text>Je hebt een [ICON_TradeRoute] handelsroute voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_DISCOVERY_DEDICATION_NOTIFICATION">
+			<Text>Je hebt een nieuw continent of natuurwonder ontdekt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CORPS_KILL_DEDICATION_NOTIFICATION">
+			<Text>Je hebt een korps vernietigd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ARMY_KILL_DEDICATION_NOTIFICATION">
+			<Text>Je hebt een leger vernietigd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NAVAL_UNIT_KILL_DEDICATION_NOTIFICATION">
+			<Text>Je hebt een niet-barbaarse zeevarende eenheid vernietigd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SCIENCE_BUILDING_DEDICATION_NOTIFICATION">
+			<Text>Je hebt een gebouw gebouwd dat [ICON_Science] wetenschap als basisopbrengst levert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURE_BUILDING_DEDICATION_NOTIFICATION">
+			<Text>Je hebt een gebouw gebouwd met een plaats voor een Groots Werk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_INDUSTRIAL_BUILDING_DEDICATION_NOTIFICATION">
+			<Text>Je hebt een gebouw uit het industriële tijdperk of later gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_AERODROME_BUILDING_DEDICATION_NOTIFICATION">
+			<Text>Je hebt een gebouw op het vliegveld gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SPY_MISSION_DEDICATION_NOTIFICATION">
+			<Text>Je hebt met succes een offensieve spionageoperatie voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ARTIFACT_EXTRACTION_DEDICATION_NOTIFICATION">
+			<Text>Je hebt een [ICON_GreatWork_Artifact] artefact opgegraven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_EARNED_NOTIFICATION">
+			<Text>Je hebt een [ICON_GreatPerson] Belangrijk Persoon verdiend.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CATEGORY_ERA_SCORE_NAME">
+			<Text>Tijdperkscore</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_SCORE_LEADERBOARD_TITLE">
+			<Text>Tijdperkscore</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_STATE_PANEL_HAS_AMBASSADOR_TOOLTIP">
+			<Text>Beschavingen die hun [ICON_Governor] gouverneur (Diplomaat) aan deze stadstaat hebben toegewezen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_STATE_PANEL_HAS_AMBASSADOR_TOOLTIP_ENTRY">
+			<Text>[NEWLINE][ICON_Bullet]{1_CivName} ({2_PlayerName})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_BANNER_HAS_AMBASSADOR_TOOLTIP_ENTRY_LIMITED">
+			<Text>[NEWLINE][ICON_Bullet]{1_CivName} ({2_PlayerName})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_STATE_PANEL_HAS_AMBASSADOR_TOOLTIP_ENTRY_UNMET">
+			<Text>[NEWLINE][ICON_Bullet]{1_CivName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_STATE_PANEL_CIV_AMBASSADOR_TOOLTIP">
+			<Text>{1_CivName} heeft een Diplomaat aan deze stadstaat toegewezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_BANNER_HAS_AMBASSADOR_TOOLTIP_ENTRY_FULL">
+			<Text>[NEWLINE][ICON_Bullet]{1_CivName} ({2_PlayerName}) - {3_EstablishInfo}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_NEW_FEATURES">
+			<Text>Nieuwe functies</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_NEW_FEATURES_TOOLTIP">
+			<Text>Bekijk de nieuwe functies in de huidige uitbreiding.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_XP1_INTRO_NEXT">
+			<Text>Volgende</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_XP1_INTRO_PREVIOUS">
+			<Text>Vorige</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_XP1_INTRO_CONTINUE">
+			<Text>Doorgaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_XP_INTRO_HIDETHIS">
+			<Text>Niet meer tonen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_END_GAME_MENU_HISTORIAN_BUTTON">
+			<Text>Bekijk tijdlijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_END_GAME_MENU_EXPORT_HISTORIAN_BUTTON">
+			<Text>Exporteer tijdlijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_CITY_IS_LOYAL_TO_TT">
+			<Text>De stad is loyaal aan {1_CivName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_CITY_WILL_FALL_TO_TT">
+			<Text>De stad valt toe aan {1_CivName} zodra de loyaliteit 0 bereikt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_IS_RISING_BY_X_TT">
+			<Text>De loyaliteit aan {1_CivName} stijgt met {2_PointsPerTurn} {2_PointsPerTurn : plural 1?punt; other?punten;} per beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_IS_DROPPING_BY_X_TT">
+			<Text>De loyaliteit aan {1_CivName} daalt met {2_PointsPerTurn} {2_PointsPerTurn : plural 1?punt; other?punten;} per beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_IS_NOT_CHANGING_TT">
+			<Text>De loyaliteit aan {1_CivName} verandert volgende beurt niet</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_STATUS_TT">
+			<Text>{1_LoyaltyIcon} LOYALITEIT {2_CurrentLoyalty}/{3_MaxLoyalty}[NEWLINE]Status: {4_LoyaltyStatus}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_TREE_ALLIANCE_TT">
+			<Text>Onderzoek dezelfde technologie als je onderzoeksbondgenoot om elke beurt een [ICON_Science] wetenschapsbonus te houden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_TREE_ALLIANCE_BONUS_TT">
+			<Text>Je ontvangt de wetenschapsbonus van een onderzoeksbondgenootschap van niveau 3.[NEWLINE]Door dezelfde technologie te onderzoeken als je onderzoeksbondgenoot houd je elke beurt een [ICON_Science] wetenschapsbonus.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_MAX_LOYALTY_TT">
+			<Text>De stad is volledig loyaal en wint loyaliteit per beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_NO_CHANGE_TT">
+			<Text>Geen verandering</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_RISING_LOYALTY_TT">
+			<Text>Stijgt met {1_LoyaltyPerTurn}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOYALTY_FALLING_LOYALTY_TT">
+			<Text>Daalt met {1_LoyaltyPerTurn}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_ERASCORE_NAME">
+			<Text>Tijdperkscore per beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_GOVERNORS_NAME">
+			<Text>Totaal aantal gouverneurs</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPLAYDATASET_GOVERNORTITLES_NAME">
+			<Text>Totaal aantal gouverneurstitels</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_FILTER_DARK">
+			<Text>Donker</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_FISHERY_NAME">
+			<Text>Visserij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_FISHERY_DESCRIPTION">
+			<Text>Een unieke landverbetering van de [ICON_Governor] gouverneur, die kan worden gebouwd in een stad met een Landmeter met de promotie Aquacultuur. Levert 1 [ICON_Food] voedsel op en nog eens +1 [ICON_Food] voedsel als deze grenst aan een hulpbron op zee. Moet op een kustgebiedsdeel worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_CITY_PARK_NAME">
+			<Text>Stadspark</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_CITY_PARK_DESCRIPTION">
+			<Text>Een unieke landverbetering van de [ICON_Governor] gouverneur, die kan worden gebouwd in een stad met een Landmeter met de promotie Parken en recreatie. Levert 2 aantrekkingskracht en 1 [ICON_Culture] cultuur op. +1 [ICON_Amenities] voorziening indien grenzend aan water. Kan niet grenzen aan een ander stadspark.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NOT_ABLE_TO_DECLARE_SURPRISE_WAR">
+			<Text>Je beschaving mag geen verrassingsoorlog verklaren; dit geldt ook voor oorlog aan een stadstaat.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_JERUSALEM_DESCRIPTION_EXPANSION">
+			<Text>Je steden met een Heilige Plaats oefenen druk uit alsof het Heilige Steden zijn (4x religieuze druk op alle steden binnen 10 gebiedsdelen).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_GOVERNOR_POINTS">
+			<Text>{1_Amount: number +#,###.#;-#,###.#} [ICON_STAT_GOVERNOR] gouverneurspunten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_GOVERNOR_POINTS_WITH_REQUIREMENT">
+			<Text>{1_Amount: number +#,###.#;-#,###.#} [ICON_STAT_GOVERNOR] gouverneurspunten (vereist {2_TechOrCivicName})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_REQUIRES_GOVERNMENT_TIER">
+			<Text>Vereist regeringsniveau: {1_GovernmentTier}</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

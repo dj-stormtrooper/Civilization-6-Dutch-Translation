@@ -20,7 +20,7 @@
 			<Text>Een wijk in je stad voor militaire faciliteiten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ENTERTAINMENT_COMPLEX_DESCRIPTION">
-			<Text>Een wijk in je stad die erop is gericht je volk gelukkig te houden door uitbreiding van [ICON_Amenities] voorzieningen.</Text>
+			<Text>Een wijk in je stad die je volk gelukkig houdt door meer [ICON_Amenities] voorzieningen te bieden. Kan niet worden gebouwd in een stad met een waterpark.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_THEATER_DESCRIPTION">
 			<Text>Een wijk in je stad voor culturele vestigingen.</Text>
@@ -80,7 +80,7 @@
 			<Text>Een wijk uniek voor Congo, alleen te bouwen in bos of regenwoud. Vervangt de woonwijk, maar is al eerder beschikbaar. Voorziet in +5 [ICON_Housing] huisvesting, +2 [ICON_Food] voedsel en +4 [ICON_Gold] goud, ongeacht aantrekkingskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_STREET_CARNIVAL_DESCRIPTION">
-			<Text>Een wijk uniek voor Brazilië. Vervangt de uitgaanscentrum en voorziet in +2 [ICON_Amenities] voorzieningen. Ontsluit ook het project carnaval, dat zorgt voor een bijkomstige +1 [ICON_Amenities] voorziening tijdens werk eraan en een verscheidenheid van [ICON_GreatPerson] Belangrijk Persoon-punten wanneer eenmaal voltooid.</Text>
+			<Text>Een wijk die uniek is voor Brazilië. Vervangt het uitgaanscentrum, geeft +2 [ICON_Amenities] voorzieningen en is goedkoper om te bouwen. Kan niet worden gebouwd in een stad met een Copacabana. Ontgrendelt ook het project Carnaval, dat tijdens de uitvoering nog eens +1 [ICON_Amenities] voorziening geeft en na voltooiing verschillende punten voor [ICON_GreatPerson] Belangrijke Personen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ROYAL_NAVY_DOCKYARD_DESCRIPTION">
 			<Text>Een wijk uniek voor Engeland voor zeevarende activiteit in je stad. Vervangt de havenwijk. Verwijdert ook de [ICON_Movement] verplaatsingsstraf voor inschepen en van boord gaan van en naar dit gebiedsdeel. Moet worden gebouwd aan kust op meer grenzend aan land.[NEWLINE][NEWLINE]+1 [ICON_Movement] verplaatsing voor alle zeevarende eenheden gebouwd in scheepswerf[NEWLINE]+2 [ICON_Gold] goud indien gebouwd op buitenlands continent[NEWLINE]+1 [ICON_TradeRoute] handelsroutecapaciteit</Text>
