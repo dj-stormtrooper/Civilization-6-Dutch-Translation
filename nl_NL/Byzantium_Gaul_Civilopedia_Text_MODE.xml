@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_CONTENT_TITLE">
+      <Text>Dramatische tijdperken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_WELCOME_TITLE">
+      <Text>Welkom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_WELCOME_PARA_1">
+      <Text>Bij het instellen van een spel kun je de modus Dramatische tijdperken inschakelen. De regels voor tijdperkscore veranderen, zodat spelers eerder de strijd aangaan en bijblijven met technologieën en ontplooiingen. [ICON_GLORY_SUPER_GOLDEN_AGE] Heroïsche Eeuwen en toewijdingen vervallen, en alleen in het eerste tijdperk kunnen spelers in een [ICON_GLORY_NORMAL_AGE] Normale Tijd zitten. Daarna krijgen ze een [ICON_GLORY_DARK_AGE] Donkere Eeuw of een [ICON_GLORY_GOLDEN_AGE] Gouden Eeuw, die allebei krachtiger zijn dan ooit. In een Donkere Eeuw kunnen steden zelfs Vrije Steden worden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_ERASCORE_TITLE">
+      <Text>Tijdperkscore</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_ERASCORE_PARA_1">
+      <Text>Spelers kunnen alleen een [ICON_GLORY_DARK_AGE] Donkere Eeuw of een [ICON_GLORY_GOLDEN_AGE] Gouden Eeuw krijgen. De drempel voor een Gouden Eeuw stijgt met 3 voor elke stad die de speler naast de [ICON_Capital] hoofdstad heeft. Een Gouden Eeuw verhoogt de drempel met 5, een Donkere Eeuw verlaagt hem met 10. Net als bij de regels zonder deze modus worden de drempels berekend en vastgezet als het spel een nieuw tijdperk ingaat, dus tijdens een tijdperk verschuift het doel niet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_ERASCORE_PARA_2">
+      <Text>Spelers kiezen geen toewijding meer als het spel een nieuw tijdperk ingaat. In plaats van tijdperkscore uit toewijdingen krijgen ze 1 tijdperkscore voor elke voltooide technologie of ontplooiing. Ook krijgen ze 1 tijdperkscore telkens als een van hun militaire eenheden wordt gepromoveerd, na de eerste promotie van die eenheid. Historische momenten leveren nog steeds tijdperkscore op. In plaats van bonussen uit toewijdingen krijgen spelers toegang tot speciaal en flexibeler sociaal beleid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_GOLDENAGES_TITLE">
+      <Text>Gouden Eeuwen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_GOLDENAGES_PARA_1">
+      <Text>Als je in het vorige tijdperk meer tijdperkscore hebt gehaald dan nodig is voor een [ICON_GLORY_GOLDEN_AGE] Gouden Eeuw, oefenen je burgers tijdens je Gouden Eeuw extra loyaliteitsdruk uit. Elk punt tijdperkscore geeft 5% meer druk van je burgers. Boven de 50% kun je nog steeds extra druk krijgen, maar steeds minder.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_GOLDENAGES_PARA_2">
+      <Text>Gouden Eeuwen geven toegang tot krachtig gouden beleid, dat je in regeringsplaatsen voor vrije keuze kunt zetten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_DARKAGES_TITLE">
+      <Text>Donkere Eeuwen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_DARKAGES_PARA_1">
+      <Text>[ICON_GLORY_DARK_AGE] Donkere Eeuwen geven toegang tot duister beleid, dat je in regeringsplaatsen voor vrije keuze kunt zetten. Dit beleid is krachtig, maar heeft een nadeel. Een deel is hetzelfde als in een gewoon spel, een ander deel is aangepast of helemaal nieuw.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_DARKAGES_PARA_2">
+      <Text>Bij het begin van een Donkere Eeuw komt ook meteen minstens 1 stad in opstand. Zulke steden worden Vrije Steden. Steden met de laagste loyaliteitsdruk van nabije bevriende steden lopen het meeste risico, en die liggen meestal aan de rand van je rijk. Je [ICON_Capital] hoofdstad is wel altijd veilig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_FREECITIES_TITLE">
+      <Text>Vrije Steden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_FREECITIES_PARA_1">
+      <Text>Hoeveel Vrije Steden er uit rijken in een Donkere Eeuw ontstaan, hangt af van de gekozen moeilijkheidsgraad. Bovendien kunnen Vrije Steden nu loyaliteitsdruk op andere steden en op elkaar uitoefenen, waardoor ze veel meer standhouden.[NEWLINE][ICON_BULLET]Kolonist: mens verliest 5% van de steden, AI 30%. 1x druk van Vrije Steden.[NEWLINE][ICON_BULLET]Opperhoofd: mens verliest 10% van de steden, AI 30%. 2x druk van Vrije Steden.[NEWLINE][ICON_BULLET]Krijgsheer: mens verliest 15% van de steden, AI 25%. 2,5x druk van Vrije Steden.[NEWLINE][ICON_BULLET]Prins: mens verliest 20% van de steden, AI 20%. 3x druk van Vrije Steden.[NEWLINE][ICON_BULLET]Koning: mens verliest 25% van de steden, AI 15%. 3,5x druk van Vrije Steden.[NEWLINE][ICON_BULLET]Keizer: mens verliest 30% van de steden, AI 15%. 4x druk van Vrije Steden.[NEWLINE][ICON_BULLET]Onsterfelijk: mens verliest 35% van de steden, AI 10%. 4,5x druk van Vrije Steden.[NEWLINE][ICON_BULLET]Godheid: mens verliest 40% van de steden, AI 10%. 5x druk van Vrije Steden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGEGROUP_GOLDENAGE_POLICIES_NAME">
+      <Text>Beleid voor Gouden Eeuwen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_EXODUS_OF_THE_EVANGELISTS_CHAPTER_HISTORY_PARA_1">
+      <Text>De grote bekeringsreligies kenden allemaal een moment waarop leerlingen de wijde wereld in trokken om het geloof te verspreiden. De christelijke apostelen trokken door het Romeinse Rijk en daarbuiten, de arhats van de Boeddha verspreidden hun religie door India en verder, en de islam liftte mee op een golf van militaire, diplomatieke en economische successen van Zuid-Azië tot Spanje.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_REFORM_THE_COINAGE_CHAPTER_HISTORY_PARA_1">
+      <Text>Munten zijn symbolen, meer waard dan het metaal erin. Of toch niet? Pogingen om munten een andere waarde te geven konden een rijk maken of breken, zeker omdat soldaten vaak in munten werden betaald en chagrijnig konden worden van goudgeverfd lood in plaats van het echte spul.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_HEARTBEAT_OF_STEAM_CHAPTER_HISTORY_PARA_1">
+      <Text>De industriële revolutie veranderde de verhouding tussen arbeid, technologie en industrie voorgoed. Klokken bepaalden de werktijden, stoomfabrieken deden het werk van honderden dieren en mensen, en arbeiders deden steeds vaker eenvoudig, eentonig, bijna machinaal werk. Meer dan ooit was technologie een doel op zich.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_TO_ARMS_CHAPTER_HISTORY_PARA_1">
+      <Text>Nationalisme, de “verbeelde gemeenschap” die het industriële tijdperk kenmerkt, vraagt ons om verwantschap te voelen met mensen die we nooit hebben ontmoet en nooit zullen ontmoeten, en om onszelf als deel van hun geschiedenis te zien. Vlaggen en vaandels, volksliederen en wervingsposters: ze roepen de soldaat allemaal op om te vechten en te sterven voor een abstractie. Genoeg gelezen, de trompet schalt!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_FREE_ENQUIRY_CHAPTER_HISTORY_PARA_1">
+      <Text>Kennis is macht, zo merkte de filosoof Michel Foucault op, en daarom is ze gevaarlijk. Samenlevingen die vrij onderzoek hoog in het vaandel hebben, gokken erop dat ze sterk genoeg zijn om de antwoorden te overleven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_MONUMENTALITY_CHAPTER_HISTORY_PARA_1">
+      <Text>Keizerlijke hoofdsteden als Sint-Petersburg, Istanbul, Peking en Washington D.C. moeten de bezoeker eraan herinneren dat het individu klein en tijdelijk is vergeleken met de nationale geschiedenis. Monumentaal zijn niet alleen de gebouwen zelf. Het gaat om een gevoel: de schaal van de bouwwerken toont de omvang van het rijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_WISH_YOU_WERE_HERE_CHAPTER_HISTORY_PARA_1">
+      <Text>Toerisme heeft altijd een rol gespeeld, als je pelgrims, plundertochten en handelsdelegaties ook meetelt. Maar met de opkomst van de georganiseerde toeristenindustrie in de 19e eeuw veranderde wat het betekende om voor je plezier op reis te gaan (en heimwee te hebben).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_SKY_AND_STARS_CHAPTER_HISTORY_PARA_1">
+      <Text>Legers vochten altijd om de hoogste grond, maar met de luchtvaart van de 20e eeuw hoorden daar ook vliegvelden bij en uiteindelijk lanceerplatforms voor raketten (die zowel mensen naar de maan konden brengen als kernkoppen op vijandelijke hoofdsteden konden laten vallen).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_MANDALA_STATE_CHAPTER_HISTORY_PARA_1">
+      <Text>In middeleeuws Zuid- en Zuidoost-Azië draaide staatsmanskunst vaak om het culturele aanzien van een centrum. De strijd werd er met spektakel gevoerd in plaats van met geweld, en de koning of koningin met het meest dramatische en kostbare vertoon kon grenssteden aan zijn of haar kant krijgen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_PRAETORIAN_GUARD_CHAPTER_HISTORY_PARA_1">
+      <Text>In het late West-Romeinse Rijk groeide de Praetoriaanse Garde, eerst een persoonlijke lijfwacht van de keizer, uit tot een politieke kracht, waardoor het leger zich met het politieke en sociale leven ging bemoeien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_SAKDINA_CHAPTER_HISTORY_PARA_1">
+      <Text>Sakdina, het feodale stelsel van middeleeuws Thailand, gaf iedereen een plaats in een hiërarchie van wederzijdse verplichtingen. Wie lager stond, kon gunsten vragen aan wie hoger stond, en die moest ze (binnen redelijke grenzen) verlenen. Zo waren alle lagen van de samenleving aan elkaar gebonden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CULTURE_INDUSTRY_CHAPTER_HISTORY_PARA_1">
+      <Text>Theodor Adorno's kritiek op massavermaak was dat het kunst niet langer zag als een verheven zoektocht naar expressie, maar alleen naar haar aantrekkingskracht op de massa keek. Hoe leeg Adorno de cultuurindustrie ook vond, ze probeerde wel meer burgers dan ooit aan het culturele leven te laten deelnemen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_POPULAR_FRONT_CHAPTER_HISTORY_PARA_1">
+      <Text>Tijdens de Koude Oorlog probeerden beide kampen hun bondgenoten ideologisch dichter naar zich toe te trekken. Staten als Oost-Duitsland en Vietnam werden onder druk gezet om hun bondgenootschap met de Sovjet-Unie te versterken (zoals Indonesië en Pakistan aan de andere kant met de VS), waardoor politieke blokken ontstonden die vaak als één stemden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_MILITARY_INDUSTRIAL_COMPLEX_CHAPTER_HISTORY_PARA_1">
+      <Text>De Amerikaanse president Dwight Eisenhower gebruikte de term “militair-industrieel complex” voor de nauwe banden tussen bedrijven en het leger. Het verschijnsel was niet uniek voor de VS en verwijst hier naar de nauwe banden tussen de zware industrie en de wapenwedloop.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_SOLDARITY_CHAPTER_HISTORY_PARA_1">
+      <Text>Tijdens de Koude Oorlog oefenden staten op allerlei manieren ideologische druk uit op hun buren. Denk aan propaganda-uitzendingen over de grens, uitgestrooide pamfletten, geheime ideologische cellen en natuurlijk de stroom hardrock en spijkerbroeken naar Oost-Europa. Dit soort “soft power” werd vaak op het hoogste niveau georganiseerd en had een enorme invloed op de uiteindelijke val van de Berlijnse Muur en de Sovjet-Unie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_SOFT_TARGETS_CHAPTER_HISTORY_PARA_1">
+      <Text>Een gedisciplineerd leger, dat niet zomaar plundert en rooft, is het kenmerk van een goed draaiende samenleving. Maar in een Donkere Eeuw kunnen de normen vervagen. In een leger dat zachte, burgerlijke doelen verkiest en buit als deel van de soldij ziet, jagen soldaten misschien liever op makkelijk mee te nemen buit dan op strategische doelen. Dat kan leiden tot meer schade aan steden en burgers, maar tot minder slagkracht in de oorlog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_SAMODERZHAVIYE_CHAPTER_HISTORY_PARA_1">
+      <Text>Samoderzjavië, autocratie, was een van de belangrijkste pijlers van het conservatieve denken in tsaristisch Rusland. Waar andere mogendheden experimenteerden met macht verdelen onder adviseurs of het volk, gold bij samoderzjavië wat de tsaar zei. En als de tsaar lui, onbekwaam of slecht geïnformeerd was, werd dat een probleem.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_DESPOTIC_PATERNALISM_CHAPTER_HISTORY_PARA_1">
+      <Text>Thak Chaloemtirana noemt Zuidoost-Azië in de Koude Oorlog de bakermat van een bijzonder soort “despotisch paternalisme”, waarbij de macht bij plaatselijke sterke mannen ligt en zelfstandig denken en handelen wordt beperkt. Denk aan Soeharto in Indonesië of Sarit in Thailand. Zo'n stelsel verstikt vrij onderzoek, maar het harde optreden van zulke despoten bracht tegenstemmen onder controle.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_DECENTRALIZATION_CHAPTER_HISTORY_PARA_1">
+      <Text>Bij een dreigende ineenstorting van de samenleving (zoals in een Donkere Eeuw) kozen sommige beschavingen voor streng bestuur vanuit het centrum, terwijl andere de buitengebieden steeds zelfstandiger lieten worden. Zo trokken inwoners van Constantinopel naar kleinere steden en boerderijen toen het Byzantijnse Rijk in verval raakte. Op die manier subsidieert het centrum de buitengebieden zwaar, als laatste poging om de harten van de burgers te behouden, tenminste tot het weer beter gaat.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

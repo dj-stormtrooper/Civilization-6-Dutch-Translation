@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MEGADISASTERS_CHAPTER_CONTENT_TITLE">
+      <Text>Apocalyps</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MEGADISASTERS_CHAPTER_WELCOME_TITLE">
+      <Text>Welkom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MEGADISASTERS_CHAPTER_WELCOME_PARA_1">
+      <Text>Bij het instellen van een spel kun je de Apocalypsmodus inschakelen. Die verandert de ernst van rampen, voegt een nieuwe competitie met score en een nieuwe eenheid toe en leidt uiteindelijk tot het einde van de wereld, als de planeet en haar beschavingen door kometen worden bestookt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MEGADISASTERS_CHAPTER_SOOTHSAYER_TITLE">
+      <Text>Waarzegger</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MEGADISASTERS_CHAPTER_SOOTHSAYER_PARA_1">
+      <Text>De Apocalypsmodus voegt een nieuwe eenheid toe: de waarzegger. Deze eenheid kan als enige natuurrampen veroorzaken. Breng haar naar een geschikte plek en gebruik de actie Ramp veroorzaken om op nabije gebiedsdelen een overstroming, storm, brand of vulkaanuitbarsting te laten beginnen. Daarbij komt een kleine hoeveelheid CO2 vrij, die de klimaatverandering versnelt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MEGADISASTERS_CHAPTER_SOOTHSAYER_PARA_2">
+      <Text>Waarzeggers zijn alleen met [ICON_Faith] geloof te koop en kunnen worden geëscorteerd. Met elke promotie krijgen ze meer ladingen om rampen te veroorzaken. Waarzeggers krijgen geen ervaring. In plaats daarvan komen nieuwe promoties vrij via een nieuwe competitie met score.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MEGADISASTERS_CHAPTER_SCORED_COMPETITION_TITLE">
+      <Text>De goden gunstig stemmen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MEGADISASTERS_CHAPTER_SCORED_COMPETITION_PARA_1">
+      <Text>Om je waarzeggers te promoveren, moet je meedoen aan de competitie met score Stem de goden gunstig. Die komt in de loop van het spel telkens terug en geeft je de mogelijkheid om met je waarzeggers je gevechtseenheden bij vulkanen te offeren voor score. Spelers met een hoge score krijgen promoties voor al hun huidige en toekomstige waarzeggers. Bij het offeren van eenheden komt een kleine hoeveelheid CO2 vrij, die de klimaatverandering versnelt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MEGADISASTERS_CHAPTER_NEW_DISASTERS_TITLE">
+      <Text>Nieuwe rampen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MEGADISASTERS_CHAPTER_NEW_DISASTERS_PARA_1">
+      <Text>Twee nieuwe rampen komen alleen in de Apocalypsmodus voor: [NEWLINE][ICON_BULLET] Zonnevlammen: over de hele wereld wordt de planeet door zonnestraling bestookt. Gebouwen en verbeteringen die met stroom te maken hebben raken beschadigd, bepaalde wijken worden geplunderd en eenheden uit de late tijdperken lopen schade op [NEWLINE][ICON_BULLET] Komeetinslagen: een komeet slaat in op de planeet en vernietigt alles op zijn pad, zelfs steden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MEGADISASTERS_CHAPTER_END_OF_WORLD_TITLE">
+      <Text>Einde van de wereld</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MEGADISASTERS_CHAPTER_END_OF_WORLD_PARA_1">
+      <Text>Verschrikkelijke rampen met grote schade, vooral komeetinslagen, komen vaker voor zodra de klimaatverandering het hoogste niveau heeft bereikt. Dan moeten spelers snel winnen, anders beslist het einde van de wereld wie de winnaar is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ENVIRONMENTAL_EFFECTS_CHAPTER_FLARES_TITLE">
+      <Text>Zonnevlammen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ENVIRONMENTAL_EFFECTS_CHAPTER_FLARES_PARA_1">
+      <Text>Zonnevlammen treffen de hele kaart. In de beurt waarin ze optreden, vernietigen ze [ICON_POWER] elektriciteitscentrales en kunnen ze geavanceerde eenheden en verbeteringen, gebouwen die met [ICON_POWER] stroom te maken hebben, campussen, industriegebieden en ruimtehavens beschadigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ENVIRONMENTAL_EFFECTS_CHAPTER_COMETS_TITLE">
+      <Text>Komeetinslagen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ENVIRONMENTAL_EFFECTS_CHAPTER_COMETS_PARA_1">
+      <Text>Komeetinslagen treffen vier aangrenzende gebiedsdelen of een stadscentrum, vagen alles op hun pad weg en maken het gebiedsdeel onbegaanbaar.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_SOOTHSAYER_CHAPTER_HISTORY_PARA_1">
+      <Text>In tijden van crisis wenden mensen zich van oudsher tot wie hun een vorm van verlossing belooft. Als de natuurlijke, politieke of economische orde instort, duiken er waarzeggers op die een manier bieden om een ramp af te wenden, te overleven of op vijanden af te sturen. De eenheid waarzegger verwijst niet naar één bepaalde cultuur of tijd, maar overal ter wereld en door de hele geschiedenis heen zie je dat mensen naar zulke figuren trekken: van de Meso-Amerikaanse reactie op de komst van de Spanjaarden tot Europese eindtijdsekten en hedendaagse groepen als Heaven's Gate.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_SOOTHSAYER_CHAPTER_HISTORY_PARA_2">
+      <Text>Zo verschenen rond 1900 in de Laotalige delen van Zuidoost-Azië nieuwe profeten, de "heilige mannen". Het Laotiaanse volk had zijn gebied verdeeld zien worden tussen Franse en Siamese troepen, nieuwe belastingstelsels gekregen en de stad Vientiane verwoest zien worden, en nu voorspelden de profeten dat er nog ergere dingen zouden komen. Koeien en varkens zouden in demonen veranderen. Geld zou waardeloos worden en waardeloos grind zou in goud veranderen. Een grote wind zou over het land razen en iedereen meevoeren die zich niet aan een pol citroengras kon vasthouden. Velen geloofden deze waarzeggers, verzamelden grind en doodden hun eigen dieren, in afwachting van de grote verandering.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_SOOTHSAYER_CHAPTER_HISTORY_PARA_3">
+      <Text>Met waarzeggers loopt het zelden goed af. De Laotiaanse beweging werd door Siamese troepen onderdrukt, gebeden van de Azteken hielden de Spaanse verovering niet tegen, en de eindtijd lijkt nooit te komen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_SOOTHSAYER_MESSENGER_CHAPTER_HISTORY_PARA_1">
+      <Text>Waarzeggers beweerden vaak rechtstreeks met het goddelijke in contact te staan. Sommigen werden geïnspireerd door heilige dromen, zoals de Laotiaanse "heilige mannen". Anderen zeiden goddelijke teksten van de goden te hebben gekregen, zoals de occultist Aleister Crowley begin 20e eeuw. Weer anderen noemden zichzelf zelfs verwant aan goddelijke figuren, zoals Hong Xiuquan, de leider van de Taipingopstand, die beweerde de broer van Jezus Christus te zijn. Maar allemaal hadden ze een boodschap uit een andere wereld die ze per se moesten overbrengen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_SOOTHSAYER_INQUISITOR_CHAPTER_HISTORY_PARA_1">
+      <Text>Een inquisiteur is eigenlijk gewoon iemand die een vraag stelt. Maar sinds de Spaanse Inquisitie denken we bij het woord aan mensen die ketterse overtuigingen willen opsporen en uitroeien. Wie een heilige boodschap heeft, moet immers andere boodschappen uit de weg ruimen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_SOOTHSAYER_ZEALOT_CHAPTER_HISTORY_PARA_1">
+      <Text>Wat uiteenlopende apocalyptische bewegingen gemeen hebben, is hun fanatisme. Om te doen wat zulke groepen eisen en de offers te brengen die hun volgelingen brengen, zijn de aanhangers verenigd in hun geloof. Dat maakt hen mede zo overtuigend... en angstaanjagend.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_SOOTHSAYER_INCANTATION_CHAPTER_HISTORY_PARA_1">
+      <Text>Apocalyptische groepen hadden vaak een geheim gebed, en waarzeggers beloofden vaak dat je veilig bleef als je het opzei. Het kon gaan om geheime namen van God, de herhaalde aanroep van een "zuiver land" of iets in een taal die zo geheim was dat zelfs de waarzegger haar niet begreep.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_SOOTHSAYER_PLAGUE_BEARER_CHAPTER_HISTORY_PARA_1">
+      <Text>Groepen die het einde der tijden verwachten, ondernemen soms actie om het zelf te laten aanbreken. De pest werd in de middeleeuwen als biologisch wapen gebruikt, met als bekendste geval het beleg van Caffa, waar de belegeraars besmette lichamen de stad in slingerden en zo een uitbraak veroorzaakten. Maar zo ver hoeven we niet terug te gaan: nog in 1995 probeerde de doemsdagsekte Aum Shinrikyo een nieuw tijdperk in te luiden door de metro van Tokio met saringas aan te vallen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_FEATURES_PAGE_FEATURE_COMET_LAKE_CHAPTER_HISTORY_PARA_1">
+      <Text>In 1908 zat S. Semenov bij de handelspost Vanavara toen, zoals hij het vertelt, “de hemel in tweeën spleet en er hoog en breed boven het bos vuur verscheen”. De zomerdag werd ondraaglijk heet, en toen “sloot de hemel zich… en kwam er een lawaai alsof er rotsen vielen of kanonnen werden afgevuurd… hete wind raasde tussen de huizen door, als uit kanonnen, en liet sporen als paden in de grond achter.” Wat Semenov meemaakte was de Toengoeska-explosie, ongeveer duizend keer zo krachtig als een atoombom, veroorzaakt door de inslag van een komeetfragment, een bal ijs van ongeveer 65 meter doorsnee, in de Siberische taiga. Inslagen als deze kunnen even verwoestend zijn als een kernwapen, maar grotere kometen, met een doorsnee van kilometers in plaats van meters, zouden onvoorstelbaar veel rampzaliger zijn, niet alleen voor de streek maar voor de hele wereld. Wie dichtbij was, zou verbranden. Daarnaast zou de komeet stof de atmosfeer in blazen dat het zonlicht tegenhoudt, het klimaat afkoelt en wereldwijd planten laat afsterven (en zo brandstof voor enorme bosbranden levert).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGEGROUP_MODES_NAME">
+      <Text>Modi</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

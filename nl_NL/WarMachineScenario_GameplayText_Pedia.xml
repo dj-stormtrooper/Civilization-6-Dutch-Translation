@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_TECHNOLOGIES_PAGE_TECH_HEAVY_ARTILLERY_CHAPTER_HISTORY_PARA_1">
+      <Text>De Duitsers ontwikkelden speciaal belegeringsgeschut om de verdediging van de ring van forten rond België te kraken. Dat had veel succes: de forten vielen eerder dan de planners hadden verwacht. De Fransen ontwikkelden een geavanceerd en krachtig 75mm-kanon dat lang meeging en veelzijdig was. Maar geen van beide was genoeg om de patstelling van de loopgraven te doorbreken. Dat lukte uiteindelijk met nieuwe technieken als de tank en het vliegtuig en met tactieken voor kleine eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_TECHNOLOGIES_PAGE_TECH_LOGISTICS_CHAPTER_HISTORY_PARA_1">
+      <Text>Logistiek is het bevoorraden van een leger om verliezen en verbruik aan te vullen. Het is niet glorieus, maar in een oorlog win je alleen als deze details precies kloppen. Amateurs bestuderen tactiek, deskundigen bestuderen logistiek.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_TECHNOLOGIES_PAGE_TECH_COMMAND_CHAPTER_HISTORY_PARA_1">
+      <Text>Na de tijd van Napoleon gingen beroepsofficieren zowel strategische als operationele planning in hun werk opnemen. De professionele staf is het deel van het leger dat politieke oorlogsdoelen in militaire doelen moet vertalen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_TECHNOLOGIES_PAGE_TECH_INDUSTRIAL_WARFARE_CHAPTER_HISTORY_PARA_1">
+      <Text>In een totale oorlog worden alle middelen van de staat voor de oorlogsdoelen ingezet. In een industriële samenleving betekent dat een volledige ombouw van de industrie om wapens te maken, een groot deel van de bevolking onder de wapenen brengen via massale dienstplicht en de economie openlijk met politieke middelen sturen. Het kan de samenleving veranderen op een manier die nog lang na het conflict doorwerkt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_TECHNOLOGIES_PAGE_TECH_FORTIFICATIONS_CHAPTER_HISTORY_PARA_1">
+      <Text>Door de uitvinding van het machinegeweer en de nieuwe brisantgranaten veranderden in de jaren voor de Eerste Wereldoorlog ook de vestingwerken. De uitgestrekte loopgravenstelsels van het westfront kun je zien als de tastbare uitdrukking van de overmacht van de verdediging op de aanval gedurende een groot deel van de oorlog. De moderne tactieken voor infanterie en tanks, die vanaf 1916 werden ontwikkeld, kun je zien als een poging om die overmacht te doorbreken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_TECHNOLOGIES_PAGE_TECH_AIRCRAFT_CHAPTER_HISTORY_PARA_1">
+      <Text>Aan het begin van de Eerste Wereldoorlog stond de luchtvaart nog in de kinderschoenen. Vliegtuigen waren dure, onbetrouwbare toestellen voor verkenning. Aan het einde van de oorlog hoorden ze bij elk groot leger ter wereld en werden ze voor tactische aanvallen en strategische bombardementen gebruikt, na een snelle ontwikkeling in de smeltkroes van de oorlog. Onderzoek en ontwikkeling waren zo duur dat veel ervan door de staat of door samenwerking tussen overheid en bedrijven werd betaald.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WARMACHINE_SCENARIO_FRANCE_CHAPTER_HISTORY_PARA_1">
+      <Text>Na de rampzalige Slag bij Sedan in de Frans-Duitse Oorlog van 1870 moesten de Franse militaire planners dat catastrofale verlies en de vernederende politieke nasleep te boven komen en van het leger weer een van de beste van Europa maken. Waar de Duitsers van gedetailleerde operationele plannen hielden, gingen Franse officieren een leer van flexibele aanvallen aanhangen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WARMACHINE_SCENARIO_FRANCE_CHAPTER_HISTORY_PARA_2">
+      <Text>Men dacht dat het leger zijn vaart zou houden door de vijandelijke linies voortdurend aan te vallen en elke zwakke plek die ontstond meedogenloos uit te buiten. De vijand zou nooit zijn evenwicht vinden, het initiatief zou bij de Fransen blijven en de slepende opmars van de Duitse vijand zou met bliksemsnelle tegenstoten worden gestuit. Dat zou gelden van bataljon tot strijdtoneel: waar de indringer zwak was, daar zouden de Fransen aanvallen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WARMACHINE_SCENARIO_FRANCE_CHAPTER_HISTORY_PARA_3">
+      <Text>Het is een van de grote paradoxen van augustus 1914 dat de Fransen langs het front in de Lage Landen wankelden, maar in Elzas en Lotharingen juist oprukten. Die opmars moest worden gestopt om versterkingen te leveren waarmee Parijs gered kon worden. Aan het einde van dat jaar was de geest van “altijd aanvallen” verflauwd en bepaalden de loopgraven het westfront.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WARMACHINE_SCENARIO_GERMANY_CHAPTER_HISTORY_PARA_1">
+      <Text>De successen van het Pruisische leger in de Frans-Duitse Oorlog van 1870 bewezen de waarde van zijn methodische, allesomvattende planning, tot aan de dienstregelingen voor marcherende troepen en treinwagons. Graaf von Schlieffen, chef van de Duitse generale staf, zag een nieuwe oorlog met Frankrijk als waarschijnlijk onvermijdelijk. Hij maakte plannen voor een toekomstige invasie van Frankrijk, door de Lage Landen en dan zuidwaarts naar Parijs. Voor succes moesten er veel troepen op de uiterste westflank van het Duitse leger worden samengetrokken, maar het hele plan is nooit volledig uitgevoerd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WARMACHINE_SCENARIO_GERMANY_CHAPTER_HISTORY_PARA_2">
+      <Text>Door de oorlog op twee fronten stuurde het Duitse opperbevel een deel van de troepen die voor de zware westflank waren bedoeld naar een heel ander front (in dit geval tegen de Russen). Toen het Duitse leger met succes door de Lage Landen stormde, bracht het ook het Franse leger uit balans, en een uitstulping in de Franse linies werd een verleidelijk doelwit voor de Duitse generale staf. Maar door verschillende factoren haalde de genadeslag zijn doel nooit: de vermindering van de troepen in het Schlieffenplan, geïmproviseerde bewegingen van Duitse troepen als reactie op de Fransen, en het taaie verzet van de Fransen en Britten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WARMACHINE_SCENARIO_GERMANY_CHAPTER_HISTORY_PARA_3">
+      <Text>De Duitsers hadden gegokt en verloren, en de oorlog werd vier jaar hel langs de linies waar het Schlieffenplan was gestorven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WARMACHINE_SCENARIO_BRITAIN_CHAPTER_HISTORY_PARA_1">
+      <Text>De British Expeditionary Force was een klein leger dat haastig naar het front werd gestuurd, met als uitdrukkelijk doel de Britten nauwer aan de entente met de Fransen te binden. Het stond uiterst links in de Franse linie en gold eerst meer als politiek gebaar dan als serieuze strijdmacht. Maar toen de Duitsers door de Lage Landen naar Parijs optrokken, vocht de BEF in de Slag bij Mons tegen een Duitse overmacht. De Britten werden zwaar gehavend en moesten zich uiteindelijk terugtrekken, maar ze redden het Franse Vijfde Leger van de vernietiging. De Slag bij Mons is een van de meest gevierde en geëerde militaire prestaties van Groot-Brittannië, en onlosmakelijk verbonden met de BEF.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WARMACHINE_SCENARIO_BELGIUM_CHAPTER_HISTORY_PARA_1">
+      <Text>België was na de tijd van Napoleon ontstaan als deel van het evenwicht tussen de Europese machten, maar was al lang een bijzondere bondgenoot van Groot-Brittannië. Volgens het invasieplan voor Frankrijk zou het Duitse leger door België binnenvallen. Vroege versies van het plan gingen er zelfs van uit dat het Belgische leger langs de wegen een erewacht voor de passerende Duitsers zou vormen. Dat bleek een grote vergissing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WARMACHINE_SCENARIO_BELGIUM_CHAPTER_HISTORY_PARA_2">
+      <Text>Luik was omringd door een reeks forten en vormde in 1914 het eerste belangrijke militaire obstakel voor het Duitse leger. De forten vochten in veel gevallen goed, maar hielden geen stand tegen het speciale belegeringsgeschut dat juist was gebouwd om ze te breken. De val van de vestingwerken van Luik en de wreedheid van het Duitse leger tegen de Belgische bevolking keerden de publieke opinie tegen Duitsland, vooral in Groot-Brittannië.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_WARMACHINE_SCENARIO_LUXEMBOURG_CHAPTER_HISTORY_PARA_1">
+      <Text>Het kleine Luxemburg ligt tussen Frankrijk en Duitsland en is bovendien een groot spoorwegknooppunt tussen die landen. De Duitsers moesten deze spoorwegen in handen hebben om Frankrijk te kunnen binnenvallen. De invasie van Luxemburg was dan ook een van de eerste acties van de oorlog in 1914.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_WARMACHINE_SCENARIO_FRANCE_CHAPTER_HISTORY_PARA_1">
+      <Text>Frankrijk bereidde zich al sinds de ramp van de Frans-Duitse Oorlog in 1870 voor op oorlog met Duitsland. Het Pruisische leger had toen het Franse veldleger zwaar toegetakeld, de keizer gevangengenomen en bij de vrede vernederende concessies afgedwongen, waaronder het afstaan van Elzas en Lotharingen in het oosten van Frankrijk. Een hele generatie Franse politici en officieren was in de schaduw van die nederlaag opgegroeid en was vastbesloten eerherstel te krijgen, zo niet regelrechte wraak te nemen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_WARMACHINE_SCENARIO_FRANCE_CHAPTER_HISTORY_PARA_2">
+      <Text>De belangrijkste militaire bondgenoten van Frankrijk waren Rusland en Groot-Brittannië. De Russische oorlogsverklaring aan het Oostenrijks-Hongaarse Rijk bracht Frankrijk namens de bondgenoten in de oorlog. Maar Frankrijk hield zich vooral bezig met de eigen strijd tegen Duitsland, niet met die tegen Oostenrijk-Hongarije. Bij het uitbreken van de oorlog lag de nadruk daarom op een aanval op Elzas en Lotharingen, om dat gebied snel te heroveren. De noordgrens met België en Luxemburg werd maar licht verdedigd. De Franse oorlogsplannen onderschatten ernstig hoeveel Duitse troepen langs die as zouden aanvallen (men dacht dat de Duitsers door de Ardennen zouden komen), zodat de legers hun plannen meteen aan het begin van de oorlog abrupt moesten omgooien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_WARMACHINE_SCENARIO_GERMANY_CHAPTER_HISTORY_PARA_1">
+      <Text>Een generatie voor het uitbreken van de Eerste Wereldoorlog had het Pruisische leger Frankrijk zijn grootste militaire nederlaag sinds de tijd van Napoleon toegebracht, en daarna de moderne natie Duitsland gevormd. Duitse politici zagen helder dat de voorwaarden die ze de Fransen hadden opgelegd de kiem van het volgende conflict konden zijn, en bereidden zich vervolgens op de volgende oorlog voor.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_WARMACHINE_SCENARIO_GERMANY_CHAPTER_HISTORY_PARA_2">
+      <Text>De ondertekening van de Triple Entente, het militaire bondgenootschap van Frankrijk, Groot-Brittannië en Rusland, bracht Duitsland militair in een benarde positie: het had nu tegenstanders in zowel het oosten als het westen. De grote strategie van voor de Eerste Wereldoorlog was Frankrijk in het westen in één keer een zware genadeslag toe te brengen, voordat Rusland in het oosten zijn enorme overmacht aan manschappen kon inzetten. Dat werd het drijvende politieke doel van het Schlieffenplan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_WARMACHINE_SCENARIO_GERMANY_CHAPTER_HISTORY_PARA_3">
+      <Text>Aan de vooravond van de Eerste Wereldoorlog waren er weinig legers ter wereld zo goed getraind en voorbereid als het Duitse. En toch waren voorbereiding en training niet genoeg voor het snelle einde dat de planners voor ogen hadden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_WARMACHINE_SCENARIO_BRITAIN_CHAPTER_HISTORY_PARA_1">
+      <Text>De deelname van Groot-Brittannië aan de Triple Entente (het militaire bondgenootschap van Frankrijk, Groot-Brittannië en Rusland) was allerminst vanzelfsprekend. Frankrijk en Groot-Brittannië waren al sinds de tijd van Napoleon militaire rivalen, en de koninklijke families van Groot-Brittannië en Duitsland waren aan elkaar verwant. Britse deelname aan de kant van de Centrale Mogendheden was dus goed denkbaar. Uiteindelijk koos Groot-Brittannië voor de Entente omdat de rivaliteit met Duitsland snel toenam en velen de groeiende Duitse macht wilden beteugelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_WARMACHINE_SCENARIO_BRITAIN_CHAPTER_HISTORY_PARA_2">
+      <Text>Aan de vooravond van de Eerste Wereldoorlog was het niet zeker dat Groot-Brittannië troepen naar het Europese vasteland zou sturen. Vooral door de voortdurende druk van een kleine groep officieren in het Franse en het Britse leger stuurde Groot-Brittannië een kleine troepenmacht naar Franse bodem. Zelfs de Duitse keizer was geschokt toen de Britten Duitsland de oorlog verklaarden. Volgens hem hadden ze een “domme vergissing” gemaakt om “een vodje papier”.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_WARMACHINE_SCENARIO_BELGIUM_CHAPTER_HISTORY_PARA_1">
+      <Text>België was na de tijd van Napoleon ontstaan als deel van het evenwicht tussen de Europese machten, maar was al lang een bijzondere bondgenoot van Groot-Brittannië. Volgens het invasieplan voor Frankrijk zou het Duitse leger door België binnenvallen. Vroege versies van het plan gingen er zelfs van uit dat het Belgische leger langs de wegen een erewacht voor de passerende Duitsers zou vormen. Dat bleek een grote vergissing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_WARMACHINE_SCENARIO_BELGIUM_CHAPTER_HISTORY_PARA_2">
+      <Text>Luik was omringd door een reeks forten en vormde in 1914 het eerste belangrijke militaire obstakel voor het Duitse leger. De forten vochten in veel gevallen goed, maar hielden geen stand tegen het speciale belegeringsgeschut dat juist was gebouwd om ze te breken. De val van de vestingwerken van Luik en de wreedheid van het Duitse leger tegen de Belgische bevolking keerden de publieke opinie tegen Duitsland, vooral in Groot-Brittannië.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_GENERAL_1_CHAPTER_HISTORY_PARA_1">
+      <Text>Een veldcommandant is een officier die verantwoordelijk is voor een enorm deel van het leger van zijn land, meestal langs een heel front. Hij moet het operationele plan van zijn leger begrijpen en bereid zijn het aan te passen als het verloop van de oorlog dat vraagt. Hij werkt met ondergeschikte bevelhebbers en krijgt advies van de generale staf, maar het succes of falen van het leger rust op zijn oordeel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_GENERAL_2_CHAPTER_HISTORY_PARA_1">
+      <Text>Een veldcommandant is een officier die verantwoordelijk is voor een enorm deel van het leger van zijn land, meestal langs een heel front. Hij moet het operationele plan van zijn leger begrijpen en bereid zijn het aan te passen als het verloop van de oorlog dat vraagt. Hij werkt met ondergeschikte bevelhebbers en krijgt advies van de generale staf, maar het succes of falen van het leger rust op zijn oordeel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_GENERAL_3_CHAPTER_HISTORY_PARA_1">
+      <Text>Een veldcommandant is een officier die verantwoordelijk is voor een enorm deel van het leger van zijn land, meestal langs een heel front. Hij moet het operationele plan van zijn leger begrijpen en bereid zijn het aan te passen als het verloop van de oorlog dat vraagt. Hij werkt met ondergeschikte bevelhebbers en krijgt advies van de generale staf, maar het succes of falen van het leger rust op zijn oordeel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GREATPEOPLE_PAGE_GREAT_PERSON_INDIVIDUAL_GENERAL_4_CHAPTER_HISTORY_PARA_1">
+      <Text>Een veldcommandant is een officier die verantwoordelijk is voor een enorm deel van het leger van zijn land, meestal langs een heel front. Hij moet het operationele plan van zijn leger begrijpen en bereid zijn het aan te passen als het verloop van de oorlog dat vraagt. Hij werkt met ondergeschikte bevelhebbers en krijgt advies van de generale staf, maar het succes of falen van het leger rust op zijn oordeel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_HEADQUARTERS_CHAPTER_HISTORY_PARA_1">
+      <Text>Het hoofdkwartier is de plaats waar de operationele plannen van het leger in bevelen voor het veld worden omgezet. Het staat via koeriers en de telegraaf in verbinding met ondergeschikte bevelhebbers langs de gevechtslinie. Vaak is het tijdelijk, want door de verschuivende linies moet het opperbevel dicht bij de strijd blijven.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_INDONESIA_CHAPTER_HISTORY_PARA_1_SCENARIO">
+      <Text>Raden Wijaya, de eerste koning van Majapahit, smolt aan het einde van de 13e eeuw het boeddhisme en het hindoeïsme samen tot staatsreligie. De goden bestonden naast elkaar, maar het boeddhisme was ondergeschikt aan het hindoeïsme.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_INDONESIA_CHAPTER_HISTORY_PARA_2_SCENARIO">
+      <Text>Toch hadden de boeddhistische en hindoeïstische aanhangers hun eigen, strikt afgebakende gemeenschappen, en de wet van Majapahit verbood zending en bekering. Ondertussen mochten aanhangers van oude inheemse religies in verre bergen en dorpen hun rituelen ongestoord uitvoeren (zonder als bedreiging voor de staatsreligie te gelden). Zo vermeed de koning vervelende conflicten met plaatselijke heersers die misschien bang waren dat hun nieuwe leiders hun goden wilden vervangen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_INDONESIA_CHAPTER_HISTORY_PARA_3_SCENARIO">
+      <Text>Door dit dualisme verliep de overgang van het boeddhistische bewind van Singasari soepel, terwijl Majapahit het gezag van de koning met eigen hindoeïstische rituelen kon wijden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_KHMER_CHAPTER_HISTORY_PARA_1_SCENARIO">
+      <Text>Toen Jayavarman II in 802 n.Chr. aan de macht kwam, riep hij zich uit tot 'Cakravartin', 'universeel heerser'. Voor de gemiddelde veroveraar of koning in spe zou dat niet makkelijk zijn, maar Jayavarman II had de cultus van de devaraja aan zijn kant, die hij na zijn machtsovername in het staatsapparaat van zijn koninkrijk opnam.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_KHMER_CHAPTER_HISTORY_PARA_2_SCENARIO">
+      <Text>De devarajacultus, waarvan de naam "god-koning" betekent, was een matrilineaire sekte die aan Shiva was gewijd en in de hele geschiedenis van Angkor de koningen kroonde.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_KHMER_CHAPTER_HISTORY_PARA_3_SCENARIO">
+      <Text>De lijn van de devaraja werd voortgezet door Sivakaivalya, de priester die zijn aanwijzingen van de heilige man kreeg en de inwijding van de koning verrichtte. De continuïteit van de devaraja en zijn gebruiken was zo belangrijk dat de cultus (met Sivakaivalya's hele familie) mee verhuisde toen de koning zijn hoofdstad verplaatste.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_MONK_CHAPTER_HISTORY_PARA_1">
+      <Text>Een monnik is een gelovige die afstand heeft gedaan van de wereld om een ascetisch leven van gebed en toewijding te leiden. Veel religieuze tradities, waaronder het christendom, het boeddhisme en het jaïnisme, kennen kloosters. Sommige kloosterorden trekken zich bijna helemaal uit de wereld terug, andere staan juist bekend om hun dienst aan de gemeenschap om hen heen. Monniken dragen vaak bijzondere kleding, die laat zien dat ze los staan van wereldse zaken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_PRIEST_CHAPTER_HISTORY_PARA_1">
+      <Text>Een priester is een religieuze leider die zich vaak speciaal op die rol heeft voorbereid. Het woord komt van het Latijnse "presbyter", "oudste", maar wordt algemeen gebruikt voor deze rol in veel religies, nu en in het verleden. Het priesterschap is misschien een van de oudste beroepen van de mens: het verschijnt bijna tegelijk met de landbouw in archeologische en culturele bronnen. Priesters zijn tussenpersoon tussen mensen en hun godheid, brengen offers en verzorgen rituelen bij belangrijke levensgebeurtenissen. Soms gelden er voor een priester bijzondere plichten en beperkingen, of krijgt hij de titel naast zijn rol in de samenleving.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CHOLA_CHAPTER_HISTORY_PARA_1">
+      <Text>De Tamildynastie van de Chola's bestond tijdens haar lange bewind, van de 3e eeuw v.Chr. tot de 13e eeuw n.Chr., vooral uit shaivitische hindoes. In heel Zuid-India stonden ze bekend om de bouw van tempels voor Shiva en zijn familie. Terwijl de Chola's hun rijk uitbreidden, bouwden ze tempels en verspreidden ze de verering van Shiva, maar andere Indiase religies lieten ze toe.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CHOLA_CHAPTER_HISTORY_PARA_2">
+      <Text>Misschien dacht de vishnuïtische apostel Ramanachooloo daarom in 1133 dat hij veilig het goede nieuws over Vishnu kon verspreiden. Maar de toenmalige radja van Chola dacht daar anders over: al zijn onderdanen moesten hun geloof in Shiva belijden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_CHOLA_CHAPTER_HISTORY_PARA_3">
+      <Text>Ramanachooloo vluchtte naar Mysoor en bekeerde daar de radja, die zijn naam ter ere van die bekering in Vishnoo Verdana veranderde.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GHAZNAVID_CHAPTER_HISTORY_PARA_1">
+      <Text>Deze islamitische dynastie stuurde haar Turkse soldaten regelmatig op veldtocht naar India, tot groot nadeel van de jaïnisten, hindoes en andere niet-moslims die er toen leefden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GHAZNAVID_CHAPTER_HISTORY_PARA_2">
+      <Text>In de 11e eeuw schreef de Ghaznavidische kroniekschrijver Abu Nasr al-Utbi dat de sultan aan zijn missie in India zou beginnen om al die vervelende vreemde afgoden op te ruimen en de islam naar India te brengen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GHAZNAVID_CHAPTER_HISTORY_PARA_3">
+      <Text>Een eeuw eerder koos Mahmud van Ghazni een andere aanpak (en had hij een ingewikkelder band met de Indiase hindoes). Mahmud, die van 998 tot zijn dood in 1030 regeerde, stond bekend als verdraagzamer tegenover vreemde religies en liet hindoeïstische vazallen veroverde Indiase gebieden besturen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GHAZNAVID_CHAPTER_HISTORY_PARA_4">
+      <Text>'Verdraagzaam' is echter niet hetzelfde als zachtaardig. Mahmud viel India 17 keer binnen, en in 1027 plunderde hij de tempel van Somnath, waarbij 5000 hindoes in de strijd omkwamen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_PALA_CHAPTER_HISTORY_PARA_1">
+      <Text>Vanaf haar begin in 750 n.Chr. tot haar verval vier eeuwen later onderscheidde de Pala-dynastie zich als beschermer van het boeddhisme in de regio. Dankzij die steun kon het mahayanaboeddhisme in de tweede helft van het eerste millennium in heel Zuidoost-Azië opkomen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_PALA_CHAPTER_HISTORY_PARA_2">
+      <Text>Een groot deel van die invloed kwam door hun steun aan de monnik Atisha (of Atiśa). Hij werd in 982 geboren als Candragarbhaa en hoorde bij de koninklijke familie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_PALA_CHAPTER_HISTORY_PARA_3">
+      <Text>Als monnik reisde hij in 1013 naar het koninkrijk Srivijaya, waar hij 12 jaar studeerde (en waarschijnlijk in 1025 naar India terugkeerde om de politieke onrust te ontlopen die daar toen begon).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_PALA_CHAPTER_HISTORY_PARA_4">
+      <Text>Zijn reizen (en de invloed van zijn familie) zijn het bekendst door zijn tijd in Tibet, waar hij onder de plaatselijke bevolking opviel en haar opnieuw kennis liet maken met het mahayanaboeddhisme.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_TUFAN_CHAPTER_HISTORY_PARA_1">
+      <Text>Nadat de Oeigoeren Tufan in 803 op de Tibetanen hadden veroverd, bleven ze het verweven met hun nationale identiteit en maakten ze het geloof tot staatsreligie. Een tijdlang.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_TUFAN_CHAPTER_HISTORY_PARA_2">
+      <Text>Het boeddhisme bleef invloedrijk, dankzij het nabije China en de ligging van Tufan aan de Zijderoute. Maar vooral de aanwezigheid van moslims onder hun Mongoolse buren hielp de religieuze identiteit van de Oeigoeren en Tufan ingrijpend te veranderen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_TUFAN_CHAPTER_HISTORY_PARA_3">
+      <Text>Tegen de 10e eeuw hadden veroveraars als sultan Boghra Khan (of Satuq Bughra Khan Gazi) van Kashgar hun oog op Tufan laten vallen. Hij voerde een jaar lang een bekeringsoorlog in de richting van het naburige Khitay.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_TUFAN_CHAPTER_HISTORY_PARA_4">
+      <Text>Ten tijde van de Yuan-dynastie (1260-1368) was de bekering voltooid. Leden van de moslimgemeenschap leefden (vrij goed) geïntegreerd en in vrede in de hele regio en dienden zelfs aan het Chinese hof.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_DALI_CHAPTER_HISTORY_PARA_1">
+      <Text>De bevolking van het bergachtige koninkrijk Dali nam het tantrische boeddhisme over van de naburige Tang-dynastie. Tussen 937 en 1253 n.Chr. gebruikte ze haar beheer over de zuidelijke Zijderoute om het boeddhisme in de regio te behouden en te verspreiden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_DELHI_CHAPTER_HISTORY_PARA_1">
+      <Text>Deze oude stad, die volgens sommigen meer dan 3500 jaar oud is, bood onderdak aan talrijke religies, waaronder het zoroastrisme, het boeddhisme, het hindoeïsme en de islam. Maar er waren ook zuiveringen, zoals onder de zogenoemde 'Slavendynastie' van sultan Qutb-ud-din Aybak, die veel meer moskeeën liet bouwen en 27 jaïnistische tempels liet verwoesten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_GAOCHANG_CHAPTER_HISTORY_PARA_1">
+      <Text>In de 9e eeuw werd Gaochang het thuis van de Turkse Oeigoeren. Hun oase in de woestijn trok iedereen aan, ook boeddhisten, manicheeërs en nestoriaanse christenen. Eenmaal gevestigd bekeerden de Oeigoeren zich echter tot het boeddhisme, en ten tijde van het koninkrijk Qocho begonnen ze tempels te bouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_GOA_CHAPTER_HISTORY_PARA_1">
+      <Text>Aangemoedigd door plaatselijke hindoeïstische leiders kwam de islam in de 11e eeuw via Arabische kooplieden naar Goa. Die verdraagzaamheid duurde niet lang. In de 13e eeuw brachten islamitische veroveraars uit Delhi een strengere vorm van hun geloof mee, en binnen een eeuw was het de enige toegestane religie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_HEIAN_CHAPTER_HISTORY_PARA_1">
+      <Text>In deze periode kwamen er drie belangrijke dingen uit China: thee en twee rivaliserende vormen van boeddhisme. Het egalitaire Tendaiboeddhisme kreeg (letterlijk) zijn heiligdom in de Enryaku-ji-tempel, terwijl het keizerlijke hof het Shingonboeddhisme omarmde en zo staat en geloof verbond.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_KAESONG_CHAPTER_HISTORY_PARA_1">
+      <Text>Tijdens zijn bewind (918-943) was Wang Geon een geestdriftig beschermer van het boeddhisme in Kaesong. Hij liet 10 kloosters bouwen in de nieuwe hoofdstad Gaegyeong. Zijn opvolgers wilden niet achterblijven en bouwden 70 kloosters en sneden 80.000 houtblokken met de volledige boeddhistische teksten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_KASHGAR_CHAPTER_HISTORY_PARA_1">
+      <Text>De oase van de Oeigoeren van Kashgar was een knooppunt aan de Zijderoute en daarmee een culturele, sociale en economische bestemming voor kooplieden uit de hele regio. Het nadeel waren alle vervelende veroveraars in spe, waaronder moslims die vanaf 711 n.Chr. drie eeuwen lang een reeks invallen deden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_KHOTAN_CHAPTER_HISTORY_PARA_1">
+      <Text>Voor de komst van de islam was Khotan lang een boeddhistische bondgenoot van de Chinezen, en trouwde de elite van de twee landen met elkaar. Maar rond 1000 n.Chr. bezweek Khotan na een bloedige oorlog met Kashgar, waarin de kansen steeds keerden, en kwam het onder het islamitische bewind van Yusuf Kadir.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_KUCHA_CHAPTER_HISTORY_PARA_1">
+      <Text>De Oeigoerse heersers van Kucha hielden ten tijde van de Song-dynastie sterke diplomatieke en religieuze banden met hun Chinese buren. Dat bleef zo onder de Karachanidische sultans die het in de 11e eeuw veroverden en die in 1072 en 1096 Boeddhabeelden van jade naar de Chinezen zouden hebben gestuurd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_LAMPHUN_CHAPTER_HISTORY_PARA_1">
+      <Text>Volgens de legende waren de boeddhistische koningen van Lamphun en Lop Buri in 1130 en 1150 in oorlog en spraken ze een 'dhammayuddha' af: in plaats van te vechten bouwden ze heiligdommen rond Wat Jam Thewi. Misschien is er iets van waar, want op die plek zijn nu nog resten van deze heiligdommen te vinden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_LAMURI_CHAPTER_HISTORY_PARA_1">
+      <Text>De geschiedenis van dit koninkrijk in de 10e en 11e eeuw is verward en niet helemaal duidelijk. Volgens Indiase en Arabische kooplieden uit die tijd was het een onafhankelijk sultanaat, dat later onder invloed van het mahayanaboeddhistische Srivijaya kwam.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_MALABANG_CHAPTER_HISTORY_PARA_1">
+      <Text>Een van de groepen die voor de koloniale tijd in Malabang woonden, waren de Maranao. Dit volk van het meer voert zijn islamitische identiteit terug op sultan Shariff Muhammed Kabunsuwan van Maguindanao, die de islam in 1475 van Johor naar de latere Filipijnen bracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_PAGAN_CHAPTER_HISTORY_PARA_1">
+      <Text>Nadat koning Anawrahta Birma had verenigd, deporteerde hij in 1057 de gevangen Mon van Thaton naar het koninkrijk Pagan. Zo bracht hij ongewild het boeddhisme van de Mon bij een ontvankelijke bevolking, waar het bloeide tot de laatste Mongoolse invallen van 1301.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_PALEMBANG_CHAPTER_HISTORY_PARA_1">
+      <Text>In 671 raakte de Chinese boeddhistische monnik Yijing onder de indruk van het boeddhisme in Palembang. Later merkte hij op dat het bijna gelijk was aan dat in India. Yijing raadde toekomstige Chinese pelgrims aan eerst Srivijaya te bezoeken om de juiste gebruiken te leren en dan pas naar India te reizen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_SOMNATH_CHAPTER_HISTORY_PARA_1">
+      <Text>We weten meer over de talrijke pogingen om de shaivitische tempel van Somnath te verwoesten dan over de bouw ervan. In 1027 n.Chr. werd de tweede tempel verwoest door de Ghaznavidische sultan Mahmud, waarna er in 1169 weer een nieuwe werd gebouwd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_THANG_LONG_CHAPTER_HISTORY_PARA_1">
+      <Text>Toen Lý Thái Tổ van Thăng Long de nieuwe hoofdstad van Vietnam maakte, voerde hij ook het boeddhisme als staatsreligie in. Hij was zo toegewijd dat hij burgers aanmoedigde zich tot boeddhistisch priester te laten wijden. In 1016 deden minstens 1000 mensen dat, alleen al in de hoofdstad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_TEMASEK_CHAPTER_HISTORY_PARA_1">
+      <Text>Temasek viel onder verschillende heersers (en hun religies). Majapahit en Siam namen na elkaar het gezag over de regio over en brachten het boeddhisme mee. Volgens de 'Maleise annalen' kwam in 1409 koning Paramesvara aan de macht, die zich tot de islam bekeerde, en het Maleise schiereiland met hem.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_TONDO_CHAPTER_HISTORY_PARA_1">
+      <Text>Het hindoeïsme en het boeddhisme bereikten Tondo al in 900 n.Chr. Dat is tenminste de datum van het oudste geschreven bewijs, de koperplaat van Laguna, die naar een boeddhistisch-hindoeïstische maankalender verwijst. In de 14e eeuw werden beide door de islam verdrongen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_TURPAN_CHAPTER_HISTORY_PARA_1">
+      <Text>Toen de Oeigoeren in 762 n.Chr. Turpan veroverden, waren ze zo onder de indruk van de manicheïstische missionarissen dat ze het manicheïsme tot officiële religie uitriepen, de eerste en enige keer in de geschiedenis dat een staat dat deed.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_UJJAIN_CHAPTER_HISTORY_PARA_1">
+      <Text>Tot het sultanaat van Delhi de stad in 1235 n.Chr. plunderde, gold Ujjain lang als een belangrijke hindoeïstische plek. Zo belangrijk dat sommigen geloofden dat er, toen de goden om een vat onsterfelijkheid vochten, een druppel op Ujjain viel die de stad heiligde.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_VIJAYA_CHAPTER_HISTORY_PARA_1">
+      <Text>Aan het einde van de 12e eeuw n.Chr. was Vijaya een politiek en cultureel centrum. Daardoor was de hindoeïstische Chamstaat een aantrekkelijk doelwit voor de pas gekroonde Khmerkoning Jayavarman VII. In het eerste decennium van de 13e eeuw kwam Vijaya onder de mahayanaboeddhistische invloed van de Khmer.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_XINGQING_CHAPTER_HISTORY_PARA_1">
+      <Text>De bevolking van de prefectuur Xingqing, het centrum van West-Xia, bestond uit Tanguten (tenminste, tot de Mongolen het in 1227 plunderden). Ze waren waarschijnlijk beïnvloed door het boeddhisme van hun buren, de Song, maar behielden hun eigen sjamanistische gebruiken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_ZHONGJING_CHAPTER_HISTORY_PARA_1">
+      <Text>De Witte Pagode, in 1189 in Zhongjing gebouwd, was niet alleen een boeddhistisch monument. Onderdelen van de bouw, zoals de toegevoegde afbeeldingen van Guanyin in een wit gewaad, wijzen erop dat ook het sjamanisme, en de behoefte aan huisgoden, een rol kan hebben gespeeld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_BANDAR_BRUNEI_CHAPTER_HISTORY_PARA_1">
+      <Text>Bandar Brunei is de hoofdstad van het sultanaat Brunei op het eiland Borneo en werd al in de 7e eeuw als Maleise haven bewoond. Het sultanaat was in de 14e en 15e eeuw op het hoogtepunt van zijn macht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_QUECHANG_CHAPTER_HISTORY_PARA_1">
+      <Text>De quechang, "gecontroleerde handelsplaats", was in het Chinese keizerrijk een gebied waar alle internationale handel doorheen moest om gecontroleerd en belast te worden. De eerste verschenen in 1142 onder de Jin-dynastie, en de belangrijkste lagen aan waterwegen en grote handelsroutes over land. De regering wilde alle internationale handel via deze centra laten lopen, maar het was aantrekkelijk om soepeler afspraken te maken tussen informele tussenpersonen, vooral wie geen belasting wilde betalen (lees: smokkelaars).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_NOBLE_PATH_CHAPTER_HISTORY_PARA_1">
+      <Text>Het Edele Pad of Achtvoudige Pad is de weg naar verlichting zoals Siddhartha Gautama die beschreef, een middenweg tussen de uitersten van ascese en genotzucht. Het gaat om eigenschappen die een verlicht mens met zijn verstand begrijpt en in zijn gedrag toont: juist inzicht, juiste intentie, juist spreken, juist handelen, juist levensonderhoud, juiste inspanning, juiste opmerkzaamheid en juiste concentratie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_JUNK_CHAPTER_HISTORY_PARA_1">
+      <Text>Een jonk is een van de vele traditionele Chinese zeeschepen met herkenbare, gemeenschappelijke kenmerken: vierkante zeilen met doorlopende latten, een hoog achterkasteel, een platte bodem en een enorm roer dat ook als kiel dient. Jonken waren enkele van de eerste schepen met afgescheiden, waterdichte ruimen, die de romp zeer sterk maakten. Het woord komt misschien van het Portugese "junco" of het Maleise "jong", een dialectvorm van het Chinese "chuan".</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_DEVOTION_CHAPTER_HISTORY_PARA_1">
+      <Text>Toewijding is het naleven van een religie, door één mens of door een hele cultuur. Een toegewijde cultuur gebruikt haar religieuze gebruiken als deel van haar identiteit en verbindt mensen in een hoger gemeenschappelijk doel. Religieuze toewijding kan op hogere idealen zijn gericht, maar een verenigd volk heeft ook praktische, wereldse voordelen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_GOVERNMENT_THALASSOCRACY_CHAPTER_HISTORY_PARA_1">
+      <Text>Een thalassocratie is een staat die voor zijn gezag op zijn vloot steunt. De Grieken gebruikten het woord het eerst voor de Minoërs, die met hun vele handels- en oorlogsschepen het gebied rond de Egeïsche Zee beheersten. Een thalassocratie kan vanbinnen op bijna elke manier worden bestuurd, door een vorst, een oligarchie of ruziënde koopmansgilden, maar haar betrekkingen met de rest van de wereld draaien bijna helemaal om macht op zee. Ze is niet per se zo op handel gericht als een koopmansrepubliek, en sommige thalassocratieën waren in de omgang met anderen echte roofdieren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_GOVERNMENT_THALASSOCRACY_CHAPTER_HISTORY_PARA_2">
+      <Text>Het Indonesische rijk Majapahit was een grote zeemacht die de specerijenhandel en de routes tussen India en China beheerste. De Portugezen en de Nederlanders waren grote thalassocratieën van Europa, die dankzij hun vloot meer politieke macht hadden dan hun omvang deed vermoeden. In de moderne tijd beperkten vlootverdragen de omvang van eens machtige vloten (die toch al snel onbetaalbaar werden). Met het afnemende kolonialisme verdween ook de noodzaak voor regeringen om macht ver van huis te tonen en in stand te houden, en de thalassocratieën werden geschiedenis.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVICS_PAGE_CIVIC_COMPASS_CHAPTER_HISTORY_PARA_1">
+      <Text>In de oude verhalen van zeelieden zit misschien wat praktische kennis over navigatie, maar niets kan op tegen de zekerheid van een eenvoudig, goed gemaakt instrument dat je betrouwbaar de koers van het schip geeft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CIVICS_PAGE_CIVIC_PAPERMAKING_CHAPTER_HISTORY_PARA_1">
+      <Text>Papier heeft een aantal voordelen boven andere schrijfmaterialen. Het is lichter dan een kleitablet, duurzamer dan papyrus en goedkoper te maken dan linnen of perkament. In noodgevallen kan het ook door de hond van een student worden opgegeten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_SANGHA_CHAPTER_HISTORY_PARA_1">
+      <Text>Een sangha is een boeddhistische kloostergemeenschap, die traditioneel uit nonnen, monniken en mannelijke en vrouwelijke leken bestaat en van aalmoezen uit de gemeenschap leeft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_PRACTITIONER_CHAPTER_HISTORY_PARA_1">
+      <Text>Een beoefenaar is iemand die een religie volgt. Soms is de titel voorbehouden aan mensen die speciaal onderricht in het geloof hebben gekregen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_ALCHEMIST_CHAPTER_HISTORY_PARA_1">
+      <Text>Alchemie is een oude discipline, vaak met esoterische of mystieke elementen en gebruiken. Die geven een boeiend beeld van de beoefenaars, maar zijn minder nuttig om te beschrijven hoe scheikunde werkt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_GUIDE_CHAPTER_HISTORY_PARA_1">
+      <Text>Zelfs de vroomste gelovige kan baat hebben bij een gids van buiten, die raad geeft voor een rijker innerlijk leven van gebed en meditatie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_MASTER_CHAPTER_HISTORY_PARA_1">
+      <Text>Er zijn mensen die door hun prestaties in het geloof een lichtend voorbeeld voor alle gelovigen zijn. Hun geven we de titel "Meester".</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_SAGE_CHAPTER_HISTORY_PARA_1">
+      <Text>Een wijze is iemand wiens kennis zo diep en breed is dat die een levende bibliotheek van kennis en wijsheid is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_TEACHER_CHAPTER_HISTORY_PARA_1">
+      <Text>Geloof moet je leren, en daarom is onderwijzen zo belangrijk: alleen door onderwijs worden nieuwe leden van het geloof tot verlossing gebracht.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_INTERPRETER_CHAPTER_HISTORY_PARA_1">
+      <Text>Missionarissen zijn soms de eersten die langdurig contact met een nieuwe beschaving hebben. Ze leren dan een nieuwe taal om het geloof beter in het dagelijks leven te kunnen delen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_PROPAGATOR_CHAPTER_HISTORY_PARA_1">
+      <Text>Een missionaris kan zich toeleggen op het verspreiden van het geloof onder nieuwe mensen, door op grote schaal geschriften uit te delen of voor de massa te preken. Soms bekeren er zich dan velen tegelijk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_TRAVELER_CHAPTER_HISTORY_PARA_1">
+      <Text>Sommige missionarissen voelen zich geroepen het geloof te delen met beschavingen ver van huis. Ze laten alles achter en beginnen aan epische reizen vol gevaren. Hun offer wordt geëerd door wie hun geloof deelt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGE_PROMOTION_WALK_ON_WATER_CHAPTER_HISTORY_PARA_1">
+      <Text>Sommigen zijn zo vurig in het delen van hun geloof dat geen fysiek obstakel hen tegenhoudt. Staan ze voor bergen, dan trekken ze eroverheen. Staan ze voor diepe oceanen, dan deinzen ze niet terug.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_RELIGIONS_PAGE_RELIGION_CUSTOM_1_CHAPTER_HISTORY_PARA_1">
+      <Text>Het shaivisme is de georganiseerde verering van de god Shiva als hoogste godheid en is nu een van de grote stromingen van het hindoeïsme. Het kreeg tussen de 2e eeuw v.Chr. en de 2e eeuw n.Chr. in India vorm met de sekte van de Pashupata en verspreidde zich van daaruit over Zuidoost-Azië.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_RELIGIONS_PAGE_RELIGION_CUSTOM_2_CHAPTER_HISTORY_PARA_1">
+      <Text>Dharma was een begrip uit de traditionele Vedische religie, dat zich ontwikkelde tot het ordenende beginsel van de mensheid in het hindoeïsme. Het bestaat uit regels en gewoonten voor gedrag, rituelen, wetten en ethiek in de samenleving. Leven volgens de dharma betekent je ware levensdoel nastreven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_RELIGIONS_PAGE_RELIGION_CUSTOM_3_CHAPTER_HISTORY_PARA_1">
+      <Text>Theravada, de "Weg van de ouderen", is een stroming van het boeddhisme met de Pali-canon (de oudste en volledigste verzameling boeddhistische geschriften) als kern van de leer. Ze zegt af te stammen van de allereerste gemeenschap van boeddhistische monniken. De stroming komt het meest voor in Zuidoost-Azië, waar ze vaak de belangrijkste vorm van verering is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_RELIGIONS_PAGE_RELIGION_CUSTOM_4_CHAPTER_HISTORY_PARA_1">
+      <Text>Mahayana, het "Grote voertuig", is een van de hoofdvormen van het boeddhisme en nu de grootste boeddhistische traditie. Kenmerkend zijn de rijke kosmologie, rituelen, metafysica en universele ethiek. Er zijn verschillende scholen uit voortgekomen, waaronder het chan-, seon- en zenboeddhisme.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_RELIGIONS_PAGE_RELIGION_CUSTOM_5_CHAPTER_HISTORY_PARA_1">
+      <Text>Vajrayana, het "Diamanten voertuig", is een tantrische vorm van boeddhisme die zich vooral in Tibet heeft ontwikkeld. Het verschilt van het mahayanaboeddhisme op enkele belangrijke punten over het bereiken van verlichting binnen één mensenleven. Het vajrayanaboeddhisme valt op door zijn spectaculaire beeldende kunst, waaronder de mandala, en zijn esoterische gebruiken.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

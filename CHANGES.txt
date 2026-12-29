@@ -10,6 +10,9 @@ compared it with the English text (city and citizen names were only spot-checked
 - The Gathering Storm part of the Civilopedia.
 Citizen names, rock band names and names of natural features in other languages stay
 partly as in English.
+Added, in new files (1,558 entries, 38 files): the Civilopedia text of all other DLC packs,
+game modes and scenarios that was still missing, compared with an August 2024 copy of the
+English text. A few clear mistakes in the English history text were corrected in the Dutch.
 Changed (128 entries): older texts that follow other rules in Gathering Storm, such as
 grievances instead of warmonger penalties, governor promotions, trade city-states and the
 science victory. The game has one Dutch text per entry, so games with the original or the

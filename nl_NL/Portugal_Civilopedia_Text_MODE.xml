@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ZOMBIE_SIEGE_CHAPTER_CONTENT_TITLE">
+      <Text>Zombieverdediging</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ZOMBIE_SIEGE_CHAPTER_WELCOME_TITLE">
+      <Text>Welkom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ZOMBIE_SIEGE_CHAPTER_WELCOME_PARA_1">
+      <Text>De spelmodus Zombieverdediging brengt een gevaarlijke dreiging voor je beschaving: doden die niet dood blijven. Zombies kunnen uit de as van de oorlog herrijzen, en terwijl ze op jouw land en dat van anderen azen, verspreiden ze hun dodelijke vloek. Probeer te voorkomen dat ze je steden overspoelen, al is het maar voor één beurt!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ZOMBIE_SIEGE_CHAPTER_ZOMBIES_TITLE">
+      <Text>Zombies</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ZOMBIE_SIEGE_CHAPTER_ZOMBIES_PARA_1">
+      <Text>Zombies zijn melee-eenheden die door de wildernis dwalen. Ze kunnen je verbeteringen niet plunderen, daar hebben ze gewoon geen interesse in. Maar ze gaan meteen achter elke eenheid aan die buiten rondloopt, dus wees op je hoede als je je steden verlaat. Ze kunnen ook je steden aanvallen en elke gedode inwoner in nog meer zombies veranderen...</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ZOMBIE_SIEGE_CHAPTER_ZOMBIES_PARA_2">
+      <Text>Als een eenheid op de kaart sterft, is er een kleine kans dat die een paar beurten later als zombie terugkeert. Maar een eenheid die door een zombie wordt vernietigd, herrijst in de volgende beurt zeker. En de dreiging van de ondoden groeit gestaag: voor elke zombie die ergens op de wereld wordt gedood, worden de overgebleven en nieuwe zombies steeds sterker. Weet waar je aan begint als je oorlog voert met de doden!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ZOMBIE_SIEGE_CHAPTER_ZOMBIES_PARA_3">
+      <Text>De Heilige Plaats en de Campus bieden een tijdelijke oplossing voor de zombiehorde. Met het project Ondoden bekeren op een Heilige Plaats of het project Duister signaal op een Campus krijg je korte tijd de controle over zombies binnen je stadsgrenzen, zodat je de horde tegen je vijanden kunt inzetten. Zorg wel dat je veilig buiten bereik bent als je controle afloopt… of als je die op een strategisch moment beëindigt. Daarnaast kunnen je spionnen de dodelijke vloek onder je vijanden verspreiden met de actie Zombie-uitbraak.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ZOMBIE_SIEGE_CHAPTER_DEFENSES_TITLE">
+      <Text>Verdediging</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ZOMBIE_SIEGE_CHAPTER_DEFENSES_PARA_1">
+      <Text>Je land staat niet weerloos tegenover de horde. Naast de projecten op Heilige Plaatsen en Campussen kunnen je bouwers barricades en vallen maken om je vijanden (levend of dood) tegen te houden. Een barricade doet kleine schade aan elke vijandige eenheid die eroverheen of over aangrenzende gebiedsdelen trekt. Een val doet flinke schade aan elke vijandige eenheid die er rechtstreeks overheen trekt. In latere tijdperken kun je krachtigere barricades en vallen maken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_ZOMBIE_SIEGE_CHAPTER_DEFENSES_PARA_2">
+      <Text>Ze zijn sterk tegen de levende doden, maar ook handig tegen je wat… levendiger vijanden, want ze doen schade aan elke soort vijand. Plan ze strategisch, dan haal je misschien de ochtend.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_ANCIENT_TOWER_DEFENSE_CHAPTER_HISTORY_PARA_1">
+      <Text>Zombies zijn griezelig omdat ze dubbelzinnig zijn. Zijn het gewoon bewegende dingen, of toch een soort levende wezens? Verdediging tegen mensen steunt op zaken die voor wandelende lijken niet gelden: pijn, intimidatie, uitputting. Prikkeldraad betekent niets voor iets wat niet voelt. Aan de andere kant is de bewapening van zombies beperkt: ze bouwen geen trebuchets en schieten geen pijlen. Verdediging tegen de doden behandelt hen dan ook niet als een denkende vijand, maar als bewegende materie. Scherpe palen hoeven niet te doden maar houden tegen, torens met intrekbare ladders bieden beschutting tegen vijanden zonder hersens om in een touw te klimmen, en greppels houden vijanden vast die geen brug kunnen bouwen. Tenminste, tot het er te veel zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_MODERN_TOWER_DEFENSE_CHAPTER_HISTORY_PARA_1">
+      <Text>De wandelende doden worden niet moe. Dat is hun ene grote voordeel: als een zee drukken ze voortdurend tegen de verdediging. Uiteindelijk versplinteren muren van hout en bamboe, en zelfs muren van veldsteen brokkelen af. Dan komen moderne materialen in beeld: gewapend beton en staal. Het stervormige fort uit de renaissance, met zijn schuine muren, moest kanonskogels afketsen in plaats van de klap op te vangen. Zo is ook moderne verdediging erop gericht de wandelende doden af te leiden in plaats van ze alleen tegen te houden. Buigzame materialen geven mee maar breken niet als de doden onophoudelijk duwen. Gladde oppervlakken geven knokige vingers geen houvast, en via sluizen kunnen greppels en grachten worden schoongespoeld, zodat er geen hellingen van lijken ontstaan die oudere verdediging tegen zombies de baas werden. Hierachter zouden we veilig moeten zijn. Zouden we moeten zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_ANCIENT_TRAP_DEFENSE_CHAPTER_HISTORY_PARA_1">
+      <Text>Muren moeten vijanden buiten houden, maar vallen moeten ze uitschakelen, vertragen of vastzetten. De wandelende doden zijn onvermoeibaar, maar niet slim. Eén mens in een toren, met sappige mensenhersenen, kan genoeg lokaas zijn om de doden (of vijandige mensen die een “onbewaakte” vijand willen uitschakelen) dichtbij te krijgen, waar je met ze kunt afrekenen. Maar met de doden afrekenen vraagt veel meer dan bij menselijke vijanden. Je kunt ze niet wegjagen of zwaar verwonden: ze moeten worden vernietigd. In oude vallen zaten brandende pek, verborgen kuilen of gewoon torens vol boogschutters. Tenminste, tot de pijlen op zijn…</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_MODERN_TRAP_DEFENSE_CHAPTER_HISTORY_PARA_1">
+      <Text>In de loop der jaren hebben we meer over de dreiging van de ondoden geleerd. In vroegere vallen dienden levende mensen (al dan niet vrijwillig) als lokaas, maar ingenieurs hebben chemische en dierlijke vervangers ontwikkeld. Kogels met holle punt en antipersoneelsmunitie richten meer schade aan in weefsel en zijn nauwkeuriger. Niet elke boogschutter is een Willem Tell die met een kruisboog een appel midden in de roos raakt. Met getrokken lopen en richtkijkers zijn “kills” steeds preciezer, en bunkers met scherpschutters werken net zo goed tegen de doden als tegen andere vijanden. Met geraffineerde aardolie en napalm kun je zombies, of menselijke vijanden, uiteen laten vallen op manieren die met eerdere materialen niet konden. Moderne vallen spelen ook in op de zwakke punten van zombies: een horde ondoden die eindeloos in een kring achter brein op een mechanische baan aan loopt, zoals bij een hondenrace, werkt veel beter dan een simpele kuil.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_MODE_ZOMBIE_CHAPTER_HISTORY_PARA_1">
+      <Text>Zombies zijn een van de bekendste griezelclichés geworden. Maar het beeld van uitgehongerde, strompelende lijken, en vooral het idee van een wereldwijde pandemie van ondoden, is pas van de laatste tijd. In veel Caribische volksverhalen is een zombi of jumbee een algemeen woord voor een kwaadaardige geest, dat op zijn beurt uit West-Afrikaanse tradities stamt. Maar in Haïti werd de zombie iets anders: een symbool voor alle verschrikkingen van de slavernij. Voor slaafgemaakte Afrikanen in de toenmalige Franse kolonie Saint-Domingue was het leven bijna ondraaglijk. De dood beloofde tenminste verlossing en, zo wilde de traditie, een terugkeer naar een paradijs in Afrika waar ze eindelijk vrij konden zijn. Maar zelfmoord sloot die deur. De ongelukkige geest moest dan voor altijd in het Caribisch gebied blijven, voor altijd een slaaf: een zombie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_MODE_ZOMBIE_CHAPTER_HISTORY_PARA_2">
+      <Text>Na de Haïtiaanse Revolutie kwam de zombie in de plaatselijke volksverhalen terecht als dienaar van een boosaardige tovenaar of, in sommige versies, van een priester van de vodou (voodoo). De zombie, in trance of weer tot leven gewekt, bleef voor zijn meester werken. Zo herinnerde hij aan een gruwelijke terugkeer van de slavernij, voor een volk dat hard had gevochten om vrij te worden en te blijven. In die eerste betekenis dook de zombie voor het eerst in de wereldwijde popcultuur op. Amerikaanse films gebruikten de zombie als symbool van exotische magie, in vaak racistische verbeeldingen van Caribische of gewoon “andere” religies. Elders verbeeldden zombies de angst dat je arbeid je wordt afgenomen, door een echte terugkeer van de slavernij of als metafoor voor de verwarrende, uitbuitende manier waarop nieuwe vormen van kapitalisme zich in streken als Zuid-Afrika lieten zien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_MODE_ZOMBIE_CHAPTER_HISTORY_PARA_3">
+      <Text>Maar de meeste mensen kennen vooral de hordes die George Romero beroemd maakte met zijn film “Night of the Living Dead”. Romero toont een wereld die op zijn kop staat, waarin de onbegraven doden weer tot leven komen. Opvallend genoeg gebruikt hij het woord “zombie” nooit, maar noemt hij ze “ghouls”, naar een Arabische kannibalistische geest. Eind 20e eeuw werden zombies een nieuwe metafoor: voor hersenloos, zielloos consumentisme, voor de angst voor radioactieve neerslag of voor de dreiging van enorme maatschappelijke onrust. In de 21e eeuw raakten zombies sterk verbonden met de angst voor ziekte en het instorten van de samenleving. De horror verschoof van de angst om de controle over jezelf te verliezen naar de fantasie van overleven nadat al het andere dood lijkt. Hier zijn zombies die volstrekt vernietigende kracht, een kracht die je, misschien, in je voordeel kunt gebruiken.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>
