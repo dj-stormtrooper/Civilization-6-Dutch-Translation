@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_UNITS_PARA_21">
+      <Text>Naast hun eigen vermogens zijn helden ook krachtige vertegenwoordigers van je beschaving. Aan het einde van elke beurt geven heldeneenheden +1 loyaliteit aan alle steden binnen 2 gebiedsdelen.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

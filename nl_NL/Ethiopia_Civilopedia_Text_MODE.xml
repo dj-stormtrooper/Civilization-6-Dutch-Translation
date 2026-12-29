@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_CONTENT_TITLE">
+      <Text>Geheime genootschappen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_WELCOME_TITLE">
+      <Text>Welkom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_WELCOME_PARA_1">
+      <Text>Bij het instellen van een spel kun je de modus Geheime genootschappen inschakelen, die machtige en mysterieuze nieuwe krachten in de wereld brengt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_DISCOVERY_TITLE">
+      <Text>Contact leggen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_DISCOVERY_PARA_1">
+      <Text>Over de hele wereld opereren vier geheime genootschappen in de schaduw. Om contact te leggen, zoek je een genootschap op plekken waar zijn invloed zich kan verbergen: barbaarse buitenposten, stamdorpen, natuurlijke wonderen of stadstaten. Een ontdekking is niet zeker, maar je vindt eerder een genootschap dat andere spelers nog niet hebben ontdekt, of een op een continent waar nog geen genootschap is ontdekt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_DISCOVERY_PARA_2">
+      <Text>[ICON_SECRETSOCIETY_OWLS] {LOC_SECRETSOCIETY_OWLS_OF_MINERVA_DESCRIPTION} Probeer contact te leggen door [ICON_Envoy] gezanten te sturen naar stadstaten waar je nog geen [ICON_Envoy] gezanten hebt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_DISCOVERY_PARA_3">
+      <Text>[ICON_SECRETSOCIETY_HERMETIC] {LOC_SECRETSOCIETY_HERMETIC_ORDER_DESCRIPTION} Probeer contact te leggen door natuurlijke wonderen te ontdekken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_DISCOVERY_PARA_4">
+      <Text>[ICON_SECRETSOCIETY_VOIDSINGERS] {LOC_SECRETSOCIETY_VOIDSINGERS_DESCRIPTION} Probeer contact te leggen door stamdorpen te onderzoeken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_DISCOVERY_PARA_5">
+      <Text>[ICON_SECRETSOCIETY_SANGUINE] {LOC_SECRETSOCIETY_SANGUINE_PACT_DESCRIPTION} Probeer contact te leggen door barbaarse buitenposten in te nemen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_DISCOVERY_PARA_6">
+      <Text>Je legt ook automatisch contact met het genootschap van een andere speler als je bij die speler het diplomatieke zichtniveau [ICON_VisSecret] Geheim bereikt. Zodra je contact hebt met een genootschap, zie je op het diplomatiescherm welke andere leiders lid zijn, ook als je zelf niet toetreedt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_INITIATION_TITLE">
+      <Text>Inwijding</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_INITIATION_PARA_1">
+      <Text>Contact leggen met een geheim genootschap is pas de eerste stap. Het ontgrendelt een unieke [ICON_Governor] gouverneur met krachtige bonussen, die je niet aan een stad hoeft toe te wijzen. Benoem deze gouverneur om volwaardig lid van het genootschap te worden. Als je eenmaal lid bent, zit je de rest van het spel aan dat genootschap vast.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_INITIATION_PARA_2">
+      <Text>Bondgenootschappen met spelers die lid zijn van hetzelfde genootschap leveren sneller bondgenootschapspunten op, en die spelers denken in de diplomatie beter over je. Spelers die lid zijn van een ander genootschap hebben juist een hekel aan je zodra ze van je lidmaatschap weten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_DEEPER_MYSTERIES_TITLE">
+      <Text>Diepere mysteries</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_DEEPER_MYSTERIES_PARA_1">
+      <Text>Elke [ICON_Governor] gouverneur heeft vier promoties, die een voor een worden ontgrendeld. Anders dan bij gewone gouverneurs wordt het effect van een promotie pas onthuld als je de vorige hebt. (Wil je liever niet verrast worden, lees dan verder in de Civilopedia.)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_DEEPER_MYSTERIES_PARA_2">
+      <Text>Geheime genootschappen hebben generaties nodig om hun plannen uit te werken, dus niet alle promoties zijn meteen beschikbaar. De tweede promotie komt beschikbaar als het spel de middeleeuwen bereikt, de derde in het industriële tijdperk en de laatste in het atoomtijdperk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_VAMPIRE_CHAPTER_HISTORY_PARA_1">
+      <Text>De mythe van de vampier spreekt sterk aan in een wereld waarin de erfelijke aristocratie grotendeels verleden tijd is. Wrede meesters, geobsedeerd door eeuwige jeugd, die azen op een volk waar ze zich boven verheven voelen en die doordrenkt zijn van een decadente maar vergane cultuur, blijven fascineren nu overal ter wereld de ene monarchie na de andere is gevallen. Voor mensen met een gewoon leven zijn ze soms tragische, soms afschuwelijke schurken of antihelden. De bekendste vampier uit de werkelijkheid is gravin Elizabeth Báthory de Ecsed, een Hongaarse edelvrouw die volgens de legende geloofde dat ze haar jeugd en schoonheid kon bewaren met het bloed van haar slachtoffers, meer dan 600 in totaal.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_CULTIST_CHAPTER_HISTORY_PARA_1">
+      <Text>In griezelverhalen worden mensen die een glimp van de ultieme waarheid opvangen gek. Maar het is een vreemd soort waanzin, een die niet versplintert maar juist samenbrengt. In H.P. Lovecrafts “The Call of Cthulhu” (1928) verbindt een reeks gruwelijke dromen kunstenaars met stamvolkeren, dromers en vogelvrijen, die allemaal dezelfde lettergrepen uit een dode taal dromen. Waanzin is hier geen psychopathie, maar een band met iets fundamentelers onder de wereld. Wie sektelid wordt, leeft naar die beginselen en niet naar die van de samenleving.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_CULTIST_CHAPTER_HISTORY_PARA_2">
+      <Text>Voor godsdienstwetenschappers betekent “cultus” gewoon een religieuze groep rond één voorwerp van verering. Zo zijn er katholieke “cultussen” rond een bepaalde heilige of boeddhistische rond een bepaalde leraar, zonder de negatieve bijklank die het woord hier heeft. Een cultus zegt vaak kennis te bezitten die alleen de groep heeft, en nieuwe ontdekkingen leiden vaak tot nieuwe cultussen. Na de publicatie van de Dode Zeerollen kwamen er bijvoorbeeld tal van groepen die beweerden bijzondere toegang tot de kennis in deze teksten te hebben. De volgelingen van Heaven’s Gate geloofden dat ze boodschappen kregen van een ufo in de staart van een passerende komeet. De sekte Aum Shinrikyo, die saringas losliet in de metro van Tokio, dacht de hoogste waarheid over de aard van de wereld te bezitten. In die laatste twee gevallen liep het uit op een tragedie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_ALCHEMICAL_SOCIETY_CHAPTER_HISTORY_PARA_1">
+      <Text>Alchemie en scheikunde, magie en wetenschap liggen minder ver uit elkaar dan het lijkt. Volgens antropologen die magie bestuderen (zoals Marcel Mauss) proberen ze allemaal de wereld te beïnvloeden om iets te bereiken. Bij alchemie en scheikunde verandert de ene stof in de andere, wat er voor middeleeuwse toeschouwers uitzag alsof het wezen van de stof veranderde. Voor middeleeuwse alchemisten waren de mogelijkheden enorm: lood in goud veranderen, of een oud lichaam in een jong. Het Alchemistisch Genootschap is hier gebaseerd op de Europese traditie uit de middeleeuwen en renaissance, maar China, India en andere delen van de wereld ontwikkelden hun eigen alchemistische tradities en praktijken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_ALCHEMICAL_SOCIETY_CHAPTER_HISTORY_PARA_2">
+      <Text>In de middeleeuwen verspreidde de islamitische wetenschap zich door Europa. Moslimgeleerden hadden klassieke teksten bewaard, eigen universiteiten en instellingen gesticht en inzichten uit Azië meegenomen. Voor Europeanen bood deze nieuwe kennis een duizelingwekkende reeks talen, stellingen, ideeën en mogelijkheden: wetenschappelijk, politiek, religieus en natuurlijk magisch. Voor dat laatste richtten ze genootschappen op om in praktijk te brengen wat ze lazen en, zo hoopten ze, de sleutel tot het universum te vinden. De alchemie wilde de oude waarheden in deze teksten begrijpen. Toen de wetenschap in de 18e en 19e eeuw de nadruk legde op experimenten in plaats van vertalingen en op nieuwe in plaats van oude kennis, verdwenen de alchemistische genootschappen dan ook verder ondergronds, buiten de hoofdstroom van het westerse denken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GILDED_VAULT_CHAPTER_HISTORY_PARA_1">
+      <Text>De geheime genootschappen van de 18e en 19e eeuw hadden altijd een geheime basis, waar leden in gewaden en met maskers bijeenkwamen voor clandestiene ceremonies (of, waarschijnlijker, met rare hoeden op waterig bier dronken). Hier, rond een weelderige tafel, zou worden beslist welke landen opkwamen en ten onder gingen en wie de teugels van de macht in handen kreeg. Dat beeld komt uit de populaire cultuur, maar sommige genootschappen spelen er graag op in, voor de lol of om mysterieuzer te lijken. De geheime genootschappen van Yale komen nog altijd bijeen in rijkversierde gewelven met een oriëntalistisch thema, voor wat buitenstaanders wereldbepalende vergaderingen noemen (maar waar waarschijnlijk vooral rare hoeden worden gedragen en waterig bier wordt gedronken). In deze “vergulde kluizen” wordt vrijelijk gehandeld in geld en macht, adellijke titels en gezag. Zegt men.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_OLD_GOD_OBELISK_CHAPTER_HISTORY_PARA_1">
+      <Text>In de griezelverhalen van en geïnspireerd door H.P. Lovecraft en anderen zijn de goden gelukkig vergeten. Lovecrafts Oude Wezens geven niets om de mensheid, en contact leidt onvermijdelijk tot waanzin of de dood. Maar niet iedereen is hen vergeten: de verhalen zitten vol verborgen cultussen die sporen van de Oude Goden terugvonden en er voorwerpen van verering van maakten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_OLD_GOD_OBELISK_CHAPTER_HISTORY_PARA_2">
+      <Text>We hebben altijd resten van oudere religies hergebruikt, vooral als we ze niet helemaal begrijpen. Europese magie uit de middeleeuwen en later maakte vaak gebruik van Griekse of Egyptische symbolen, niet omdat die echt geheime kennis bevatten, maar omdat ze juist door hun onbegrijpelijkheid extra kracht leken te beloven. En dat doen niet alleen Europeanen. De Mien in de hooglanden van Zuidoost-Azië hebben rijkversierde documenten in Chinese tekens (die maar weinigen van hen kunnen lezen) van een goddelijke keizer, die hun het recht garanderen ongestoord op bergtoppen te wonen. Dorpelingen in Tanzania gaan voor genezing liever naar een genezer uit een ver dorp dan naar die van hiernaast. En tienertovenaars in populaire fantasyboeken roepen hun spreuken zelden in gewone taal. Het onbekende is aantrekkelijk omdat er een kracht in kan schuilen die we niet begrijpen. Dan kun je er net zo goed een obelisk voor neerzetten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_VAMPIRE_CASTLE_CHAPTER_HISTORY_PARA_1">
+      <Text>Stokers Dracula woonde alleen, ondode bruiden daargelaten, in een kasteel in de Karpaten in Transsylvanië. Als Jonathan Harker voor zaken bij de graaf komt, moet Dracula zich als zijn eigen koetsier verkleden, Harkers maaltijden koken en er natuurlijk voor zorgen dat Harker in zijn kamer opgesloten blijft. Vanaf het balkon boven de bossen peinst de graaf over zijn veroveringen, vroeger en later. Tegenwoordig wordt kasteel Bran in Roemenië vaak gezien als de inspiratie voor Dracula's kasteel, al hadden Stoker noch Dracula's vermeende historische tegenhanger Vlad Țepeș er iets mee te maken. De Roemeense overheid koos het uit als de plek die het meest aan het huis van de graaf deed denken. Toch blijft het hét vampierkasteel: een somber bouwwerk op een klif boven een donker bos waar nog altijd wolven rondsluipen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_RESOURCES_PAGE_RESOURCE_LEY_LINE_CHAPTER_HISTORY_PARA_1">
+      <Text>Het is een meetkundige waarheid dat je tussen twee punten een rechte lijn kunt trekken. Dat gegeven leidde samen met een kaart van het Engelse platteland in de 19e en begin 20e eeuw tot het idee van leylijnen die Engeland doorkruisen. De Britse oudheidkundige Alfred Watkins beweerde dat je, als je maar goed genoeg keek, kaarsrechte oude wegen tussen heilige plaatsen op het Britse platteland kon vinden. Archeologen wezen zijn theorie af, omdat echte oude wegen vaak kronkelen, maar in de jaren 1960 pakten newageaanhangers haar weer op. De “leylijnen” tussen heilige plaatsen waren nu geen oude wegen meer, maar aderen waardoor de mystieke energie van de aarde stroomde. Waar lijnen elkaar kruisten, lagen plekken van grote spirituele en onderaardse kracht, die het potentieel van het landschap en van de mens konden ontketenen. Er is nooit bewijs gevonden dat leylijnen bestaan, archeologisch noch als mystieke energiebron, en de theorie stierf langzaam uit toen er nieuwe trends in newage en mystiek opkwamen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_OWLS_OF_MINERVA_CHAPTER_HISTORY_PARA_1">
+      <Text>Politiek lijkt vaak op chaos. Klunzige leiders maken domme fouten die de veiligheid van hele landen in gevaar brengen, en te vaak lijken keuzes op de kortst mogelijke termijn gericht. Geen wonder dat mensen dromen van een wereld waarin dat anders is. Al eeuwenlang gaan er geruchten over schimmige organisaties die achter de schermen aan de touwtjes trekken, ten goede of (vaker) ten kwade. Zulke ideeën trekken ons aan omdat ze het gevoel geven dat er orde schuilt achter de schijnbare chaos (en de complotdenker het gevoel geven belangrijk te zijn omdat die het geheim kent), ook als die geheime waarheid vijandig lijkt. Net als bij een puzzel is het fijn om stukjes te leggen die lijken te passen… ook al passen ze in werkelijkheid nooit helemaal zoals we willen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_OWLS_OF_MINERVA_CHAPTER_HISTORY_PARA_2">
+      <Text>Veel van deze complottheorieën ontstonden rond de verlichting. Nieuwe denkwijzen spoelden over Europa en botsten met kerk en koning. Er ontstonden nieuwe groepen (vrijwel altijd mannen) die met de rede wilden kijken naar wat voorheen niet ter discussie stond. Deze groepen, zoals de vrijmetselaars en de Illuminati (uit Beieren), bestonden vaak uit machtige maar niet-adellijke mannen: kooplieden, landeigenaren en anderen. Ze werden geregeld onderdrukt door reactionaire krachten, want kerk en kroon waren er niet blij mee dat een stel “vrijdenkers” hun gezag betwistte. Na de Franse Revolutie, toen een koning niet alleen werd afgezet maar ook terechtgesteld, werd de paniek over wereldlijke politieke en filosofische genootschappen groot, en in de loop van de 19e eeuw bereikte ze een kookpunt, vooral door de opkomst van communisten en socialisten. Die spanning bleef: de genootschappen daagden het traditionele gezag uit en kregen verwijten van verraad en goddeloosheid. De Uilen van Minerva, hier genoemd naar de Beierse Illuminati, staan niet voor de historische intellectuele genootschappen, maar voor het beeld uit de populaire cultuur: de gevreesde kliek van machtige mannen achter de schermen van de politiek.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_HERMETIC_ORDER_CHAPTER_HISTORY_PARA_1">
+      <Text>Vooral in tijden van grote sociale verandering, als nieuwe kennis en nieuwe levenswijzen ons bestaan kunnen veranderen, ontstaan er vaak genootschappen die deze geheime, wereldveranderende kennis koesteren en beschermen. Op het eerste gezicht lijken het wetenschappelijke genootschappen, maar deze ordes richtten zich op het verzamelen van geheime kennis, niet op de toepassing ervan. Voorbeelden vind je in middeleeuws Europa, Zuidoost-Azië (vooral rond het tantrisch boeddhisme) en Oost-Azië, van de oudheid tot nu. De Hermetische Orde is hier geïnspireerd op een laatmiddeleeuws alchemistisch genootschap en op mystieke en religieuze organisaties uit de late 19e eeuw.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_HERMETIC_ORDER_CHAPTER_HISTORY_PARA_2">
+      <Text>De Hermetische Orde van de Gouden Dageraad was een Engelse groep die zich rond het begin van de 20e eeuw met geheime kennis bezighield. De orde haalde haar inspiratie uit allerlei bronnen: middeleeuwse Europese (“hermetische”) magie, kabbala (joodse mystiek), Egyptische en Griekse mythen en persoonlijke openbaring. De leden, van wie de Engelse occultist Aleister Crowley de bekendste is, wilden hun mystieke kennis vergroten met astrale reizen, helderziendheid en andere magische praktijken. De beweging trok mensen aan die een hogere waarheid zochten, die ze in de steeds rationelere en onttoverde samenleving misten. Er kwamen veel invloedrijke mensen op af, onder wie Arthur Conan Doyle (schepper van Sherlock Holmes), de Engelse griezelauteur Algernon Blackwood en de Ierse schrijver Bram Stoker (schepper van Dracula). Er bestaan nog altijd afdelingen van de orde, en haar praktijken hebben veel newagereligies beïnvloed, want mensen zoeken nog steeds naar een hogere waarheid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_VOIDSINGERS_CHAPTER_HISTORY_PARA_1">
+      <Text>Begin 20e eeuw kwam er een nieuw genre sciencefiction en fantasy op, vooral in de Verenigde Staten en het Verenigd Koninkrijk. De verschrikkingen van de Eerste Wereldoorlog hadden laten zien dat een nieuw, wetenschappelijk tijdperk ook onmenselijk kon zijn, en het heelal dat door ontdekkingsreizen en onderzoek werd onthuld, kon net zo onverschillig staan tegenover de mensheid met haar hoop en dromen. In de koloniserende landen groeide bovendien het besef dat de gekoloniseerde wereld ook terug kon komen om hen te kwellen, wat leidde tot een soort isolationisme, versterkt door het hevige racisme van die tijd. De verzonnen werelden van auteurs als Arthur Machen en H.P. Lovecraft waren geen moralistische gothic en geen heldhaftige 19e-eeuwse ontdekkingsverhalen, maar iets verontrustenders: een nieuw soort griezelverhaal, de “weird fiction”.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_VOIDSINGERS_CHAPTER_HISTORY_PARA_2">
+      <Text>In deze werkelijkheid staan de krachten die de wereld vormen volkomen onverschillig en zelfs vijandig tegenover de mensheid. Door hun gebrek aan aandacht kunnen wij nu bestaan, maar sporen van hen kunnen voortleven op vergeten plekken, in verdronken steden of in de ruimte tussen de sterren, en door de vooruitgang van de wetenschap aan het licht komen. In deze verhalen horen we niet thuis in de wereld, en alleen gekken gaan werkelijk op zoek naar wat haar laat draaien.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_SANGUINE_PACT_CHAPTER_HISTORY_PARA_1">
+      <Text>Het is moeilijk aan griezelverhalen te denken zonder aan Dracula te denken. Voor zijn verhaal over de eenzame, bloeddorstige graaf in zijn kasteel in Transsylvanië putte Bram Stoker uit Ierse feeënlegenden, Roemeense volksverhalen en allerlei Noord-Europese angsten voor het vasteland. Hij gebruikte ook literatuur en folklore van dichter bij huis, in het spoor van gothic auteurs als Le Fanu, Lord Byron en James Rymer, bij wie vampiers waarschuwden voor ongezonde vriendschappen en obsessies. In zulke verhalen zijn vampiers een hoogtepunt van de gothic literatuur, waarin moreel verval, duistere kastelen en een decadente, verdorven elite samenkomen. Het Sanguinisch Verbond staat hier voor het soort duistere broeder- en zusterschap dat door Stoker is geïnspireerd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_SANGUINE_PACT_CHAPTER_HISTORY_PARA_2">
+      <Text>In Griekenland, Turkije en Roemenië gaat de vampiermythe oorspronkelijk over een overleden familielid, vooral iemand die door zelfmoord of een epidemie was gestorven, dat terugkeert om de levenden lastig te vallen. Anders dan de romantische gothic vampier lijkt de vampier uit de volksverhalen meer op het verse lijk van een geliefde dan op een mysterieuze edelman in de nacht. Hij zegt vooral iets over verdriet en rouw, en over hoe een dode geliefde ons kan blijven achtervolgen, zeker als die ons te snel is ontvallen. Wel raakte je zo'n wezen net als de graaf kwijt met de traditionele staken en kruisen. Onze moderne vampier komt uit Zuidoost-Europa, maar andere streken hebben hun eigen bloedzuigende doden: de Chinese jiangshi, de Thaise phi pop, de Noordse draugr of de mythe van Lilith in de joodse folklore.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_HERMETIC_ORDER_TAB_NAME">
+      <Text>Titels van de Hermetische Orde</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_HERMETIC_ORDER_1_CHAPTER_HISTORY_PARA_1">
+      <Text>Je ziet de tekens in het land, maar kunt ze niet lezen. Licht dat voor oningewijden onzichtbaar is, lekt door gaten in de wereld, maar je weet nog niet wat het betekent. Het schittert van de waarheid: dat de wereld een sluier over diepere mysteries is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_HERMETIC_ORDER_2_CHAPTER_HISTORY_PARA_1">
+      <Text>Geleerden uit de hele bekende wereld stromen naar je steden om de aard der dingen te begrijpen. Kabbalistische tekens staan op gebouwen en onder bruggen gekrabbeld. De vogels vliegen op zondag tegenwoordig met de klok mee.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_HERMETIC_ORDER_3_CHAPTER_HISTORY_PARA_1">
+      <Text>Je hebt het land als een os getuigd en gezadeld, en het werkt voor je. Lood wordt goud, ouderdom wordt jeugd, maanlicht wordt parelstof. De vuren van de alchemistische machines in je laboratoria braken groene en blauwe rook uit. Je paleis straalt zelfs in het zonlicht een onaardse gloed uit.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_HERMETIC_ORDER_4_CHAPTER_HISTORY_PARA_1">
+      <Text>Het licht stroomt nu door ons heen. Als mensen op straat staan te praten, stromen er grote slierten licht uit hun mond. Soms gaat een van je alchemisten in een vlaag van opwinding op in een traag drijvende wolk van stofjes. Anderen beseffen plotseling hoe hol voorheen massieve dingen zijn: een vacuüm in een rotsblok, een leegte onder de straat, nieuwe continenten onder de aardkorst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_OWLS_OF_MINERVA_TAB_NAME">
+      <Text>Titels van de Uilen van Minerva</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_OWLS_OF_MINERVA_1_CHAPTER_HISTORY_PARA_1">
+      <Text>Je handelsadviseur draagt een paarse band om zijn pols. Je hogepriester heeft een adelaar op zijn tong getatoeëerd. Al je ondergeschikten lijken Uilen te zijn. Het ZIJN toch jouw ondergeschikten, en niet andersom… hè?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_OWLS_OF_MINERVA_2_CHAPTER_HISTORY_PARA_1">
+      <Text>Je hebt gestudeerd en de Beproeving van de Zeven Plagen doorstaan. Zoveel is je nu duidelijker: als de economie van je rivaal instort, is dat het werk van de Uilen. Als een vredesoverleg eindigt in schandaal en verwijten, is dat het werk van de Uilen. Je hebt het gevoel maar een fractie te zien van wat er gebeurt, maar die fractie is gigantisch.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_OWLS_OF_MINERVA_3_CHAPTER_HISTORY_PARA_1">
+      <Text>In de onderste kelder van een Vergulde Kluis vang je een glimp op van een ijzeren deur. Voordat die dichtslaat, zie je een lange gang diep de grond in lopen, met ergens aan het eind een schittering van gouden licht. Je contactpersoon Athena (vast niet haar echte naam, maar wie weet wie er onder dat haviksmasker schuilt?) glimlacht raadselachtig. "Een andere keer", zegt ze.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_OWLS_OF_MINERVA_4_CHAPTER_HISTORY_PARA_1">
+      <Text>In een ondergrondse zaal met vergulde sterren in het plafond zit je tegenover figuren met maskers: uilen, bidsprinkhanen, vossen en wezens van verre kusten. Flakkerende schermen aan de muur tonen van alle kanten de slaapkamer van de heer van een verre stadstaat. De dienares op het scherm (je weet dat ze onder de Uilen een kevermasker draagt) haalt een flesje uit haar mouw en wacht op je bevel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_SANGUINE_PACT_TAB_NAME">
+      <Text>Titels van het Sanguinisch Verbond</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_SANGUINE_PACT_1_CHAPTER_HISTORY_PARA_1">
+      <Text>Anderen verdrinken misschien liever in boeken of gebed, kunst en poëzie, maar de eerste liefde van elk wezen is eten. Je nieuwe bondgenoten van het Verbond hebben je de vreugde geleerd van verslinden (en verslonden worden). Je feestmalen duren de hele nacht, met wild, zeer, zeer rood vlees en donkerrode wijn. De volgende dag slaap je soms tot zonsondergang.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_SANGUINE_PACT_2_CHAPTER_HISTORY_PARA_1">
+      <Text>Bij zonsondergang gaan de deuren van je paleis open en stroomt een lachende menigte de straat op. De leden van het Verbond bewegen om je heen. Ze werpen geen schaduw en maken geen geluid. Er daalt een matheid over de stad neer, tenminste overdag. 's Nachts sluiten de inwoners hun luiken en kijken ze vooral niet naar buiten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_SANGUINE_PACT_3_CHAPTER_HISTORY_PARA_1">
+      <Text>Het bloed is het leven. Het bloed is het land. En jij bent er de meester van. Wie was hier voordat je burgers hier woonden en groeiden? Jij. Anderen leven en sterven, jij niet. Je burgers durven jou vragen te stellen, jou, die eeuwen voor hun geboorte al legers aanvoerde! Jij bent de ziel en het hart van je land. En je zult je bloed krijgen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_SANGUINE_PACT_4_CHAPTER_HISTORY_PARA_1">
+      <Text>Het Verbond komt bijeen en fluistert dat het land zelf tot het Verbond is toegetreden. De rivieren zijn de aderen, de bergen de botten. Het drinkt ons zoals wij het drinken. Overdag slaap je tegenwoordig diep onder de grond, 's nachts sta je te peinzen op de kantelen, in beslag genomen door eindeloze honger in een eindeloze nacht. Je volk volgt je bevelen bijna zonder het te beseffen: het breidt je land uit, sticht gezinnen en offert zich, als de tijd daar is, aan het Verbond op.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_VOIDSINGERS_TAB_NAME">
+      <Text>Titels van de Leegtezangers</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_VOIDSINGERS_1_CHAPTER_HISTORY_PARA_1">
+      <Text>De muziek klinkt ergens vandaan, overal vandaan, zo lijkt het. Uit de hoeken van lege kamers, uit de wind boven de nachtelijke zee, zelfs van onder je vingernagels. Het lijkt tenminste op muziek. Het is een schril gefluit en een vlaag gezang in iets wat bijna als een taal klinkt. Dan is het weg.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_VOIDSINGERS_2_CHAPTER_HISTORY_PARA_1">
+      <Text>Het lied van de Leegte is overal: in het wijsje dat een edelvrouw onder het lopen neuriet, in het lied van een straatveger. Soms zie je uit je ooghoek de zangers flikkeren tussen wel en niet bestaan. Je dromen zijn hevig geworden: gemantelde figuren op de kust van een donkere zee zien een geleiachtige massa onder de golven op en neer gaan, terwijl het lied uit haar monden opstijgt</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_VOIDSINGERS_3_CHAPTER_HISTORY_PARA_1">
+      <Text>De Leegtezangers zijn nu openlijk verschenen en brengen vergeten relikwieën van onnoembare dingen mee. Een stuk van een reusachtig zeebeest. Een boek dat zinspeelt op de ware aard van de wereld: dat we maar licht en lawaai zijn boven een diepere leegte. Hoe langer je in deze innerlijke afgrond staart, hoe duidelijker het lied wordt. Anderen drijft het tot waanzin. Jij zult het horen en jezelf blijven... zo lang als je kunt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_GOVERNOR_PROMOTION_VOIDSINGERS_4_CHAPTER_HISTORY_PARA_1">
+      <Text>Het lied loopt door alles heen. Het is een symfonie, niet gespeeld op instrumenten maar gezongen door ontelbare kleine monden in de ruimte tussen de dingen: kieren in de vloer, scheuren in de grond, spleten tussen de atomen. Het zingt van hen die slapen en hen die zullen ontwaken. Het zingt van hen die dood liggen te dromen.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_RAMSES_TITLE">
+      <Text>Ramses II</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_RAMSES_QUOTE">
+      <Text>Mij zijn korenschoven geschonken als zand, gebouwen die tot de hemel reiken, en graanhopen als bergen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_RAMSES_CHAPTER_HISTORY_PARA_1">
+      <Text>Ramses' bewind staat symbool voor het Nieuwe Rijk van Egypte. Het werd niet gekenmerkt door één bijzondere gebeurtenis, maar door een reeks voorbeeldige momenten: militaire veroveringen, monumentale architectuur, enzovoort. Hier zijn de hoogmoed en macht van de farao vlees geworden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_RAMSES_CHAPTER_HISTORY_PARA_2">
+      <Text>Veel van onze leiders kwamen uit het niets tot grootheid. Pachacuti was de tweede zoon van een koninklijke dynastie en was nooit voorbestemd om de Inca's te leiden. Cleopatra was onderdaan van een vreemd koninkrijk en kwam in opstand. Zo niet Ramses, de zoon van Seti.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_RAMSES_CHAPTER_HISTORY_PARA_3">
+      <Text>Seti's familie was oorspronkelijk niet koninklijk, maar kwam op na de maatschappelijke en religieuze onrust van Achnaton, die een nieuwe religieuze orde wilde scheppen. Onder zijn bewind (en daarna dat van Toetanchamon) krompen de buitengrenzen van Egypte. Seti wilde dat rechtzetten. Hij breidde de Egyptische macht uit om de overheersing van de Levant door de Hettieten te beëindigen en maakte van Egypte weer een uitgestrekt rijk met grenzen ver voorbij de Nijl. Ramses toonde al vroeg talent, en zijn vader benoemde hem op zijn tiende tot regent. Seti's herstel van de Egyptische macht was ook op andere manieren naar buiten gericht: hij nam Syrische godheden op in de Egyptische staat, die als star en behoudend gold.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_RAMSES_CHAPTER_HISTORY_PARA_4">
+      <Text>In zijn eerste jaren stuurde Ramses strijders om Libië te onderwerpen en Syrië op de Hettieten te heroveren. Met een briljante strategische zet tegen Sardijnse piraten veroverde hij de hele vloot van de rebellen: hij gunde hun een paar overwinningen, zodat ze zelfgenoegzaam werden. Een ander belangrijk moment in zijn uitbreiding was de Slag bij Kadesh (in Syrië). Een te ver opgerukt Egyptisch leger, door de farao zelf geleid, veroverde bijna de stad Kadesh, die in handen van de Hettieten was, maar moest zich toen terugtrekken. Wat een ontmoedigende nederlaag had kunnen zijn, werd een overwinning, want de Egyptenaren gebruikten de tijd om hun strategie te herzien en een gelijkspel af te dwingen. Het vredesverdrag dat volgde bepaalde het machtsevenwicht in de regio.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_RAMSES_CHAPTER_HISTORY_PARA_5">
+      <Text>In eigen land begon Ramses een golf van bouwprojecten, met als bekendste de tempels van het Ramesseum en Aboe Simbel. Zo leefde zijn naam voort door de eeuwen, vaak in de Griekse vorm Osymandyas (Ozymandias in het beroemde gedicht van Percy Shelley).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_RAMSES_CHAPTER_HISTORY_PARA_6">
+      <Text>Ramses werd ver in de negentig en zat bijna zeventig jaar op de Egyptische troon. Zijn naam staat nu (terecht of niet) voor de macht, hoogmoed en grootsheid van Egypte.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_RAMSES_CHAPTER_CAPSULE_BODY">
+      <Text>Wie zegt dat wonderen hun eigen beloning zijn? Zo is het ook met Ramses, die veel [Icon_Culture] cultuur krijgt voor het voltooien van wonderen en een beetje voor gewone gebouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_RAMSES_CHAPTER_DETAILED_BODY">
+      <Text>Met een mooie start aan een rivier krijgt Egypte bonussen voor wonderen en wijken. Dankzij Ramses' vermogen Aboe Simbel zijn wonderen een geweldige bron van [Icon_Culture] cultuur: je krijgt 30% van de bouwkosten als [Icon_Culture] cultuur. De Sfinx geeft nog meer [Icon_Culture] cultuur als je die aangrenzend aan deze wonderen plaatst. De Maryannu wagenboogschutter beschermt Egypte terwijl het bouwt, op weg naar een cultuuroverwinning.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUNDIATA_KEITA_TITLE">
+      <Text>Sundiata Keita</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUNDIATA_KEITA_QUOTE">
+      <Text>Probeer nooit door te dringen in het mysterie dat Mali voor je verbergt. Ga niet de dode steden in om het verleden te ondervragen, want de geesten vergeven nooit. Zoek niet te weten wat niet geweten mag worden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUNDIATA_KEITA_CHAPTER_HISTORY_PARA_1">
+      <Text>Het Mali-rijk verrees uit de as van Ghana (Wagadou). Mali bestond al als kleine staat aan de rand van de Sahel, de dorre streek aan de zuidrand van de Sahara. Toen Wagadou instortte, zagen deze kleinere machten hun kans. Rond 1230 viel die last in Mali op de schouders van Sundiata Keita, de Leeuw van Mali.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUNDIATA_KEITA_CHAPTER_HISTORY_PARA_2">
+      <Text>Volgens het Epos van Sundiata beloofde de afkomst van de Leeuw weinig goeds. Zijn moeder Sogolon was een gewone vrouw die weinig vleiend “de buffelvrouw” werd genoemd. Maar dat hoorde er juist bij. Volgens een profetie zou zo'n vrouw, als de Mandekoning Nare Maghann Konate met haar trouwde, een groot koning baren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUNDIATA_KEITA_CHAPTER_HISTORY_PARA_3">
+      <Text>Zo werd Sundiata geboren als kind van Konate en Sogolon. Hij was niet geliefd. Hij had het uiterlijk van zijn moeder en kon door zijn lichamelijke toestand een groot deel van zijn jeugd niet lopen. Als jongen worstelde Sundiata met zijn aandoening en met de wrok van zijn halfbroer, die van geheel adellijke afkomst was. Lopen ging moeizaam, en hij brak de ijzeren staven die smeden voor hem hadden gemaakt. Pas dankzij de standvastige aansporing van zijn moeder (of, in sommige versies, de kracht van een baobab) dwong hij zichzelf te bewegen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUNDIATA_KEITA_CHAPTER_HISTORY_PARA_4">
+      <Text>Maar de strijd in de familie was erger. Na de dood van zijn vader werden Sundiata en Sogolon verbannen, en ze zwierven door de Sahel op zoek naar onderdak. Alle stammen stuurden hen weg, behalve het koninkrijk Mema. Daar vond Sundiata bescherming, leerde hij jagen en vechten en bewees hij wat hij waard was.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUNDIATA_KEITA_CHAPTER_HISTORY_PARA_5">
+      <Text>Ondertussen gebeurde er van alles in de streek. Soumaoro Kante, een tovenaar-koning, was opgekomen en begon de resten van Wagadou te veroveren. Uit angst zocht het volk van Mali naar zijn verbannen, voorspelde koning, en vond hem. De jonge koning was toen nog maar 18! Sundiata keerde terug naar Mali, verenigde de verspreide koninkrijken en versloeg de tovenaar.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUNDIATA_KEITA_CHAPTER_HISTORY_PARA_6">
+      <Text>Dit verhaal, vastgelegd in het “Epos van Sundiata”, is gekleurd. Latere teksten en vertellingen komen vooral uit islamitische bron en schilderen een heerser met een inheemse religie graag af als een wrede, slechte tovenaar. In die verhalen is Sundiata een rechtvaardige moslimkoning die een islamitische dynastie sticht. Maar de meeste Malinezen waren in Sundiata's tijd geen moslim, en zijn eigen religie was waarschijnlijk niet de islam, al was de Malinese elite een of twee generaties later wel grotendeels islamitisch. Zo klaagt de ontdekkingsreiziger Ibn Battuta bijna honderd jaar later over onorthodoxe gebruiken aan het Malinese hof, al merkt hij op dat alle edelen gelovig zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUNDIATA_KEITA_CHAPTER_HISTORY_PARA_7">
+      <Text>Onder Mansa [koning] Sundiata was Mali nog niet zo groot en rijk als het onder zijn achterneef Musa zou worden. Toch schiep Sundiata in West-Afrika een federale monarchie, waarin verschillende vazalkoninkrijken vertegenwoordigers stuurden om namens hun volk te spreken. Het was het begin van de opvolgers van Wagadou, zoals Mali zelf, Songhai en andere.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUNDIATA_KEITA_CHAPTER_HISTORY_PARA_8">
+      <Text>Mansa Sundiata stierf jong, waarschijnlijk bij een mislukte oversteek van een rivier. Zijn graf is verborgen, net als dat van alle koningen van Mali.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUNDIATA_KEITA_CHAPTER_CAPSULE_BODY">
+      <Text>Sundiata Keita is niet zo rijk als zijn nakomeling, maar rijk genoeg om met Rusland te wedijveren om Grote Schrijvers.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUNDIATA_KEITA_CHAPTER_DETAILED_BODY">
+      <Text>Sundiata Keita is het best in twee dingen: [ICON_Gold] goud en [ICON_GreatWork_Writing] Grootse Werken van schrijfkunst. Mali's Liederen van de Jeli schaden zijn [ICON_Production] productie, maar leveren daar [ICON_Gold] goud voor terug. Nog meer [ICON_Gold] goud krijgt hij uit de nabijheidsbonussen van de Suguba en het [ICON_Gold] goud dat de Mandekalu-cavalerie krijgt voor gedode eenheden. Sundiata Keita kan Belangrijke Personen goedkoper kopen, een vermogen dat je het best voor Grote Schrijvers gebruikt. Zij kunnen nog krachtigere [ICON_GreatWork_Writing] Grootse Werken van schrijfkunst maken. De beste aankoop die Sundiata Keita kan doen is een cultuuroverwinning.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CLEOPATRA_ALT_TITLE">
+      <Text>Cleopatra (Ptolemaeïsch)</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CLEOPATRA_ALT_QUOTE">
+      <Text>Alle vreemde en vreselijke gebeurtenissen zijn welkom, maar troost verachten wij.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CLEOPATRA_ALT_CHAPTER_CAPSULE_BODY">
+      <Text>Als je de Ptolemeïsche Cleopatra speelt, stromen [ICON_FOOD] voedsel en [ICON_CULTURE] cultuur met de grote rivier de Nijl mee.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CLEOPATRA_ALT_CHAPTER_DETAILED_BODY">
+      <Text>Sticht als Ptolemeïsche Cleopatra steden met veel rivieren en uiterwaarden. Als je je onder haar leiding met Egypte aan een rivier vestigt, heb je alles wat een beschaving nodig heeft om de tand des tijds te doorstaan: [ICON_Production] productie, [ICON_Culture] cultuur, [ICON_Food] voedsel en aantrekkingskracht. Het vermogen Iteru geeft deze steden aan rivieren ook [ICON_Production] productie en bescherming tegen overstromingen. Haar leidersvermogen geeft riviersteden [ICON_Culture] cultuur, aantrekkingskracht en [ICON_FOOD] voedsel. Nog meer [ICON_Culture] cultuur voor riviersteden krijg je als je het raadsel van de Sfinx oplost (door er een paar te bouwen, dus). Cleopatra richt zich vooral op een cultuuroverwinning, met [ICON_Culture] cultuur van de Sfinx en haar leidersvermogen.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

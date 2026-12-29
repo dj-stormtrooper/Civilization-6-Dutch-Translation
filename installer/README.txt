@@ -21,7 +21,8 @@ WHAT TO TEST
 3. Leader abilities: in Create Game, look at Poland and other DLC leaders.
 4. Gathering Storm: start a game with those rules and look at the World Congress,
    the climate screen, grievances, a natural disaster and the Civilopedia.
-5. Part of the Civilopedia text of the other DLC may still be English.
+5. Other DLC: open the Civilopedia at a leader, a city-state and a Great Person from
+   one of your packs, and start one scenario. These should be in Dutch.
 
 PREFER TO DO IT BY HAND?
 Copy the "Text" folder from this package into

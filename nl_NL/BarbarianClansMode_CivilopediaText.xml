@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_BARBARIAN_CLANS_CHAPTER_CONTENT_TITLE">
+      <Text>Modus Barbaarse clans</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_BARBARIAN_CLANS_CHAPTER_WELCOME_TITLE">
+      <Text>Welkom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_BARBARIAN_CLANS_CHAPTER_WELCOME_PARA_1">
+      <Text>Deze spelmodus vervangt de gewone barbarenstammen door uiteenlopende clans, elk met een eigen voorkeur voor terrein en strijdwijze.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGEGROUP_CLANS_NAME">
+      <Text>Barbaarse clans</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_CONTENT_TITLE">
+      <Text>Barbaarse clans</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_WELCOME_TITLE">
+      <Text>Welkom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_WELCOME_PARA_1">
+      <Text>Bij het instellen van een spel kun je de spelmodus Barbaarse clans inschakelen. Die zorgt voor meer verscheidenheid onder barbaren en nieuwe manieren om met ze om te gaan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_TYPES_TITLE">
+      <Text>Soorten clans</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_TYPES_PARA_1">
+      <Text>In plaats van de melee-, cavalerie- en zeestammen uit de standaardregels zijn er in deze modus zeven soorten barbaarse clans. Elke soort heeft een eigen voorkeur voor eenheden en verschijnt alleen onder bepaalde omstandigheden op de kaart.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_TYPES_PARA_2">
+      <Text>De meleestammen zijn de bosclans, die de voorkeur geven aan afstandseenheden, de heuvelclans, die de voorkeur geven aan melee- en anticavalerie-eenheden, en een vlaktelandclan met een evenwichtige aanpak.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_TYPES_PARA_3">
+      <Text>De cavaleriestammen zijn de zwerversclans, die de voorkeur geven aan allerlei bereden eenheden, de strijdwagenclans, die naast bereden eenheden ook voertuigen gebruiken, en de oerwoudclans, die cavalerie en voetsoldaten combineren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_TYPES_PARA_4">
+      <Text>De zeestammen zijn vertegenwoordigd door de zeevarende clan, met een evenwichtige mix van marine-eenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_UNITS_TITLE">
+      <Text>Clans en unieke eenheden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_UNITS_PARA_1">
+      <Text>Naast hun gewone eenheden kunnen clans ook unieke eenheden uit de hele wereld inzetten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_UNITS_PARA_2">
+      <Text>In een spel met de modus Barbaarse clans zijn de unieke eenheden van beschavingen die niet meedoen beschikbaar voor barbaarse clans. Clans eisen van tijd tot tijd een beschikbare unieke eenheid op die bij hun speelstijl past en ongeveer even sterk is als hun beste eenheid van dat moment. Zodra een clan een unieke eenheid heeft opgeëist, kan alleen die clan haar gebruiken zolang de clan bestaat. Als de clan wordt vernietigd, komt de eenheid vrij en kan een andere clan haar in een latere beurt opeisen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_CITYCONVERSION_TITLE">
+      <Text>Omvorming van clans tot stadstaten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_CITYCONVERSION_PARA_1">
+      <Text>In deze modus kunnen clans die lang genoeg in het spel blijven zich tot stadstaat omvormen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_CITYCONVERSION_PARA_2">
+      <Text>Elke clan maakt per beurt voortgang bij de omvorming, op basis van de opbrengst aan [ICON_FOOD] voedsel van gebiedsdelen zonder eigenaar rond de buitenpost. Gunstige acties van spelers, zoals de clan inhuren of omkopen, versnellen die voortgang. Gewelddadige acties, zoals plunderen en ophitsen, vertragen haar. Als de clan genoeg voortgang heeft gemaakt, kan die zich in deze of een latere beurt omvormen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_CITYCONVERSION_PARA_3">
+      <Text>Als een barbaarse clan een stadstaat wordt, vervangt de nieuwe stad met haar nieuwe naam meteen de buitenpost, en alle bestaande eenheden van de clan worden eenheden van de nieuwe stadstaat. De stadstaat maakt ook meteen kennis met alle beschavingen die de clan hadden ontdekt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_CITYCONVERSION_PARA_4">
+      <Text>Afhankelijk van de spelinstellingen kan maar een bepaald aantal clans zich omvormen. Als dat aantal is bereikt, blijven alle huidige en toekomstige clans de rest van het spel barbaren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_UNITCOMMANDS_TITLE">
+      <Text>Clans plunderen en uiteendrijven</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_UNITCOMMANDS_PARA_1">
+      <Text>Gevechtseenheden die een barbaarse buitenpost betreden, vernietigen die niet automatisch. In plaats daarvan kunnen ze uit twee nieuwe eenheidscommando's kiezen om met de clan af te rekenen: plunderen en uiteendrijven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_UNITCOMMANDS_PARA_2">
+      <Text>Als je een buitenpost plundert, krijg je [ICON_GOLD] goud en gaat de voortgang van de clan bij de omvorming tot stadstaat achteruit, maar de buitenpost blijft staan. Een geplunderde clan kan korte tijd niet opnieuw worden geplunderd. De clan laat uit vergelding ook in dezelfde beurt een verdedigende eenheid verschijnen, die elke vreemde eenheid uit de buitenpost verdrijft.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_UNITCOMMANDS_PARA_3">
+      <Text>Als je een buitenpost uiteendrijft, wordt de clan volledig vernietigd en krijgt de eenheid die dat doet flink wat ervaringspunten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_PLAYEROPS_TITLE">
+      <Text>Uitgebreide omgang met clans</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_PLAYEROPS_PARA_1">
+      <Text>Behalve vechten met eenheden en buitenposten van clans kun je ook vreedzame of diplomatieke acties uitvoeren. Je kunt een clan inhuren, omkopen of ophitsen en een eenheid vrijkopen. Klik daarvoor op de banner boven de buitenpost op de kaart. Als de locatie van de buitenpost niet aan jou is onthuld, zijn deze acties ook niet beschikbaar.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_PLAYEROPS_PARA_2">
+      <Text>Een clan INHUREN: betaal [ICON_GOLD] goud om een militaire eenheid van de clan te kopen. Je krijgt de beste eenheid die de clan op dat moment kan opleiden, misschien zelfs een unieke eenheid! Anders dan bij troepen van een stadstaat houd je ingehuurde eenheden voorgoed. Ze verschijnen in dezelfde beurt op een gebiedsdeel bij je dichtstbijzijnde stad. Een ingehuurde clan kan korte tijd niet opnieuw worden ingehuurd. Een clan inhuren versnelt de omvorming tot stadstaat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_PLAYEROPS_PARA_3">
+      <Text>Een clan OMKOPEN: betaal [ICON_GOLD] goud om eenheden van de clan uit je gebied te verdrijven en te voorkomen dat ze een bepaald aantal beurten je steden aanvallen. De kosten zijn eerst laag, maar stijgen naarmate je meer steden hebt. Dezelfde speler kan een omgekochte clan pas weer omkopen als de omkoping is verlopen, maar meerdere spelers kunnen een clan tegelijk omkopen. Een clan omkopen versnelt de omvorming tot stadstaat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_PLAYEROPS_PARA_4">
+      <Text>Een clan OPHITSEN: betaal [ICON_GOLD] goud om de clan aan te sporen de steden van een andere beschaving te plunderen en aan te vallen. Jij en de clan moeten allebei minstens één andere beschaving of stadstaat kennen om de clan te kunnen ophitsen. De kosten zijn hoog, maar het effect verloopt niet. Clans kunnen echter maar tegen één beschaving tegelijk worden opgehitst. Een clan ophitsen vertraagt de omvorming tot stadstaat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_PLAYEROPS_PARA_5">
+      <Text>Een eenheid van een clan VRIJKOPEN: als een clan een van je burgereenheden heeft gevangengenomen, kun je [ICON_GOLD] goud betalen om die terug te krijgen. Vrijkopen kost altijd iets minder dan de eenheid nieuw kopen in een van je steden. Vrijgekochte eenheden verschijnen in dezelfde beurt bij je dichtstbijzijnde stadscentrum. Een clan die een eenheid laat vrijkopen, verliest voortgang bij de omvorming tot stadstaat.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_PLAYEROPS_PARA_6">
+      <Text>Een clan omkopen en een eenheid ervan vrijkopen gaan niet samen: zolang een clan een van je eenheden gevangenhoudt, luistert die niet naar je steekpenningen! Je moet eerst alle eenheden van de clan heroveren of vrijkopen voordat je de clan weer kunt omkopen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_HISTORY_TITLE">
+      <Text>Geschiedenis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_HISTORY_PARA_1">
+      <Text>Het woord "barbaar" komt uit het Grieks (met een verwant woord, "barbara", in het Sanskriet) en verwijst naar mensen die de taal niet spraken (en klonken alsof ze "bar bar bar" zeiden). Wat "barbaren" gemeen hadden, was dus geen ander ras of andere etniciteit, maar dat ze buiten het veronderstelde culturele centrum stonden. Of we het nu hebben over de Galliërs (barbaren voor de Grieken), de Saka's ("mleccha" voor de oude Indiërs) of de Xiongnu (een van de "Vijf Hu", de Vijf Barbaren die China onder de Han-dynastie teisterden): rijken en staten hadden zo hun manier om te bepalen wie erbij hoorde en wie niet.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANS_CHAPTER_HISTORY_PARA_2">
+      <Text>Maar ondanks de beste propaganda van rijken waren historische barbaren niet de wilden waarvoor hun gevestigde rivalen hen hielden. Het waren geen achterlijke mensen die nog aan een gevestigd leven toe moesten komen, en ook geen volkeren zonder contact met staten. Volkeren zonder staat leefden juist naast staten. Zoals de geograaf James C. Scott schrijft, deden vroege staten hun uiterste best om de bevolking (vaak met dwang) in dichte, ongezonde gemeenschappen te laten wonen, waar ze haar overschotten konden controleren en afnemen. Het barbarenleven bood daarentegen een kans op vrijheid. Uit barbaarse groepen kwamen plunderaars en piraten voort die op staten aasden, maar via hen konden staten ook hun handels- en diplomatieke netwerken uitbreiden over gebied dat ze niet zelf hoefden te besturen. Barbaars en beschaafd: het een kan niet zonder het ander.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_MELEE_OPEN_CHAPTER_CONTENT_PARA_1">
+      <Text>De vlaktelandclan is een soort clan die voorkomt als de modus Barbaarse clans is ingeschakeld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_MELEE_OPEN_CHAPTER_CONTENT_PARA_2">
+      <Text>Vlaktelandclans plaatsen hun buitenposten het liefst in open terrein, weg van bossen en heuvels. Ze gebruiken graag een evenwicht van melee-eenheden om aan te vallen en afstandseenheden om te verdedigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_MELEE_OPEN_CHAPTER_HISTORY_TITLE">
+      <Text>Geschiedenis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_MELEE_OPEN_CHAPTER_HISTORY_PARA_1">
+      <Text>Vlaktelandvolkeren leven op de grote vlakten en warme savannen van de wereld. Ze reizen te voet (anders vielen ze onder de zwervers- of strijdwagenclan), maar net als die volkeren zijn ze vaak veehoeders. Dat zijn mensen die leven van en met kuddedieren: schapen, geiten, runderen, enzovoort. Op grond die niet geschikt is voor landbouw trekken veehoeders door het landschap, en zo ontsnappen ze vaak (of proberen ze te ontsnappen) aan de greep van steden en staten. Enkele van de beroemdste zijn Oost-Afrikaanse groepen als de Maasai, Turkana en Nuer, die grotendeels leven van het bloed, de melk en het vlees van hun runderen. Voor veel van deze groepen is vee van levensbelang: het toont iemands aanzien, een goed verzorgde koe is een bron van trots en obsessie, en bij huwelijken worden dieren uitgewisseld. Maar het zijn geen nomaden. De Nuer in Zuid-Soedan woonden in de vorige eeuw bijvoorbeeld in vaste gemeenschappen. Volgens antropoloog E. Evans-Pritchard waren die grotendeels klasseloos en gelijk, maar met een bijzondere "luipaardvelhoofdman", die alleen moest bemiddelen bij ruzies.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_MELEE_OPEN_CHAPTER_HISTORY_PARA_2">
+      <Text>Dat er geen interne rangorde is, betekent nog geen pacifisme. Veel vlaktelandgroepen vulden hun inkomsten aan met een beetje plunderen, of met schatting die ze kregen door met plundering te dreigen. De Nuer en de Dinka waren en zijn bittere rivalen. En de Maasai van Kenia stonden en staan bekend om hun wapens, vooral hun "ol alem", zwaardsperen. Hoewel ze geen paarden hebben, zijn Maasaistrijders beroemd om hun snelheid te voet, zoals de steeds weer nieuwe marathonrecords van Kenia bewijzen!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_MELEE_FOREST_CHAPTER_CONTENT_PARA_1">
+      <Text>De bosclan is een soort clan die voorkomt als de modus Barbaarse clans is ingeschakeld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_MELEE_FOREST_CHAPTER_CONTENT_PARA_2">
+      <Text>Bosclans plaatsen hun buitenposten het liefst in of aangrenzend aan bos en regenwoud. Ze hebben liever meer afstandseenheden dan melee-eenheden en gebruiken die zowel om aan te vallen als om te verdedigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_MELEE_FOREST_CHAPTER_HISTORY_TITLE">
+      <Text>Geschiedenis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_MELEE_FOREST_CHAPTER_HISTORY_PARA_1">
+      <Text>Voor wie onafhankelijk wil leven, vrij van steden, staten en koningen en al het onrecht dat daarbij hoort, bieden bossen ideale dekking. Ze zijn ongeschikt voor de intensieve graanteelt waarvan verstedelijkte staten afhankelijk zijn, en er zijn genoeg plekken om je voor de slavenjachten van autocratische staten te verstoppen of om plundertochten te beginnen. Met "bosclans" bedoelen we hier groepen als de Toengoezen in de Siberische taiga, kleinere inheemse groepen in Noord-Amerika zoals de Shawnee, Haudenosaunee (Irokezen) of Powhatan, en de verschillende inheemse groepen van het regenwoud.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_MELEE_FOREST_CHAPTER_HISTORY_PARA_2">
+      <Text>In gematigde bossen trekken mensen van verspreide jachtkampen in de winter (als de hertenjacht in het bos beter gaat) naar bijeenkomsten in de zomer. In de tropen deden sommige groepen aan "zwerflandbouw": ze kapten en verbrandden om de beurt stukken oerwoud, een manier van werken die voor het dorpsleven op den duur houdbaar was. Andere groepen, zoals de Achuar in de Amazone, bewerkten het land niet rechtstreeks, maar zaaiden in bepaalde delen van het bos gewassen die mettertijd een soort schaduwlandbouw werden. Nu staan veel van deze groepen onder toenemende druk van houtkap- en mijnbouwbedrijven, maar vroeger handelden bosvolkeren met stedelijke gebieden, vooral in goederen als bont, medicijnen en specerijen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_MELEE_HILLS_CHAPTER_CONTENT_PARA_1">
+      <Text>De heuvelclan is een soort clan die voorkomt als de modus Barbaarse clans is ingeschakeld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_MELEE_HILLS_CHAPTER_CONTENT_PARA_2">
+      <Text>Heuvelclans plaatsen hun buitenposten het liefst op open terrein met heuvels. Ze hebben een sterke voorkeur voor melee-eenheden en gebruiken soms zelfs helemaal geen afstandseenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_MELEE_HILLS_CHAPTER_HISTORY_TITLE">
+      <Text>Geschiedenis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_MELEE_HILLS_CHAPTER_HISTORY_PARA_1">
+      <Text>In de uitlopers van de Himalaya in het huidige Birma, Laos en buurlanden deelden plaatselijke koninkrijken mensen vaak in twee groepen in: heuvel en dal. Dalbewoners (Shan, Thai, Birmanen of Lao) verbouwden rijst, waren boeddhist en vielen onder het gezag van de koning. Maar hooglanders (de Akha, Hmong, Mien of Kachin) waren animist, verbouwden wortelgewassen en leefden naar hun eigen, grotendeels gelijkwaardige, wetten. Die indeling bepaalde politieke, religieuze en economische werelden, maar de grenzen waren ook poreus. Laaglanders die voor een onderdrukkende koning vluchtten, konden de heuvels in trekken, terwijl hooglanders die door het stadsleven werden aangetrokken konden afdalen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_MELEE_HILLS_CHAPTER_HISTORY_PARA_2">
+      <Text>Soms waren de betrekkingen vreedzaam en handelden deze groepen openlijk: zout en zilver uit de heuvels, vervaardigde goederen uit het laagland. Maar die vrede was broos. Laaglandstaten overvielen hooglandgroepen (het Laotiaanse woord voor hooglanders, kha, was dan ook een synoniem voor "slaaf"), en hooglanders konden besluiten dat ze niet voor laaglandgoederen wilden ruilen en op rooftocht gingen. Sommige hooglandgroepen kweekten een geduchte reputatie. De Wa uit Birma stelden de hoofden van hun vijanden buiten hun dorpen tentoon. Dat toonde niet alleen de bekwaamheid van Wa-strijders, maar volgens het verhaal hielpen de geesten van de doden zo ook het dorp te bewaken. Mettertijd werden deze hooglandgroepen zelf politieke spelers. Op verschillende momenten zochten Britse (in de koloniale tijd) en Amerikaanse (in de Koude Oorlog) troepen bij hen bondgenoten tegen laaglandstaten, in hun eigen streven naar overheersing.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_OPEN_CHAPTER_CONTENT_PARA_1">
+      <Text>De zwerversclan is een soort clan die voorkomt als de modus Barbaarse clans is ingeschakeld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_OPEN_CHAPTER_CONTENT_PARA_2">
+      <Text>Zwerversclans hebben de hulpbron [ICON_RESOURCE_HORSES] paarden in de buurt nodig en plaatsen hun buitenposten het liefst in open terrein, weg van bossen. Ze willen zo veel mogelijk bereden eenheden en gebruiken zowel lichte als zware cavalerie om aan te vallen en te verdedigen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_OPEN_CHAPTER_HISTORY_TITLE">
+      <Text>Geschiedenis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_OPEN_CHAPTER_HISTORY_PARA_1">
+      <Text>Toen paarden op de Great Plains van Noord-Amerika kwamen, veranderde alles. Het was eerder moeilijk om op de vlakten te leven. Er waren volop bizons, maar om op de grote kudden te jagen moest je ze in een hoek drijven waar je ze van een klif kon jagen of kon overvallen. Een jager te paard kon een bizonkudde echter kilometers lang in haar eigen tempo volgen. In een eeuw ontstond een hele manier van leven rond het paard en de bereden strijder, met de erfenis van de grote inheemse volkeren van de vlakten als gevolg: de Lakota (en andere "Sioux"-groepen), de Apsáalooke (Crow), de Tsitsistas (Cheyenne) en anderen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_OPEN_CHAPTER_HISTORY_PARA_2">
+      <Text>Iets vergelijkbaars gebeurde over een langere periode op de steppen van Azië. Nomadische veehoeders te paard ontwikkelden nieuwe technieken, vooral de composietboog, die met de kracht van een handboog kan schieten maar kleiner is en geschikt voor ruiters. Daarmee konden ze verwoestende invallen in bewoonde gebieden doen. Naast de Mongolen en Scythen schiepen ook groepen als de Xiongnu, de Saka, de Kazachen en verschillende Turkse volkeren enorme, zeer beweeglijke legers die het voortbestaan van (zelfgenoegzame) steden bedreigden. Bijna elke landbouwstaat aan de rand van de steppe kent legenden over conflicten met (en nederlagen tegen) deze groepen. De Chinese Muur werd tegen invallen van de Xiongnu gebouwd, de Koreaanse geschiedenis vertelt over de strijd met de Jurchen, en de Romeinen hadden hun Hunnen. Dit alles kwam voort uit de diepe band tussen paard en mens, een band die wij grotendeels zijn kwijtgeraakt nu we op verbrandingsmotoren, rupsbanden en wielen vertrouwen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_JUNGLE_CHAPTER_CONTENT_PARA_1">
+      <Text>De oerwoudclan is een soort clan die voorkomt als de modus Barbaarse clans is ingeschakeld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_JUNGLE_CHAPTER_CONTENT_PARA_2">
+      <Text>Oerwoudclans hebben de hulpbron [ICON_RESOURCE_IVORY] ivoor in de buurt nodig en plaatsen hun buitenposten het liefst in regenwoud. Ze gebruiken graag een mix van lichte en zware cavalerie, gesteund door voetsoldaten en afstandseenheden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_JUNGLE_CHAPTER_HISTORY_TITLE">
+      <Text>Geschiedenis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_JUNGLE_CHAPTER_HISTORY_PARA_1">
+      <Text>Ook regenwouden zijn een toevluchtsoord voor wie wil ontsnappen, of een basis van waaruit plunderaars kunnen werken. In de Amazone, het Centraal-Afrikaanse regenwoud en de bossen van Zuidoost-Azië (vooral Borneo/Kalimantan) leven zeer uiteenlopende volkeren in wat een genadeloze omgeving kan zijn. Sommige bouwden een geduchte reputatie op en waren bedreven in het omgaan met de bondgenootschappen en rivaliteiten van hun tijd. De Tamoio uit de Amazone vormden bijvoorbeeld een los verbond en vochten tegen de Portugese koloniale macht (waarbij ze soms met andere Europese machten samenwerkten), en groepen als de Karen uit het Birmaanse hoogland sloten met de Britten een bondgenootschap tegen de Birmanen uit het laagland. Sommige groepen versterkten hun reputatie door de hoofden van hun vijanden te tonen. De Bugkalot van de Filipijnen en de Dajaks van Indonesië waren koppensnellers, en de beroemde "gekrompen hoofden" uit de Amazone waren in werkelijkheid ontbeende, gemummificeerde hoofden, gemaakt door de Achuar en andere groepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_JUNGLE_CHAPTER_HISTORY_PARA_2">
+      <Text>Bij de militaire macht van regenwoudgroepen denk je misschien aan blaaspijpen (Amazone), kruisbogen (Zuidoost-Azië) en speren (overal), en aan licht bepantserde voetsoldaten. Maar ze hadden ook tanks: olifanten. De zachte poten van een olifant beschadigen de bosgrond nauwelijks, hij komt vrij makkelijk door dichte begroeiing en is hoog genoeg om gezwollen oerwoudrivieren te doorwaden. In de 20e eeuw gebruikten de Kachin in Birma olifanten met groot succes tegen het Birmaanse leger, en dat doen ze nog steeds. Terwijl de rupsbanden en wielen van het Birmaanse leger in de modder vastliepen, konden Kachinolifanten vrijwel geluidloos passeren en zo hun zogenaamd beter bewapende tegenstanders omtrekken en te slim af zijn.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_CHARIOT_CHAPTER_CONTENT_PARA_1">
+      <Text>De strijdwagenclan is een soort clan die voorkomt als de modus Barbaarse clans is ingeschakeld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_CHARIOT_CHAPTER_CONTENT_PARA_2">
+      <Text>Strijdwagenclans hebben de hulpbron [ICON_RESOURCE_HORSES] paarden in de buurt nodig en plaatsen hun buitenposten het liefst in de woestijn. Ze gebruiken in alle rollen het liefst strijdwagens en lichte cavalerie en zetten zelden afstandseenheden in.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_CHARIOT_CHAPTER_HISTORY_TITLE">
+      <Text>Geschiedenis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_CHARIOT_CHAPTER_HISTORY_PARA_1">
+      <Text>Vergeet niet dat de meeste mensen in een groot deel van de oudheid buiten staten leefden. Terwijl Babylon, Assyrië en Sumer in Mesopotamië lagen en in het oude China de Shang-dynastie ontstond, woonden enorme aantallen mensen buiten die rijken. Later kwamen er machten op basis van zeer beweeglijke boogschutters te paard, zoals de Parthen, die rond 250 v.Chr. Centraal-Azië bedreigden. Maar de eerste techniek voor zulke snelle plundertochten was de strijdwagen, en die is duizenden jaren ouder. De eerste strijdwagens verschijnen op Centraal-Aziatische vindplaatsen van volkeren als de Sintasjta en de Majkop. Nadat in dezelfde streek het paard was getemd, konden mensen dankzij het spaakwiel zichzelf, en strijdgroepen, over de open vlakte verplaatsen (al had je er minder aan in moessongebieden, bosrijke streken of ruw terrein).</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_CHARIOT_CHAPTER_HISTORY_PARA_2">
+      <Text>Strijdwagens waren van levensbelang voor de verplaatsing van vroege volkeren. Toen de Egyptenaren rond 1600 v.Chr. door de plunderende Hyksos werden overrompeld, kwamen de aanvallers op strijdwagens. Voor de Vedische volkeren van India, vergelijkbare migranten die hun paarden volgden, werd de strijdwagen een centraal beeld (denk aan zijn rol in de Rigveda). De Chinese Shang-dynastie gebruikte zelf strijdwagens voor de bevoorrading, maar kreeg op haar beurt te maken met plunderende buitenstaanders die ze geschikt hadden gemaakt voor oorlog.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_CAVALRY_CHARIOT_CHAPTER_HISTORY_PARA_3">
+      <Text>Mettertijd kwamen er nieuwe technieken. In het Nabije Oosten namen groepen als de Parthen de composietboog over, waardoor een ruiter te paard veel sneller kon bewegen (en toeslaan) dan een wagenmenner. In China leidde een combinatie van nieuwe kruisbogen, betere wapens tegen cavalerie en composietbogen te paard tot het verval van de strijdwagen, al bleef hij nog eeuwen in gebruik als deftig rijtuig.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_NAVAL_CHAPTER_CONTENT_PARA_1">
+      <Text>De zeevarende clan is een soort clan die voorkomt als de modus Barbaarse clans is ingeschakeld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_NAVAL_CHAPTER_CONTENT_PARA_2">
+      <Text>Zeevarende clans plaatsen hun buitenposten altijd op kustgebiedsdelen. Ze verdedigen hun buitenposten met anticavalerie-eenheden op het land, maar gebruiken verder uitsluitend melee- en afstandseenheden van de marine om te verkennen en aan te vallen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_NAVAL_CHAPTER_HISTORY_TITLE">
+      <Text>Geschiedenis</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_NAVAL_CHAPTER_HISTORY_PARA_1">
+      <Text>Een losse bende nomaden of plunderaars die van de zee leven en af en toe roven: dat zijn piraten! Bij "piratenkoninkrijk" denk je misschien aan houten poten en papegaaien, aan moderne films en musicals. Maar in de geschiedenis ontstonden piratenkoninkrijken (of -republieken) op wetteloze plekken aan de rand van rijken, vooral bij winstgevende handelsroutes en in ingewikkelde eilandengroepen, waar je je makkelijk kon verbergen als je de zee goed kende. De bekendste is misschien de Piratenrepubliek, een kortstondig verbond van piraten op de huidige Bahama's, met beroemdheden als Mary Read, Anne Bonny, Calico Jack en Blackbeard zelf.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_NAVAL_CHAPTER_HISTORY_PARA_2">
+      <Text>Veelzeggend is dat de gouverneur van de piratenhoofdstad New Providence verklaarde dat hij er een "nieuw Madagaskar" van zou maken. Piratenstaten waren met andere woorden een bekend, veelvoorkomend en wereldwijd verschijnsel. In Zuidoost-Azië leefden van de 15e tot de 19e eeuw verschillende kleinere sultanaten (vooral het sultanaat Sulu) van overvallen op scheepvaartroutes door het gebied rond Oost-Indonesië en de Filipijnen. Van de 13e tot de 16e eeuw werden de kusten van Oost-Azië geteisterd door "Wokou". Dat woord betekent "Japanse piraten", maar het ging om een multi-etnische bende zeerovers in de wateren tussen Korea, China en Japan. En in Oost-Afrika zijn Madagaskar en de Somalische kust natuurlijk al lang berucht om piraterij, en dat zijn ze nog steeds.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CLANTYPE_NAVAL_CHAPTER_HISTORY_PARA_3">
+      <Text>Net als veel andere plunderende samenlevingen kan piraterij niet zonder handel. Vooral in de tijd van de Europese handelscompagnieën (16e tot 18e eeuw) en van de schatting aan het China van de Ming (14e tot 17e eeuw) voeren winstgevende schepen vol schatten over enorme afstanden door onbewaakte delen van de oceaan. De verleiding om die schatten te grijpen heeft mensen op bijna elk continent aangesproken.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_T_ROOSEVELT_ROUGHRIDER_CHAPTER_CAPSULE_BODY">
+      <Text>Teddy (Rough Rider) zwaait met een grote stok op zijn eigen continent, maar als je hem met rust laat blijft hij vreedzaam.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_T_ROOSEVELT_ROUGHRIDER_CHAPTER_DETAILED_BODY">
+      <Text>Teddy Roosevelt (Rough Rider) heeft +5 [ICON_Strength] gevechtskracht op zijn thuiscontinent en kan stadstaten via handel aan zijn kant krijgen. Hij wil zich snel over zijn continent uitbreiden en de steun van alle nabije stadstaten verwerven. Door het beschavingsvermogen Grondleggers is zijn regeringskeuze belangrijk en kan hij elk type overwinning nastreven. Met zijn twee unieke eenheden van na het industriële tijdperk, waaronder zijn favoriete Rough Riders, slaat hij vooral vanaf de 20e eeuw hard toe.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_T_ROOSEVELT_BULL_MOOSE_QUOTE">
+      <Text>Het is belangrijk onze nakomelingen een beter land na te laten.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

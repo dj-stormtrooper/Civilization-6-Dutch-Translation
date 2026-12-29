@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TREE_RANDOMIZER_CHAPTER_CONTENT_TITLE">
+      <Text>Modus Geschudde technologieën en ontplooiingen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TREE_RANDOMIZER_CHAPTER_WELCOME_TITLE">
+      <Text>Welkom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TREE_RANDOMIZER_CHAPTER_WELCOME_PARA_1">
+      <Text>Deze spelmodus schudt technologieën en ontplooiingen binnen hun historische tijdperk door elkaar, waardoor ze andere kosten en vereisten hebben dan normaal. De bomen die zo ontstaan zijn voor alle spelers gelijk. Technologieën en ontplooiingen blijven ook verborgen tot je aan een vereiste ervoor hebt voldaan, zodat ontdekken tot het einde van het spel spannend blijft.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

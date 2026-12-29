@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGEGROUP_HEROES_NAME">
+      <Text>Helden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_PAGE_CHAPTER_HEROABILITIES_TITLE">
+      <Text>Heldenvermogens</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_CONTENT_TITLE">
+      <Text>Helden en legenden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_WELCOME_TITLE">
+      <Text>Welkom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_WELCOME_PARA_1">
+      <Text>Bij het instellen van een spel kun je de spelmodus Helden en legenden inschakelen. Die voegt een bont gezelschap van buitengewone, machtige heldeneenheden aan de wereld toe.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_DISCOVERY_TITLE">
+      <Text>Helden ontdekken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_DISCOVERY_PARA_1">
+      <Text>In deze spelmodus zijn er twaalf unieke helden. Je moet een held eerst ontdekken voordat je beschaving die kan opeisen. Je ontdekt helden bij toeval terwijl je de wereld verkent en haar bewoners ontmoet. Elk van de volgende activiteiten geeft kans op de ontdekking van een nieuwe held:</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_DISCOVERY_PARA_2">
+      <Text>[ICON_BULLET] Een stamdorp vinden[NEWLINE][ICON_BULLET] Een [ICON_ENVOY] gezant naar een stadstaat sturen[NEWLINE][ICON_BULLET] Voor het eerst suzerein van een stadstaat worden[NEWLINE][ICON_BULLET] Een nieuw continent ontdekken[NEWLINE][ICON_BULLET] Een natuurwonder ontdekken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_DISCOVERY_PARA_3">
+      <Text>Naast deze natuurlijke kansen kun je ook het herhaalbare stadsproject [COLOR:ProductionDark]Heldenverhalen[ENDCOLOR] voltooien om een nieuwe, willekeurige held te ontdekken. Dit project komt beschikbaar in elke stad die een [COLOR:Civ6Yellow]monument[ENDCOLOR] bouwt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_DISCOVERY_PARA_4">
+      <Text>Op het scherm Helden en Belangrijke Personen vind je alle informatie over de helden die je hebt ontdekt, met hun sterke punten, vermogens en status.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_CLAIMING_TITLE">
+      <Text>Helden opeisen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_CLAIMING_PARA_1">
+      <Text>Als je een of meer helden hebt ontdekt, kun je een held naar keuze opeisen door het bijbehorende stadsproject [COLOR:ProductionDark]Heldentoewijding[ENDCOLOR] te voltooien. Elke held heeft een eigen project, dat beschikbaar komt als de stad een [COLOR:Civ6Yellow]monument[ENDCOLOR] bouwt. Als je een toewijdingsproject voltooit, wordt het monument voorgoed aan de held gekoppeld en komt de held voor jouw beschaving in het spel.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_CLAIMING_PARA_2">
+      <Text>Elke held is uniek in de wereld. Alleen de eerste beschaving die een monument aan de held wijdt, kan de held opeisen, en elk monument kan maar aan één held worden gewijd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_CLAIMING_PARA_3">
+      <Text>Om meerdere helden op te eisen kun je in meerdere steden een monument bouwen en in elke stad een andere held opeisen. De kosten van alle toewijdingsprojecten stijgen wel met elke held die je opeist.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_UNITS_TITLE">
+      <Text>Heldeneenheden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_UNITS_PARA_1">
+      <Text>Helden zijn machtige eenheden met bijzondere eigenschappen. Elke held heeft een of meer unieke vermogens of commando's die alleen die held kan uitvoeren.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_UNITS_PARA_2">
+      <Text>De kracht en vermogens van een held groeien met het tijdperk waarin die verschijnt. Als je een held tijdens een spel meerdere keren terugroept, komt die in latere tijdperken sterker terug.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_UNITS_PARA_3">
+      <Text>Op het scherm Helden en Belangrijke Personen vind je alle details over de huidige vermogens van elke held die je hebt opgeëist of ontdekt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_LIFESPAN_TITLE">
+      <Text>Levensduur van helden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_LIFESPAN_PARA_1">
+      <Text>Alle heldeneenheden hebben een speciale eigenschap: [ICON_Lifespan] levensduur. Als een held in het spel komt, kan die maar een beperkt aantal beurten blijven. Als de held niet wordt gedood of vernietigd voordat de [ICON_Lifespan] levensduur verstrijkt, verdwijnt die automatisch uit het spel in de beurt waarin de [ICON_Lifespan] levensduur nul bereikt. Je ziet de [ICON_Lifespan] levensduur van een held op het scherm als de held is geselecteerd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_RECALLING_TITLE">
+      <Text>Helden terugroepen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_RECALLING_PARA_1">
+      <Text>Nadat een held het spel heeft verlaten, kun je die één keer per tijdperk terugroepen met [ICON_Faith] geloof, in dezelfde stad die de held oorspronkelijk opeiste. Helden kunnen in de loop van de tijdperken meerdere keren worden teruggeroepen, maar de kosten om een bepaalde held terug te roepen stijgen elke keer.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_RECALLING_PARA_2">
+      <Text>Alleen de speler die een held oorspronkelijk opeiste kan die terugroepen, en alleen in de stad waar het monument van de held staat. Als je een stad verliest waar je een held had opgeëist, kun je die held pas weer terugroepen als je de stad terug hebt. Als de stad met de grond gelijk is gemaakt, kun je de held helemaal niet meer terugroepen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_GREATWORKS_TITLE">
+      <Text>Grootse Werken van helden</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_GREATWORKS_PARA_1">
+      <Text>Deze modus bevat een nieuw soort Groots Werk: de heldenrelikwie. Als een monument aan een held wordt gewijd, krijgt het twee plaatsen voor heldenrelikwieën. Na het eerste optreden van een held in het spel (doordat de held is gedood of de [ICON_Lifespan] levensduur is verstreken) blijven er twee unieke [ICON_GreatWork_HeroRelic] heldenrelikwieën achter: een heldenepos en een heldensymbool. Een heldenepos wordt automatisch in het monument in de stad van herkomst van de held geplaatst. Een heldensymbool ligt verborgen als [ICON_RESOURCE_ANTIQUITY_SITE] archeologische vindplaats en kan door archeologen worden opgegraven zodra je die mogelijkheid hebt vrijgespeeld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_GREATWORKS_PARA_2">
+      <Text>[ICON_BULLET] Het heldenepos is een kroniek van het leven en de daden van de held. Het wordt automatisch gemaakt en in het monument van de held geplaatst.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_GREATWORKS_PARA_3">
+      <Text>[ICON_BULLET] Het heldensymbool is een beroemd voorwerp dat bij de held hoort. Het wordt als [ICON_RESOURCE_ANTIQUITY_SITE] archeologische vindplaats op een gebiedsdeel geplaatst, dicht bij de plek waar de held was bij het verlaten van het spel. Als je archeologen vrijspeelt en de vindplaats kunt opgraven, kun je het heldensymbool bergen en in het monument van de held plaatsen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_ANANSI_CHAPTER_HISTORY_PARA_1">
+      <Text>Voor een spin heeft Anansi een lange reis gemaakt. Anansi, soms mens, soms spin, soms allebei, is de listige hoofdpersoon van verhalen van de Akan uit het huidige Ghana. Die verhalen reisden met West-Afrikanen mee, waar ze ook gingen, vooral met slaafgemaakte Afrikanen in de Nieuwe Wereld. Daar is Anansi, soms omgedoopt tot "Kompa Nanzi" of zelfs "Aunt Nancy" (al wordt hij meestal als man afgebeeld), nog altijd een inspiratie voor wie weinig macht heeft en met verstand en sluwheid de rollen met zijn onderdrukkers wil omdraaien. Andere helden en goden hebben misschien machtige wapens, maar Anansi heeft verhalen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_ANANSI_CHAPTER_HISTORY_PARA_2">
+      <Text>Vroeger hield de hemelgod Nyame alle verhalen voor zichzelf. Anansi vroeg erom, maar Nyame gaf hem een reeks schijnbaar onmogelijke opdrachten: hij moest de gevaarlijkste wezens van de wereld bijeenbrengen. Anansi pakte dat niet rechtstreeks aan, maar gebruikte de ijdelheid en trots van de grote dieren tegen henzelf. Zo liet hij de grote python "per ongeluk" horen dat hij betwijfelde of de slang wel zo lang was als een tak in de buurt. Toen de python naast de boom ging liggen om zijn lengte te tonen, bond Anansi hem aan de tak vast en ving hem. Nyame zag hoe slim Anansi was en stemde ermee in dat alle verhalen voortaan van de spin zouden zijn. Daarom vertellen West-Afrikanen Anansiverhalen en geen Nyameverhalen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_ANANSI_CHAPTER_HISTORY_PARA_3">
+      <Text>Anansi is niet altijd een deugdzame held. Zoals veel andere listige figuren is hij vaak egoïstisch, en juist dan mislukken zijn plannen vaak. Maar hij is een passende held voor mensen die zich met snel denken moesten redden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_ARTHUR_CHAPTER_HISTORY_PARA_1">
+      <Text>Het verhaal van koning Arthur is op duizelingwekkend veel manieren verteld en herverteld, van mondelinge legende en middeleeuwse ridderroman tot klassieker uit de romantiek en sciencefiction. Het is zo vaak verteld dat de oorsprong van de legende moeilijk te vinden is, al geldt dat niet voor pastiches met Lancelot, Guinevere, Arthur en de Ronde Tafel. In bijna alle verhalen is Arthur een wijze koning met een groep edele ridders om zich heen, die gevaarlijke maar vaak vrome queesten ondernemen. Overal op de Britse Eilanden beweert men een band met Arthur te hebben, maar in de vroegste versies is hij een held uit Wales of Bretagne die het land tegen indringers verdedigt. Dat hield de Brythonische (Britse) Kelten vast bezig, want zij kregen in de donkere middeleeuwen te maken met invallen van de Germaanse Angelen, Saksen en Denen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_ARTHUR_CHAPTER_HISTORY_PARA_2">
+      <Text>In de middeleeuwse vorm is Arthurs verhaal tragisch. Als kind gaf hij al blijk van zijn lotsbestemming door het magische zwaard Excalibur uit een steen te trekken, een teken dat hij ooit koning van Brittannië zou worden. Mettertijd wordt hij een rechtvaardig koning. Met zijn ridders van de Ronde Tafel beleeft hij allerlei avonturen, waarvan de zoektocht naar de Heilige Graal het beroemdst is: de beker waarin het bloed van Jezus Christus aan het kruis zou zijn opgevangen. De beroemdste van deze ridders, Lancelot, werd verliefd op Arthurs koningin Guinevere, en de twee begonnen een verhouding. Een woedende Arthur veroordeelt de koningin ter dood, maar Lancelot redt haar heldhaftig, wat leidt tot oorlog tussen de twee vroegere vrienden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_ARTHUR_CHAPTER_HISTORY_PARA_3">
+      <Text>Volgens plaatselijke overlevering rust hij ergens in Avalon, waar hij wacht om de dag te redden als Engeland weer wordt bedreigd. Anders dan het populaire beeld wil, kon hij tot drie tellen zonder meteen naar vijf te springen, en hij lijkt geen ongewone problemen met konijnen te hebben gehad.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_BEOWULF_CHAPTER_HISTORY_PARA_1">
+      <Text>Het verhaal van Beowulf werd rond 1000 n.Chr. in het Oudengels opgeschreven en is een van de allereerste bewaard gebleven werken in die taal. Beowulf is een held van de Geaten, een volk dat in een deel van het huidige Zweden leefde. Hij komt aan in de hal van Hrothgar, een koning van de Denen, wiens land wordt aangevallen door het monster Grendel. Dat is een mensenetend beest dat misschien verwant is aan de trollen uit de Scandinavische mythologie, maar dat in het gedicht een vervloekte afstammeling van de Bijbelse Kaïn wordt genoemd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_BEOWULF_CHAPTER_HISTORY_PARA_2">
+      <Text>Beowulf zet een val voor Grendel. Hij doet alsof hij in de hal gaat slapen, net als de slachtoffers van het monster. Die nacht kruipt er een kille mist naar binnen, en daarmee het monster. Beowulf laat zijn wapens liggen, want hij wil zijn kracht als gelijke met het beest meten. De twee grijpen elkaar vast en na een felle worsteling rukt Beowulf met zijn blote handen een arm van Grendel af. De dodelijk gewonde trol strompelt terug naar huis. Daar treft Grendels moeder, een moerasheks, haar stervende zoon aan. Ze wordt verteerd door woede, en Beowulf moet opnieuw de strijd aan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_BEOWULF_CHAPTER_HISTORY_PARA_3">
+      <Text>Beowulf keert triomfantelijk terug naar het land van de Geaten en regeert er vele jaren, maar dan ontwaakt er een nieuw en dodelijker kwaad. Een draak komt uit zijn hol en zet met zijn adem het land in brand. De altijd trotse Beowulf wil het beest per se alleen bevechten, maar de jonge strijder Wiglaf ziet dat de oude koning zijn dood tegemoet gaat. Hij gehoorzaamt niet en blijft aan zijn zijde. De draak wordt in het gevecht gedood, maar Beowulf wordt door zijn giftige tanden gebeten en sterft. Wiglaf begraaft de koning in een hoge grafheuvel aan zee.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_BEOWULF_CHAPTER_HISTORY_PARA_4">
+      <Text>Beowulf gold niet altijd als de klassieker die het nu is. Niemand minder dan J. R. R. Tolkien pleitte ervoor het gedicht serieus te nemen als epos, en niet alleen als volksverhaal. Het verheerlijkt de kracht van een strijder, maar waarschuwt ook tegen trots: Hrothgars trots op zijn rijkdom en Beowulfs trots op zijn eigen macht. Historisch gezien blijft Beowulf een overblijfsel uit een tijd waarin een in naam bekeerd volk worstelde met zijn heidense verleden, en een icoon van Engelands Scandinavische erfenis.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_HERCULES_CHAPTER_HISTORY_PARA_1">
+      <Text>Heracles, beter bekend onder zijn Romeinse naam Hercules, is de zoon van Zeus en een held die het toonbeeld was van kracht, zij het niet van gezond verstand. Hera, de vrouw van Zeus, haatte Heracles omdat hij uit een van Zeus' vele affaires was geboren, en probeerde hem op alle mogelijke manieren in het verderf te storten. Dat begon al in de wieg: Hera stuurde slangen om de jonge Heracles te doden. Toen al was de jongen sterk genoeg om ze te overwinnen, en zijn kracht nam alleen maar toe. Zijn wijsheid hield echter geen gelijke tred met zijn lichaamskracht. Heracles doodde zijn muziekleraar met een lier, gooide een goede vriend (wiens vader en broers hij ook doodde) over een muur, slingerde de heraut Lichas in zee en doodde, het tragischst van al, zijn eigen kinderen.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_HERCULES_CHAPTER_HISTORY_PARA_2">
+      <Text>Dat laatste deed hij in een vlaag van waanzin, nadat Hera hem opnieuw had vervloekt. Om voor die daad te boeten voerde Heracles zijn beroemde Werken uit. Hij doodde een monsterlijke leeuw (wiens huid hij later droeg), versloeg de hydra, een veelkoppige slang met giftig bloed die voor elke afgehakte kop twee nieuwe kreeg, stal de gordel van Hippolyta, de koningin van de Amazonen, en deed nog meer in de sfeer van beesten doden, vee stelen en stallen uitmesten.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_HERCULES_CHAPTER_HISTORY_PARA_3">
+      <Text>Heracles' verhaal eindigt tragisch. Als een centaur zijn vrouw probeert te ontvoeren, schiet Heracles hem neer met pijlen die in het giftige bloed van de hydra zijn gedoopt. De stervende centaur fluistert Heracles' vrouw in dat zijn tuniek, doordrenkt van het wellustige centaurenbloed, Heracles nog verliefder op haar zal maken. Ze haalt haar man over die aan te trekken, en Heracles sterft een vreselijke dood door het gif. Zo leren we allemaal een wijze les: draag geen hemd als je het lichaam van een Griekse god hebt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_HERCULES_CHAPTER_HISTORY_PARA_4">
+      <Text>Heracles had na zijn dood nog een lange loopbaan. Het verhaal van een tragisch gedode held, zoon van de oppergod, sprak in de Romeinse tijd rond de Middellandse Zee aan, en Hercules kreeg een flinke schare aanhangers. Zelfs in India beeldden door de Grieken geïnspireerde beeldhouwers uit Gandhara Vajrapani, de beschermer van de Boeddha, af als Hercules met zijn iconische knots en leeuwenhuid.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_HIMIKO_CHAPTER_HISTORY_PARA_1">
+      <Text>Koningin Himiko is nu een legendarische figuur, maar heeft waarschijnlijk echt bestaan. Ze was de koningin van Yamatai, op de eilanden die de Chinezen Wa noemden: het huidige Japan. Volgens Chinese bronnen stuurde Himiko geschenken naar het koninkrijk Cao Wei, het noordelijkste van de drie rijken waarin China in de 3e eeuw n.Chr. was verdeeld. In die bronnen noemt de Chinese keizer Himiko "koningin van Wa (Japan) en vriendin van Wei".</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_HIMIKO_CHAPTER_HISTORY_PARA_2">
+      <Text>Interessant wordt Himiko's verhaal bij de beschuldigingen van tovenarij. Chinese bronnen vertellen dat ze alle inwoners van Wa betoverde zodat ze zich aan haar onderwierpen, en dat ze in een groot kasteel leefde met alleen vrouwelijke bedienden en wachters (op één man na, die haar eten bracht) en zelden buitenkwam. Japanse bronnen versterken die mystieke reputatie en brengen Himiko met verschillende goddelijke wezens in verband: als hogesjamaan van de Japanse zonnegodin Amaterasu, of als sjamanistische vrouw van een goddelijke slang. In dat laatste verhaal is Himiko (onder de naam Yamato-toto-hi-momo-so-bime no Mikoto) gelukkig getrouwd met een duidelijk goddelijk wezen, dat haar echter alleen 's nachts bezoekt. Ze smeekt hem tot de ochtend te blijven, zodat ze hem in het zonlicht kan zien, maar hij aarzelt. Uiteindelijk haalt ze hem over. Hij zegt dat ze hem in haar toiletkistje zal zien, maar dat ze moet beloven niet te schrikken van zijn uiterlijk. Als ze de volgende ochtend het kistje opent, ligt er een prachtige witte slang in opgerold. Himiko slaakt een kreet van schrik en de slangengod neemt weer zijn menselijke gedaante aan. Boos zegt hij dat ze was gewaarschuwd niet te reageren, en dat hij haar nu moet verlaten. In haar verdriet steekt Himiko zichzelf dood.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_HIMIKO_CHAPTER_HISTORY_PARA_3">
+      <Text>Al die verhalen over Himiko schetsen het beeld van een bijzondere vrouw. Ze was koningin en sjamaan tegelijk, wat de grotendeels patriarchale kroniekschrijvers van haar tijd dwars moet hebben gezeten. Haar verhaal toont de bijna bovenaardse greep die charismatische mensen op ons kunnen hebben. In de Japanse populaire cultuur is ze nu eens een verleidster, dan weer een wijze oude koningin, maar ze is nog even populair als altijd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_HIPPOLYTA_CHAPTER_HISTORY_PARA_1">
+      <Text>Hippolyta is de koningin van de Amazonen, een stam van uitsluitend vrouwelijke strijders die als dochters van Ares, de Griekse oorlogsgod, golden. Ze genoten van de strijd en wezen echtgenoten en zonen af, al bezochten ze één keer per jaar de mannen van een naburige stam. De Grieken plaatsten hen net voorbij hun oostgrens, meestal in Klein-Azië aan de rand van de Zwarte Zee. Misschien was hun legende voor de Grieken een manier om zich een andere samenleving voor te stellen, buiten de grenzen van wat zij beschaving vonden. Of misschien waren er bij de Scythen of andere volkeren in die streek echt vrouwelijke strijders.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_HIPPOLYTA_CHAPTER_HISTORY_PARA_2">
+      <Text>Hippolyta komt voor in een paar verhalen over Heracles (Hercules). Ze had een magische gordel die haar in de strijd beschermde, en een van Heracles' werken was die van haar te stelen, zelfs voor de legendarische krachtpatser een hele klus. Volgens sommige versies van de legende wist Heracles de Amazone te bekoren, wat Hera zo woedend maakte dat ze Hippolyta's Amazonen tot de aanval ophitste.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_HIPPOLYTA_CHAPTER_HISTORY_PARA_3">
+      <Text>De naam "Amazone" is sinds Hippolyta veel gebruikt. De Spaanse ontdekkingsreiziger Francisco de Orellana gaf hem aan de inheemse bewoners die hij in het latere Brazilië ontmoette, omdat vrouwen er naast mannen vochten. Ze vochten zelfs zo goed dat De Orellana, na een schermutseling met plaatselijke groepen, zou sterven op de rivier die hij zelf een naam had gegeven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_HUNAHPU_CHAPTER_HISTORY_PARA_1">
+      <Text>Veel inheems-Amerikaanse mythologieën kennen een verhaal over een magische tweeling. In de Popol Vuh van de K'iche'-Maya's vormen Hunahpú en zijn broer Xbalanqué deze "heldentweeling". Hun verhaal gaat over hoe de gruwelijke goden van de onderwereld Xibalba hun macht verloren. Het begint met een ander stel broers: de vader en oom van de tweeling, die door de goden van de onderwereld werden verraden. Ze werden uitgenodigd om in Xibalba het Meso-Amerikaanse balspel te spelen, maar het spel was doorgestoken kaart en de verliezers werden geofferd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_HUNAHPU_CHAPTER_HISTORY_PARA_2">
+      <Text>Jaren later vonden Hunahpú en Xbalanqué de oude spullen van hun vader voor het balspel. Ze begrepen wat er was gebeurd en begonnen voor een eigen wedstrijd te oefenen. Toen de duistere heren dat zagen, nodigden ze de tweeling uit voor een wedstrijd. De heldentweeling wist dat het een val was, maar ging toch. De spelen waren een nachtmerrie: een bal met verborgen messen, spelersverblijven vol rondvliegende scheermessen en ten slotte een nacht in het hol van Camazotz, de monsterlijke vleermuisgod, die Hunahpú (tijdelijk) zijn hoofd kostte.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_HUNAHPU_CHAPTER_HISTORY_PARA_3">
+      <Text>De tweeling won elke wedstrijd, maar leek op het moment van de overwinning in een laatste val te trappen en liep een oven in die hen allebei verbrandde. De heren van Xibalba wisten echter niet dat de heldentweeling de kunst van de wederopstanding beheerste. Hoewel de broers tot as waren verbrand, werden ze in Xibalba herboren en leefden ze er onopvallend tussen de bewoners. Ze deden zich voor als goochelaars die de doden konden terugbrengen en boden de duistere heren aan hun truc te tonen door hen te doden en weer tot leven te wekken. Maar dat was weer een list: toen de heldentweeling de hoogste goden van de onderwereld had gedood, onthulden de broers wie ze waren en weigerden ze met alle plezier de moordenaars van hun vader tot leven te wekken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_HUNAHPU_CHAPTER_HISTORY_PARA_4">
+      <Text>Net als het balspel reisden de verhalen over de heldentweeling ver. Je vindt ze in mythologieën van de Maya's tot de Navajo, en van de Mississippicultuur tot de Ho-Chunk.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_MAUI_CHAPTER_HISTORY_PARA_1">
+      <Text>"Polynesië" is een ruim begrip, dat gebieden omvat van het Aotearoa (Nieuw-Zeeland) van de Maori tot Hawaï en alles ertussenin. Het is een grove vereenvoudiging om dat hele gebied één naam te geven, maar er zijn mythen en legenden die over die enorme afstand worden gedeeld, en begrippen die als de woorden taboe en mana ook in andere talen terecht zijn gekomen. Een van die gedeelde mythen is die van Maui.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_MAUI_CHAPTER_HISTORY_PARA_2">
+      <Text>In de Maorimythe heeft Maui niet het beste begin. Zijn moeder gooit hem in zee, en hij overleeft alleen doordat de god Ragni hem verzorgt. Als hij terugkeert, staat hij tegenover vier sceptische broers, die hij voor zich weet te winnen met de magie die hij in de diepte heeft geleerd. Daarna helpt hij de wereld te scheppen zoals wij die kennen. Toen zijn broers hem geen aas wilden geven, nam hij een magisch kaakbeen, gebruikte zijn eigen bloed als aas en ving de reusachtige vis die het Noordereiland van Nieuw-Zeeland werd. Terwijl hij weg was om een priester (een tohunga) te zoeken voor de nodige rituelen, begonnen zijn broers de vis aan stukken te snijden. Daarom heeft Aotearoa bergen en dalen, en geen gladde vlakte zoals de flank van een vis. Hij blijft de wereld veranderen: hij vindt vuur voor de mensen, schept de eerste hond, enzovoort.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_MAUI_CHAPTER_HISTORY_PARA_3">
+      <Text>Zijn laatste opdracht was de mensheid onsterfelijk maken, en daarvoor moest hij door het lichaam van een liggende godin kruipen. Volgens het verhaal mocht daarbij niemand om hem lachen. Als hij helemaal door haar heen kwam, zou de godin sterven en zou de mensheid eeuwig leven. Zijn vrienden, een bonte zwerm vogels, deden hun best, maar konden hun lachen niet inhouden. En dus stierf Maui, en moeten ook wij allemaal sterven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_MAUI_CHAPTER_HISTORY_PARA_4">
+      <Text>Maui blijft in heel Polynesië een belangrijke figuur, nu Polynesische samenlevingen na het kolonialisme hun plaats weer opeisen. Nieuw respect voor plaatselijke mythen en tradities in Aotearoa, Hawaï, Tonga, Tahiti, Samoa en elders zorgt voor nieuwe versies van Maui's verhaal en nieuwe uitleg en betekenissen van zijn mythe.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_MULAN_CHAPTER_HISTORY_PARA_1">
+      <Text>De Ballade van Mulan uit de 6e eeuw begint met "Het geluid van zucht na zucht / terwijl Mulan weeft bij de deur." De familie van het meisje is onderdaan van de khan van de Tuoba, een nomadisch Turks of Mongools volk dat de Noordelijke Wei-dynastie van China stichtte, en haar bejaarde vader is opgeroepen om in het leger van de khan te vechten. Mulan besluit in haar vaders plaats dienst te nemen en vecht dapper in het leger, zonder dat haar kameraden ooit ontdekken dat ze een vrouw is.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_MULAN_CHAPTER_HISTORY_PARA_2">
+      <Text>Dat is tenminste het verhaal volgens het oude gedicht. Maar de legende van kinderlijke gehoorzaamheid, plicht en moed inspireerde latere vertellers. De Sui Tang-roman plaatst het verhaal in de Sui-dynastie, rond de tijd dat de ballade werd geschreven, tijdens een periode van oorlog. Hier zijn er nieuwe elementen. Mulan is nog steeds onderdaan van een Turkse khan, maar wordt gevangengenomen door de rebel Dou Jiande en raakt er al snel bevriend met Dou's dochter. Als Dou later terechtstaat wegens opstand tegen de Chinese keizer, bieden de twee vrouwen hun eigen leven aan. De keizer is zo onder de indruk van hun trouw dat hij aanbiedt Mulans familie naar vruchtbare landbouwgrond te laten verhuizen. Maar als Mulan thuiskomt, blijkt haar vader al lang dood en is haar moeder hertrouwd. Tragisch genoeg pleegt Mulan zelfmoord, tenminste in deze versie.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_MULAN_CHAPTER_HISTORY_PARA_3">
+      <Text>Mulan was waarschijnlijk geen historische figuur, maar daar hangt haar roem niet van af. Met haar toewijding aan haar vader en haar bereidheid haar leven voor hem te wagen is ze het toonbeeld van de Chinese deugd xiào, respect en eerbied voor je ouders en voorouders, en van moed op het slagveld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_OYA_CHAPTER_HISTORY_PARA_1">
+      <Text>Als stormen de kusten van het Caribisch gebied en West-Afrika teisteren, als tornado's een dorp verwoesten, als de orkanen komen, geloven aanhangers van de religie van de Yoruba en van West-Afrikaanse religies in de Nieuwe Wereld dat dit de kracht van Oya is. De Yoruba uit West-Afrika hebben een rijke religieuze traditie met vierhonderdeen afzonderlijke godheden. Toen Yoruba als slaafgemaakten naar koloniën in het Caribisch gebied werden gebracht, versmolten hun tradities met het christendom tot nieuwe religies, zoals de Haïtiaanse vodou. In Afrika is Oya een orisha, een godin die ooit een mens was (of een geest die mens werd). Haar naam betekent letterlijk "zij scheurde", en ze is dan ook de godin van verandering, wind en storm en de heerseres over de rivier de Niger. In Haïti verandert Oya in de Ierse loa (de Haïtiaanse vorm van een orisha) Maman Brigitte, voor katholieken de heilige Brigida van Kildare.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_OYA_CHAPTER_HISTORY_PARA_2">
+      <Text>Oya is een van de vrouwen van Shango, de god van de donder, en de enige die bij de luidruchtige god bleef. Als ze ten strijde trekken, doen ze dat samen: Oya brengt eerst de wind, en Shango volgt met de bliksem.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_OYA_CHAPTER_HISTORY_PARA_3">
+      <Text>Soms vechten de twee ook met elkaar. Ooit had Oya twee buffelhoorns op haar hoofd, en midden in een ruzie stormde ze daarmee op Shango af om hem te doorboren. Shango vocht niet terug, maar bood haar haar lievelingseten aan: akara (bonenkoekjes). Oya was zo blij dat ze hem haar hoorns gaf. Als Shango nu in de problemen zit, hoeft hij de hoorns maar tegen elkaar te slaan en Oya komt met alle razernij van de wind.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_OYA_CHAPTER_HISTORY_PARA_4">
+      <Text>Oya wordt in Afrika en het Caribisch gebied nog altijd vereerd. Als een volgeling in trance raakt en door haar wordt bezeten, is ze berucht om haar luide, grove taal. Maar net als de wind belooft ze alles door elkaar te schudden wat stevig geworteld lijkt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_SINBAD_CHAPTER_HISTORY_PARA_1">
+      <Text>Het verhaal van Sinbad de zeeman komt uit recente versies van Duizend-en-één-nacht en speelt in de gouden eeuw van Arabië, onder Haroen al-Rashid. Dankzij zijn moed, verstand en charme overleeft Sinbad een reeks steeds gevaarlijker reizen. De opbouw van zijn verhalen is eenvoudig: hij vaart uit, ontmoet en overwint (of misleidt) een reeks fantastische en gevaarlijke beesten of andere vijanden, en keert met rijkdommen terug. Het is een recept dat goed werkt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_SINBAD_CHAPTER_HISTORY_PARA_2">
+      <Text>Op een van zijn reizen spoelt Sinbad aan op een eiland dat eigenlijk een walvis is, en wordt hij daarna meegevoerd door een reusachtige roc, een arend die in een dal vol diamanten leeft en op enorme slangen jaagt. Op andere reizen moet Sinbad koningen bekoren, eenogige reuzen trotseren en zijn verstand bewaren op een eiland waar alle dorpelingen verslaafd zijn aan een verdovende plant.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_SINBAD_CHAPTER_HISTORY_PARA_3">
+      <Text>Klinken sommige van deze verhalen je bekend in de oren? Dat klopt. Een deel van Sinbads verhalen komt uit de reizen van Odysseus, zoals de cycloop en de lotuseters. Terwijl West-Europa vastzat in de chaos van de donkere middeleeuwen, bewaarde het Midden-Oosten alle wijsheid en kennis van Griekenland en Rome, en was het verbonden met de rijkdom van de Zijderoute. Ook die laatste was een bron van verhalen: de legenden over de roc en de slangen lijken sterk op de Indiase verhalen over de monsterlijke vogel garuda en zijn slangachtige prooi, de naga. Sinbads reizen weerspiegelen zo de rijkdom en verbeelding van een rijk in het hart van de wereld.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_WUKONG_CHAPTER_HISTORY_PARA_1">
+      <Text>Sun Wukong, de Apenkoning, is een van de bekendste en geliefdste figuren uit de Chinese legenden, en er bestaan enorm veel verhalen over hem. De inspiratie kwam uit allerlei bronnen. Toen China rond 150 n.Chr., tijdens de Han-dynastie, het boeddhisme uit India overnam, kwam er een aantal Indiase legenden mee, waaronder de Ramayana, met als beste bijrol die van Hanuman, de heer der apen en trouwe metgezel van de held Rama. Apen golden al in eerdere Chinese dynastieën als dieren die geluk brengen, en het idee van een magische apenkoning werd dan ook razend populair en ging een eigen leven leiden.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_WUKONG_CHAPTER_HISTORY_PARA_2">
+      <Text>Sun Wukong is niet de nobelste held. Soms is hij egoïstisch, soms onvoorspelbaar en altijd ondeugend. Maar anders dan duivelser bedriegers zoals Loki is Sun Wukong uiteindelijk een kracht ten goede… als je hem eenmaal in de hand hebt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_WUKONG_CHAPTER_HISTORY_PARA_3">
+      <Text>Sun is sterker dan alle legers van de hemel. Hij gebruikt wapens die hij van de drakenkoning van de zee heeft gestolen: een gouden staf die zo zwaar is dat niemand anders hem kan hanteren, maar die zo klein kan worden dat de Apenkoning hem in zijn oor bewaart, vliegende laarzen en een magisch harnas. Als hij voor deze diefstallen ter dood wordt veroordeeld, steelt hij gewoon het Boek van Leven en Dood en wist hij zijn naam eruit (en die van alle apen die hij kent). Als alle goden en alle legers van de hemel hem niet kunnen stoppen, doen de goden een beroep op de Boeddha, wiens macht de grootste van allemaal is. Hij sluit de aap op in zijn handpalm.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_WUKONG_CHAPTER_HISTORY_PARA_4">
+      <Text>Maar daarmee is het verhaal van Sun Wukong niet afgelopen. Eeuwen later vraagt de godin Guan Yin de held om de monnik Tang Sanzang te beschermen, die naar India reist om de heilige boeddhistische soetra's te ontvangen. Om hem in bedwang te houden laat Guan Yin hem met een list een magische hoofdband opzetten, die pijnlijk strak gaat zitten als ze de Knelsoetra opzegt. Soms moet zelfs de godin van de genade streng zijn. Op weg naar India trotseren de reizigers monsters en fantastische landschappen, tot de levende Boeddha de monnik de heilige teksten overhandigt.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_HERO_WUKONG_CHAPTER_HISTORY_PARA_5">
+      <Text>Sun Wukong is nog altijd populair in de Chinese media en speelde de hoofdrol in veel films. Ook in de rest van Oost-Azië en bij de Chinese diaspora in Zuidoost-Azië is hij geliefd.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_QUESTING_KNIGHT_CHAPTER_HISTORY_PARA_1">
+      <Text>De Ridders van de Ronde Tafel waren volgens Franse en Engelse legenden uit de 12e eeuw en later een groep strijders die koning Arthur bijeen had gebracht. De verhalen, klassiekers onder zowel de middeleeuwse ridderromans als de moderne sprookjes, gaan over de daden van deze ridders. In de klassieke versies draaien hun queesten om de verdediging van de eer of om christelijke vroomheid. Zo wordt Walewein uitgedaagd door een vreemde “Groene Ridder”, die de eer van de Ronde Tafel bespot. De Groene Ridder daagt Walewein uit zijn hoofd af te hakken, op voorwaarde dat hij daarna hetzelfde bij Walewein mag doen. Walewein, een ruwe ridder van de afgelegen Orkneyeilanden, doet het, maar tot zijn verbazing zet de Groene Ridder zijn afgehakte hoofd gewoon weer op zijn schouders en kondigt hij aan dat hij Walewein het jaar daarop verwacht. Dat is natuurlijk een test van de eer: zou Walewein opdagen voor zijn vrijwel zekere dood, of zou hij, zoals de niet-canonieke sir Robin het misschien zou zeggen, “dapper de benen nemen”? Walewein houdt natuurlijk woord, en de eer van de Tafel is gered.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_QUESTING_KNIGHT_CHAPTER_HISTORY_PARA_2">
+      <Text>De beroemdste queeste was natuurlijk die naar de Heilige Graal, de beker waarin het bloed van Jezus Christus zou zijn opgevangen toen hij aan het kruis stierf (tenminste sinds de versies van Robert de Boron uit de 12e en 13e eeuw). In andere versies is de Graal een houder voor hosties, of een steen met daarin de engelen die tijdens de opstand van Lucifer neutraal bleven.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_UNITS_PAGE_UNIT_QUESTING_KNIGHT_CHAPTER_HISTORY_PARA_3">
+      <Text>De beroemdste ridders zijn Galahad, de zuivere, Lancelot, de dappere, Walewein, de sterke, en Percival, de “was-zuiver-tot-Galahad-op-het-toneel-verscheen”. Maar er zijn er nog honderden, onder wie Kay, Bedivere, Bors en natuurlijk “sir Komt-niet-voor-in-dit-spel”.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

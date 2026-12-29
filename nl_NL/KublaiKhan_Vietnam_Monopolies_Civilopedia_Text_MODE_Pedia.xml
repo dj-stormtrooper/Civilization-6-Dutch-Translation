@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MONOPOLIES_CHAPTER_CONTENT_TITLE">
+      <Text>Industrieën, monopolies en corporaties</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MONOPOLIES_CHAPTER_WELCOME_TITLE">
+      <Text>Welkom</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MONOPOLIES_CHAPTER_WELCOME_PARA_1">
+      <Text>Je geniet van je luxe, maar misschien is het tijd om er winst mee te maken. Met de modus Monopolies en corporaties kun je industrieën rond luxe hulpbronnen bouwen, die per hulpbron een eigen bonus geven. Je kunt corporaties oprichten om die opbrengst te verhogen, unieke producten maken (merken die als economische Grootse Werken werken) en ten slotte een monopolie veroveren. Deze modus is in alle tijdperken van belang, maar komt pas later in het spel echt op gang.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MONOPOLIES_CHAPTER_INDUSTRIES_TITLE">
+      <Text>Industrieën vestigen</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MONOPOLIES_CHAPTER_INDUSTRIES_PARA_1">
+      <Text>Zodra een beschaving twee luxe hulpbronnen van hetzelfde type heeft verbeterd en de technologie Valuta heeft ontwikkeld, kan ze een industrie rond die hulpbron vestigen. Hulpbronnen van stadstaten tellen ook mee als de speler suzerein van de stadstaat is. Je vestigt een industrie door een lading van een bouwer te gebruiken op een bestaande verbetering op een van de luxe hulpbronnen. Elke stad mag maar één industrie hebben.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MONOPOLIES_CHAPTER_INDUSTRIES_PARA_2">
+      <Text>Naast punten voor een Grote Koopman geven industrieën hun stad een bonus die afhangt van het type hulpbron:[NEWLINE][ICON_BULLET] Barnsteen: +25% [ICON_Faith] geloof.[NEWLINE][ICON_BULLET] Citrusvruchten: +30% [ICON_Production] productie voor militaire eenheden.[NEWLINE][ICON_BULLET] Cacao: +20% groei en +3 [ICON_Housing] huisvesting.[NEWLINE][ICON_BULLET] Koffie: +20% [ICON_Culture] cultuur.[NEWLINE][ICON_BULLET] Katoen: +30% [ICON_Production] productie voor militaire eenheden.[NEWLINE][ICON_BULLET] Diamanten: +25% [ICON_Gold] goud.[NEWLINE][ICON_BULLET] Verfstoffen: +25% [ICON_Faith] geloof.[NEWLINE][ICON_BULLET] Bont: +30% [ICON_Production] productie voor burgereenheden.[NEWLINE][ICON_BULLET] Gips: +30% [ICON_Production] productie voor gebouwen.[NEWLINE][ICON_BULLET] Honing: +20% groei en +3 [ICON_Housing] huisvesting.[NEWLINE][ICON_BULLET] Wierook: +25% [ICON_Faith] geloof.[NEWLINE][ICON_BULLET] Ivoor: +30% [ICON_Production] productie voor militaire eenheden.[NEWLINE][ICON_BULLET] Jade: +25% [ICON_Gold] goud.[NEWLINE][ICON_BULLET] Marmer: +30% [ICON_Production] productie voor gebouwen.[NEWLINE][ICON_BULLET] Kwik: +15% [ICON_Science] wetenschap.[NEWLINE][ICON_BULLET] Olijven: +30% [ICON_Production] productie voor burgereenheden.[NEWLINE][ICON_BULLET] Parels: +25% [ICON_Faith] geloof.[NEWLINE][ICON_BULLET] Zout: +20% groei en +3 [ICON_Housing] huisvesting.[NEWLINE][ICON_BULLET] Zijde: +20% [ICON_Culture] cultuur.[NEWLINE][ICON_BULLET] Zilver: +25% [ICON_Gold] goud.[NEWLINE][ICON_BULLET] Specerijen: +20% [ICON_Culture] cultuur.[NEWLINE][ICON_BULLET] Suiker: +20% groei en +3 [ICON_Housing] huisvesting.[NEWLINE][ICON_BULLET] Thee: +15% [ICON_Science] wetenschap.[NEWLINE][ICON_BULLET] Tabak: +30% [ICON_Production] productie voor militaire eenheden.[NEWLINE][ICON_BULLET] Truffels: +25% [ICON_Gold] goud.[NEWLINE][ICON_BULLET] Schildpadden: +15% [ICON_Science] wetenschap.[NEWLINE][ICON_BULLET] Walvissen: +30% [ICON_Production] productie voor militaire eenheden.[NEWLINE][ICON_BULLET] Wijn: +20% [ICON_Culture] cultuur.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MONOPOLIES_CHAPTER_CORPORATIONS_TITLE">
+      <Text>Corporaties oprichten</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MONOPOLIES_CHAPTER_CORPORATIONS_PARA_1">
+      <Text>Als je Economie hebt onderzocht, minstens drie exemplaren van dezelfde luxe hulpbron bezit en een industrie hebt gevestigd, is het tijd om een corporatie op te richten. Daarvoor heb je geen bouwer maar een Grote Koopman nodig, die verdwijnt zodra de corporatie is opgericht. Je kunt een corporatie alleen op een industrie bouwen. Een corporatie geeft haar thuisstad het dubbele van de industriebonus voor die hulpbron. Je mag je corporatie noemen zoals je wilt, of de automatische namengenerator gebruiken!</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MONOPOLIES_CHAPTER_CORPORATIONS_PARA_2">
+      <Text>Er kan in de hele wereld maar één corporatie per luxe hulpbron zijn. Een corporatie kan echter failliet gaan als een andere speler meer exemplaren van de hulpbron in handen krijgt dan de eigenaar. Zodra een tegenstander een meerderheid van de hulpbron van een andere corporatie bezit, kan die er zelf een corporatie omheen oprichten. De corporatie van de oorspronkelijke eigenaar verdwijnt dan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MONOPOLIES_CHAPTER_PRODUCTS_TITLE">
+      <Text>Producten maken</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MONOPOLIES_CHAPTER_PRODUCTS_PARA_1">
+      <Text>Als je een corporatie rond een bepaalde luxe hulpbron hebt opgericht, kun je een uniek product maken: een merk. Producten lijken op Grootse Werken, maar staan niet in musea. Ze worden bewaard op nieuwe plaatsen voor Grootse Werken in een aandelenbeurs of zeehaven. Eenmaal geplaatst geeft een product het voordeel van een industrie: de stad krijgt de bonus van de oorspronkelijke luxe hulpbron. Je kunt je product verplaatsen naar elke stad met een geschikte plaats voor Grootse Werken.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MONOPOLIES_CHAPTER_MONOPOLIES_TITLE">
+      <Text>Een monopolie veroveren</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MONOPOLIES_CHAPTER_MONOPOLIES_PARA_1">
+      <Text>Kapitalisme drijft misschien op vrije handel, maar slimme kooplieden weten hoe ze hun concurrenten eruit werken. Als je 60% of meer van alle exemplaren van een luxe hulpbron in de wereld bezit, heb je een monopolie op die hulpbron. Elk monopolie geeft de eigenaar [ICON_Tourism] toerisme: het aantal hulpbronnen dat je bezit, vermenigvuldigd met het aantal andere beschavingen dat er geen enkel exemplaar van heeft. Monopolies geven ook [ICON_Gold] goud per beurt: +5 bij het vereiste minimum, +10 bij 75% en +25 als je alle exemplaren bezit. Je krijgt nog eens +5 [ICON_GOld] goud per beurt voor elke grote beschaving waarmee je als monopoliehouder handel drijft. Als je Mercantilisme hebt onderzocht, zie je het totale aantal luxe hulpbronnen in de wereld en het percentage dat elke speler bezit. Je kunt meerdere monopolies hebben, maar dat is wel een beetje wreed, vind je niet?</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_INDUSTRY_CHAPTER_HISTORY_PARA_1">
+      <Text>Bij het woord “industrie” denk je vaak aan de industriële revolutie, met fabrieken vol stoom en gevaarlijke, gonzende machines. Maar lang voor de opkomst van wat William Blake “duistere, satanische fabrieken” noemde, zagen heersers al het voordeel van mensen bijeenbrengen om hun arbeid te intensiveren. In de klassieke oudheid en daarna waren de arbeiders in zulke industrieën vaak mensen zonder eigen bezit, vooral lijfeigenen of slaafgemaakten (al werkten er in de werkplaatsen rond de Egyptische piramides, anders dan vaak wordt gedacht, loonarbeiders). Toen het feodalisme plaatsmaakte voor het gildestelsel en daarna voor het vroegmoderne kapitalisme, kregen particulieren genoeg geld en aanzien om hun eigen industrie te beginnen, en kon de geschiedenis van de economie van start gaan.</Text>
+    </Replace>
+    <Replace Language="nl_NL" Tag="LOC_PEDIA_IMPROVEMENTS_PAGE_IMPROVEMENT_CORPORATION_CHAPTER_HISTORY_PARA_1">
+      <Text>Van Edward, Lord Thurlow, is de bekende uitspraak: “Corporaties hebben geen lichaam om te straffen en geen ziel om te verdoemen, en doen daarom wat ze willen.” De moderne corporatie stamt af van de grote handelscompagnieën uit de 16e tot 19e eeuw. De handel over de oceanen was onzeker, en er was iets groters nodig dat het verlies van zowel schip als eigenaar kon overleven. De handelscompagnieën gaven de wereld een nieuwe vorm en goederen stroomden over de hele aardbol, maar uiteindelijk werden ze ook het slachtoffer van hun eigen rijkdom. De wereld werd instabieler (deels door hun eigen toedoen), wat handelsroutes gevaarlijker maakte, en de kosten stegen, net als de corruptie en het wanbeheer. Uiteindelijk namen hun moederlanden het over en kreeg het kolonialisme een directere, ingrijpender vorm. Maar het model van de corporatie, een kunstmatig, denkbeeldig rechtspersoon dat mensen afschermt van risico en aansprakelijkheid, hebben we nog steeds.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>
