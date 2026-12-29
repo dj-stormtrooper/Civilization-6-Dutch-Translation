@@ -167,7 +167,7 @@
 			<Text>Laat je vriendschap met ons alsjeblieft terugkeren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_SALADIN_ANY">
-			<Text>Je hebt jezelf als een wijs en rechtvaaardig leider bewezen. Wil je mijn aanbod van vriendschap accepteren?</Text>
+			<Text>Je hebt jezelf als een wijs en rechtvaardig leider bewezen. Wil je mijn aanbod van vriendschap accepteren?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_T_ROOSEVELT_ANY">
 			<Text>Je hebt mijn respect verdiend. Zullen we onze vriendschap verklaren?</Text>
@@ -251,7 +251,7 @@
 			<Text>Hoe ongelukkig!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_CLEOPATRA_ANY">
-			<Text>Dat is ontzetttend jammer.</Text>
+			<Text>Dat is ontzettend jammer.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_BARBAROSSA_ANY">
 			<Text>Dan volgende keer misschien.</Text>

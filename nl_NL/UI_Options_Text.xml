@@ -5,13 +5,13 @@
 			<Text>OPTIES</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_RESET_OPTIONS_POPUP_TEXT">
-			<Text>Dit zet ALLE opties op hun standaardwaarde.[NEWLINE][NEWLINE][COLOR_RED]Sommige wijzigingen hebben pas efffect na het herstarten van de applicatie.[ENDCOLOR][NEWLINE][NEWLINE]Opties resetten?</Text>
+			<Text>Dit zet ALLE opties op hun standaardwaarde.[NEWLINE][NEWLINE][COLOR_RED]Sommige wijzigingen hebben pas effect na het herstarten van de applicatie.[ENDCOLOR][NEWLINE][NEWLINE]Opties resetten?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CHANGES_REQUIRE_APP_RESTART">
-			<Text>Sommige wijzigingen hebben pas efffect na het herstarten van de applicatie.</Text>
+			<Text>Sommige wijzigingen hebben pas effect na het herstarten van de applicatie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CHANGES_REQUIRE_GAME_RESTART">
-			<Text>Sommige wijzigingen hebben pas efffect na het herstarten van het huidige spel.</Text>
+			<Text>Sommige wijzigingen hebben pas effect na het herstarten van het huidige spel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_RESOLUTION_OK">
 			<Text>Wil je de huidige resolutie-instellingen behouden?</Text>
@@ -215,7 +215,7 @@
 			<Text>Schermmodus:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_VIDEO_WINDOW_MODE_TOOLTIP">
-			<Text>Hiermee wijzigt u hoe het venster van het spel wordt weergegeven.</Text>
+			<Text>Hiermee wijzig je hoe het venster van het spel wordt weergegeven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_VIDEO_PERFORMANCE_TEXT">
 			<Text>Invloed op presteren:</Text>
@@ -260,13 +260,13 @@
 			<Text>High-Resolution Asset-structuren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_VIDEO_HIGH_RESOLUTION_ASSET_TEXTURES_TOOLTIP">
-			<Text>Maakt gebruik van zeer gedetailleerde texturen voor game-items.[NEWLINE][NEWLINE]Als [COLOR_Blue] wordt uitgeschakeld, vermindert het geheugengebruik [ENDCOLOR].</Text>
+			<Text>Maakt gebruik van zeer gedetailleerde texturen voor game-items.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Blue]verlaagt het geheugengebruik[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_VIDEO_VFX_DETAIL_LEVEL_TEXT">
 			<Text>Hoogwaardige visuele effecten:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_VIDEO_VFX_DETAIL_LEVEL_TOOLTIP">
-			<Text>Geeft meer partikeleffecten.[NEWLINE][NEWLINE]Als u [COLOR_Civ6DarkRed] uitschakelt, verbeteren de prestaties [ENDCOLOR].</Text>
+			<Text>Geeft meer partikeleffecten.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verhoogt de prestaties[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LIGHTING">
 			<Text>Verlichting</Text>
@@ -275,7 +275,7 @@
 			<Text>Ambient Occlusion</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LIGHTING_AO_ENABLED_TOOLTIP">
-			<Text>Verduistert gebieden van objecten die minder worden blootgesteld aan omgevingslicht.[NEWLINE][NEWLINE]Als u [COLOR_Civ6DarkRed] uitschakelt, verbeteren de prestaties [ENDCOLOR].</Text>
+			<Text>Verduistert gebieden van objecten die minder worden blootgesteld aan omgevingslicht.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verhoogt de prestaties[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LIGHTING_AO_DEPTH_RESOLUTION_TEXT">
 			<Text>Ambient Occlusion Depth Resolution:</Text>
@@ -293,13 +293,13 @@
 			<Text>Bloeien</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LIGHTING_BLOOM_ENABLED_TOOLTIP">
-			<Text>Voegt gloed toe aan felle lichten en reflecties.[NEWLINE][NEWLINE]Als u [COLOR_Civ6DarkRed] uitschakelt, neemt de prestatie [ENDCOLOR] toe.</Text>
+			<Text>Voegt gloed toe aan felle lichten en reflecties.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verhoogt de prestaties[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LIGHTING_DYNAMIC_LIGHTING_ENABLED_TEXT">
 			<Text>Dynamische verlichting</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LIGHTING_DYNAMIC_LIGHTING_ENABLED_TOOLTIP">
-			<Text>Voegt andere lichtbronnen toe dan de zon.[NEWLINE][NEWLINE]Als u [COLOR_Civ6DarkRed] uitschakelt, verbeteren de prestaties [ENDCOLOR].</Text>
+			<Text>Voegt andere lichtbronnen toe dan de zon.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verhoogt de prestaties[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SHADOWS">
 			<Text>Schaduwen</Text>
@@ -308,7 +308,7 @@
 			<Text>Schaduwen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SHADOWS_ENABLED_TOOLTIP">
-			<Text>Voeg donkere gebieden toe waar licht wordt geblokkeerd door een object.[NEWLINE][NEWLINE]Als u [COLOR_Civ6DarkRed] uitschakelt, verbeteren de prestaties [ENDCOLOR].</Text>
+			<Text>Voeg donkere gebieden toe waar licht wordt geblokkeerd door een object.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verhoogt de prestaties[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SHADOWS_RESOLUTION_TEXT">
 			<Text>Schaduwresolutie:</Text>
@@ -329,7 +329,7 @@
 			<Text>Screen-Space Overlay</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SSOVERLAY_ENABLED_TOOLTIP">
-			<Text>Tekent de overlays bovenop alles, niet alleen op het terrein.[NEWLINE][NEWLINE]Als u [COLOR_Civ6DarkRed] uitschakelt, worden de prestaties verbeterd [ENDCOLOR].</Text>
+			<Text>Tekent de overlays bovenop alles, niet alleen op het terrein.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verhoogt de prestaties[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TERRAIN">
 			<Text>Terrein</Text>
@@ -344,25 +344,25 @@
 			<Text>Hoge resolutie geometrie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TERRAIN_HIGH_RESOLUTION_TOOLTIP">
-			<Text>De geometrie van het terrein wordt scherper en gedetailleerder.[NEWLINE][NEWLINE]Als u [COLOR_Civ6DarkRed] uitschakelt, verbeteren de prestaties [ENDCOLOR].</Text>
+			<Text>De geometrie van het terrein wordt scherper en gedetailleerder.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verhoogt de prestaties[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TERRAIN_HIGH_RESOLUTION_TEXTURES_TEXT">
 			<Text>Hoge resolutie texturen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TERRAIN_HIGH_RESOLUTION_TEXTURES_TOOLTIP">
-			<Text>Terreinstructuren worden scherper en gedetailleerder.[NEWLINE][NEWLINE]Als u [COLOR_Blue] uitschakelt, neemt het geheugengebruik af [ENDCOLOR].</Text>
+			<Text>Terreinstructuren worden scherper en gedetailleerder.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Blue]verlaagt het geheugengebruik[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TERRAIN_HIGH_QUALITY_SHADER_TEXT">
 			<Text>Hoogwaardige Shader</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TERRAIN_HIGH_QUALITY_SHADER_TOOLTIP">
-			<Text>Wijzig de terreinverlichting.[NEWLINE][NEWLINE]Als u [COLOR_Civ6DarkRed] uitschakelt, neemt de prestatie [ENDCOLOR] toe.</Text>
+			<Text>Wijzig de terreinverlichting.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verbetert de prestaties[ENDCOLOR] en [COLOR_Blue]verlaagt het geheugengebruik[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TERRAIN_HIGH_DETAIL_CLUTTER_TEXT">
 			<Text>High-Detail Clutter</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TERRAIN_HIGH_DETAIL_CLUTTER_TOOLTIP">
-			<Text>Vergroot de hoeveelheid bomen en ijsblokjes.[NEWLINE][NEWLINE]Als u [COLOR_Civ6DarkRed] uitschakelt, neemt de prestatie [ENDCOLOR] toe.</Text>
+			<Text>Vergroot de hoeveelheid bomen en ijsblokjes.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verhoogt de prestaties[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_WATER">
 			<Text>Water</Text>
@@ -371,7 +371,7 @@
 			<Text>Hoge resolutie water</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_WATER_HIGH_RESOLUTION_TOOLTIP">
-			<Text>Watergolven en hoogtepunten worden scherper en gedetailleerder.[NEWLINE][NEWLINE]Als u [COLOR_Blue] uitschakelt, neemt het geheugengebruik af [ENDCOLOR].</Text>
+			<Text>Watergolven en hoogtepunten worden scherper en gedetailleerder.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Blue]verlaagt het geheugengebruik[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_WATER_HIGH_QUALITY_SHADER_TEXT">
 			<Text>Hoogwaardige Shader</Text>
@@ -383,7 +383,7 @@
 			<Text>Reflecties:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_WATER_REFLECTION_PASSES_TOOLTIP">
-			<Text>Regel de kwaliteit van waterreflecties.[NEWLINE][NEWLINE]Als u [COLOR_Civ6DarkRed] uitschakelt, verbeteren de prestaties [ENDCOLOR].</Text>
+			<Text>Regel de kwaliteit van waterreflecties.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verhoogt de prestaties[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LEADERS">
 			<Text>Geanimeerde leiders</Text>
@@ -392,7 +392,7 @@
 			<Text>Kwaliteit:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LEADER_QUALITY_TOOLTIP">
-			<Text>Hiermee wijzigt u het uiterlijk van leaders.[NEWLINE][NEWLINE]Als u [COLOR_Civ6DarkRed] uitschakelt, verbeteren de prestaties [ENDCOLOR] en lagere waarden [COLOR_Blue] het geheugengebruik [ENDCOLOR].</Text>
+			<Text>Hiermee wijzig je het uiterlijk van leaders.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verhoogt de prestaties[ENDCOLOR] en lagere waarden [COLOR_Blue]verlagen het geheugengebruik[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_APP_SHOW_MOVIE">
 			<Text>Toon introductievideo:</Text>
@@ -422,13 +422,13 @@
 			<Text>Vertraging tooltips:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PLOT_TOOLTIP_DELAY_VALUE">
-			<Text>{1_Value: nummer #. ##} s</Text>
+			<Text>{1_Value : number #.##} s</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_CATEGORY_UI">
 			<Text>Gebruikersomgeving:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_TECH">
-			<Text>Technische structuur omschakelen</Text>
+			<Text>Technologieboom omschakelen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_CIVICS">
 			<Text>Ontplooiingenboom in- / uitschakelen</Text>
@@ -461,7 +461,7 @@
 			<Text>Open de Civilopedia</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_TECH_HELP">
-			<Text>Schakelt de zichtbaarheid van de technische structuur in</Text>
+			<Text>Schakelt de zichtbaarheid van de technologieboom in</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_CIVICS_HELP">
 			<Text>Schakelt de zichtbaarheid van de Ontplooiingenboom in</Text>
@@ -503,7 +503,7 @@
 			<Text>Verplaats naar</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UNIT_FORTIFY">
-			<Text>Ommantelen</Text>
+			<Text>Verschansen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UNIT_DELETE">
 			<Text>Verwijder eenheid</Text>
@@ -527,13 +527,13 @@
 			<Text>Waakzaam</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UNIT_FOUNDCITY_HELP">
-			<Text>Voert de actie Gevonden stad uit als de geselecteerde eenheid een settler is.</Text>
+			<Text>Voert de actie Sticht stad uit als de geselecteerde eenheid een Kolonist is.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UNIT_MOVETO_HELP">
 			<Text>Voert de Move To-actie uit met de geselecteerde eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UNIT_FORTIFY_HELP">
-			<Text>Ommanteld de wereldeenheid.</Text>
+			<Text>Verschanst de geselecteerde eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UNIT_DELETE_HELP">
 			<Text>Verwijderd de selecteerde eenheid.</Text>
@@ -584,7 +584,7 @@
 			<Text>Oogstpictogrammen aan/uit</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_GLOBAL_PANUP">
-			<Text>Beeld onhoog</Text>
+			<Text>Beeld omhoog</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_GLOBAL_PANDOWN">
 			<Text>Beeld omlaag</Text>
@@ -608,7 +608,7 @@
 			<Text>Schakelt een rasteroverlay over het terrein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_GLOBAL_PAUSEMENU_HELP">
-			<Text>Hiermee opent u het menu in de game.</Text>
+			<Text>Hiermee open je het menu in de game.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_GLOBAL_QUICKSAVE_HELP">
 			<Text>Voert een snelle opslag uit.</Text>
@@ -665,7 +665,7 @@
 			<Text>Continent</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_LENSES_APPEAL">
-			<Text>Lokkracht</Text>
+			<Text>Aantrekkingskracht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_LENSES_SETTLER">
 			<Text>Kolonist</Text>
@@ -1184,7 +1184,7 @@
 			<Text>Loyaliteit</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_LENSES_LOYALTY_HELP">
-			<Text>Schakelt de Loyalty-lens in.</Text>
+			<Text>Schakelt de lens Loyaliteit in of uit.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_ERA_PROGRESS">
 			<Text>Schakel Era Progress Panel in</Text>
@@ -1193,10 +1193,10 @@
 			<Text>Schakelt de zichtbaarheid van het voortgangspaneel van de Era in</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_GOVERNORS">
-			<Text>Toggle Governors Popup</Text>
+			<Text>Gouverneursvenster in-/uitschakelen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_GOVERNORS_HELP">
-			<Text>Schakelt de zichtbaarheid van het Governors-scherm in</Text>
+			<Text>Schakelt de zichtbaarheid van het gouverneursscherm in of uit</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_TIMELINE">
 			<Text>Schakel Timeline Popup om</Text>

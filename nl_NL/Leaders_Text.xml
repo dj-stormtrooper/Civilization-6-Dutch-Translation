@@ -161,7 +161,7 @@
 			<Text>Houdend van plezier</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_GREAT_PERSON_ADVOCATE_NAME">
-			<Text>Great Person Advocate</Text>
+			<Text>Belangrijk Persoon Advocate</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_IDEOLOGUE_NAME">
 			<Text>Ideoloog</Text>
@@ -191,7 +191,7 @@
 			<Text>Geobsedeerd door wonderen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_ALLY_OF_ENKIDU_DESCRIPTION">
-			<Text>Houdt van beschavingen die bereid zijn om een langetermijnalliantie te vormen. Houdt niet van iemand die zijn vrienden en bondgenoten aanklaagt of aanvalt.</Text>
+			<Text>Houdt van beschavingen die bereid zijn om een langetermijnalliantie te vormen. Houdt niet van iemand die zijn vrienden en bondgenoten veroordeelt of aanvalt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_AYYUBID_DYNASTY_DESCRIPTION">
 			<Text>Hij wil zijn aanbiddingsgebouw hebben in veel steden en houdt van een beschaving ermee. Houdt niet van beschavingen die volgen op andere religies, of beschavingen die oorlog voeren tegen volgelingen van zijn religie.</Text>
@@ -221,7 +221,7 @@
 			<Text>Houdt van beschavingen die religie naar de Kongo brengen. Houdt niet van beschavingen die een religie hebben gesticht maar deze niet naar een Kongolese stad hebben gebracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_GREAT_PERSON_OBSESSED_DESCRIPTION">
-			<Text>Houdt van beschavingen die niet strijden om grote mensen en zal waar mogelijk mensen aantrekken. Houdt niet van het verliezen van een groot persoon aan een andere beschaving.</Text>
+			<Text>Houdt van beschavingen die niet strijden om [ICON_GreatPerson] Belangrijke Personen en zal waar mogelijk [ICON_GreatPerson] Belangrijke Personen rekruteren. Houdt er niet van een [ICON_GreatPerson] Belangrijk Persoon te verliezen aan een andere beschaving.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_IRON_CROWN_DESCRIPTION">
 			<Text>Houdt van beschavingen die zich niet associëren met stadstaten. Houdt niet van Suzerains van stadstaten of beschavingen die stadstaten veroveren.</Text>
@@ -278,7 +278,7 @@
 			<Text>Probeert het hoogst mogelijke [ICON_Gold] goud per beurt te hebben. Respecteert andere beschavingen met hoog inkomen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_NATURALIST_DESCRIPTION">
-			<Text>Probeert alle natuurlijke wonderen te vinden. Houdt van beschavingen die Woods en Rainforest ongeknipt houden, en degenen die nationale parken vestigen.</Text>
+			<Text>Probeert alle natuurlijke wonderen te vinden. Houdt van beschavingen die bos en regenwoud ongeknipt houden, en degenen die nationale parken vestigen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_NUKE_LOVER_DESCRIPTION">
 			<Text>Heeft geen aarzeling om kernwapens te gebruiken. Respect voor andere cilizations die kracht uitstralen met kernwapens.</Text>
@@ -299,7 +299,7 @@
 			<Text>Benadrukt protectoraat oorlogen. Bewonder beschavingen die protectoraatoorlogen beginnen. Houdt niet van beschavingen die stadstaten aanvallen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_EXPLOITATIVE_DESCRIPTION">
-			<Text>Wist alle functies en verbetert alle mogelijke tegels. Houdt van beschavingen met een hoog percentage verbeterde tegels. Houdt niet van beschavingen met een laag percentage verbeterde tegels of die nationale parken hebben gevonden.</Text>
+			<Text>Wist alle functies en verbetert alle mogelijke gebiedsdelen. Houdt van beschavingen met een hoog percentage verbeterde gebiedsdelen. Houdt niet van beschavingen met een laag percentage verbeterde gebiedsdelen of die nationale parken hebben gevonden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AGENDA_ENVIRONMENTALIST_DESCRIPTION">
 			<Text>Bouwt Nationale Parken, maakt geen inzichten, plant bossen. Houdt van beschavingen die bossen planten of nationale parken vinden. Houdt niet van beschavingen die kenmerken wissen.</Text>
@@ -362,10 +362,10 @@
 			<Text>+4 [ICON_Gold] goud in de [ICON_Capital] hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_TRADE_TRAIT_MEDIUM_INFLUENCE_BONUS">
-			<Text>+4 [ICON_Gold] goud in iedere commerciële wijk.</Text>
+			<Text>+4 [ICON_Gold] goud in ieder commercieel centrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_TRADE_TRAIT_LARGE_INFLUENCE_BONUS">
-			<Text>+4 [ICON_Gold] extra goud in iedere commerciële wijk.</Text>
+			<Text>+4 [ICON_Gold] extra goud in ieder commercieel centrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_CULTURAL_TRAIT_NAME">
 			<Text>Culturele stadstaat</Text>
@@ -377,10 +377,10 @@
 			<Text>+2 [ICON_Culture] cultuur in de [ICON_Capital] hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_CULTURAL_TRAIT_MEDIUM_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Culture] cultuur in iedere theaterwijk.</Text>
+			<Text>+2 [ICON_Culture] cultuur in ieder theaterplein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_CULTURAL_TRAIT_LARGE_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Culture] extra cultuur in iedere theaterwijk.</Text>
+			<Text>+2 [ICON_Culture] extra cultuur in ieder theaterplein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_MILITARISTIC_TRAIT_NAME">
 			<Text>Militaristische stadstaat</Text>
@@ -392,13 +392,13 @@
 			<Text>+2 [ICON_Production] productie in de [ICON_Capital] hoofdstad bij het produceren van eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_MILITARISTIC_TRAIT_MEDIUM_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Production] productie in iedere legerplaats bij het produceren van eenheden.</Text>
+			<Text>+2 [ICON_Production] productie in ieder kampement bij het produceren van eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_MILITARISTIC_TRAIT_LARGE_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Production] extra productie in iedere legerplaats bij het produceren van eenheden.</Text>
+			<Text>+2 [ICON_Production] extra productie in ieder kampement bij het produceren van eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_INDUSTRIAL_TRAIT_NAME">
-			<Text>Industriele stadstaat</Text>
+			<Text>Industriële stadstaat</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_INDUSTRIAL_TRAIT_DESCRIPTION">
 			<Text>{LOC_MINOR_CIV_SMALL_INFLUENCE_ENVOYS} {LOC_MINOR_CIV_INDUSTRIAL_TRAIT_SMALL_INFLUENCE_BONUS}[NEWLINE]{LOC_MINOR_CIV_MEDIUM_INFLUENCE_ENVOYS} {LOC_MINOR_CIV_INDUSTRIAL_TRAIT_MEDIUM_INFLUENCE_BONUS}[NEWLINE]{LOC_MINOR_CIV_LARGE_INFLUENCE_ENVOYS} {LOC_MINOR_CIV_INDUSTRIAL_TRAIT_LARGE_INFLUENCE_BONUS}</Text>
@@ -407,10 +407,10 @@
 			<Text>+2 [ICON_Production] productie in de [ICON_Capital] hoofdstad bij het produceren van wonderen, gebouwen en wijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_INDUSTRIAL_TRAIT_MEDIUM_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Production] productie in iedere industriewijk bij het produceren van wonderen, gebouwen en wijken.</Text>
+			<Text>+2 [ICON_Production] productie in ieder industriegebied bij het produceren van wonderen, gebouwen en wijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MINOR_CIV_INDUSTRIAL_TRAIT_LARGE_INFLUENCE_BONUS">
-			<Text>+2 [ICON_Production] extra productie in iedere industriewijk bij het produceren van wonderen, gebouwen en wijken.</Text>
+			<Text>+2 [ICON_Production] extra productie in ieder industriegebied bij het produceren van wonderen, gebouwen en wijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_AMSTERDAM_NAME">
 			<Text>Amsterdam-suzerein-bonus</Text>
@@ -434,7 +434,7 @@
 			<Text>Carthago-suzerein-bonus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_CARTHAGE_DESCRIPTION">
-			<Text>Je legerplaatsen voorzien in +1 [ICON_TradeRoute] handelsroutecapaciteit per wijk.</Text>
+			<Text>Je kampementen voorzien in +1 [ICON_TradeRoute] handelsroutecapaciteit per wijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_GENEVA_NAME">
 			<Text>Geneve-suzerein-bonus</Text>
@@ -518,13 +518,13 @@
 			<Text>Seoul-suzerein-bonus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_SEOUL_DESCRIPTION">
-			<Text>Als je een nieuw tijdperk betreedt verdien je 1 willekeurige [ICON_TechBoosted] technologische bespoediging uit dat tijdperk.</Text>
+			<Text>Als je een nieuw tijdperk betreedt, verdien je 1 willekeurige [ICON_TechBoosted] Eureka uit dat tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_STOCKHOLM_NAME">
 			<Text>Stockholm-suzerein-bonus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_STOCKHOLM_DESCRIPTION">
-			<Text>Je wijken voorzien in +1 [ICON_GreatPerson] Belangrijk Persoon-punten van het type ([ICON_GreatWriter] Grote Schrijver, [ICON_GreatArtist] Grote artiest en [ICON_GreatMusician] Grote Muzikant voor theaterwijken).</Text>
+			<Text>Je wijken voorzien in +1 [ICON_GreatPerson] Belangrijk Persoon-punten van het type ([ICON_GreatWriter] Grote Schrijver, [ICON_GreatArtist] Grote Kunstenaar en [ICON_GreatMusician] Grote Muzikant voor theaterpleinen).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_TORONTO_NAME">
 			<Text>Toronto-suzerein-bonus</Text>
@@ -536,7 +536,7 @@
 			<Text>Valletta-suzerein-bonus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_VALLETTA_DESCRIPTION">
-			<Text>Gebouwen in stadscentrum en legerplaatsen kunnen worden gekocht met [ICON_Faith] geloof. Kosten van oude, middeleeuwse en Renaissancemuren zijn gereduceerd, maar kunnen alleen worden gekocht met [ICON_Faith] geloof.</Text>
+			<Text>Gebouwen in stadscentrum en kampementen kunnen worden gekocht met [ICON_Faith] geloof. Kosten van oude, middeleeuwse en Renaissancemuren zijn gereduceerd, maar kunnen alleen worden gekocht met [ICON_Faith] geloof.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_VILNIUS_NAME">
 			<Text>Vilnius-suzerein-bonus</Text>
@@ -620,7 +620,7 @@
 			<Text>Harald Hardrada's unieke eenheid: Vikingschip</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_UNIT_AMERICAN_ROUGH_RIDER_NAME">
-			<Text>Theodore Roosevelts unieke eenheid: Wilde ruiter</Text>
+			<Text>Theodore Roosevelts unieke eenheid: Rough Rider</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_THERMOPYLAE_DESCRIPTION">
 			<Text>Overwinningen voorzien in [ICON_Culture] cultuur gelijk aan 50% van de [ICON_Strength] gevechtskracht van de verslagen eenheid.</Text>
@@ -632,7 +632,7 @@
 			<Text>Je [ICON_TradeRoute] handelsroutes naar andere beschavingen voorzien in +4 [ICON_Gold] goud voor Egypte. [ICON_TradeRoute] Handelsroutes van andere beschavingen naar Egypte voorzien in +2 [ICON_Food] voedsel voor hen en +2 [ICON_Gold] goud voor Egypte.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_DIVINE_WIND_DESCRIPTION">
-			<Text>Landeenheden ontvangen +5 [ICON_Strength] gevechtskracht in landgebiedsdelen grenzend aan de kust; zeevarende eenheden ontvangen +5 [ICON_Strength] gevechtskracht in ondiepe watergebiedsdelen. Bouwt kampementen, Heilige Stad en theaterwijken in de helft van de tijd.</Text>
+			<Text>Landeenheden ontvangen +5 [ICON_Strength] gevechtskracht in landgebiedsdelen grenzend aan de kust; zeevarende eenheden ontvangen +5 [ICON_Strength] gevechtskracht in ondiepe watergebiedsdelen. Bouwt kampementen, Heilige Stad en theaterpleinen in de helft van de tijd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_EL_ESCORIAL_DESCRIPTION">
 			<Text>Inquisiteurs kunnen een extra keer ketterij uitbannen. Gevechtseenheden hebben een bonus van +4 [ICON_Strength] gevechtskracht tegen spelers die een andere religie aanhangen.</Text>
@@ -644,22 +644,22 @@
 			<Text>Extra plaats voor militaire beleidsoptie. +7 [ICON_Strength] Gevechtskracht bij het aanvallen van stadstaten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_PAX_BRITANNICA_DESCRIPTION">
-			<Text>Alle gestichte of veroverde steden op een continent anders dan je thuiscontinent ontvangen een gratis nauwe strijd-eenheid. Verwerf de unieke eenheid Redcoat wanneer militaire wetenschap is onderzocht.</Text>
+			<Text>Alle gestichte of veroverde steden op een continent anders dan je thuiscontinent ontvangen een gratis melee-eenheid. Verwerf de unieke eenheid Redcoat wanneer militaire wetenschap is onderzocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_RIGHTEOUSNESS_OF_FAITH_DESCRIPTION">
-			<Text>Het aanbiddingsgebouw van hun religie kan door elke speler worden gekocht voor slechts eentiende van de gebruikelijke  [ICON_Faith] geloofskosten.  Dit gebouw is uitgebreid om 10% toe te voegen aan de output van [ICON_Science] wetenschap, [ICON_Faith] geloof en [ICON_Culture] cultuur van Arabische steden.</Text>
+			<Text>Het aanbiddingsgebouw van hun religie kan door elke speler worden gekocht voor slechts een tiende van de gebruikelijke  [ICON_Faith] geloofskosten.  Dit gebouw is uitgebreid om 10% toe te voegen aan de output van [ICON_Science] wetenschap, [ICON_Faith] geloof en [ICON_Culture] cultuur van Arabische steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_RELIGIOUS_CONVERT_DESCRIPTION">
-			<Text>Kan geen Heilige Plaats-wijken bouwen, Grote Profeten verwerven of religies stichten. Verdient alle geloofsrichtingen van iedere religie die zichzelf heeft bewerkstelligd in de meerderheid van zijn steden. Ontvangt iedere keer een apostel bij het voltooien van een M'banza of theaterwijk (van de overwegende religie van die stad).</Text>
+			<Text>Kan geen Heilige Plaats-wijken bouwen, Grote Profeten verwerven of religies stichten. Verdient alle geloofsrichtingen van iedere religie die zichzelf heeft bewerkstelligd in de meerderheid van zijn steden. Ontvangt iedere keer een apostel bij het voltooien van een M'banza of theaterplein (van de overwegende religie van die stad).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_ROOSEVELT_COROLLARY_DESCRIPTION">
-			<Text>Eenheden ontvangen +5 [ICON_Strength] gevechtskracht op hun thuiscontinent. +1 Lokkracht voor alle gebiedsdelen in een stad met een nationaal park. Verwerf de unieke eenheid Rough Rider bij het bereiken van de technologie schroefdraad.</Text>
+			<Text>Eenheden ontvangen +5 [ICON_Strength] gevechtskracht op hun thuiscontinent. +1 Aantrekkingskracht voor alle gebiedsdelen in een stad met een nationaal park. Verwerf de unieke eenheid Rough Rider bij het bereiken van de technologie getrokken loop.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SATYAGRAHA_DESCRIPTION">
-			<Text>+5 [ICON_Faith] Geloof voor iedere onrmoete beschaving (inclusief India) die een religie heeft gesticht en momenteel geen oorlog voert. Tegenstanders lijden dubbel aan oorlogsmoeheid wanneer ze vechten tegen Gandhi.</Text>
+			<Text>+5 [ICON_Faith] Geloof voor iedere ontmoette beschaving (inclusief India) die een religie heeft gesticht en momenteel geen oorlog voert. Tegenstanders lijden dubbel aan oorlogsmoeheid wanneer ze vechten tegen Gandhi.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_THUNDERBOLT_DESCRIPTION">
-			<Text>Staat kustovervallen aan alle zeevarende nauwe strijd-eenheden toe.</Text>
+			<Text>Staat kustovervallen aan alle zeevarende melee-eenheden toe.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_FIRST_EMPEROR_DESCRIPTION">
 			<Text>Bij het bouwen van oude en klassieke wonderen kun je bouwer-ladingen uitgeven om 15% van de oorspronkelijke kosten van het wonder te voltooien. Bouwers ontvangen een extra lading.</Text>

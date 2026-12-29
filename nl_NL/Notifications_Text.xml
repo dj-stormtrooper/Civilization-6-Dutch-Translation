@@ -209,16 +209,16 @@
 			<Text>Wegsluizen goud door vijandelijke spion</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_STOLE_TECH_BOOST_SUMMARY">
-			<Text>Je agent {1_unitName} in {2_CityName} is erin geslaagd de bespoediging naar {3_Tech} te stelen.</Text>
+			<Text>Je agent {1_unitName} in {2_CityName} is erin geslaagd de boost voor {3_Tech} te stelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_STOLE_TECH_BOOST_MESSAGE">
-			<Text>Stelen technologische bespoediging succesvol</Text>
+			<Text>Eureka met succes gestolen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ENEMY_STOLE_TECH_BOOST_SUMMARY">
-			<Text>Een vijandelijke spion in {1_CityName} is erin geslaagd de bespoediging naar {2_Tech} te stelen.</Text>
+			<Text>Een vijandelijke spion in {1_CityName} is erin geslaagd de boost voor {2_Tech} te stelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ENEMY_STOLE_TECH_BOOST_MESSAGE">
-			<Text>Vijand heeft technologische bespoediging gestolen</Text>
+			<Text>Vijand heeft Eureka gestolen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_RECRUITED_PARTISANS_SUMMARY">
 			<Text>Je agent {1_unitName} in {2_CityName} is erin geslaagd partizanen te rekruteren die hun stad willen heroveren.</Text>
@@ -287,7 +287,7 @@
 			<Text>Spion gesneuveld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ENEMY_KILLED_SUMMARY">
-			<Text>Een spion van {1_civName} is gesneuveld tijdens de missiw "{2_mission}" in de stad {3_cityName}. {4_CounterspyAssist}</Text>
+			<Text>Een spion van {1_civName} is gesneuveld tijdens de missie "{2_mission}" in de stad {3_cityName}. {4_CounterspyAssist}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ENEMY_KILLED_MESSAGE">
 			<Text>Vijandelijke spion gesneuveld</Text>
@@ -305,10 +305,10 @@
 			<Text>Contraspion gepromoveerd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_COUNTERSPY_ASSIST">
-			<Text>Je contraspion {1_unitName} was van wezenlijk belang in deze overwinning van je veilgheidsdienst.</Text>
+			<Text>Je contraspion {1_unitName} was van wezenlijk belang in deze overwinning van je veiligheidsdienst.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ESCAPED_CAPTURE_SUMMARY">
-			<Text>Je spion {1_unitName} is aan gevangenneming ontsnapt en zal naar je hoofdstad terugkeren in {2_turns} beurten.</Text>
+			<Text>Je spion {1_unitName} is aan gevangenneming ontsnapt en zal naar je [ICON_Capital] hoofdstad terugkeren in {2_turns} beurten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_ESCAPED_CAPTURE_MESSAGE">
 			<Text>Spion ontsnapt</Text>
@@ -317,7 +317,7 @@
 			<Text>Nieuwe queeste stadstaat</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITYSTATE_QUEST_GIVEN_SUMMARY">
-			<Text>De {1_CityStateName} heeft je een nieuwe queeeste gegeven: {2_QuestName}</Text>
+			<Text>De {1_CityStateName} heeft je een nieuwe queeste gegeven: {2_QuestName}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITYSTATE_QUEST_COMPLETED_MESSAGE">
 			<Text>Queeste stadstaat voltooid</Text>
@@ -374,7 +374,7 @@
 			<Text>Meer huisvesting nodig</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HOUSING_PREVENTING_GROWTH_SUMMARY">
-			<Text>{1_CityName} heeft meer [ICON_Housing] huiisvesting nodig om te blijven groeien. Als het zo doorgaat zullen we moeilijk nieuwe [ICON_Citizen] burgers krijgen.</Text>
+			<Text>{1_CityName} heeft meer [ICON_Housing] huisvesting nodig om te blijven groeien. Als het zo doorgaat zullen we moeilijk nieuwe [ICON_Citizen] burgers krijgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_STARVING_MESSAGE">
 			<Text>Stad in hongersnood!</Text>
@@ -386,7 +386,7 @@
 			<Text>Stad heeft voedsel nodig</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CITY_FOOD_FOCUS_SUMMARY">
-			<Text>{1_CityName} vorziet niet in genoeg [ICON_Food] voedsel voor zijn inwoners om te groeien. Overweeg je stad zich te laten focussen op [ICON_Food] voedsel.</Text>
+			<Text>{1_CityName} voorziet niet in genoeg [ICON_Food] voedsel voor zijn inwoners om te groeien. Overweeg je stad zich te laten focussen op [ICON_Food] voedsel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TREASURY_BANKRUPT_MESSAGE">
 			<Text>Schatkist failliet!</Text>
@@ -482,7 +482,7 @@
 			<Text>We hebben een nieuw continent ontdekt. Onze verkenner geeft het als naam {1_ContinentName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DISCOVER_GOODY_HUT_MESSAGE">
-			<Text>Klein dorpje ontdekt</Text>
+			<Text>Stamdorp ontdekt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_DISCOVER_GOODY_HUT_SUMMARY">
 			<Text>Je hebt een dorpje gevonden bewoond door een vriendelijke stam.</Text>
@@ -557,7 +557,7 @@
 			<Text>Waterstofbom ontploft</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_THERMONUKE_DROPPED_SUMMARY">
-			<Text>{1_CivName} heeft een verwoestend waterstofbom laten onploffen nabij de stad {2_CityName}.</Text>
+			<Text>{1_CivName} heeft een verwoestend waterstofbom laten ontploffen nabij de stad {2_CityName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_NEW_AGENT_MESSAGE">
 			<Text>Kan spion opleiden</Text>
@@ -605,13 +605,13 @@
 			<Text>Hoofdstad ingenomen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CAPITAL_LOST_SUMMARY">
-			<Text>De hoofdstad van {1_CivName} is ingenomen door {2_CivName}!</Text>
+			<Text>De [ICON_Capital] hoofdstad van {1_CivName} is ingenomen door {2_CivName}!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CAPITAL_RECLAIMED_MESSAGE">
 			<Text>Hoofdstad teruggevorderd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CAPITAL_RECLAIMED_SUMMARY">
-			<Text>{1_CivName} heeeft hun hoofdstad teruggevorderd.</Text>
+			<Text>{1_CivName} heeft hun hoofdstad teruggevorderd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_ENEMY_IN_TERRITORY_MESSAGE">
 			<Text>Vijand binnen grenzen</Text>
@@ -737,7 +737,7 @@
 			<Text>{1_civName} uitgeschakeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_ROADS_UPGRADED_MESSAGE">
-			<Text>Wegen geupdatet</Text>
+			<Text>Wegen geüpdatet</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_ROADS_UPGRADED_SUMMARY">
 			<Text>{1_RoadName} is ontsloten, wat een update betekent voor al je wegen in je gebied ({2_MovementCost} [ICON_Movement] verplaatsings{2_MovementCost : plural 1?punt; other?punten;} ongeacht terrein).</Text>
@@ -746,7 +746,7 @@
 			<Text>Eerste religieuze eenheid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_FREE_RELIGIOUS_UNIT_SUMMARY">
-			<Text>Dankzij de ambitie van je volk om greep te krijgen op het stichten van een nieuwe religie, heb je je eerste {1_UnitName} grats ontvangen. Gebruik [ICON_Faith] geloof om in de toekomst anderen te kopen.</Text>
+			<Text>Dankzij de ambitie van je volk om greep te krijgen op het stichten van een nieuwe religie, heb je je eerste {1_UnitName} gratis ontvangen. Gebruik [ICON_Faith] geloof om in de toekomst anderen te kopen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_FREE_ESPIONAGE_UNIT_MESSAGE">
 			<Text>Eerste spion</Text>
@@ -785,10 +785,10 @@
 			<Text>Je stad kan een afstandsaanval doen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CIVIC_BOOST_MESSAGE">
-			<Text>Ontplooiing bespoediging</Text>
+			<Text>Boost voor ontplooiing</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CIVIC_BOOST_SUMMARY">
-			<Text>Ontplooiing bespoedigd: {1_Name}!</Text>
+			<Text>Boost voor ontplooiing: {1_Name}!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CIVIC_DISCOVERED_MESSAGE">
 			<Text>Ontdekt {1_Name}</Text>
@@ -806,10 +806,10 @@
 			<Text>Je spion {1_unitName} heeft zijn reis afgebroken sinds de doelstad van eigenaar veranderde. Je kunt hem in je hoofdstad vinden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TECH_BOOST_MESSAGE">
-			<Text>Technologie bespoediging</Text>
+			<Text>Boost voor technologie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TECH_BOOST_SUMMARY">
-			<Text>Technologie bespoedigd: {1_Name}!</Text>
+			<Text>Boost voor technologie: {1_Name}!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_TECH_DISCOVERED_MESSAGE">
 			<Text>Ontdekking van {1_Name}</Text>
@@ -824,7 +824,7 @@
 			<Text>Productie geborgen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WONDER_FAILED_SUMMARY">
-			<Text>Je bent niet in staat geweest om het wereldwonder {1_WonderName} op tijd af te ronden. {2_Productie} [ICON_Production] Productie is echter gered van de poging en toegekend aan de stad {3_CityName}.</Text>
+			<Text>Je bent niet in staat geweest om het wereldwonder {1_WonderName} op tijd af te ronden. {2_Production} [ICON_Production] Productie is echter gered van de poging en toegekend aan de stad {3_CityName}.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

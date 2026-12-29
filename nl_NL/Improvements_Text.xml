@@ -5,7 +5,7 @@
 			<Text>Creëert nog meer barbaren [ICON_Gold] goud indien vernietigd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_BEACH_RESORT_DESCRIPTION">
-			<Text>Ontsluit de mogelijkheid voor de bouwer om verblijfplaatsen aan zee te bouwen.[NEWLINE][NEWLINE]Verdubbelt de aantrekkingskracht van het gebiedsdeel voor [ICON_Tourism] toerisme. Kan alleen worden gebouwd in woestijn-, vlakte- of graslandgebiedsdelen aan de kust. Minimaal lokkracht 'adembenemend'.</Text>
+			<Text>Ontsluit de mogelijkheid voor de bouwer om badplaatsen te bouwen.[NEWLINE][NEWLINE]Verdubbelt de aantrekkingskracht van het gebiedsdeel voor [ICON_Tourism] toerisme. Kan alleen worden gebouwd in woestijn-, vlakte- of graslandgebiedsdelen aan de kust. Minimaal aantrekkingskracht 'adembenemend'.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_FARM_DESCRIPTION">
 			<Text>Ontsluit de mogelijkheid voor de bouwer om boerderijen te bouwen.[NEWLINE][NEWLINE]+1 [ICON_Food] Voedsel. Kan alleen worden gebouwd op grasland of vlakte.[NEWLINE][NEWLINE]Een boerderij bouwen naast een andere levert huisvestingsbonussen op.</Text>
@@ -29,7 +29,7 @@
 			<Text>Ontsluit de mogelijkheid voor de bouwer om kampementen aan te leggen.[NEWLINE][NEWLINE]+1 [ICON_Gold] goud. Kan alleen worden gebouwd bij bronnen van [ICON_RESOURCE_FURS] bont, [ICON_RESOURCE_IVORY] ivoor, [ICON_RESOURCE_DEER] herten of [ICON_RESOURCE_TRUFFLES] truffels.[NEWLINE][NEWLINE]Indien gebouwd op een luxegoederenbron als [ICON_RESOURCE_FURS] bont, [ICON_RESOURCE_TRUFFLES] truffels of [ICON_RESOURCE_IVORY] ivoor, zal de stade het gebruik van die hulpbron verwerven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_LUMBER_MILL_DESCRIPTION">
-			<Text>Ontsluit de mogelijkheid voor de bouwer om een houtmolen te bouwen.[NEWLINE][NEWLINE]+1 [ICON_Production] productie. +1 [ICON_Production] productie als naast een rivier. Kan alleen worden gebouwd in bossen.</Text>
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een houtzagerij te bouwen.[NEWLINE][NEWLINE]+1 [ICON_Production] productie. +1 [ICON_Production] productie als naast een rivier. Kan alleen worden gebouwd in bossen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_OIL_WELL_DESCRIPTION">
 			<Text>Ontsluit de mogelijkheid voor de bouwer om een oliebron te bouwen.[NEWLINE][NEWLINE]Kan alleen worden gebouwd op [ICON_RESOURCE_OIL] olie.</Text>
@@ -62,10 +62,10 @@
 			<Text>Ontsluit de mogelijkheid van het Romeinse legioen om een Romeins fort te bouwen, uniek voor Rome.[NEWLINE][NEWLINE]Bezettende eenheid ontvangt +4 [ICON_Strength] verdedigende kracht en krijgt automatisch 2 beurten versterking.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SPHINX_DESCRIPTION">
-			<Text>Ontsluit de mogelijkheid voor de bouwer om een sfinx te bouwen, uniek voor Egypte.[NEWLINE][NEWLINE]+1 [ICON_Faith] geloof en +1 [ICON_Culture] cultuur. +2 [ICON_Faith] geloof indien naast een wonder. Kan niet worden gebouwd naast een andere sfinx. Kan worden gebouwd op watervlaktes.</Text>
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een sfinx te bouwen, uniek voor Egypte.[NEWLINE][NEWLINE]+1 [ICON_Faith] geloof en +1 [ICON_Culture] cultuur. +2 [ICON_Faith] geloof indien naast een wonder. Kan niet worden gebouwd naast een andere sfinx. Kan worden gebouwd op overstromingsvlakten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_STEPWELL_DESCRIPTION">
-			<Text>Ontsluit de mogelijkheid voor de bouwer om een trappenbron te bouwen, uniek voor India.[NEWLINE][NEWLINE]1 [ICON_Food] voedsel en +1 [ICON_Housing] huisvesting. +1 [ICON_Faith] geloof indien naast een wijk met een Heilige Plaats. +1 [ICON_Food] voedsel indien naast een boerderij. Kan niet worden gebouwd op heuvels of naast een andere trappenbron.</Text>
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een trapput te bouwen, uniek voor India.[NEWLINE][NEWLINE]1 [ICON_Food] voedsel en +1 [ICON_Housing] huisvesting. +1 [ICON_Faith] geloof indien naast een wijk met een Heilige Plaats. +1 [ICON_Food] voedsel indien naast een boerderij. Kan niet worden gebouwd op heuvels of naast een andere trapput.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_ZIGGURAT_DESCRIPTION">
 			<Text>Ontsluit de mogelijkheid voor de bouwer om een Ziggoerat te bouwen, uniek voor Sumeria.[NEWLINE][NEWLINE]+2 [ICON_Science] wetenschap. +1 [ICON_Culture] cultuur indien naast een rivier. Kan niet worden gebouwd op een heuvel.</Text>
@@ -95,7 +95,7 @@
 			<Text>[COLOR_FLOAT_MILITARY]Je krijgt een verkenningseenheid toegekend.[ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_GRANT_UPGRADE_DESCRIPTION">
-			<Text>[COLOR_FLOAT_MILITARY]Je eenheid is geëpgraded.[ENDCOLOR]</Text>
+			<Text>[COLOR_FLOAT_MILITARY]Je eenheid is geüpgraded.[ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOODYHUT_MILITARY_GRANT_EXPERIENCE_DESCRIPTION">
 			<Text>[COLOR_FLOAT_MILITARY]Je eenheid heeft ervaring opgedaan.[ENDCOLOR]</Text>
@@ -107,7 +107,7 @@
 			<Text>[COLOR_FLOAT_SCIENCE]Een gratis technologie.[ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOODYHUT_SURVIVORS_ADD_POP_DESCRIPTION">
-			<Text>+{1_Num} Nieuwe populatie</Text>
+			<Text>+{1_Num} Nieuwe bevolking</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOODYHUT_SURVIVORS_GRANT_UNIT_DESCRIPTION">
 			<Text>Je krijgt {1_Num}  {1_Num: plural 1?{2_Unit} eenheid; other?{2_Unit} eenheden;} toegekend.</Text>

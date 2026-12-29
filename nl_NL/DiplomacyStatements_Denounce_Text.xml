@@ -14,7 +14,7 @@
 			<Text>Je waagt het de New Isis te beledigen?!? Dat zul je betreuren!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_BARBAROSSA_ANY">
-			<Text>Ik zou je met mijn zwaard moeten bantwoorden...misschien doe ik dat ook wel.</Text>
+			<Text>Ik zou je met mijn zwaard moeten beantwoorden...misschien doe ik dat ook wel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_GANDHI_ANY">
 			<Text>Je leugens zullen niet worden geloofd door de wijzen en de dwazen zullen hun lesje leren.</Text>
@@ -62,64 +62,64 @@
 			<Text>De koningin wenst hen te waarschuwen die geen respect voor haar volk hebben en voor de problemen die daarvan het gevolg zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_ANY_ANY">
-			<Text>De wereld dient kennis te nemen van je overtredingen (Klaagt je aan).</Text>
+			<Text>De wereld dient kennis te nemen van je overtredingen (Veroordeelt je).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_MVEMBA_ANY">
-			<Text>Je bent het kwaad op deze wereld, je naam zal eeuwenlang vervloekt worden. (Klaagt je aan)</Text>
+			<Text>Je bent het kwaad op deze wereld, je naam zal eeuwenlang vervloekt worden. (Veroordeelt je)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_CATHERINE_DE_MEDICI_ANY">
-			<Text>Het bevalt me niet wat ik van je zie. Wat zullen je vrienden van deze informatie denken? (Klaagt je aan).</Text>
+			<Text>Het bevalt me niet wat ik van je zie. Wat zullen je vrienden van deze informatie denken? (Veroordeelt je).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_CLEOPATRA_ANY">
-			<Text>Je bent erger dan Brutus en Cassius samen. De wereld zal de waarheid horen! (Klaagt je aan)</Text>
+			<Text>Je bent erger dan Brutus en Cassius samen. De wereld zal de waarheid horen! (Veroordeelt je)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_BARBAROSSA_ANY">
-			<Text>De wereld zal kennis nemen van je verraad en je zult veroordeeld worden. (Klaagt je aan)</Text>
+			<Text>De wereld zal kennis nemen van je verraad en je zult veroordeeld worden. (Veroordeelt je)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_GANDHI_ANY">
-			<Text>Je bent onbetrouwbaar; dat is het ergste soort geweld. (Klaagt je aan).</Text>
+			<Text>Je bent onbetrouwbaar; dat is het ergste soort geweld. (Veroordeelt je).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_GILGAMESH_ANY">
-			<Text>Laat de wereld mijn woorden horen: je bent even verradelijk als Ishtar.(Klaagt je aan)</Text>
+			<Text>Laat de wereld mijn woorden horen: je bent even verraderlijk als Ishtar.(Veroordeelt je)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_GORGO_ANY">
-			<Text>Je bent nog erger dan een drogredenaar, dat mag de rest van de wereld best weten. (Klaagt je aan)</Text>
+			<Text>Je bent nog erger dan een drogredenaar, dat mag de rest van de wereld best weten. (Veroordeelt je)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_HARDRADA_ANY">
-			<Text>Er zal voor jou geen plaats zijn aan Odin’s tafel, Je bent in ongenade gevallen.(Klaagt je aan).</Text>
+			<Text>Er zal voor jou geen plaats zijn aan Odin’s tafel, Je bent in ongenade gevallen.(Veroordeelt je).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_HOJO_ANY">
-			<Text>Je bent een dwaze leider, simpel van geest. Je volk hoort deze waarheid te weten. (Klaagt je aan).</Text>
+			<Text>Je bent een dwaze leider, simpel van geest. Je volk hoort deze waarheid te weten. (Veroordeelt je).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_PEDRO_ANY">
-			<Text>De wereld dient kennis te nemen van je overtredingen (Klaagt je aan).</Text>
+			<Text>De wereld dient kennis te nemen van je overtredingen (Veroordeelt je).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_PERICLES_ANY">
-			<Text>Tirannen als jij zijn een gruwel. Je volk zal de waarheid van  mijn woorden leren kennen. (Klaagt je aan)</Text>
+			<Text>Tirannen als jij zijn een gruwel. Je volk zal de waarheid van  mijn woorden leren kennen. (Veroordeelt je)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_PETER_GREAT_ANY">
-			<Text>Ik heb veel gezien in mijn leven, maar nog nooit zo'n wansmakelijke leider. Je moet je schamen en dat zul je ook. (Klaagt je aan).</Text>
+			<Text>Ik heb veel gezien in mijn leven, maar nog nooit zo'n wansmakelijke leider. Je moet je schamen en dat zul je ook. (Veroordeelt je).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_PHILIP_II_ANY">
-			<Text>Je bent een Judas, gekomen om de Heer te verraden. (Klaagt je aan).</Text>
+			<Text>Je bent een Judas, gekomen om de Heer te verraden. (Veroordeelt je).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_QIN_ANY">
-			<Text>Je reputatie is voor eeuwig bezoedeld. (Klaagt je aan)</Text>
+			<Text>Je reputatie is voor eeuwig bezoedeld. (Veroordeelt je)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_SALADIN_ANY">
-			<Text>Door mijn volk wordt gezegd dat het huis van een tiran een ruïne is...en ik zie alleen maaar een ruïne om je heen. (Klaagt je aan)</Text>
+			<Text>Door mijn volk wordt gezegd dat het huis van een tiran een ruïne is...en ik zie alleen maar een ruïne om je heen. (Veroordeelt je)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_T_ROOSEVELT_ANY">
-			<Text>Ik kan een leider zonder waardigheid niet velen en de wereld moet dat weten. (Klaagt je aan)</Text>
+			<Text>Ik kan een leider zonder waardigheid niet velen en de wereld moet dat weten. (Veroordeelt je)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_TOMYRIS_ANY">
-			<Text>Je bent een ellendige leugenaar en kan niet worden vertrouwd. Je bent de ergste in je soort. (Klaagt je aan)</Text>
+			<Text>Je bent een ellendige leugenaar en kan niet worden vertrouwd. Je bent de ergste in je soort. (Veroordeelt je)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_TRAJAN_ANY">
-			<Text>Hoe corrupter de staat, hoe meer wetten. En kijk eens hoeveel jij er hebt! (Klaagt je aan)</Text>
+			<Text>Hoe corrupter de staat, hoe meer wetten. En kijk eens hoeveel jij er hebt! (Veroordeelt je)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_VICTORIA_ANY">
-			<Text>We hebben niets met je bestuur te maken. Je bent hierbij aangeklaagd. (Klaagt je aan)</Text>
+			<Text>We hebben niets met je bestuur te maken. Je bent hierbij veroordeeld. (Veroordeelt je)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_REASON_FROM_AI_LEADER_ANY_REASON_OPPORTUNITY">
 			<Text>(Is waarschijnlijk van plan oorlog te verklaren.)</Text>
@@ -140,10 +140,10 @@
 			<Text>(Je hebt een van hun steden met cultuur gebombardeerd.)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_REASON_FROM_AI_LEADER_ANY_REASON_STANDARD_DIPLOMATIC_DEMAND">
-			<Text>(Je hebt handelsgoederen van hen geeist.)</Text>
+			<Text>(Je hebt handelsgoederen van hen geëist.)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_REASON_FROM_AI_LEADER_ANY_REASON_STANDARD_DIPLOMATIC_DENOUNCED">
-			<Text>(Je hebt hen aangeklaagd)</Text>
+			<Text>(Je hebt hen veroordeeld)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_REASON_FROM_AI_LEADER_ANY_REASON_STANDARD_DIPLOMATIC_ESPIONAGE">
 			<Text>(Je hebt spionnen op hun dak gestuurd.)</Text>
@@ -176,7 +176,7 @@
 			<Text>(Ze vinden je oorlogszuchtig.)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_REASON_FROM_AI_LEADER_ANY_REASON_AGENDA_ALLY_OF_ENKIDU_DENOUNCED_FRIEND">
-			<Text>(Je hebt hun vriend aangeklaagd.)</Text>
+			<Text>(Je hebt hun vriend veroordeeld.)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DENOUNCE_REASON_FROM_AI_LEADER_ANY_REASON_AGENDA_AYYUBID_DYNASTY">
 			<Text>(Je mist zijn religieuze gebouw in een stad.)</Text>

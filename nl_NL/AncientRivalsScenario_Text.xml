@@ -5,13 +5,13 @@
 			<Text>Oude rivalen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ANCIENT_RIVALS_RULESET_TEASER">
-			<Text>Vergroot je horizon en wordt beschaafd in dit verkennings- en cultuurgebaseerde scenario dat zich afspeelt in het Oude Tijdperk. Laatste 50 beurten.[NEWLINE]Overwinningsvoorwaarden[NEWLINE]Bij de beurtlimiet wordt de overwinning toegekend aan de speler met de meeste van de volgende voorwaarden. Gelijkspel wordt opgelost op basis van de score.[NEWLINE][ICON_Bullet] Onderzoek de meeste Ontplooiingen.[NEWLINE][ICON_Bullet] Verkenner - toon de meeste tegels op de kaart.[NEWLINE][ICON_Bullet] Oude pluderaar - Plundering van de meeste tegels.[NEWLINE][ICON_Bullet] Wonder van de Oude Wereld - Beschik over de meeste wonderen.</Text>
+			<Text>Vergroot je horizon en wordt beschaafd in dit verkennings- en cultuurgebaseerde scenario dat zich afspeelt in het Oude Tijdperk. Laatste 50 beurten.[NEWLINE]Overwinningsvoorwaarden[NEWLINE]Bij de beurtlimiet wordt de overwinning toegekend aan de speler met de meeste van de volgende voorwaarden. Gelijkspel wordt opgelost op basis van de score.[NEWLINE][ICON_Bullet] Onderzoek de meeste Ontplooiingen.[NEWLINE][ICON_Bullet] Verkenner - toon de meeste gebiedsdelen op de kaart.[NEWLINE][ICON_Bullet] Oude plunderaar - Plundering van de meeste gebiedsdelen.[NEWLINE][ICON_Bullet] Wonder van de Oude Wereld - Beschik over de meeste wonderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ANCIENT_RIVALS_VICTORY_TITLE">
 			<Text>Oude rivalen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ANCIENT_RIVALS_VICTORY_DESC">
-			<Text>Bij de beurtlimiet wordt de overwinning toegekend aan de speler met de meeste van de volgende voorwaarden. Gelijkspel wordt opgelost op basis van de score.[NEWLINE][ICON_Bullet] Onderzoek de meeste Ontplooiingen.[NEWLINE][ICON_Bullet] Verkenner - toon de meeste tegels op de kaart.[NEWLINE][ICON_Bullet] Oude pluderaar - Plundering van de meeste tegels.[NEWLINE][ICON_Bullet] Wonderen van de Oude Wereld - Beschik over de meeste wonderen.[NEWLINE]</Text>
+			<Text>Bij de beurtlimiet wordt de overwinning toegekend aan de speler met de meeste van de volgende voorwaarden. Gelijkspel wordt opgelost op basis van de score.[NEWLINE][ICON_Bullet] Onderzoek de meeste Ontplooiingen.[NEWLINE][ICON_Bullet] Verkenner - toon de meeste gebiedsdelen op de kaart.[NEWLINE][ICON_Bullet] Oude plunderaar - Plundering van de meeste gebiedsdelen.[NEWLINE][ICON_Bullet] Wonderen van de Oude Wereld - Beschik over de meeste wonderen.[NEWLINE]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ANCIENT_RIVALS_VICTORY_WIN_BLURB">
 			<Text>Geef me een hefboom die lang genoeg is en een steunpunt om het te plaatsen, en ik zal de wereld bewegen. - Archimedes</Text>
@@ -23,13 +23,13 @@
 			<Text>Vergroot je horizon en wordt beschaafd in dit verkennings- en cultuurgebaseerde scenario dat zich afspeelt in het Oude Tijdperk. Duurt 50 beurten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ANCIENT_RIVALS_MOD_DESCRIPTION">
-			<Text>Overwinningsvoorwaarden[NEWLINE]Bij de beurtlimiet wordt de overwinning toegekend aan de speler met de meeste van de volgende voorwaarden. Gelijkspel wordt opgelost op basis van de score.[NEWLINE]Onderzoek de meeste Ontplooiingen.[NEWLINE]Verkenner - toon de meeste tegels op de kaart.[NEWLINE]Oude pluderaar - Plundering van de meeste tegels.[NEWLINE]Wonderen van de Oude Wereld - Beschik over de meeste wonderen.[NEWLINE]</Text>
+			<Text>Overwinningsvoorwaarden[NEWLINE]Bij de beurtlimiet wordt de overwinning toegekend aan de speler met de meeste van de volgende voorwaarden. Gelijkspel wordt opgelost op basis van de score.[NEWLINE]Onderzoek de meeste Ontplooiingen.[NEWLINE]Verkenner - toon de meeste gebiedsdelen op de kaart.[NEWLINE]Oude plunderaar - Plundering van de meeste gebiedsdelen.[NEWLINE]Wonderen van de Oude Wereld - Beschik over de meeste wonderen.[NEWLINE]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AR_GAME_TURN_LIMIT_REACHED_PROGRESS">
 			<Text>Beurtlimiet {ElapsedTurns} / {MinGameTurn} {StatusIcon}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VICTORY_ANCIENT_RIVALS_PLAYER_HAS_MOST_ANCIENT_RIVALS_POINTS_PROGRESS">
-			<Text>Overwinningspunten {VictoryPoints} {VictoryStatusIcon}[NEWLINE]Tegels verkend {HexesExplored} {ExploredStatusIcon}[NEWLINE]Tegels geplunderd {TilesPillaged} {PillagedStatusIcon}[NEWLINE]Ontplooiingen voltooid {CivicsCompleted} {CivicsStatusIcon}[NEWLINE]Wonders Possessed {WondersPossessed} { WondersStatusIcon}</Text>
+			<Text>Overwinningspunten {VictoryPoints} {VictoryStatusIcon}[NEWLINE]Gebiedsdelen verkend {HexesExplored} {ExploredStatusIcon}[NEWLINE]Gebiedsdelen geplunderd {TilesPillaged} {PillagedStatusIcon}[NEWLINE]Ontplooiingen voltooid {CivicsCompleted} {CivicsStatusIcon}[NEWLINE]Wonders Possessed {WondersPossessed} {WondersStatusIcon}</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

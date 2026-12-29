@@ -20,7 +20,7 @@
 			<Text>islam</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGION_JUDAISM">
-			<Text>judaisme</Text>
+			<Text>jodendom</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGION_ORTHODOXY">
 			<Text>orthodoxe kerk</Text>
@@ -35,7 +35,7 @@
 			<Text>sikhisme</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGION_TAOISM">
-			<Text>taoisme</Text>
+			<Text>taoïsme</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGION_ZOROASTRIANISM">
 			<Text>zoroastrianisme</Text>
@@ -212,7 +212,7 @@
 			<Text>Heilige Plaats-wijken krijgen +1 [ICON_Faith] geloof van aangrenzende toendragebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_DESERT_FOLKLORE_DESCRIPTION">
-			<Text>Heilige Plaats-wijken krijgen +1 [ICON_Faith] geloof van aangenzende woestijngebiedsdelen.</Text>
+			<Text>Heilige Plaats-wijken krijgen +1 [ICON_Faith] geloof van aangrenzende woestijngebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_SACRED_PATH_DESCRIPTION">
 			<Text>Heilige Plaats-wijken krijgen +1 [ICON_Faith] geloof van aangrenzende regenwoudgebiedsdelen.</Text>
@@ -224,10 +224,10 @@
 			<Text>+15% [ICON_Production] productie richting wonderen uit het oude en klassieke tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_DIVINE_SPARK_DESCRIPTION">
-			<Text>+1 Belangrijk Persoon-punten van Heilige Plaats (profeet), campus (wetenschapper) en theatercomplex (schrijver).</Text>
+			<Text>+1 [ICON_GreatPerson] Belangrijk Persoon-punt van Heilige Plaats (profeet), campus (wetenschapper) en theaterplein (schrijver).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_LADY_OF_THE_REEDS_AND_MARSHES_DESCRIPTION">
-			<Text>+1 [ICON_Production] productie van moeras, oase en watervlakten.</Text>
+			<Text>+1 [ICON_Production] productie van moeras, oase en overstromingsvlakten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_GOD_OF_THE_SEA_DESCRIPTION">
 			<Text>+1 [ICON_Production] productie van vissersboten.</Text>
@@ -308,10 +308,10 @@
 			<Text>Heiligdommen en tempels voorzien in [ICON_Food] voedsel gelijk aan hun intrinsieke [ICON_Faith] output van geloof.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_JESUIT_EDUCATION_DESCRIPTION">
-			<Text>Kan campus- en theatercomplexgebouwen kopen met [ICON_Faith] geloof.</Text>
+			<Text>Kan campus- en theaterpleingebouwen kopen met [ICON_Faith] geloof.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_RELIQUARIES_DESCRIPTION">
-			<Text>[ICON_GreatWork_Relic] Relikwieën hegbben een driedubbele opbrengst van zowel [ICON_Faith] geloof als [ICON_Tourism] toerisme.</Text>
+			<Text>[ICON_GreatWork_Relic] Relikwieën hebben een driedubbele opbrengst van zowel [ICON_Faith] geloof als [ICON_Tourism] toerisme.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_RELIGIOUS_COMMUNITY_DESCRIPTION">
 			<Text>Heiligdommen en tempels voorzien ieder in +1 [ICON_Housing] huisvesting.</Text>
@@ -326,7 +326,7 @@
 			<Text>+2 [ICON_Gold] goud voor iedere stad die deze religie aanhangt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_LAY_MINISTRY_DESCRIPTION">
-			<Text>Iedere Heilige Plaats- of theaterwijk in een stad die deze religie aanhangt voorziet in +1 [ICON_Faith] geloof respectievelijk +1 [ICON_Culture] cultuur.</Text>
+			<Text>Iedere Heilige Plaats- of theaterplein in een stad die deze religie aanhangt voorziet in +1 [ICON_Faith] geloof respectievelijk +1 [ICON_Culture] cultuur.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_PAPAL_PRIMACY_DESCRIPTION">
 			<Text>Typebonussen van stadstaten die deze religie aanhangen zijn 50% machtiger.</Text>
@@ -335,7 +335,7 @@
 			<Text>+2 [ICON_Faith] geloof voor iedere stad die deze religie aanhangt in andere beschavingen en stadstaten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_STEWARDSHIP_DESCRIPTION">
-			<Text>Iedere campus- of commerciele wijk in een stad die deze religie aanhangt voorziet in +1 [ICON_Science] wetenschap respectievelijk +1 [ICON_Gold] goud.</Text>
+			<Text>Iedere campus- of commerciële wijk in een stad die deze religie aanhangt voorziet in +1 [ICON_Science] wetenschap respectievelijk +1 [ICON_Gold] goud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_TITHE_DESCRIPTION">
 			<Text>+1 [ICON_Gold] goud voor elke 4 aanhangers van deze religie.</Text>
@@ -362,7 +362,7 @@
 			<Text>Je religieuze overtuigingskracht daalt nooit als gevolg van verliezen in theologische strijd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_SCRIPTURE_DESCRIPTION">
-			<Text>Religieuze verspreidingsinvloed van aangrenzende stad is 25% sterker. Geboost naar 50% wanneer printen is onderzocht.</Text>
+			<Text>Religieuze verspreidingsinvloed van aangrenzende stad is 25% sterker. Geboost naar 50% wanneer boekdrukkunst is onderzocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_DEFENDER_OF_FAITH_DESCRIPTION">
 			<Text>+{1_Value} Geloof "verdediger van het geloof"</Text>
@@ -371,7 +371,7 @@
 			<Text>+{1_Value} "Geloof "kruistocht"</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_BURIAL_GROUNDS_DESCRIPTION">
-			<Text>Cultuur bom aangrenzende tegels bij het voltooien van een heilige site.</Text>
+			<Text>Cultuur bom aangrenzende gebiedsdelen bij het voltooien van een Heilige Plaats.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_BURIAL_GROUNDS_NAME">
 			<Text>Begraafplaats</Text>
@@ -398,7 +398,7 @@
 			<Text>Dar-e Mehr</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_EARTH_GODDESS_DESCRIPTION">
-			<Text>+1 Geloof [ICON_Faith] van tegels met Charming of beter aantrekkingskracht.</Text>
+			<Text>+1 Geloof [ICON_Faith] van gebiedsdelen met Charming of beter aantrekkingskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_EARTH_GODDESS_NAME">
 			<Text>Godin van de Aarde</Text>

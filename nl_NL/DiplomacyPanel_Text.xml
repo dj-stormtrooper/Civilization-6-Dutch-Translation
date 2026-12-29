@@ -14,10 +14,10 @@
 			<Text>INFORMATIERAPPORT</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_GOSSIP_COLON">
-			<Text>Roddelonderwerpen:</Text>
+			<Text>Geruchten:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_GOSSIP_NAME">
-			<Text>RODDEL</Text>
+			<Text>GERUCHTEN</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_ACCESS_LEVEL_COLON">
 			<Text>Toegangsniveau:</Text>
@@ -59,7 +59,7 @@
 			<Text>REDENEN VAN HUIDIGE RELATIE</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_RELATIONSHIP_NOTHING_ABJECT">
-			<Text>Onze relatie wordt momenteel niet beinvloed door afkeurenswaardige zaken.</Text>
+			<Text>Onze relatie wordt momenteel niet beïnvloed door afkeurenswaardige zaken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_INFORMATION_SHARED_HEADER">
 			<Text>Gedeelde informatie:</Text>
@@ -110,7 +110,7 @@
 			<Text>Bied een gunstige ruil aan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ADVISOR_DENOUNCE">
-			<Text>Klaag de beschaving aan die het {1_Civ} heeft aangeklaagd.</Text>
+			<Text>Veroordeel een beschaving die het {1_Civ} heeft veroordeeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ADVISOR_TRADE_ROUTE">
 			<Text>Verwezenlijk een [ICON_TradeRoute] handelsroute met {1_Civ}.</Text>
@@ -128,7 +128,7 @@
 			<Text>Ga tegen een van hun agenda's in.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ADVISOR_DENOUNCE_FRIEND">
-			<Text>Klaag een vriend van het {1_Civ} aan.</Text>
+			<Text>Veroordeel een vriend van het {1_Civ}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ADVISOR_DECLARE_FRIENDSHIP">
 			<Text>Verklaar vriendschap met een bekende vijand van het {1_Civ}.</Text>
@@ -149,10 +149,10 @@
 			<Text>Vraag deze leider wat het zou kosten om dit te krijgen.[NEWLINE]Dit zal alleen items toevoegen aan onze kant van de tafel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_GOSSIP_COLON_TOOLTIP">
-			<Text>Toon alle roddels die je hebt gehoord als resultaat van je toegangsniveau.</Text>
+			<Text>Toon alle geruchten die je hebt gehoord als resultaat van je toegangsniveau.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_ACCESS_LEVEL_COLON_TOOLTIP">
-			<Text>Toon belangrijke informatie over je toegangsniveau bij deze leider en ook tot welke soorten roddel je toegang hebt.</Text>
+			<Text>Toon belangrijke informatie over je toegangsniveau bij deze leider en ook tot welke soorten geruchten je toegang hebt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_OUR_RELATIONSHIP_TOOLTIP">
 			<Text>Toon details van je relatie met deze leider, inclusief bekende redenen daarvoor. Verhoog je toegangsniveau om hier meer informatie te onthullen.</Text>
@@ -167,7 +167,7 @@
 			<Text>{1_CivName} maakt zijn vriendschap met {2_CivName} bekend. [{3_RemainingTurns} resterende {3_RemainingTurns : plural 1?beurt; other?beurten;}]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DENOUNCED_TOOLTIP">
-			<Text>{1_CivName} wijst de kwaadaardighe handelingen van {2_CivName} af.</Text>
+			<Text>{1_CivName} heeft de kwaadaardige daden van {2_CivName} veroordeeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_GOVERNMENT_NONE">
 			<Text>Geen</Text>
@@ -179,7 +179,7 @@
 			<Text>Intel Report : Toegangsniveau</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_REPORT_GOSSIP">
-			<Text>Intel Report : Roddel</Text>
+			<Text>Intel Report : Geruchten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_INTEL_REPORT_OVERVIEW">
 			<Text>Intel Report : Overzicht</Text>
@@ -197,7 +197,7 @@
 			<Text>Overeenkomsten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_OVERVIEW_GOSSIP">
-			<Text>Roddel</Text>
+			<Text>Geruchten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_OVERVIEW_GOVERNMENT">
 			<Text>Regering</Text>

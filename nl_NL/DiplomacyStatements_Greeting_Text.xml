@@ -2,19 +2,19 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_MVEMBA_ANY">
-			<Text>U zij gezegend.</Text>
+			<Text>Wees gezegend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_CATHERINE_DE_MEDICI_ANY">
 			<Text>Een groot plezier, zoals altijd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_CLEOPATRA_ANY">
-			<Text>U wenst mij te spreken?</Text>
+			<Text>Je wenst mij te spreken?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_BARBAROSSA_ANY">
-			<Text>Wat wilt u?</Text>
+			<Text>Wat wil je?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_GANDHI_ANY">
-			<Text>Vrede zij met u.</Text>
+			<Text>Vrede zij met jou.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_GILGAMESH_ANY">
 			<Text>Laten we beginnen.</Text>
@@ -29,10 +29,10 @@
 			<Text>Welkom.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_PEDRO_ANY">
-			<Text>Wat wilt u van mij?</Text>
+			<Text>Wat wil je van mij?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_PERICLES_ANY">
-			<Text>Hoe is het met u?</Text>
+			<Text>Hoe is het met jou?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_PETER_GREAT_ANY">
 			<Text>Goedendag.</Text>
@@ -41,7 +41,7 @@
 			<Text>Aangenaam.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_QIN_ANY">
-			<Text>U zij gezegend.</Text>
+			<Text>Wees gezegend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_SALADIN_ANY">
 			<Text>Alles goed?</Text>
@@ -50,16 +50,16 @@
 			<Text>Ga verder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_TOMYRIS_ANY">
-			<Text>Wat wilt u van mij?</Text>
+			<Text>Wat wil je van mij?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_TRAJAN_ANY">
 			<Text>Gezondheid!.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_VICTORIA_ANY">
-			<Text>We ontvangen u graag.</Text>
+			<Text>We ontvangen je graag.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_ANY_ANY">
-			<Text>Wat wilt u van mij?</Text>
+			<Text>Wat wil je van mij?</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

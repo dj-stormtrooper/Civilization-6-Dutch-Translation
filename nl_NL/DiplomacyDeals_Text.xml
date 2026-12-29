@@ -32,7 +32,7 @@
 			<Text>GROOTSE WERKEN</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_TECHNOLOGIES">
-			<Text>TECHNOLOGIEEN</Text>
+			<Text>TECHNOLOGIEËN</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_PLAYER_PANEL_TITLE">
 			<Text>{1_LeaderName}[NEWLINE]{2_CivName}</Text>
@@ -152,7 +152,7 @@
 			<Text>Verzoek om assistentie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DENOUNCE_NAME">
-			<Text>Klaag aan</Text>
+			<Text>Veroordeel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_SURPRISE_WAR_NAME">
 			<Text>Verrassingsoorlog</Text>
@@ -266,7 +266,7 @@
 			<Text>Formaliseer je bedoeling om een vriendschappelijke relatie te onderhouden met deze macht. Op deze manier kom je in aanmerking voor een bondgenootschap maar zul je deze macht geen oorlog kunnen verklaren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_FORMAL_WAR_DESCRIPTION">
-			<Text>Gebruikt om een oorlog te verklaren aan een macht die je tenminste 5 beurten geleden hebt aangeklaagd. Geen beperkingen qua in te nemen steden.</Text>
+			<Text>Gebruikt om een oorlog te verklaren aan een macht die je tenminste 5 beurten geleden hebt veroordeeld. Geen beperkingen qua in te nemen steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_DECLARE_HOLY_WAR_DESCRIPTION">
 			<Text>Gebruikt om een oorlog te verklaren aan een macht die een van je steden bekeerd heeft. Alle straffen voor oorlogszucht gehalveerd.</Text>
@@ -290,7 +290,7 @@
 			<Text>Initieer onderhandelingen over handel drijven met deze macht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOACTION_PROPOSE_PEACE_DEAL_DESCRIPTION">
-			<Text>Stel een vredsovereenkomst met deze macht voor.</Text>
+			<Text>Stel een vredesovereenkomst met deze macht voor.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DEAL_CITY_GREAT_WORKS_TOOLTIP">
 			<Text>Grote werken:</Text>

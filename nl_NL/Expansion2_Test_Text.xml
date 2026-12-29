@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SWEDEN_NAME">
+			<Text>Zweden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_HUNGARY_NAME">
+			<Text>Hongarije</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LAUNCHBAR_CLIMATE_PROGRESS_TOOLTIP">
+			<Text>Wereldklimaat[NEWLINE][NEWLINE]Bekijk het klimaat en het weer van de wereld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PARTIALSCREEN_CLIMATE_PROGRESS_TOOLTIP">
+			<Text>Wereldklimaat[NEWLINE][NEWLINE]Bekijk het klimaat en het weer van de wereld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TITLE">
+			<Text>Wereldklimaat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TAB_OVERVIEW">
+			<Text>Overzicht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TAB_CO2_LEVELS">
+			<Text>CO2-niveaus</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_TAB_EVENT_HISTORY">
+			<Text>Eerdere gebeurtenissen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_CHANCE_OF_STORMS">
+			<Text>Stormen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_CHANCE_OF_RIVER_FLOOD">
+			<Text>Rivieroverstromingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_VOLCANIC_ACTIVITY">
+			<Text>Vulkanische activiteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_DROUGHTS">
+			<Text>Droogtes</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMATIC_FAVOR_NAME">
+			<Text>Diplomatieke Gunst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_CONGRESS_CONGRESS_BUTTON">
+			<Text>Wereldcongres</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_VOLCANO_NAME">
+			<Text>Vulkaan</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

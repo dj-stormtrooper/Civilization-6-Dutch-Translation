@@ -2,7 +2,7 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_TAB_TECHS">
-			<Text>Technologiën</Text>
+			<Text>Technologieën</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_TAB_CIVICS">
 			<Text>Ontplooiing</Text>
@@ -113,7 +113,7 @@
 			<Text>Steden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_DISTRICTS">
-			<Text>Districts</Text>
+			<Text>Wijken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_BUILDINGS">
 			<Text>Gebouwen</Text>

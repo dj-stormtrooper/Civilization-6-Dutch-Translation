@@ -35,7 +35,7 @@
 			<Text>Een verrassingsoorlog aan een vriend verklaard</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DENOUNCED_FRIEND">
-			<Text>Een vriend aangeklaagd</Text>
+			<Text>Een vriend veroordeeld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DECLARED_FRIENDSHIP_WITH_FRIEND">
 			<Text>Vriendschap verklaard met een vriend</Text>
@@ -47,7 +47,7 @@
 			<Text>Een verrassingsoorlog verklaard aan een vijand</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DENOUNCED_ENEMY">
-			<Text>Een vijand aangeklaagd</Text>
+			<Text>Een vijand veroordeeld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DECLARED_FRIENDSHIP_WITH_ENEMY">
 			<Text>Vriendschap verklaard met een vijand</Text>
@@ -65,7 +65,7 @@
 			<Text>We hebben hen een delegatie gestuurd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DENOUNCED">
-			<Text>We hebben hen aangeklaagd</Text>
+			<Text>We hebben hen veroordeeld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_HAD_FRIENDLY_MEETING">
 			<Text>Vriendelijke ontmoeting</Text>
@@ -104,7 +104,7 @@
 			<Text>Gilgamesh houdt van Declared Friends</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_ALLY_OF_ENKIDU_DENOUNCED_FRIEND">
-			<Text>Gilgamesj haat het als je zijn vrienden aanklaagt</Text>
+			<Text>Gilgamesj haat het als je zijn vrienden veroordeelt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_BACKSTAB_AVERSE_FRIEND">
 			<Text>Tomyris vindt Declared Friend leuk</Text>
@@ -113,10 +113,10 @@
 			<Text>Tomyris heeft een hekel aan mensen die verrassingsoorlogen verklaren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_GREAT_PEOPLE_OBSESSED_LAGGING">
-			<Text>Pedro is blij met je gebrek aan geweldige mensen</Text>
+			<Text>Pedro is blij met je gebrek aan Belangrijke Personen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_GREAT_PEOPLE_OBSESSED_LEADING">
-			<Text>Pedro is boos dat je meer geweldige mensen hebt dan hij</Text>
+			<Text>Pedro is boos dat je meer Belangrijke Personen hebt dan hij</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_WESTERNIZER_LAGGING">
 			<Text>Peter is teleurgesteld dat je weinig wetenschap en cultuur hebt</Text>
@@ -182,10 +182,10 @@
 			<Text>Teddy houdt van vreedzame burgers op zijn continent</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_GREAT_PEOPLE_ADVOCATE_LAGGING">
-			<Text>Ze zijn blij met je gebrek aan geweldige mensen</Text>
+			<Text>Ze zijn blij met je gebrek aan Belangrijke Personen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_GREAT_PEOPLE_ADVOCATE_LEADING">
-			<Text>Ze zijn boos dat je meer geweldige mensen hebt</Text>
+			<Text>Ze zijn boos dat je meer Belangrijke Personen hebt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_WONDER_ADVOCATE_LAGGING">
 			<Text>Ze zijn blij met je gebrek aan wonderen</Text>
@@ -215,7 +215,7 @@
 			<Text>Ze zijn blij een andere beschaving te zien met een groot staand leger</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_STANDING_ARMY">
-			<Text>Ze hebben een hekel aan beschavingen met een klein stading-leger</Text>
+			<Text>Ze hebben een hekel aan beschavingen met een klein staand leger</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_SCIENCE">
 			<Text>Ze zijn blij een andere wetenschappelijke beschaving te zien</Text>
@@ -245,7 +245,7 @@
 			<Text>Ze houden van degenen die vechten en winnen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_ATTACKS_BARBARIANS">
-			<Text>Ze zijn blij dat je barbaarse kampen hebt opgeruimd</Text>
+			<Text>Ze zijn blij dat je barbaarse buitenposten hebt opgeruimd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_IGNORES_BARBARIANS">
 			<Text>Ze hebben een hekel aan beschavingen die barbaren niet ophelderen</Text>
@@ -305,10 +305,10 @@
 			<Text>Ze zijn blij met je gebrek aan wonderen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_GREAT_PEOPLE_COMPETING">
-			<Text>Ze zijn boos dat je meer geweldige mensen hebt</Text>
+			<Text>Ze zijn boos dat je meer Belangrijke Personen hebt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_GREAT_PEOPLE_NOT_COMPETING">
-			<Text>Ze zijn blij met je gebrek aan geweldige mensen</Text>
+			<Text>Ze zijn blij met je gebrek aan Belangrijke Personen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_THIRD_PARTY_TRADE_POSITIVE">
 			<Text>We handelen met hun vrienden</Text>

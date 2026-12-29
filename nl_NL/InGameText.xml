@@ -365,7 +365,7 @@
 			<Text>Andere spelers zijn aan de beurt, even wachten...</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_CAN_UNREADY_TOOLTIP">
-			<Text>Klik om je beurt terug te nemen als je nog een verandering wilt aanbrengen. Dit kan alleen voordat alle andere spelers hun beurt hebben beeindigd.</Text>
+			<Text>Klik om je beurt terug te nemen als je nog een verandering wilt aanbrengen. Dit kan alleen voordat alle andere spelers hun beurt hebben beëindigd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_SKIP_TURN">
 			<Text>SLA BEURT OVER</Text>
@@ -455,7 +455,7 @@
 			<Text>EENHEID KAN ZICH VERPLAATSEN</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_UNIT_MOVES_REMAINING_TOOLTIP">
-			<Text>Je hebt enheden die nog [ICON_Movement] verplaatsingspunten hebben.</Text>
+			<Text>Je hebt eenheden die nog [ICON_Movement] verplaatsingspunten hebben.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_GIVE_INFLUENCE_TOKEN_TOOLTIP">
 			<Text>Je hebt een [ICON_Envoy] gezant verdiend en je kunt deze naar een stadstaat sturen voor bonussen.</Text>
@@ -518,7 +518,7 @@
 			<Text>Kracht luchtafweer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_PANEL_STRENGTH">
-			<Text>Nauwe ruimte gevechtskracht</Text>
+			<Text>Meleegevechtskracht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_PANEL_RELIGIOUS_STRENGTH">
 			<Text>Religieuze kracht</Text>
@@ -656,7 +656,7 @@
 			<Text>+{1_Value} vriendschappelijk gebied</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_FORTIFIED_DEFENSE_DESC">
-			<Text>+{1_Value} versterkte verdediging</Text>
+			<Text>+{1_Value} verschanste verdediging</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_LESS_EFFECTIVE_VS_UNITS_DESC">
 			<Text>-{1_Value} minder effectief tegen eenheden</Text>
@@ -845,7 +845,7 @@
 			<Text>Niet genoeg verplaatsingspunten over.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_AUTOEXPLORE_NEAR_GOODY_HUT">
-			<Text>Te dicht bij klein dorpje</Text>
+			<Text>Te dicht bij stamdorp</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_AUTOEXPLORE_IN_FORMATION">
 			<Text>In formatie met andere eenheden</Text>
@@ -1370,10 +1370,10 @@
 			<Text>De benodigde wijk is bezet door een vijandelijke eenheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ZONE_POPULATION_TOO_LOW_SHORT">
-			<Text>Vereist [ICON_Citizen] populatie van {1_Population} of meer.</Text>
+			<Text>Vereist [ICON_Citizen] bevolking van {1_Population} of meer.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ZONE_POPULATION_TOO_LOW">
-			<Text>De stad moet groeien naar een populatie van {1_Population} voordat een andere wijk kan worden toegevoegd.</Text>
+			<Text>De stad moet groeien naar een bevolking van {1_Population} voordat een andere wijk kan worden toegevoegd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ZONE_NO_SUITABLE_LOCATION">
 			<Text>Geen geschikte plaats om deze wijk in te delen.</Text>
@@ -1412,7 +1412,7 @@
 			<Text>Zal het eigendom van dit gebiedsdeel doen overgaan van {1_CityName} naar deze stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ZONE_NEIGHBORHOOD_TOOLTIP">
-			<Text>Voegt {1_Housing} [ICON_Housing] toe aan de stad gebaseerd op de lokkracht van het gebiedsdeel van: {2_AppealName}</Text>
+			<Text>Voegt {1_Housing} [ICON_Housing] toe aan de stad gebaseerd op de aantrekkingskracht van het gebiedsdeel van: {2_AppealName}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_TRAIN_NEED_MILITARY_ACADEMY">
 			<Text>Korpsen en legers vereisen een Militaire Academie om te construeren.</Text>
@@ -1421,7 +1421,7 @@
 			<Text>Je beschaving heeft meer [ICON_TradeRoute] handelsroutecapaciteit nodig.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_TRAIN_REQUIRES_RESOURCE_ACCESS">
-			<Text>Je beschaving benodigt {2_AmountNeededWithoutDistrict} {1_ResourceName} om dit type eenheid te trainen. Als de stad een {4_DistrictName} heeft, heb je alleen {3_AmountNeededWithDistrict} {1_ResourceName} nodig.</Text>
+			<Text>Je beschaving vereist {2_AmountNeededWithoutDistrict} {1_ResourceName} om dit type eenheid te trainen. Als de stad een {4_DistrictName} heeft, heb je alleen {3_AmountNeededWithDistrict} {1_ResourceName} nodig.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_TRAIN_REQUIRES_RESOURCE_SUPPLY">
 			<Text>Niet genoeg {1_Resource}-voorraden beschikbaar. Iedere eenheid (ook in productie) gebruikt 1 voorraad en iedere hulpbron (eigendom of geïmporteerd) in elke stad voorziet in 4 voorraden.</Text>
@@ -1436,7 +1436,7 @@
 			<Text>De wijken nodig om deze eenheid te trainen zijn beschadigd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_TRAIN_REQUIRED_DISTRICT_CONTAMINATED">
-			<Text>De wijk nodig om deze eenheid te trainen is veronreinigd.</Text>
+			<Text>De wijk nodig om deze eenheid te trainen is verontreinigd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_TRAIN_REQUIRED_DISTRICTS_CONTAMINATED">
 			<Text>De wijken nodig om deze eenheid te trainen zijn verontreinigd.</Text>
@@ -1451,13 +1451,13 @@
 			<Text>Deze stad heeft de volledige capaciteit voor vliegtuigen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_TRAIN_REQUIRES_POPULATION">
-			<Text>Deze stad benodigt minimaal {1_PopulationNeeded} [ICON_Citizen] inwoners.</Text>
+			<Text>Deze stad vereist minimaal {1_PopulationNeeded} [ICON_Citizen] inwoners.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_INSUFFICIENT_FUNDS">
 			<Text>Niet genoeg [ICON_Gold] goud in kas om dit te kopen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_INSUFFICIENT_FAITH">
-			<Text>Niet gehoeg [ICON_Faith] geloof opgebouwd om dit te kopen.</Text>
+			<Text>Niet genoeg [ICON_Faith] geloof opgebouwd om dit te kopen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_UNIT_STACK_ILLEGAL">
 			<Text>Te veel eenheden van dezelfde klasse op deze plaats.</Text>
@@ -1739,7 +1739,7 @@
 			<Text>Continent</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_APPEAL_LENS">
-			<Text>Lokkracht</Text>
+			<Text>Aantrekkingskracht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_WATER_LENS">
 			<Text>Kolonist</Text>
@@ -1760,7 +1760,7 @@
 			<Text>Toont geografie van ieder continent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_APPEAL_LENS_TOOLTIP">
-			<Text>Toont lokkracht van ieder gebiedsdeel (voor buurtschappen, verblijfsoorden aan zee en nationale parken).</Text>
+			<Text>Toont aantrekkingskracht van ieder gebiedsdeel (voor woonwijken, badplaatsen en nationale parken).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_WATER_LENS_TOOLTIP">
 			<Text>Toont aanbevolen stadsplaatsen en beschikbaarheid van water in ieder gebiedsdeel.</Text>
@@ -1844,10 +1844,10 @@
 			<Text>Projecten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_POPUP_CIVIC_BOOST_UNLOCKED">
-			<Text>Ontplooiig bespoedigd!</Text>
+			<Text>Inspiratie!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_POPUP_TECH_BOOST_UNLOCKED">
-			<Text>Technologie bespoedigd!</Text>
+			<Text>Eureka!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_POPUP_WORLD_WONDER_CREATED">
 			<Text>Een wereldwonder is gebouwd!</Text>
@@ -1871,13 +1871,13 @@
 			<Text>Een niet ontmoete beschaving komt dichter bij een wetenschappelijke overwinning.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TO_BOOST">
-			<Text>Bespoedigen:</Text>
+			<Text>Voor een boost:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_BOOSTED">
-			<Text>BESPOEDIGD:</Text>
+			<Text>BOOST BEHAALD:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_BOOSTED_POPUP">
-			<Text>BESPOEDIGD</Text>
+			<Text>BOOST BEHAALD</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_BOOST_GOODYHUT">
 			<Text>De burgers delen een verborgen technisch geheim.</Text>
@@ -1913,10 +1913,10 @@
 			<Text>De verzameling van wereldse wijsheid in je bibliotheek heeft nieuwe ideeën voor je volk opgeleverd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_BOOST_TEAMMATE">
-			<Text>Onze teamgenoot heeft een nieuwe ontplooiing voltooid. Hun ervaring zal jouw voortgang bespoedigen.</Text>
+			<Text>Je teamgenoot heeft een nieuwe ontplooiing voltooid. Hun kennis helpt ook onze eigen voortgang.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_BOOST_CAPTURED_CITY">
-			<Text>Je hebt nieuwe culturele gideeen opgedaan door de inwoners van deze ingenomen stad.</Text>
+			<Text>Je hebt nieuwe culturele ideeën opgedaan door de inwoners van deze ingenomen stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVIC_BOOST_GREAT_PERSON">
 			<Text>De genialiteit van je Belangrijk Persoon heeft nieuwe ideeën voor je samenleving ontsloten.</Text>
@@ -1934,7 +1934,7 @@
 			<Text>[COLOR_Civ6Green]geen[ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WARMONGER_LEVEL_LIGHT">
-			<Text>licht</Text>
+			<Text>[COLOR_White]licht[ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WARMONGER_LEVEL_MODERATE">
 			<Text>[COLOR_Civ6Yellow]matig[ENDCOLOR]</Text>
@@ -2039,7 +2039,7 @@
 			<Text>Wonderen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_TRACKER_EMPTY">
-			<Text>De wereldttracker toont momenteel geen panels. Klik op panels in het menu in de kop.</Text>
+			<Text>De wereldtracker toont momenteel geen panels. Klik op panels in het menu in de kop.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_TRACKER_HEADER">
 			<Text>Wereldtracker</Text>
@@ -2093,7 +2093,7 @@
 			<Text>Beurten:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVICS_TREE_HEADER">
-			<Text>STRUCTUUR ONTPLOOIINGEN</Text>
+			<Text>ONTPLOOIINGENBOOM</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVICS_KEY_AVAILABLE">
 			<Text>Beschikbaar</Text>
@@ -2144,7 +2144,7 @@
 			<Text>Kies beleidsoptie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_GOVERNMENT_UNLOCKED">
-			<Text>Regering onstsloten</Text>
+			<Text>Regering ontsloten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_COMPLETED_THIS_TURN">
 			<Text>{1_Civic} deze beurt voltooid!</Text>
@@ -2195,7 +2195,7 @@
 			<Text>Belangrijk Persoon</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_FILTER_WILDCARD">
-			<Text>Wildcard</Text>
+			<Text>Vrije keuze</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_GOVERNMENT">
 			<Text>Regering</Text>
@@ -2213,7 +2213,7 @@
 			<Text>Mijn regering</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_NEED_GOLD">
-			<Text>Je benodigt {1_Gold} [ICON_GoldLarge] goud</Text>
+			<Text>Je hebt {1_Gold} [ICON_GoldLarge] goud nodig</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_NEW_POLICY">
 			<Text>Nieuw beleid</Text>
@@ -2237,7 +2237,7 @@
 			<Text>Militaire beleidsopties</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_POLICY_TYPE_WILDCARD">
-			<Text>Wildcard beleidsopties</Text>
+			<Text>Vrije keuze beleidsopties</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_PREVIOUS">
 			<Text>Vorige</Text>
@@ -2288,7 +2288,7 @@
 			<Text>Bouw vermaakcentrum</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_BUILD_THEATER_DISTRICT">
-			<Text>Bouw theatercomplex</Text>
+			<Text>Bouw theaterplein</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_BUILD_HARBOR">
 			<Text>Leg haven aan</Text>
@@ -2519,7 +2519,7 @@
 			<Text>Je moet nog 2 verspreidingsladingen hebben.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_UPGRADE_REQUIRES_RESOURCE_ACCESS">
-			<Text>Je beschaving benodigt {2_AmountNeeded} {1_ResourceName} om dit type eenheid te upgraden.</Text>
+			<Text>Je beschaving vereist {2_AmountNeeded} {1_ResourceName} om dit type eenheid te upgraden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_UPGRADE_REQUIRES_RESOURCE_SUPPLY">
 			<Text>Niet genoeg voorraad {1_Resource} beschikbaar. Iedere eenheid (levend of in productie) gebruikt 1 voorraad en iedere eigen of geïmporteerde hulpbron in elke stad voorziet in 4 voorraden.</Text>
@@ -2534,13 +2534,13 @@
 			<Text>Slaap</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_FORTIFY_DESCRIPTION">
-			<Text>Versterk</Text>
+			<Text>Verschans</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_ALERT_DESCRIPTION">
 			<Text>Waakzaam</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_HEAL_DESCRIPTION">
-			<Text>Versterk tot genezen</Text>
+			<Text>Verschans tot genezen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_MAKE_TRADE_ROUTE_DESCRIPTION">
 			<Text>Leg handelsroute aan</Text>
@@ -2639,7 +2639,7 @@
 			<Text>Moet op een gebiedsdeel zijn met een militaire eenheid met het geschikte militaire formatietype.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_ACTIVATE_GREAT_PERSON_REQUIRES_STANDARD_MILITARY_FORMATION">
-			<Text>Moet op een gebiedsdeel zijnmet een militeire eenheid (geen korps op leger).</Text>
+			<Text>Moet op een gebiedsdeel zijn met een militaire eenheid (geen korps op leger).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_ACTIVATE_GREAT_PERSON_REQUIRES_CORPS_MILITARY_FORMATION">
 			<Text>Moet op een gebiedsdeel zijn met een militaire korpseenheid.</Text>
@@ -2657,7 +2657,7 @@
 			<Text>Moet op of naast een {1_FeatureTypeName}-perceel zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_ACTIVATE_GREAT_PERSON_REQUIRES_CITY_GREAT_WORK_OBJECT_TYPE">
-			<Text>Moet in een stad zijn met een {1_GreatWorkObjectTypeName} &lt;&lt; {2_IconString} Groots Werk.</Text>
+			<Text>Moet in een stad zijn met een Groots Werk van het type {2_IconString} {1_GreatWorkObjectTypeName}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_ACTIVATE_GREAT_PERSON_REQUIRES_INCOMPLETE_WONDER">
 			<Text>Moet op een wonder zijn dat onder constructie is.</Text>
@@ -2705,7 +2705,7 @@
 			<Text>Red wonder</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_HARVEST_WONDER_DETAILS">
-			<Text>Dit wereldwonder is geconstrueeerd door een andere beschaving, dus we kunnen het niet voltooien. Wel kunnen we het ruwe materiaal claimen, wat de stad {1_ProductionAmont} [ICON_Production] productie oplevert.</Text>
+			<Text>Dit wereldwonder is geconstrueerd door een andere beschaving, dus we kunnen het niet voltooien. Wel kunnen we het ruwe materiaal claimen, wat de stad {1_ProductionAmont} [ICON_Production] productie oplevert.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NATIONAL_PARK_NAME">
 			<Text>{1_name} Nationaal park</Text>
@@ -2804,7 +2804,7 @@
 			<Text>Promotieklasse: {1_PromotionClassName}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_COMBAT_STRENGTH">
-			<Text>[ICON_Strength] Nauwe ruimte gevechtskracht: {1_Combat}</Text>
+			<Text>[ICON_Strength] Meleegevechtskracht: {1_Combat}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_RANGED_STRENGTH">
 			<Text>[ICON_Ranged] Lange afstand gevechtskracht: {1_RangedCombat} ([ICON_Range] reikwijdte {2_Range})</Text>
@@ -2855,10 +2855,10 @@
 			<Text>Onthult {1_ResourceName}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_UNLOCKS_ROUTE">
-			<Text>Routes geupgraded naar {1_RouteName}</Text>
+			<Text>Routes geüpgraded naar {1_RouteName}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_ALL">
-			<Text>{diplomaticReason} {diplomaticValue}</Text>
+			<Text>{diplomaticReason}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_DIPLOMACY_UNKNOWN_REASON">
 			<Text>Onbekende reden</Text>
@@ -2900,7 +2900,7 @@
 			<Text>Verrassingsoorlog verklaard aan een vriend</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_DENOUNCED_FRIEND">
-			<Text>Een vriend aangeklaagd</Text>
+			<Text>Een vriend veroordeeld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_DECLARED_FRIENDHIP_With_FRIEND">
 			<Text>Vriendschap verklaard aan een vriend</Text>
@@ -2912,7 +2912,7 @@
 			<Text>Verrassingsoorlog verklaard aan een vijand</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_DENOUNCED_ENEMY">
-			<Text>Een vijand aangeklaagd</Text>
+			<Text>Een vijand veroordeeld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_DECLARED_FRIENDSHIP_WITH_ENEMY">
 			<Text>Vriendschap verklaard aan een vijand</Text>
@@ -2969,7 +2969,7 @@
 			<Text>Veracht hen die oorlog vermijden of capituleren voor vrede</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_WITH_SHIELD_OR_ON_IT">
-			<Text>Respecteert hen die ten strijde trekken en nooit capituleren vooor vrede</Text>
+			<Text>Respecteert hen die ten strijde trekken en nooit capituleren voor vrede</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_LUXURY_RESOURCE">
 			<Text>Luxegoederenbron</Text>
@@ -3029,7 +3029,7 @@
 			<Text>Routeverplaatsing: {1_Amount} ({2_RouteName})</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_ROUTE_MOVEMENT_PILLAGED">
-			<Text>Routeverplaatsing: {1_Amount} ({2_RouteName}, gepluderd)</Text>
+			<Text>Routeverplaatsing: {1_Amount} ({2_RouteName}, geplunderd)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_APPEAL_BREATHTAKING">
 			<Text>adembenemend</Text>
@@ -3047,7 +3047,7 @@
 			<Text>afstotelijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_APPEAL">
-			<Text>Lokkracht: {1_AppealDesc} ({2_AppealValue})</Text>
+			<Text>Aantrekkingskracht: {1_AppealDesc} ({2_AppealValue})</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_YIELD">
 			<Text>{1_Amount: number +#,###;-#,###} {2_Icon} {3_Name}</Text>
@@ -3212,10 +3212,10 @@
 			<Text>Je moeder was een hamster en je vader rook naar vlierstruiken.[NEWLINE] We zijn nu in oorlog.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_REFUSE_PEACE">
-			<Text>Tot het laatst worstel ik met U;[NEWLINE]Vanuit het hart van de hel steek ik naar U;[NEWLINE]Uit haat spuw ik mijn laatste adem naar U.[NEWLINE]Met andere woorden, nee.</Text>
+			<Text>Tot het laatst worstel ik met jou;[NEWLINE]Vanuit het hart van de hel steek ik naar jou;[NEWLINE]Uit haat spuw ik mijn laatste adem naar jou.[NEWLINE]Met andere woorden, nee.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ACCEPT_WAR">
-			<Text>Molon Labe (komop en pak het).</Text>
+			<Text>Molon Labe (kom op en pak het).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOPANEL_PANEL_HEADER">
 			<Text>Buitenlandse relaties voor {1_CivName}</Text>
@@ -3263,10 +3263,10 @@
 			<Text>Je archeoloog {1_UnitName} heeft tekens van een oud conflict tussen {2_ActingCiv} en {3_TargetCiv} blootgelegd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CHOOSE_ARTIFACT_EXPLANATION_GOODY_HUT">
-			<Text>Je archeoloog {1_UnitName} heeft tekenen van een oud klein dorpje ontdekt tegengekomen door {2_ActingCiv}.</Text>
+			<Text>Je archeoloog {1_UnitName} heeft tekenen van een oud stamdorp ontdekt tegengekomen door {2_ActingCiv}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CHOOSE_ARTIFACT_EXPLANATION_BARBARIAN_CAMP">
-			<Text>Je archeoloog {1_UnitName} heeft de overblijfselen van een barbaars kamp ontdekt, uiteengerukt door {2_ActingCiv}.</Text>
+			<Text>Je archeoloog {1_UnitName} heeft de overblijfselen van een barbaarse buitenpost ontdekt, uiteengerukt door {2_ActingCiv}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CHOOSE_ARTIFACT_EXPLANATION_BATTLE_FOUGHT">
 			<Text>Je archeoloog {1_UnitName} heeft een oud slagveld ontdekt bezaaid met items van {2_ActingCiv} en {3_TargetCiv}.</Text>
@@ -3662,7 +3662,7 @@
 			<Text>Je [COLOR:ResCultureLabelCS]THUISVAKANTIEVIERDERS[ENDCOLOR] vertegenwoordigen de toeristen van je eigen beschaving die een prettige vakantie vieren binnen jouw grenzen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_CULTURE_DETAILS_VISITING_TOURISTS">
-			<Text>Je [COLOR:ResCultureLabelCS]BEZOEKENDE TOERISTEN[ENDCOLOR] vertenwoordigen het aantal burgers dat je hebt gelokt uit de pool van [COLOR:ResCultureLabelCS]THUISVAKANTIEVIERDERS[ENDCOLOR] van andere beschavingen.</Text>
+			<Text>Je [COLOR:ResCultureLabelCS]BEZOEKENDE TOERISTEN[ENDCOLOR] vertegenwoordigen het aantal burgers dat je hebt gelokt uit de pool van [COLOR:ResCultureLabelCS]THUISVAKANTIEVIERDERS[ENDCOLOR] van andere beschavingen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_CULTURE_WHAT_IS_VICTORY">
 			<Text>Wat is een culturele overwinning?</Text>
@@ -3710,7 +3710,7 @@
 			<Text>Voortgang dominantie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_DOMINATION_HAS_ORIGINAL_CAPITAL">
-			<Text>Heeft oorsponkelijke [ICON_Capital] hoofdstad.</Text>
+			<Text>Heeft oorspronkelijke [ICON_Capital] hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_DOMINATION_DETAILS">
 			<Text>Om een [COLOR:ResMilitaryLabelCS]DOMINANTIE[ENDCOLOR] overwinning te behalen moet je de [ICON_Capital] hoofdstad van iedere andere beschaving veroveren.[NEWLINE][NEWLINE]Een krachtige militaire macht is sterk aanbevolen.</Text>
@@ -3962,7 +3962,7 @@
 			<Text>Jouw beschaving is de suzerein van deze stadstaat. Je ontvangt speciale bonussen en de stadstaat zal je volgen in oorlog en vrede.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_STATES_DIPLO_WAR">
-			<Text>Je beschaving is in oorlog met deze stadstaat. Tijdens de oorlog ontvang je geen bonussen, maar zo lang jij niet de agressor bent kunje nog steeds [ICON_Envoy] gezanten sturen om zijn loyaliteit te beïnvloeden.</Text>
+			<Text>Je beschaving is in oorlog met deze stadstaat. Tijdens de oorlog ontvang je geen bonussen, maar zo lang jij niet de agressor bent kun je nog steeds [ICON_Envoy] gezanten sturen om zijn loyaliteit te beïnvloeden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_STATES_DISTRICT_QUEST">
 			<Text>Wijkqueeste</Text>
@@ -4013,7 +4013,7 @@
 			<Text>Queesten:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_STATES_REMOVE_AN_ENVOY">
-			<Text>Verwijder een gesuggereerde [ICON_Envoy] gezant tussen jouw beschaving en deze stdstaat.</Text>
+			<Text>Verwijder een gesuggereerde [ICON_Envoy] gezant tussen jouw beschaving en deze stadstaat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_STATES_REPORT">
 			<Text>Rapport stadstaten</Text>
@@ -4145,10 +4145,10 @@
 			<Text>Als je deze [ICON_GreatPerson] Belangrijke Persoon niet wil rekruteren en je [ICON_GreatPerson]-punten wil bewaren voor een toekomstige gelegenheid, kun je kiezen om te passen. Passen kost {1_RejectCost} [ICON_GreatPerson]-punten en kan niet ongedaan worden gemaakt. De gespendeerde punten zullen als een korting gelden op de [ICON_GreatPerson] Belangrijke Persoon, zodat andere spelers deze voor minder punten kunnen krijgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_PATRONAGE_FAITH_DETAILS">
-			<Text>Je kunt {1_FaithCost} [ICON_Faith] geloof spenderen aan bescherming en je huidige [ICON_GreatPerson] Belangrijk Persoon-punten om deze [ICON_GreatPerson] Belangrijk Persoon onmiddelijk te verwerven. Het benodigde [ICON_Faith] geloof is gebaseerd op het verschil tussen het aantal punten dat jij hebt en de normaliter benodigde punten om de [ICON_GreatPerson] Belangrijke Persoon te rekruteren.[NEWLINE][NEWLINE]Je kunt deze actie niet uitvoeren als jij of een andere speler al genoeg punten heeft om de [ICON_GreatPerson] Belangrijke Persoon te rekruteren, of als je eerder gepast hebt hebt bij de [ICON_GreatPerson] Belangrijke Persoon.</Text>
+			<Text>Je kunt {1_FaithCost} [ICON_Faith] geloof spenderen aan bescherming en je huidige [ICON_GreatPerson] Belangrijk Persoon-punten om deze [ICON_GreatPerson] Belangrijk Persoon onmiddellijk te verwerven. Het benodigde [ICON_Faith] geloof is gebaseerd op het verschil tussen het aantal punten dat jij hebt en de normaliter benodigde punten om de [ICON_GreatPerson] Belangrijke Persoon te rekruteren.[NEWLINE][NEWLINE]Je kunt deze actie niet uitvoeren als jij of een andere speler al genoeg punten heeft om de [ICON_GreatPerson] Belangrijke Persoon te rekruteren, of als je eerder gepast hebt hebt bij de [ICON_GreatPerson] Belangrijke Persoon.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_PATRONAGE_GOLD_DETAILS">
-			<Text>Je kunt {1_GoldCost} [ICON_Gold] goud spenderen aan bescherming en je huidige [ICON_GreatPerson] Belangrijk Persoon-punten om deze [ICON_GreatPerson] Belangrijk Persoon onmiddelijk te verwerven. Het benodigde [ICON_Gold] goud is gebaseerd op het verschil tussen het aantal punten dat jij hebt en de normaliter benodigde punten om de [ICON_GreatPerson] Belangrijke Persoon te rekruteren..[NEWLINE][NEWLINE]Je kunt deze actie niet uitvoeren als jij of een andere speler al genoeg punten heeft om de [ICON_GreatPerson] Belangrijke Persoon te rekruteren, of als je eerder gepast hebt hebt bij de [ICON_GreatPerson] Belangrijke Persoon.</Text>
+			<Text>Je kunt {1_GoldCost} [ICON_Gold] goud spenderen aan bescherming en je huidige [ICON_GreatPerson] Belangrijk Persoon-punten om deze [ICON_GreatPerson] Belangrijk Persoon onmiddellijk te verwerven. Het benodigde [ICON_Gold] goud is gebaseerd op het verschil tussen het aantal punten dat jij hebt en de normaliter benodigde punten om de [ICON_GreatPerson] Belangrijke Persoon te rekruteren..[NEWLINE][NEWLINE]Je kunt deze actie niet uitvoeren als jij of een andere speler al genoeg punten heeft om de [ICON_GreatPerson] Belangrijke Persoon te rekruteren, of als je eerder gepast hebt hebt bij de [ICON_GreatPerson] Belangrijke Persoon.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_PEOPLE_RECRUIT_DETAILS">
 			<Text>Je hebt genoeg [ICON_GreatPerson] Belangrijk Persoon-punten van dit type verzameld om zijn kosten te kunnen dragen en kunt nu {1_RecruitCost} punten besteden om deze [ICON_GreatPerson] Belangrijke Persoon te rekruteren en onmiddellijk in je [ICON_Capital] hoofdstad te laten opduiken, of, voor de Grote Admiraal, in je dichtstbijzijnde kuststad.</Text>
@@ -4316,7 +4316,7 @@
 			<Text>VOORZIET IN:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_THEMED_BONUS">
-			<Text>[ICON_ThemeBonus_Active][COLOR:ResCultureLabelCS]THEMATISCH[ENDCOLOR]</Text>
+			<Text>[ICON_ThemeBonus_Active][COLOR:72,39,111,255]THEMATISCH[ENDCOLOR]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_THEME_BONUS_PROGRESS">
 			<Text>[ICON_ThemeBonus]Thematisering({1_current}/{2_total})</Text>
@@ -4349,7 +4349,7 @@
 			<Text>{1_name} ({2_type})[NEWLINE]Gecreëerd door {3_author}[NEWLINE]Gecreëerd in {4_date}[NEWLINE]Voorziet in {5_providing} per beurt wanneer niet gethematiseerd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_TOOLTIP_DUPLICATE">
-			<Text>Voorziet in [ICON_Culture] cultuur 1 [ICON_Tourism] toerisme per beurt wanneer geschreven door een kunstenaar die hier al eens eerder kunst getoond heeft.</Text>
+			<Text>{1_name} ({2_type})[NEWLINE]Gecreëerd door {3_author}[NEWLINE]Gecreëerd in {4_date}[NEWLINE]Voorziet in 1 [ICON_Culture] cultuur en 1 [ICON_Tourism] toerisme per beurt wanneer geschreven door een kunstenaar die hier al eens eerder kunst getoond heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_ARTIFACT_TOOLTIP">
 			<Text>{1_name} ({2_type})[NEWLINE]Gecreëerd door {3_author}[NEWLINE]Gesticht in {4_date}[NEWLINE]Voorziet in {5_providing} per beurt.</Text>
@@ -4361,7 +4361,7 @@
 			<Text>Deze plaats kan Grootse Werken bevatten van het type:[NEWLINE]{1_works}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_MISMATCHED_THEME">
-			<Text>Type {1_type} past niet bij het thema van dit museum. Voeg {2_type} van unieke Grote Artiesten toe om de bonus te ontvangen.</Text>
+			<Text>Type {1_type} past niet bij het thema van dit museum. Voeg {2_type} van unieke Grote Kunstenaars toe om de bonus te ontvangen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_MISMATCHED_ERA">
 			<Text>Type {1_type} past niet bij het tijdperk van dit museum. Voeg {2_type} van unieke beschavingen toe om de bonus te ontvangen.</Text>
@@ -4370,13 +4370,13 @@
 			<Text>Dit gebouw bevat twee of meer Grootse Werken gemaakt door {1_player}. Voeg {2_type} van unieke beschavingen toe om de bonus te ontvangen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_ART_THEME_SINGLE">
-			<Text>Type {1_type} vormt het thema vooor dit museum.</Text>
+			<Text>Type {1_type} vormt het thema voor dit museum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_ART_THEME_DUAL">
 			<Text>{1_type} past bij het thema voor dit museum. Voeg meer werken van dit type toe om de thema-bonus te ontvangen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_ART_THEME_DUPLICATE_ARTIST">
-			<Text>{1_type} past bij het thema, maar dit museum heeft al een Groots Werk van deze kunstenaar. Voeg Grootse Werken toe met hetzelfde thema, maar van unieke kunstenaars om de bonus te ontvangen.</Text>
+			<Text>Dit museum heeft al een Groots Werk van deze kunstenaar. Voeg Grootse Werken toe met hetzelfde thema, maar van unieke kunstenaars om de bonus te ontvangen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_WORKS_ART_MATCHED_THEME">
 			<Text>[COLOR:ResCultureLabelCS]{1_building} is nu gethematiseerd. [ICON_Culture] cultuur en [ICON_Tourism] toerisme worden verdubbeld.[ENDCOLOR]</Text>
@@ -4454,7 +4454,7 @@
 			<Text>[ICON_GreatWork_Artifact] Renaissance-artefacten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORKOBJECT_ARTIFACT_ERA_INDUSTRIAL_PLURAL">
-			<Text>[ICON_GreatWork_Artifact] Industriele artefacten</Text>
+			<Text>[ICON_GreatWork_Artifact] Industriële artefacten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORKOBJECT_WRITING_PLURAL">
 			<Text>[ICON_GreatWork_Writing] Boekwerken</Text>
@@ -4625,7 +4625,7 @@
 			<Text>OVERHEERSENDE RELIGIE</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MP_LAST_PLAYER">
-			<Text>Je bent de laast overblijvende menselijke speler in  het spel.</Text>
+			<Text>Je bent de laatst overblijvende menselijke speler in  het spel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PARTIALSCREEN_CITYSTATES_TOOLTIP">
 			<Text>Stadstaten[NEWLINE][NEWLINE]Bekijk alle stadstaten die je hebt ontmoet, manage je [ICON_Envoy] gezanten en bezie al je verdiende bonussen.</Text>
@@ -4649,10 +4649,10 @@
 			<Text>Uitgaande [ICON_TradeRoute] handelsroutes (actief / capaciteit)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_TECHTREE_TOOLTIP">
-			<Text>Techniekoverzicht[NEWLINE][NEWLINE]Bekijk of manage je onderzoek.</Text>
+			<Text>Technologieboom[NEWLINE][NEWLINE]Bekijk of manage je onderzoek.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_CIVICSTREE_TOOLTIP">
-			<Text>Overzicht ontplooiingen[NEWLINE][NEWLINE]Bekijk of manage je focus op ontplooiingen.</Text>
+			<Text>Ontplooiingenboom[NEWLINE][NEWLINE]Bekijk of manage je focus op ontplooiingen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_RELIGION_TOOLTIP">
 			<Text>Religie[NEWLINE][NEWLINE]Bekijk je Pantheon of religie en ook andere reeds gestichte religies.</Text>
@@ -4754,7 +4754,7 @@
 			<Text>Uitgaven</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_HEADER_POPULATION">
-			<Text>Populatie</Text>
+			<Text>Bevolking</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_HEADER_GROWTH_RATE_STATUS">
 			<Text>Groeiratio</Text>
@@ -5138,7 +5138,7 @@
 			<Text>{Value : number +#.#;-#.#} van wijken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_YIELD_FROM_POPULATION_TOOLTIP">
-			<Text>{Value : number +#.#;-#.#} van populatie</Text>
+			<Text>{Value : number +#.#;-#.#} van bevolking</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_YIELD_FROM_TILES_SUMMARY_TOOLTIP">
 			<Text>{Value : number +#.#;-#.#} van bewerkte gebiedsdelen</Text>
@@ -5240,7 +5240,7 @@
 			<Text>Vanuit je nederige begin eeuwen geleden heb je een beschaving gesmeed die de tand des tijds heeft weerstaan. Hoewel talloze beschavingen om ons heen rijzen en vallen, overleven we niet alleen. We bloeien.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VICTORY_SCIENCE_TEXT">
-			<Text>Net als onze vorvaderen jaren geleden storten we ons voorwaarts in het onbekende. De eerste pioniers volgen een ongemakkelijke koers en toch gaat het ons volk weer voorspoedig.</Text>
+			<Text>Net als onze voorvaderen jaren geleden storten we ons voorwaarts in het onbekende. De eerste pioniers volgen een ongemakkelijke koers en toch gaat het ons volk weer voorspoedig.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VICTORY_RELIGION_TEXT">
 			<Text>We hebben een basisbehoefte om in iets te geloven dat groter is dan onszelf. We smeken om troost in de duisternis, een licht op ons pad. Dankzij jou zijn we van betekenis geworden in de kosmos.</Text>
@@ -5294,7 +5294,7 @@
 			<Text>Reizigers arriveren van ver om de unieke structuren van onze beschaving te zien.[NEWLINE]Generating +{1_CurrentTourists} [ICON_Tourism] toerisme[NEWLINE]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOURISM_LENS_IMPROVEMENT_APPEAL_TOOLTIP">
-			<Text>Vakantievierders relaxen in je verblijfsoord aan de kust.[NEWLINE]Zorgen voor +{1_CurrentTourists} [ICON_Tourism] toerisme[NEWLINE]</Text>
+			<Text>Vakantievierders relaxen in je badplaats.[NEWLINE]Zorgen voor +{1_CurrentTourists} [ICON_Tourism] toerisme[NEWLINE]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TOURISM_LENS_IMPROVEMENT_OTHER_TOOLTIP">
 			<Text>Toeristen arriveren om de fascinerende verbeteringen van je natie te zien.[NEWLINE]Zorgen voor +{1_CurrentTourists} [ICON_Tourism] toerisme[NEWLINE]</Text>
@@ -5432,7 +5432,7 @@
 			<Text>Special Unlock</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DENOUNCE_POPUP_BODY">
-			<Text>Weet je zeker dat je {1_PlayerName} wilt afkeuren?</Text>
+			<Text>Weet je zeker dat je {1_PlayerName} wilt veroordelen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_REPAIR_MISSING_PREREQ_CIVIC">
 			<Text>Kan niet repareren, vereist ontplooiing: {1_CivicName}.</Text>
@@ -5459,7 +5459,7 @@
 			<Text>Productie per beurt te laag om te voltooien.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_ADJACENCY_BONUS">
-			<Text>Aangrenzend Bonussen</Text>
+			<Text>Nabijheidsbonussen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_VIEW_REPORTS">
 			<Text>[ICON_Reports]</Text>
@@ -5468,7 +5468,7 @@
 			<Text>Heelt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_JOINT_WAR_CANNOT_EDIT_THEIRS_TOOLTIP">
-			<Text>U kunt het doelwit van een gezamenlijke oorlog alleen op uw aanbod wijzigen.</Text>
+			<Text>Je kunt het doelwit van een gezamenlijke oorlog alleen op je aanbod wijzigen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPERATION_SIMULATE_SPREAD_RELIGION">
 			<Text>[NEWLINE]Na deze handeling heeft de stad {1_NumFollowers} {1_NumFollowers: plural 1?inwoner; other?inwoners;} die {2_ReligionName} volgen.[NEWLINE]{3_MajorityReligionString}</Text>
@@ -5498,19 +5498,19 @@
 			<Text>Goeroes kunnen een lading gebruiken om zichzelf en alle aangrenzende vriendelijke religieuze eenheden te genezen. Mag geen theologische strijd beginnen met eenheden van andere religies (maar kan verdedigen).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_RELIGION_HOW_TO_MAKE_GURU_TT">
-			<Text>Je moet een tempel in een Holy Site wijk hebben om Goeroes te kopen.</Text>
+			<Text>Je moet een tempel in een Heilige Plaats wijk hebben om Goeroes te kopen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_CONDEMN_HERETIC_DESCRIPTION">
 			<Text>Veroordeel ketterij</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_CONDEMN_HERETIC_FOLLOWING_THIS_RELIGION">
-			<Text>Een religieuze eenheid in deze tegel houdt zich aan de dominante religie in een meerderheid van uw steden.</Text>
+			<Text>Een religieuze eenheid in dit gebiedsdeel houdt zich aan de dominante religie in een meerderheid van je steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_CONDEMN_HERETIC_REQUIRES_WAR_DECLARATION">
-			<Text>Een religieuze eenheid in deze tegel hoort toe aan een speler waarmee je niet in oorlog bent.</Text>
+			<Text>Een religieuze eenheid in dit gebiedsdeel hoort toe aan een speler waarmee je niet in oorlog bent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_CONDEMN_HERETIC_STARTED_THIS_RELIGION">
-			<Text>Een religieuze eenheid in deze tegel houdt vast aan de religie die u hebt opgericht.</Text>
+			<Text>Een religieuze eenheid in dit gebiedsdeel houdt vast aan de religie die je hebt opgericht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNITOPERATIONS_CANNOT_REPAIR_RESOURCE_REQUIRED">
 			<Text>{1_Resource} benodigd om te herstellen</Text>

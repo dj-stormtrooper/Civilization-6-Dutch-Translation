@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NETHERLANDS_NAME">
+			<Text>Nederland</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_TITLE">
+			<Text>GOUVERNEURS</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_LAUNCHBAR_GOVERNOR_BUTTON">
+			<Text>Gouverneurs[NEWLINE][NEWLINE]Bekijk of beheer de [Icon_Governor] gouverneurs in je beschaving.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_TAB_OWNED_GOVERNORS">
+			<Text>Huidige gouverneurs</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_TAB_GOVERNOR_CANDIDATES">
+			<Text>Kandidaten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNORS_SCREEN_BUTTON_APPOINT_GOVERNOR">
+			<Text>Benoem</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_DEFENDER_TITLE">
+			<Text>De Slotvoogd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_AMBASSADOR_TITLE">
+			<Text>De Diplomaat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_CARDINAL_TITLE">
+			<Text>De Kardinaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_RESOURCE_MANAGER_TITLE">
+			<Text>De Rentmeester</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_BUILDER_TITLE">
+			<Text>De Landmeter</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_EDUCATOR_TITLE">
+			<Text>De Onderwijzer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_THE_MERCHANT_TITLE">
+			<Text>De Financier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PARTIALSCREEN_ERA_PROGRESS_TOOLTIP">
+			<Text>Tijdperkvoortgang[NEWLINE][NEWLINE]Bekijk je huidige tijdperkscore en toewijdingen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_TITLE">
+			<Text>Tijdperkvoortgang</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_ERA_SCORE">
+			<Text>Tijdperkscore:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_SCORE_HEADER">
+			<Text>Je tijdperkscore:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_NORMAL_AGE">
+			<Text>Normale Tijd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_GOLDEN_AGE">
+			<Text>Gouden Eeuw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_PROGRESS_DARK_AGE">
+			<Text>Donkere Eeuw</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

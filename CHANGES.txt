@@ -1,0 +1,228 @@
+CHANGES IN TEST VERSION 3 (text of 2026-12-29)
+983 entries changed compared with the test 1 text. Not tested in the game yet.
+- Fixed names and game terms now follow the approved glossary (for example Krijger,
+  Theaterplein, gebiedsdeel, Eureka, Inspiratie, veroordelen, verschansen).
+- "u/uw" became "je" in the game text, the tutorial and the Civilopedia. Quotes,
+  credits and unit nicknames were left alone.
+- Common misspellings and a few wrong sentences were corrected.
+- 35 expansion entries were added to test whether expansion text can be translated:
+  20 from Rise and Fall and 15 from Gathering Storm (Expansion1_Test_Text.xml and
+  Expansion2_Test_Text.xml).
+- In the existing files no tags were added or removed, and all codes ([ICON_...], [NEWLINE], colours,
+  placeholders, plural forms) are the same as in test 1.
+- Not done yet: text that is missing in Dutch, and rewriting the poor sentences in the
+  tutorial and the Civilopedia.
+The old and new text of every entry is in the Git history of the nl_NL folder.
+
+CHANGES IN TEST VERSION 1
+50 entries repaired. All other text is unchanged from the 2018 pack.
+
+LOC_META_110_BODY  (AdvisorText.xml)
+  old: [ICON_Citizen ]
+  new: [ICON_Citizen]
+
+LOC_META_122_BODY  (AdvisorText.xml)
+  old: [NEWLINE] [NEWLINE ] Voor
+  new: [NEWLINE][NEWLINE]Voor
+
+LOC_VICTORY_ANCIENT_RIVALS_PLAYER_HAS_MOST_ANCIENT_RIVALS_POINTS_PROGRESS  (AncientRivalsScenario_Text.xml)
+  old: { WondersStatusIcon}
+  new: {WondersStatusIcon}
+
+LOC_TRAIT_CIVILIZATION_NKISI_DESCRIPTION  (Civilizations_Text.xml)
+  old: [ICON_goud van
+  new: [ICON_Gold] goud van
+
+LOC_PEDIA_CONCEPTS_PAGE_CITIES_7_CHAPTER_CONTENT_PARA_1  (Civilopedia_Concepts_Text.xml)
+  old: [ICON_Goud]
+  new: [ICON_Gold]
+
+LOC_PEDIA_CONCEPTS_PAGE_COMBAT_5_CHAPTER_CONTENT_PARA_3  (Civilopedia_Concepts_Text.xml)
+  old: [ICON_Sength]
+  new: [ICON_Strength]
+
+LOC_PEDIA_CONCEPTS_PAGE_COMBAT_9_CHAPTER_CONTENT_PARA_2  (Civilopedia_Concepts_Text.xml)
+  old: [NEWLINE][NEWLINE ] De
+  new: [NEWLINE][NEWLINE]De
+  old: of door de gevechtssterkte van
+  new: of door de [ICON_Strength] gevechtssterkte van
+
+LOC_PEDIA_CONCEPTS_PAGE_COMBAT_12_CHAPTER_CONTENT_PARA_2  (Civilopedia_Concepts_Text.xml)
+  old: [ICON_Sength]
+  new: [ICON_Strength]
+
+LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_1  (Civilopedia_Concepts_Text.xml)
+  old:  [ NEWLINE][NEWLINE]
+  new: [NEWLINE][NEWLINE]
+
+LOC_PEDIA_CONCEPTS_PAGE_CITYSTATES_5_CHAPTER_CONTENT_PARA_3  (Civilopedia_Concepts_Text.xml)
+  old: {} LOC_CITY_STATES_SUZERAIN_DIPLOMATIC_BONUS
+  new: {LOC_CITY_STATES_SUZERAIN_DIPLOMATIC_BONUS}
+
+LOC_PEDIA_CONCEPTS_PAGE_GREATPEOPLE_2_CHAPTER_CONTENT_PARA_2  (Civilopedia_Concepts_Text.xml)
+  old: het bijbehorende type [Great Person type ICON_GreatPerson]
+  new: het bijbehorende type [ICON_GreatPerson] Belangrijk Persoon
+
+LOC_PEDIA_CONCEPTS_PAGE_NUKES_1_CHAPTER_CONTENT_PARA_2  (Civilopedia_Concepts_Text.xml)
+  old: [ICON Gold Gold per beurt
+  new: [ICON_Gold] goud per beurt
+
+LOC_PEDIA_CONCEPTS_PAGE_NUKES_1_CHAPTER_CONTENT_PARA_3  (Civilopedia_Concepts_Text.xml)
+  old: [ICON Gold Gold per beurt
+  new: [ICON_Gold] goud per beurt
+
+LOC_PEDIA_LEADERS_PAGE_LEADER_PEDRO_CHAPTER_DETAILED_BODY  (Civilopedia_Leaders_Text.xml)
+  old: [ICON_Gold ]
+  new: [ICON_Gold]
+
+LOC_PEDIA_LEADERS_PAGE_LEADER_T_ROOSEVELT_CHAPTER_DETAILED_BODY  (Civilopedia_Leaders_Text.xml)
+  old: [ICON_Sengthth]
+  new: [ICON_Strength]
+
+LOC_COLDWAR_RULESET_DESCRIPTION  (ColdWarScenario_Text.xml)
+  old:  [NEWLINE ] [ICON_Bullet]
+  new: [NEWLINE][ICON_Bullet]
+
+LOC_COLDWAR_MOD_DESCRIPTION  (ColdWarScenario_Text.xml)
+  old:  [NEWLINE ] [ICON_Bullet]
+  new: [NEWLINE][ICON_Bullet]
+
+LOC_PRESENCE_ONLINE  (FrontEndText.xml)
+  old: [KLEUR: ButtonCS] Online [ENDCOLOR]
+  new: [COLOR:ButtonCS]Online[ENDCOLOR]
+
+LOC_UI_ENDGAME_NUMBERING_FORMAT  (UI_EndGame_Text.xml)
+  old: 1_number {}.
+  new: {1_number}.
+
+LOC_OPTIONS_PLOT_TOOLTIP_DELAY_VALUE  (UI_Options_Text.xml)
+  old: {1_Value: nummer #. ##} s
+  new: {1_Value : number #.##} s
+
+LOC_ABILITY_ROUGH_RIDER_DESCRIPTION  (Unit_Abilities_Text.xml)
+  old: [ICON_Sengeste]
+  new: [ICON_Strength]
+
+LOC_DIPLOMACY_ACTION_FAILURE_REASON_INSUFFICIENT_GOLD  (DiplomacyStatements_Common_Text.xml)
+  old: {2_GoudRequirement} [ICON_Gold] Gold
+  new: {2_GoldRequirement} [ICON_Gold] goud
+
+LOC_TEAM_GENERIC_NAME  (FrontEndText.xml)
+  old: {1_Nummer}
+  new: {1_Number}
+
+LOC_NOTIFICATION_WONDER_FAILED_SUMMARY  (Notifications_Text.xml)
+  old: {2_Productie}
+  new: {2_Production}
+
+LOC_CHAT_HELP_COMMAND_TEXT  (FrontEndText.xml)
+  old: [COLOR:ChatMessage_Help] CHAT-COMMANDO'S[NEWLINE]/ g Stuur een bericht naar een wereldwijd kanaal[NEWLINE]/ w [Spelersnaam] Een bericht fluisteren naar een speler[NEWLINE]/ r Antwoorde fluisteren[NEWLINE]/ help Toont deze hulp bericht [ENDCOLOR]
+  new: [COLOR:ChatMessage_Help]CHATCOMMANDO'S[NEWLINE]/t Stuur een bericht naar een teamkanaal[NEWLINE]/g Stuur een bericht naar een algemeen kanaal[NEWLINE]/w [Spelersnaam] Fluister een bericht naar een speler[NEWLINE]/r Beantwoord een gefluisterd bericht[NEWLINE]/help Toont dit hulpbericht[ENDCOLOR]
+
+LOC_GREATPERSON_ACTION_USAGE_CITY_GREAT_WORK_OBJECT  (GreatPeople_Text.xml)
+  old: {1_GreatWorkObjectTypeName} << {2_IconString}-Groots Werk
+  new: Groots Werk van het type {2_IconString} {1_GreatWorkObjectTypeName}
+
+LOC_UNITCOMMAND_ACTIVATE_GREAT_PERSON_REQUIRES_CITY_GREAT_WORK_OBJECT_TYPE  (InGameText.xml)
+  old: {1_GreatWorkObjectTypeName} << {2_IconString} Groots Werk
+  new: Groots Werk van het type {2_IconString} {1_GreatWorkObjectTypeName}
+
+LOC_OPTIONS_TERRAIN_HIGH_QUALITY_SHADER_TOOLTIP  (UI_Options_Text.xml)
+  old: Als u [COLOR_Civ6DarkRed] uitschakelt, neemt de prestatie [ENDCOLOR] toe.
+  new: Uitschakelen [COLOR_Civ6DarkRed]verbetert de prestaties[ENDCOLOR] en [COLOR_Blue]verlaagt het geheugengebruik[ENDCOLOR].
+
+LOC_GREATPERSON_1MEDIEVALTECHBOOST  (GreatPeople_Text.xml)
+  old: [ICON_TechBoosted] van willekeurige
+  new: [ICON_TechBoosted] bespoediging van {Amount} willekeurige
+
+LOC_GREATPERSON_1MEDIEVALRENAISSANCECIVICBOOST  (GreatPeople_Text.xml)
+  old: [ICON_TechBoosted]
+  new: [ICON_CivicBoosted]
+
+LOC_GREATPERSON_GOLD_TINY  (GreatPeople_Text.xml)
+  old: {Amount}
+  new: {Amount : number #}
+
+LOC_GREATPERSON_GOLD_SMALL  (GreatPeople_Text.xml)
+  old: {Amount}
+  new: {Amount : number #}
+
+LOC_GREATPERSON_GOLD_MEDIUM  (GreatPeople_Text.xml)
+  old: {Amount}
+  new: {Amount : number #}
+
+LOC_GREATPERSON_GOLD_LARGE  (GreatPeople_Text.xml)
+  old: {Amount}
+  new: {Amount : number #}
+
+LOC_TOOLTIP_SAMPLE_DIPLOMACY_ALL  (InGameText.xml)
+  old: {diplomaticReason} {diplomaticValue}
+  new: {diplomaticReason}
+
+LOC_GREAT_WORKS_ART_THEME_DUPLICATE_ARTIST  (InGameText.xml)
+  old: {1_type} past bij het thema, maar dit museum
+  new: Dit museum
+
+LOC_GREAT_WORKS_TOOLTIP_DUPLICATE  (InGameText.xml)
+  old: Voorziet in [ICON_Culture] cultuur 1 [ICON_Tourism]
+  new: {1_name} ({2_type})[NEWLINE]Gecreëerd door {3_author}[NEWLINE]Gecreëerd in {4_date}[NEWLINE]Voorziet in 1 [ICON_Culture] cultuur en 1 [ICON_Tourism]
+
+LOC_DIPLOMACY_ACTION_FAILURE_REASON_FRIENDLY_TEAM_MEMBERS  (DiplomacyStatements_Common_Text.xml)
+  old: Kan geen oorlog verklaren: een teamlid
+  new: Niet in staat om {1_WarActionType}[NEWLINE]Een teamlid
+
+LOC_GREAT_WORKS_THEMED_BONUS  (InGameText.xml)
+  old: [COLOR:ResCultureLabelCS]
+  new: [COLOR:72,39,111,255]
+
+LOC_RAZE_CITY_LIBERATE_WARMONGER_EXPLANATION  (Combat_Text.xml)
+  old: [COLOR_GREEN]
+  new: [COLOR_MEDIUM_GREEN]
+
+LOC_WARMONGER_LEVEL_LIGHT  (InGameText.xml)
+  old: licht
+  new: [COLOR_White]licht[ENDCOLOR]
+
+LOC_DIPLOMACY_SEND_DELEGATION_NOTIFICATION_SUMMARY_INITIAL  (DiplomacyNotifications_Text.xml)
+  old: heeft gevraagd om een diplomatieke delegatie naar je hoofdstad.
+  new: heeft gevraagd om een diplomatieke delegatie naar je [Icon_Capital] hoofdstad te sturen.
+
+LOC_NOTIFICATION_SPY_ESCAPED_CAPTURE_SUMMARY  (Notifications_Text.xml)
+  old: je hoofdstad
+  new: je [ICON_Capital] hoofdstad
+
+LOC_NOTIFICATION_CAPITAL_LOST_SUMMARY  (Notifications_Text.xml)
+  old: De hoofdstad
+  new: De [ICON_Capital] hoofdstad
+
+LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_GOLD  (Espionage_Text.xml)
+  old: {1_AmountOfGold}
+  new: [ICON_Gold] {1_AmountOfGold}
+
+LOC_SPYMISSIONDETAILS_UNITOPERATION_SPY_LISTENING_POST  (Espionage_Text.xml)
+  old: Vergroot diplomatieke
+  new: Vergroot [ICON_VisLimited] diplomatieke
+
+LOC_TRAIT_CIVILIZATION_LAST_PROPHET_DESCRIPTION  (Civilizations_Text.xml)
+  old: de laatste Grote Profeet wanneer
+  new: de laatste [ICON_GreatProphet] Grote Profeet wanneer
+  old: als je er al niet een verdiend hebt
+  new: als je nog geen [ICON_GreatProphet] Grote Profeet hebt verdiend
+
+LOC_BELIEF_DIVINE_SPARK_DESCRIPTION  (Religion_Text.xml)
+  old: +1 Belangrijk Persoon-punten
+  new: +1 [ICON_GreatPerson] Belangrijk Persoon-punt
+
+LOC_AGENDA_GREAT_PERSON_OBSESSED_DESCRIPTION  (Leaders_Text.xml)
+  old: Houdt van beschavingen die niet strijden om grote mensen en zal waar mogelijk mensen aantrekken. Houdt niet van het verliezen van een groot persoon aan een andere beschaving.
+  new: Houdt van beschavingen die niet strijden om [ICON_GreatPerson] Belangrijke Personen en zal waar mogelijk [ICON_GreatPerson] Belangrijke Personen rekruteren. Houdt er niet van een [ICON_GreatPerson] Belangrijk Persoon te verliezen aan een andere beschaving.
+
+LOC_PEDIA_CONCEPTS_PAGE_MOVEMENT_2_CHAPTER_CONTENT_PARA_1  (Civilopedia_Concepts_Text.xml)
+  old: het verminderen van de verplaatsingskosten
+  new: het verminderen van de [ICON_Movement] verplaatsingskosten
+
+NOT CHANGED
+Four entries are empty on purpose; they are also empty in the English text:
+  LOC_DIPLO_KUDO_EXIT_ANY_ANY, LOC_DIPLO_WARNING_EXIT_ANY_ANY,
+  LOC_OPTIONS_KEY_DANOMITE, LOC_OPTIONS_KEY_IGNORE
+{1 Value} in LOC_COMBAT_PREVIEW_DISTRICT_ATTACK_BONUS is spelled the same way in the English text.

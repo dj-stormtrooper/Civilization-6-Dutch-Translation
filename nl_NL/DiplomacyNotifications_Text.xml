@@ -29,7 +29,7 @@
 			<Text>In afwachting van diplomatieke delegatie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_SEND_DELEGATION_NOTIFICATION_SUMMARY_INITIAL">
-			<Text>{1_name} heeft gevraagd om een diplomatieke delegatie naar je hoofdstad.</Text>
+			<Text>{1_name} heeft gevraagd om een diplomatieke delegatie naar je [Icon_Capital] hoofdstad te sturen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_SEND_DELEGATION_NOTIFICATION_MESSAGE_POSITIVE">
 			<Text>Diplomatieke delegatie geaccepteerd</Text>
@@ -50,10 +50,10 @@
 			<Text>{1_name} heeft jouw beschaving de oorlog verklaard.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DENOUNCE_NOTIFICATION_MESSAGE_INITIAL">
-			<Text>Je bent aangeklaagd</Text>
+			<Text>Je bent veroordeeld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DENOUNCE_NOTIFICATION_SUMMARY_INITIAL">
-			<Text>{1_name} heeft je beschaving aangeklaagd.</Text>
+			<Text>{1_name} heeft je beschaving veroordeeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_EMBASSY_NOTIFICATION_MESSAGE_INITIAL">
 			<Text>Verzoek om ambassade</Text>

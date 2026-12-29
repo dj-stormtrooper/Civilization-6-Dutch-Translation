@@ -5,13 +5,13 @@
 			<Text>Ik ben Mvemba een Nzinga en ik groet je als een vriend. Ik kan zien dat je gezegend bent door God. Ben je hier om je verlichting te delen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_CATHERINE_DE_MEDICI_ANY">
-			<Text>Ik ben Catherine, de koningin-moeder van Frankrijk, en ik verwelkom je in het rijk. Ik kijk er echt naar uit om alles te leren wat er over u te weten valt.</Text>
+			<Text>Ik ben Catherine, de koningin-moeder van Frankrijk, en ik verwelkom je in het rijk. Ik kijk er echt naar uit om alles te leren wat er over je te weten valt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_CLEOPATRA_ANY">
 			<Text>Ik ben Isis herboren, ik ben de levende Nijl. Ik ben Cleopatra en een bondgenoot, als je het waard bent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_BARBAROSSA_ANY">
-			<Text>Groeten. Ik ben de heilige Romeinse keizer Frederik, koning van Duitsland, Italië, Bourgondië en vele anderen. Ik vertrouw erop dat u uw land zult regeren zoals ik: door macht.</Text>
+			<Text>Groeten. Ik ben de heilige Romeinse keizer Frederik, koning van Duitsland, Italië, Bourgondië en vele anderen. Ik vertrouw erop dat je je land zult regeren zoals ik: door macht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_GANDHI_ANY">
 			<Text>Hallo, ik ben Mohandas Gandhi. Mijn mensen noemen me Bapu, maar bel me alsjeblieft alsjeblieft.</Text>
@@ -32,7 +32,7 @@
 			<Text>Goede dag. Het is een eer om je persoonlijk te ontmoeten. Het lijkt erop dat grote geesten elkaar toch aantrekken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_PERICLES_ANY">
-			<Text>Hallo, ik ben Pericles van Athene en ik groet u namens de democratie. Ik vertrouw erop dat je me laat zaken doen met deze neutrale partijen?</Text>
+			<Text>Hallo, ik ben Pericles van Athene en ik groet je namens de democratie. Ik vertrouw erop dat je me laat zaken doen met deze neutrale partijen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_PETER_GREAT_ANY">
 			<Text>Hallo, ik ben tsaar Peter. Dus, een beschaafde leider zoals jijzelf moet genieten van de fijnere dingen in het leven. Ben je ook dol op kunst?</Text>
@@ -44,13 +44,13 @@
 			<Text>Waarom kom je voor de Onsterfelijke Zoon van de Hemel, de Grote Qin Shi Huang?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_SALADIN_ANY">
-			<Text>Bij de gratie van de ene God, de machtige, de zegevierende, de eeuwige wiens koninkrijk er geen einde is, groet ik u, mijn oprechte vriend.</Text>
+			<Text>Bij de gratie van de ene God, de machtige, de zegevierende, de eeuwige wiens koninkrijk er geen einde is, groet ik je, mijn oprechte vriend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_T_ROOSEVELT_ANY">
 			<Text>Welkom in de Verenigde Staten van Amerika. Als je je goed gedraagt, kun je ons vrienden noemen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_TOMYRIS_ANY">
-			<Text>Laat het tussen ons bekend zijn: ik zal verraad met bloed vergelden! Maar als u een echte vriend bent, zullen we vrede hebben.</Text>
+			<Text>Laat het tussen ons bekend zijn: ik zal verraad met bloed vergelden! Maar als je een echte vriend bent, zullen we vrede hebben.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_TRAJAN_ANY">
 			<Text>Heil, vreemdeling. Ik ben de Imperator Caesar Trajanus van het verreikende Rome. Wie ben jij en welke landen kun jij als jouw eigendom claimen?</Text>
@@ -77,7 +77,7 @@
 			<Text>We hebben een stad in de buurt. Zou je willen bezoeken? Ik wil je graag laten kennismaken met ons bordspel, Senet.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_BARBAROSSA_ANY">
-			<Text>Als de heilige Romeinse keizer heet ik je welkom op ons land. Als u wilt, kunt u een deel van zijn glorie zien in de dichtstbijzijnde stad. Tenzij ze natuurlijk opnieuw rebelleren.</Text>
+			<Text>Als de heilige Romeinse keizer heet ik je welkom op ons land. Als je wilt, kun je een deel van zijn glorie zien in de dichtstbijzijnde stad. Tenzij ze natuurlijk opnieuw rebelleren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_GANDHI_ANY">
 			<Text>Kom naar onze dichtstbijzijnde stad. We kunnen luisteren naar de wijsheid van de Vedische poëzie, en misschien iets leren.</Text>
@@ -86,7 +86,7 @@
 			<Text>De glorie van Sumerië is voor jou om te zien, als je wilt: een oude traditie van kunst en wetenschap, Ziggurats te groot om te aanschouwen!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_GORGO_ANY">
-			<Text>We hebben een stad in de buurt. Wilt u onze stevige zwarte bouillon bezoeken en proeven?</Text>
+			<Text>We hebben een stad in de buurt. Wil je onze stevige zwarte bouillon bezoeken en proeven?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_HARDRADA_ANY">
 			<Text>Vertel me, vriend: wil je onze nabijgelegen stad bezoeken? Het is geen Bilskirnir, maar het is leuk.</Text>
@@ -98,7 +98,7 @@
 			<Text>Kom naar Brazilie! Weet jij hoe je samba danst? Het maakt niet uit, je zult het carnaval zeker leuk vinden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_PERICLES_ANY">
-			<Text>Wilt u onze nabijgelegen metropool bezoeken? We zouden de politiek kunnen bespreken voordat we van het theater kunnen genieten.</Text>
+			<Text>Wil je onze nabijgelegen metropool bezoeken? We zouden de politiek kunnen bespreken voordat we van het theater kunnen genieten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_PETER_GREAT_ANY">
 			<Text>Kom, laat me je mijn stad in de buurt laten zien. Daarna kunnen we een bal bijwonen in een prachtige datsja op het platteland.</Text>
@@ -116,13 +116,13 @@
 			<Text>We hebben een stad in de buurt. Zou je willen bezoeken? Ik zou je de gevulde beren kunnen laten zien die nu zo populair zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_TOMYRIS_ANY">
-			<Text>We hebben een stad in de buurt. Zou je willen bezoeken? We kunnen u geschikt maken voor een van onze puntige hoeden.</Text>
+			<Text>We hebben een stad in de buurt. Zou je willen bezoeken? We kunnen je geschikt maken voor een van onze puntige hoeden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_TRAJAN_ANY">
-			<Text>Het rijk heeft natuurlijk een stad in de buurt. Wilt u komen, zien en overwinnen door zijn schoonheid?</Text>
+			<Text>Het rijk heeft natuurlijk een stad in de buurt. Wil je komen, zien en overwinnen door zijn schoonheid?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_VICTORIA_ANY">
-			<Text>Het is ons unieke voorrecht om u een uitnodiging te geven om het rijk te bezoeken, wat naar ik aanneem vrij eenvoudig is vanwege onze vele koloniën, natuurlijk.</Text>
+			<Text>Het is ons unieke voorrecht om je een uitnodiging te geven om het rijk te bezoeken, wat naar ik aanneem vrij eenvoudig is vanwege onze vele koloniën, natuurlijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_ANY_ANY">
 			<Text>We hebben een stad in de buurt. Zou je willen bezoeken? Je zou ons aanstaande feest kunnen bijwonen.</Text>
@@ -218,7 +218,7 @@
 			<Text>Alexandrië is het huis van farao's, mijn thuis. Ik kan je meer vertellen als je me vertelt over je hoofdstad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_BARBAROSSA_ANY">
-			<Text>Ik zal je onze grote hoofdstad laten zien als je me vertelt hoe jouw jouw kan vergelijken met de machts zetel van Duitsland.</Text>
+			<Text>Ik zal je onze grote hoofdstad laten zien als je me vertelt hoe jouw jouw kan vergelijken met de machtszetel van Duitsland.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_GANDHI_ANY">
 			<Text>Ik geniet van reizen, misschien zal ik op een dag je hoofdstad bezoeken. Is het ver? Zou je me erover vertellen?</Text>
@@ -242,7 +242,7 @@
 			<Text>Athene is een glorieuze metropool. Hoe ziet jouw hoofdstad eruit? Kom, laten we informatie uitwisselen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_PETER_GREAT_ANY">
-			<Text>Wilt u informatie uitwisselen over onze hoofdsteden? De mijne is een baken van vooruitgang, maar ik ken de uwe niet.</Text>
+			<Text>Wil je informatie uitwisselen over onze hoofdsteden? De mijne is een baken van vooruitgang, maar ik ken de uwe niet.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_PHILIP_II_ANY">
 			<Text>Zou je willen horen van mijn hoofdstad? Madrid is de mooiste van steden. Is jouw hoofdstad ook mooi?</Text>

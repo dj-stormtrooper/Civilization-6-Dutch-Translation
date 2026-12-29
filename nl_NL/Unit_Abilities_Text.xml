@@ -20,7 +20,7 @@
 			<Text>Lichte strijdwagen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_NO_MOVE_AND_SHOOT_NAME">
-			<Text>Geen beweging en schieten</Text>
+			<Text>Niet verplaatsen en schieten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_NO_OCEAN_NAME">
 			<Text>Alleen kust</Text>
@@ -32,7 +32,7 @@
 			<Text>Friendly Territory Bonus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ENABLE_WALL_ATTACK_NAME">
-			<Text>Maakt mmuraanval mogelijk</Text>
+			<Text>Maakt muuraanval mogelijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BYPASS_WALLS_NAME">
 			<Text>Bypass Walls</Text>
@@ -47,7 +47,7 @@
 			<Text>Onbelemmerd zicht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_OLIGARCHY_MELEE_BUFF_NAME">
-			<Text>Oligarchie nauwe ruimte</Text>
+			<Text>Oligarchie melee</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_THEOCRACY_RELIGIOUS_BUFF_NAME">
 			<Text>Theocratie</Text>
@@ -89,10 +89,10 @@
 			<Text>Berserker woede</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BERSERKER_MOVEMENT_NAME">
-			<Text>Berserker-beweging</Text>
+			<Text>Berserker-verplaatsing</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_LONGSHIP_MOVEMENT_NAME">
-			<Text>Longship beweging</Text>
+			<Text>Longship-verplaatsing</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_PRIZE_SHIPS_NAME">
 			<Text>Prijzen schepen</Text>
@@ -131,7 +131,7 @@
 			<Text>Wolfsrudel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ROUGH_RIDER_NAME">
-			<Text>Teddy's Wilde Ruiter</Text>
+			<Text>Teddy's Rough Rider</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_MUSTANG_NAME">
 			<Text>Mustang</Text>
@@ -152,7 +152,7 @@
 			<Text>Vredestichter</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_FRIENDLY_TERRITORY_RELIGIOUS_NAME">
-			<Text>Voordeel vriendelijk teritorium </Text>
+			<Text>Voordeel vriendelijk territorium </Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_RELIGIOUS_ENTER_FOREIGN_LANDS_NAME">
 			<Text>Negeert randen</Text>
@@ -167,16 +167,16 @@
 			<Text>+10 [ICON_Strength] Gevechtskracht tegen eenheden tegen cavalerie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_HEAVY_CHARIOT_DESCRIPTION">
-			<Text>+1 [ICON_Movement] Beweging bij het starten in de woestijn, vlaktes, grasland of toendra.</Text>
+			<Text>+1 [ICON_Movement] verplaatsing bij een start in woestijn, vlakte, grasland of toendra.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_RELIGIOUS_IGNORE_TERRAIN_COST_DESCRIPTION">
-			<Text>Forest, Jungle, Hills en Marsh nemen slechts één [ICON_Movement] -beweging. Ontsloten door het geloof van de Missionary Zeal.</Text>
+			<Text>Bos, regenwoud, heuvels en moeras kosten slechts 1 [ICON_Movement] verplaatsing. Ontgrendeld door de geloofsovertuiging Missionary Zeal.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_IGNORE_ZOC_DESCRIPTION">
-			<Text>Niet beïnvloed door vijandige zone van controle.</Text>
+			<Text>Niet beïnvloed door vijandige controlezone.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_LIGHT_CHARIOT_DESCRIPTION">
-			<Text>+2 [ICON_Movement] Beweging bij het starten in de woestijn, vlaktes, grasland of toendra.</Text>
+			<Text>+2 [ICON_Movement] verplaatsing bij een start in woestijn, vlakte, grasland of toendra.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_NO_MOVE_AND_SHOOT_DESCRIPTION">
 			<Text>Kan niet in dezelfde beurt bewegen en aanvallen.</Text>
@@ -221,13 +221,13 @@
 			<Text>+6 [ICON_Strength] Gevechtskracht bij het verdedigen van de communistische regering.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_MEDIC_HEAL_DESCRIPTION">
-			<Text>+20 HP healing voor de eenheden van de speler binnen 1 tegel.</Text>
+			<Text>+20 HP healing voor de eenheden van de speler binnen 1 gebiedsdeel.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_STEALTH_DESCRIPTION">
 			<Text>Blijft verborgen van eenheden die zich op meer dan één afstand van elkaar bevinden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_SEE_HIDDEN_DESCRIPTION">
-			<Text>Onthul stealth-eenheden op de kaart wanneer dit toestel op een aangrenzende tegel staat.</Text>
+			<Text>Onthul stealth-eenheden op de kaart wanneer dit toestel op een aangrenzend gebiedsdeel staat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_COASTAL_RAID_DESCRIPTION">
 			<Text>De zeevarende eenheden van Harald Hardrada kunnen gebouwen en verbeteringen plunderen en civiele eenheden op kustgebieden veroveren.</Text>
@@ -239,16 +239,16 @@
 			<Text>Kan genezen op neutraal terrein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_TRADE_ROUTE_PLUNDER_IMMUNITY_SEA_DESCRIPTION">
-			<Text>Op een watertegel kan zijn [ICON_TradeRoute] handelsroute niet worden geplunderd door vijandelijke eenheden. Verkregen wanneer Suzerain van de stadstaat van Lissabon.</Text>
+			<Text>Op een watergebiedsdeel kan zijn [ICON_TradeRoute] handelsroute niet worden geplunderd door vijandelijke eenheden. Verkregen wanneer Suzerain van de stadstaat van Lissabon.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BERSERKER_RAGE_DESCRIPTION">
 			<Text>+7 [ICON_Strength] aanvalskracht bij aanvallen, en -7 [ICON_Strength] aanvalskracht bij verdedigen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_BERSERKER_MOVEMENT_DESCRIPTION">
-			<Text>+2 [ICON_Movement] Beweging als dit toestel in vijandelijk gebied begint.</Text>
+			<Text>+2 [ICON_Movement] verplaatsing als deze eenheid in vijandelijk gebied begint.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_LONGSHIP_MOVEMENT_DESCRIPTION">
-			<Text>+1 [ICON_Movement] Beweging in kustwateren.</Text>
+			<Text>+1 [ICON_Movement] verplaatsing in kustwateren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_PRIZE_SHIPS_DESCRIPTION">
 			<Text>Kan verslagen vijandelijke zeevarende schepen vangen.</Text>
@@ -272,7 +272,7 @@
 			<Text>-5 [ICON_Strength] Gevechtskracht aan aangrenzende vijandelijke eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_NAGAO_DESCRIPTION">
-			<Text>+10 [ICON_Strength] Gevechtskracht wanneer je verdedigt tegen afstands-eenheden, door functies heen kunt kijken en door Woods en Rainforest kunt bewegen zonder [ICON_Movement] bewegingsstraf.</Text>
+			<Text>+10 [ICON_Strength] gevechtskracht wanneer je verdedigt tegen afstands-eenheden, door functies heen kunt kijken en door bos en regenwoud kunt bewegen zonder extra [ICON_Movement] verplaatsing.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_CONQUISTADOR_DESCRIPTION">
 			<Text>+10 [ICON_Strength] Gevechtskracht als er een religieuze eenheid in dezelfde hex is. Als deze eenheid een stad vangt of grenst aan een stad wanneer deze wordt vastgelegd, zal de stad automatisch converteren naar de meerderheidsreligie van de Conquistador-speler.</Text>
@@ -287,13 +287,13 @@
 			<Text>+10 [ICON_Strength] Combat Strength in Ocean combat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ROUGH_RIDER_DESCRIPTION">
-			<Text>Als je een vijandelijke eenheid verslaat, verkrijg dan [ICON_Culture] Cultuur gelijk aan 50% van die basis [ICON_Sengeste] gevechtssterkte wanneer je vecht op het continent van je [ICON_Capital] hoofdstad. +10 [ICON_Strength] Gevechtskracht bij gevechten op heuvels.</Text>
+			<Text>Als je een vijandelijke eenheid verslaat, verkrijg dan [ICON_Culture] Cultuur gelijk aan 50% van die basis [ICON_Strength] gevechtskracht wanneer je vecht op het continent van je [ICON_Capital] hoofdstad. +10 [ICON_Strength] Gevechtskracht bij gevechten op heuvels.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_MUSTANG_DESCRIPTION">
 			<Text>Ontvangt een gevechtsbonus tegen vechters, heeft een uitgebreid aanvalsbereik en verdient meer ervaring met gevechten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_MAMLUK_DESCRIPTION">
-			<Text>Deze eenheid geneest elke draai, zelfs na een beweging of een gevecht.</Text>
+			<Text>Deze eenheid geneest elke beurt, zelfs na verplaatsing of een gevecht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_SAMURAI_DESCRIPTION">
 			<Text>Deze eenheid heeft geen last van vechtsancties als deze beschadigd is.</Text>
@@ -311,7 +311,7 @@
 			<Text>+1 MP wanneer starten op open terrein.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_IGNORE_TERRAIN_COST_MODIFIER_DESCRIPTION">
-			<Text>Alle terreinkosten kosten 1 [ICON_Movement] beweging.</Text>
+			<Text>Elk terrein kost 1 [ICON_Movement] verplaatsing.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_IGNORE_ZOC_MODIFIER_DESCRIPTION">
 			<Text>Niet beïnvloed door ZOC.</Text>
@@ -380,7 +380,7 @@
 			<Text>+5 Vecht in ondiepe wateren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_MEDIC_HEAL_MODIFIER_DESCRIPTION">
-			<Text>+ {1_Amount} HP-healing voor eenheden binnen 1 tegel</Text>
+			<Text>+ {1_Amount} HP-healing voor eenheden binnen 1 gebiedsdeel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_STRONG_WHEN_ATTACKING_DESCRIPTION">
 			<Text>+ {1_Amount} kracht bij aanvallen</Text>
@@ -428,16 +428,16 @@
 			<Text>Kunnen hun religie alleen verspreiden naar steden binnen hun rijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_RELIGIOUS_CANNOT_ATTACK_DESCRIPTION">
-			<Text>Kan Theological Combat niet initiëren.</Text>
+			<Text>Kan theologische strijd niet initiëren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_FRIENDLY_TERRITORY_RELIGIOUS_DESCRIPTION">
-			<Text>Aanzienlijk voordeel van Theological Combat in hun rijk.</Text>
+			<Text>Aanzienlijk voordeel van theologische strijd in hun rijk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_RELIGIOUS_ENTER_FOREIGN_LANDS_DESCRIPTION">
 			<Text>Zelfs zonder Open Borders kan dit toestel een vreemd territorium betreden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_IGNORE_TERRAIN_COST_DESCRIPTION">
-			<Text>Forest, Jungle, Hills en Marsh nemen slechts één [ICON_Movement] -beweging.</Text>
+			<Text>Bos, regenwoud, heuvels en moeras kosten slechts 1 [ICON_Movement] verplaatsing.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_IGNORE_CROSSING_RIVERS_COST_DESCRIPTION">
 			<Text>Negeer verplaatsingskosten voor rivierovergang.</Text>

@@ -5,7 +5,7 @@
 			<Text>Hallowed Ground</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGIOUS_COMBAT_RULESET_TEASER">
-			<Text>Battle for holy domination in this religion-focused scenario set in the Medieval Era. Lasts until the Industrial Era.[NEWLINE]Victory Conditions[NEWLINE][ICON_Bullet]Holy Victory - Have the most religious followers at the dawn of the Industrial Era (first Industrial technology or civic)[NEWLINE]Gameplay Changes[NEWLINE][ICON_Bullet]First Holy Site grants a free Great Prophet.</Text>
+			<Text>Battle for holy domination in this religion-focused scenario set in the Medieval Era. Lasts until the Industrial Era.[NEWLINE]Victory Conditions[NEWLINE][ICON_Bullet]Holy Victory - Have the most religious followers at the dawn of the Industrial Era (first Industrial technology or civic)[NEWLINE]Gameplay Changes[NEWLINE][ICON_Bullet]First Heilige Plaats grants a free Great Prophet.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGIOUS_COMBAT_VICTORY_TITLE">
 			<Text>Holy Victory</Text>

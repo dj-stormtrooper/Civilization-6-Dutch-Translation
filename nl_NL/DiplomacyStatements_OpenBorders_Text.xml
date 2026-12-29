@@ -68,7 +68,7 @@
 			<Text>We hebben momenteel geen belangstelling.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_CATHERINE_DE_MEDICI_ANY">
-			<Text>Ik kan het heleaas uit veiligheidsoverwegingen niet toestaan.</Text>
+			<Text>Ik kan het helaas uit veiligheidsoverwegingen niet toestaan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_CLEOPATRA_ANY">
 			<Text>Je mag Egypte niet binnen. Toegang is alleen voor degenen die het waard zijn deze grond te betreden.</Text>
@@ -95,7 +95,7 @@
 			<Text>We hebben momenteel geen belangstelling.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_PERICLES_ANY">
-			<Text>De democratie heeft helaas tegen je doorgan gestemd voor dit moment.</Text>
+			<Text>De democratie heeft helaas tegen je doorgang gestemd voor dit moment.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_PETER_GREAT_ANY">
 			<Text>Ik kan geen potentiële bedreiging in mijn vaderland toelaten. Ik hoop dat je dat begrijpt.</Text>
@@ -107,7 +107,7 @@
 			<Text>Nee, ik laat vreemdelingen niet toe ons buitengewone rijk te bederven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_SALADIN_ANY">
-			<Text>Bij de grattie en genade van de enige ware God kan ik buitenlanders niet toestaan dit heilige land te bederven.</Text>
+			<Text>Bij de gratie en genade van de enige ware God kan ik buitenlanders niet toestaan dit heilige land te bederven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_T_ROOSEVELT_ANY">
 			<Text>We hebben momenteel geen belangstelling.</Text>
@@ -119,7 +119,7 @@
 			<Text>We hebben momenteel geen belangstelling.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_VICTORIA_ANY">
-			<Text>Ik moet je verzoek uit veiligheidsiverwegingen helaas afslaan. Ik hoop dat je er begrip voor hebt.</Text>
+			<Text>Ik moet je verzoek uit veiligheidsoverwegingen helaas afslaan. Ik hoop dat je er begrip voor hebt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_ANY_ANY">
 			<Text>Sta je onze eenheden toe door je land te trekken?</Text>
@@ -146,7 +146,7 @@
 			<Text>Mijn Spartanen wensen je land te doorkruisen; wil je hen een kans op roem ontnemen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_HARDRADA_ANY">
-			<Text>Laat je mijn Vikingen passeeren? Ze zijn onhandelbaar als ze rusteloos worden.</Text>
+			<Text>Laat je mijn Vikingen passeren? Ze zijn onhandelbaar als ze rusteloos worden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_HOJO_ANY">
 			<Text>Ik verzoek je nederig toestemming om je grens te passeren.We zullen het vredig houden.</Text>

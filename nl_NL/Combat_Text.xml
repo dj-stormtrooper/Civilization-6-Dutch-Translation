@@ -50,7 +50,7 @@
 			<Text>Je {1_UnitName} ({2_Num} schade) heeft de vijandelijke stad {3_CityName} ({4_Num} schade) aangevallen!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COMBAT_FRIENDLY_UNIT_WITHDREW">
-			<Text>Onze {1_UnitName} heeft zich teruggetrokken uit de vijandelijke nauwe strijd-aanval.</Text>
+			<Text>Onze {1_UnitName} heeft zich teruggetrokken uit de vijandelijke melee-aanval.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COMBAT_ENEMY_UNIT_WITHDREW">
 			<Text>Je {1_UnitName} ({2_Num} schade) is aangevallen door een vijandelijke {3_EnUName} ({4_Num} schade)!</Text>
@@ -179,7 +179,7 @@
 			<Text>Een bevrijde stad zal weer in handen komen van hun vorige eigenaren, wat hun beschaving mogelijk terugbrengt in het spel.[NEWLINE][NEWLINE]{1_WarmongerInfo}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RAZE_CITY_LIBERATE_WARMONGER_EXPLANATION">
-			<Text>Het bevrijden van een stad voorziet in een [COLOR_GREEN]FLINKE REDUCTIE[ENDCOLOR]  van eerder opgelopen straf voor oorlogszucht.</Text>
+			<Text>Het bevrijden van een stad voorziet in een [COLOR_MEDIUM_GREEN]FLINKE REDUCTIE[ENDCOLOR]  van eerder opgelopen straf voor oorlogszucht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RAZE_CITY_KEEP_EXPLANATION">
 			<Text>Houd deze stad voorlopig binnen je rijk.  Het zal een minder productieve, bezette stad zijn, totdat het naoorlogse eigendom ervan aan de vredestafel is bediscussieerd.[NEWLINE][NEWLINE]{1_WarmongerInfo}</Text>
@@ -191,19 +191,19 @@
 			<Text>\Straf voor oorlogszucht als je deze stad houdt: {1_WarmongerLevel}[NEWLINE][NEWLINE]Straf zal ongedaan worden gemaakt of verdubbeld op het eind van de oorlog, alnaargelang je de stad wel of niet houdt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RAZE_CITY_KEEP_LAST_CITY_EXPLANATION">
-			<Text>Straf voor oorlogszucht als je de laatste stad van een speler houdt is gebaseerd op de straf voor een verassingsoorlog voor dit tijdperk. Deze waarde wordt [COLOR_RED]VERDUBBELD[ENDCOLOR] als het innemen van deze stad een majeure beschaving elimineert (geen stadstaat).</Text>
+			<Text>Straf voor oorlogszucht als je de laatste stad van een speler houdt is gebaseerd op de straf voor een verrassingsoorlog voor dit tijdperk. Deze waarde wordt [COLOR_RED]VERDUBBELD[ENDCOLOR] als het innemen van deze stad een majeure beschaving elimineert (geen stadstaat).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RAZE_CITY_RAZE_EXPLANATION">
 			<Text>Brand de stad plat en veeg alle wijken en gebouwen van de kaart. Voor deze optie moet worden gekozen in de beurt dat de stad veroverd wordt.[NEWLINE][NEWLINE]{1_WarmongerInfo}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RAZE_CITY_RAZE_WARMONGER_EXPLANATION">
-			<Text>Straf oorlogszucht is [COLOR_RED]VERDRIEDUBBELD[ENDCOLOR] voor het platbranden van een stad.[NEWLINE][NEWLINE]Straf vooroorlogszucht voor het platbranden van deze stad is: {1_WarmongerLevel}</Text>
+			<Text>Straf oorlogszucht is [COLOR_RED]VERDRIEDUBBELD[ENDCOLOR] voor het platbranden van een stad.[NEWLINE][NEWLINE]Straf voor oorlogszucht voor het platbranden van deze stad is: {1_WarmongerLevel}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RAZE_CITY_RAZE_LAST_CITY_EXPLANATION">
 			<Text>		Straf voor oorlogszucht is [COLOR_RED]DRIEMAAL[ENDCOLOR] de straf voor een formele oorlog in dit tijdperk wanneer je de laatste stad van een speler platbrandt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RAZE_CITY_RAZE_DISABLED_EXPLANATION">
-			<Text>Je kunt de oorspronkelijke hoofdstad van een majeure beschaving niet platbranden, evenmin als een stad die jij of een bondgenoot heeft gesticht of in eigendom heeft gehad bij de aanvan van de oorlog.</Text>
+			<Text>Je kunt de oorspronkelijke hoofdstad van een majeure beschaving niet platbranden, evenmin als een stad die jij of een bondgenoot heeft gesticht of in eigendom heeft gehad bij de aan van van de oorlog.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RAZE_CITY_LIBERATE_FOUNDER_BUTTON_LABEL">
 			<Text>Bevrijden en aan stichter ({1_CivName}) overdragen</Text>

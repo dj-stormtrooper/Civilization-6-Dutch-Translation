@@ -5,16 +5,16 @@
 			<Text>my2K</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_ADDITION_SIGN_UP_TITLE">
-			<Text>Meld u aan voor my2K</Text>
+			<Text>Meld je aan voor my2K</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_ADDITION_CREATE_NEW_USER_MESSAGE">
-			<Text>Voer een geldig e-mailadres in in het onderstaande veld om u aan te melden voor my2K. Er wordt een verificatie-e-mail verzonden naar dit adres voor bevestiging van aanmelding.</Text>
+			<Text>Voer een geldig e-mailadres in in het onderstaande veld om je aan te melden voor my2K. Er wordt een verificatie-e-mail verzonden naar dit adres voor bevestiging van aanmelding.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_ADDITION_LOGOUT_TITLE">
 			<Text>Uitloggen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_ADDITION_LOGOUT_MESSAGE">
-			<Text>Wilt u uitloggen?</Text>
+			<Text>Wil je uitloggen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_ADDITION_YES">
 			<Text>Ja</Text>
@@ -59,7 +59,7 @@
 			<Text>Stille aanmeldingsmelding</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_ADDITION_SILENT_LOGIN_FAILURE_MESSAGE">
-			<Text>U moet zich handmatig aanmelden bij my2K.</Text>
+			<Text>Je moet je handmatig aanmelden bij my2K.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_ADDITION_CONNECTION_RESTORED">
 			<Text>Verbinding hersteld</Text>
@@ -80,7 +80,7 @@
 			<Text>Account koppelen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_ADDITION_UNLINK_ACCOUNT">
-			<Text>Weet je zeker dat je my2k wilt ontkoppelen? U kunt uw account beheren of het juridische en privacybeleid online bekijken op www.2k.com.</Text>
+			<Text>Weet je zeker dat je my2k wilt ontkoppelen? Je kunt je account beheren of het juridische en privacybeleid online bekijken op www.2k.com.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_MODE_ANONYMOUS">
 			<Text>offline</Text>

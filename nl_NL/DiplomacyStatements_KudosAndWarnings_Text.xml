@@ -11,7 +11,7 @@
 			<Text>Ik ben alleen geïnteresseerd in mensen die mijn tijd waard zijn. Jij bent duidelijk een van hen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_BARBAROSSA_ANY">
-			<Text>Ik beveel u op uw voorzichtigheid aan. Om die stadstaat te helpen, is de dood uit te nodigen.</Text>
+			<Text>Ik beveel je op je voorzichtigheid aan. Om die stadstaat te helpen, is de dood uit te nodigen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_GANDHI_ANY">
 			<Text>Er is geen schaamte bij afschrikking. Een wapen hebben is heel anders dan het daadwerkelijk gebruiken.</Text>
@@ -29,7 +29,7 @@
 			<Text>Je bouwt je rijk als de rijzende zon: krachtig en briljant.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_MVEMBA_ANY">
-			<Text>Ik verwelkom de woorden van uw profeten en priesters. We leren zoveel van hun goede werken.</Text>
+			<Text>Ik verwelkom de woorden van je profeten en priesters. We leren zoveel van hun goede werken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_PEDRO_ANY">
 			<Text>Stel je alle verbazingwekkende dingen voor die de briljante geesten van mijn land zullen volbrengen.</Text>
@@ -59,7 +59,7 @@
 			<Text>Het bereik van je rijk is zoals Jupiter over de hemel is. Goed gedaan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_VICTORIA_ANY">
-			<Text>Ik wil u hartelijk danken voor uw vriendelijke inspanningen op het continent dat wij delen.</Text>
+			<Text>Ik wil je hartelijk danken voor je vriendelijke inspanningen op het continent dat wij delen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_CATHERINE_DE_MEDICI_REASON_ANY">
 			<Text>(Je bent sterk in diplomatieke zichtbaarheid en spionnen)</Text>
@@ -89,7 +89,7 @@
 			<Text>(Je hebt een religie opgericht en naar Kongo gebracht)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_PEDRO_REASON_ANY">
-			<Text>(Je dreigt niet om meer geweldige mensen te krijgen)</Text>
+			<Text>(Je dreigt niet om meer Belangrijke Personen te krijgen)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_PERICLES_REASON_ANY">
 			<Text>(Je concurreert niet over stadstaten)</Text>
@@ -122,19 +122,19 @@
 			<Text>Kudos - Reason Unknown</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_CULTURE">
-			<Text>Ik ben onder de indruk van de unieke cultuur die uw mensen ontwikkelen.</Text>
+			<Text>Ik ben onder de indruk van de unieke cultuur die je mensen ontwikkelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_HAPPINESS">
-			<Text>Ik hoor praten dat uw mensen uw regel willen vieren. Goed gedaan om ze gelukkig te houden.</Text>
+			<Text>Ik hoor praten dat je mensen je regel willen vieren. Goed gedaan om ze gelukkig te houden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_INCOME">
 			<Text>Je schatkist vult behoorlijk goed. Het is altijd fijn om zo'n sterk inkomen te hebben, toch?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_INDUSTRY">
-			<Text>Ik sluit mijn hartelijke felicitaties aan voor de productiviteit van uw mensen.</Text>
+			<Text>Ik sluit mijn hartelijke felicitaties aan voor de productiviteit van je mensen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_MODIFIER_NOT_COMPETING_MINORS">
-			<Text>We zijn echte vrienden met de kleinere beschavingen. We stellen het op prijs dat u dit feit erkent.</Text>
+			<Text>We zijn echte vrienden met de kleinere beschavingen. We stellen het op prijs dat je dit feit erkent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_POPULATION">
 			<Text>Het aantal mensen in jouw rijk is echt indrukwekkend.</Text>
@@ -155,10 +155,10 @@
 			<Text>Het maakt me blij dat je het wondergebouw aan ons overlaat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_PROTECT_CITY_STATES">
-			<Text>Uw bescherming van het bestaansrecht van een stadstaat is een voorbeeld voor de hele wereld om te volgen.</Text>
+			<Text>Je bescherming van het bestaansrecht van een stadstaat is een voorbeeld voor de hele wereld om te volgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_MED_PROTECT_CITY_STATES">
-			<Text>De sterke moet de zwakken beschermen. Het is goed om te zien dat u het daarmee eens bent.</Text>
+			<Text>De sterke moet de zwakken beschermen. Het is goed om te zien dat je het daarmee eens bent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_AIRPOWER">
 			<Text>Ik moet zeggen dat de kracht van je luchtmacht niet een is om mee te spotten. Erg fijn.</Text>
@@ -173,7 +173,7 @@
 			<Text>We hebben slechts één aarde gekregen en ik ben blij dat ik niet de enige ben die dat respecteert.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_EXPLOITATION">
-			<Text>De wereld is van ons voor het oprapen! En neem het, u hebt.</Text>
+			<Text>De wereld is van ons voor het oprapen! En neem het, je hebt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_SAME_GOVERNMENT">
 			<Text>Ik zie dat je een gelijkgestemd persoon bent en dat je je overheidspraktijken moet prijzen.</Text>
@@ -215,7 +215,7 @@
 			<Text>Je zeeën zijn onbeschermd, vriend. Al te gemakkelijk om te plunderen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_HOJO_ANY">
-			<Text>Het volgen van Bushido is het trainen van lichaam, geest en ziel ... maar waar kunnen uw mensen dat doen?</Text>
+			<Text>Het volgen van Bushido is het trainen van lichaam, geest en ziel ... maar waar kunnen je mensen dat doen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_MVEMBA_ANY">
 			<Text>Ik kan alleen maar aannemen dat je tegenzin om je religie te verspreiden voortkomt uit een gebrek aan overtuiging.</Text>
@@ -230,7 +230,7 @@
 			<Text>Je mensen zijn uitgehongerd voor kennis en schoonheid, en toch negeer je wetenschap en kunst. Waarom?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_PHILIP_II_ANY">
-			<Text>In plaats van boetvaardig te zijn, bent u godslasterlijk. De wraak van God zal op je hoofd zijn.</Text>
+			<Text>In plaats van boetvaardig te zijn, ben je godslasterlijk. De wraak van God zal op je hoofd zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_EXIT_LEADER_QIN_ANY">
 			<Text>Wat heb je voor verwondering nodig als je naar de werken van het Middenrijk kunt kijken?</Text>
@@ -278,7 +278,7 @@
 			<Text>(Je hebt een religie gevestigd, maar niet naar Kongo gebracht.)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_PEDRO_REASON_ANY">
-			<Text>(Je hebt meer geweldige mensen geworven.)</Text>
+			<Text>(Je hebt meer Belangrijke Personen geworven.)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_PERICLES_REASON_ANY">
 			<Text>(Je concurreert over stadstaten.)</Text>
@@ -344,7 +344,7 @@
 			<Text>Realiseer je je niet dat wij als eerstaangewezenen worden beschouwd bij het construeren van wonderen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_HIGH_ATTACK_CITY_STATES">
-			<Text>Alleen lafaards valleen de kleine machten in de wereld aan. Je bent een waardeloos iemand.</Text>
+			<Text>Alleen lafaards vallen de kleine machten in de wereld aan. Je bent een waardeloos iemand.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_MED_ATACK_CITY_STATES">
 			<Text>Beschouw dit als een waarschuwing. Val niet nog eens kleine machten aan.</Text>
@@ -362,7 +362,7 @@
 			<Text>Ik moet je vertellen dat jouw vernietiging van onze aarde niet alleen jou, maar ook je buren beïnvloedt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_EXPLOITATION">
-			<Text>Overvloedige landen omringen u! Hoe kun je ze negeren?</Text>
+			<Text>Overvloedige landen omringen je! Hoe kun je ze negeren?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_DIFFERENT_GOVERNMENT">
 			<Text>Onze ideologische verschillen zijn slechts het begin. Ik kan de manier waarop jij je mensen regeert niet goedkeuren ...</Text>
@@ -371,7 +371,7 @@
 			<Text>Nucleaire wapens zijn de toekomst! Hoe kun je dat niet zien?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_LOW_FAITH">
-			<Text>Wat leidt je? Je kunt toch niet in niks geloven. Kom, laat uw mensen het licht zien!</Text>
+			<Text>Wat leidt je? Je kunt toch niet in niks geloven. Kom, laat je mensen het licht zien!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_HIGH_EXPLORATION">
 			<Text>Er valt nog zoveel te ontdekken en ik ben bang dat ik niemand kan volgen die mijn eigen ontdekkingsreizigers voorgaat.</Text>

@@ -26,7 +26,7 @@
 			<Text>[SIZE_16]Richt residente ambassade op[NEWLINE][SIZE_12]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_DENOUNCE">
-			<Text>Klaag aan</Text>
+			<Text>Veroordeel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_DECLARE_SURPRISE_WAR">
 			<Text>[SIZE_16]Verklaar verrassingsoorlog[NEWLINE][SIZE_12]</Text>
@@ -44,7 +44,7 @@
 			<Text>[SIZE_16]Verklaar heroveringsoorlog[NEWLINE][SIZE_12](Geen straf voor oorlogszucht bij inname jouw steden)[NEWLINE]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_DECLARE_PROTECTORATE_WAR">
-			<Text>[SIZE_16]Verklaar beschermingsoorlog[NEWLINE][SIZE_12](Geen straf voor oorlogszuchtd bij verdediging bondgenoot-stadstaat)[NEWLINE]</Text>
+			<Text>[SIZE_16]Verklaar beschermingsoorlog[NEWLINE][SIZE_12](Geen straf voor oorlogszucht bij verdediging bondgenoot-stadstaat)[NEWLINE]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_CHOICE_DECLARE_COLONIAL_WAR">
 			<Text>[SIZE_16]Verklaar koloniale oorlog[NEWLINE][SIZE_12]</Text>
@@ -116,7 +116,7 @@
 			<Text>Beloof mijn artefacten niet op te graven</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ACTION_FAILURE_REASON_FRIENDLY_TEAM_MEMBERS">
-			<Text>Kan geen oorlog verklaren: een teamlid is bevriend met of bondgenoot van een teamlid van de speler.</Text>
+			<Text>Niet in staat om {1_WarActionType}[NEWLINE]Een teamlid is bevriend met of bondgenoot van een teamlid van de speler.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CASUS_BELLI_COLONIAL_WAR_DESCRIPTION">
 			<Text>De doelmacht ligt 2 technologische tijdperken achter je.</Text>
@@ -134,7 +134,7 @@
 			<Text>De doelmacht heeft een van je steden veroverd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CASUS_BELLI_TERRITORIAL_WAR_DESCRIPTION">
-			<Text>Twee van de steden van de doelmacht bevinden zich binnen 10 tegels van de steden van 2 tegenstanders.</Text>
+			<Text>Twee van de steden van de doelmacht bevinden zich binnen 10 gebiedsdelen van de steden van 2 tegenstanders.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ACTION_FAILURE_REASON_CASUS_BELLI_NOT_MET">
 			<Text>Niet in staat om {1_WarActionType}[NEWLINE] [COLOR_RED] Je voldoet niet aan de voorwaarden voor deze Casus Belli. [ENDCOLOR][NEWLINE] [{2_CasusBelliDescription}]</Text>
@@ -146,7 +146,7 @@
 			<Text>Niet in staat om {1_WarActionType}[NEWLINE] Je moet wachten op {2_Turns} beurten na het afwijzen (beschikbaar in {3_Remaining} beurten).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ACTION_FAILURE_REASON_INSUFFICIENT_GOLD">
-			<Text>Niet in staat om {1_ActionType}[NEWLINE] Je hebt {2_GoudRequirement} [ICON_Gold] Gold nodig.</Text>
+			<Text>Niet in staat om {1_ActionType}[NEWLINE] Je hebt {2_GoldRequirement} [ICON_Gold] goud nodig.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ACTION_FAILURE_REASON_NO_DENOUNCEMENT">
 			<Text>Niet in staat om {1_WarActionType}[NEWLINE] Je hebt deze speler niet veroordeeld.</Text>

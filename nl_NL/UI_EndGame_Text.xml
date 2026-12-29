@@ -26,7 +26,7 @@
 			<Text>CHAT</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_NUMBERING_FORMAT">
-			<Text>1_number {}.</Text>
+			<Text>{1_number}.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_POP_SCORE">
 			<Text>partituur</Text>
@@ -35,7 +35,7 @@
 			<Text>Naam van de leider</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_STATEMENT">
-			<Text>U heeft het niveau van {1_LeaderName} bereikt</Text>
+			<Text>Je hebt het niveau van {1_LeaderName} bereikt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_1_NAME">
 			<Text>Augustus Caesar</Text>
@@ -155,7 +155,7 @@
 			<Text>Mary Tudor I</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_20_QUOTE">
-			<Text>In U, o Heer, is mijn vertrouwen; laat mij nooit beschaamd worden: als God voor ons is, wie kan tegen ons zijn?</Text>
+			<Text>In Je, o Heer, is mijn vertrouwen; laat mij nooit beschaamd worden: als God voor ons is, wie kan tegen ons zijn?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UI_ENDGAME_RANKING_LEADER_21_NAME">
 			<Text>Dan Quayle</Text>
