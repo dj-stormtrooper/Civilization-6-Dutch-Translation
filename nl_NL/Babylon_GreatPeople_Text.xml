@@ -125,7 +125,7 @@
       <Text>Neemt deze stadstaat op in je rijk.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_GREATPERSON_IGNORE_CLOSED_BORDERS">
-      <Text>Dit Belangrijk Persoon negeert gesloten grenzen.</Text>
+      <Text>Deze Belangrijke Persoon negeert gesloten grenzen.</Text>
     </Replace>
   </LocalizedText>
 </GameData>

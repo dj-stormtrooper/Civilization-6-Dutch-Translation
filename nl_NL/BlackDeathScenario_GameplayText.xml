@@ -77,7 +77,7 @@
       <Text>Ommuurde wijk</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DISTRICT_WALLED_QUARTER_DESCRIPTION">
-      <Text>15% kans om elke beurt pestdoden te voorkomen.</Text>
+      <Text>Elke beurt 15% kans om pestdoden te voorkomen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DISTRICT_THEATER_CULTURE">
       <Text>+{1_num} [ICON_Culture] cultuur van het aangrenzende Theaterplein.</Text>
@@ -101,7 +101,7 @@
       <Text>Verkort de duur van de pest in deze stad met 2 beurten (tot minimaal 1).</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BUILDING_SCENARIO_SEWER_DESCRIPTION">
-      <Text>20% kans om elke beurt pestdoden te voorkomen.</Text>
+      <Text>Elke beurt 20% kans om pestdoden te voorkomen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BUILDING_PLAGUE_HOSPITAL_NAME">
       <Text>Pesthuis</Text>
@@ -422,7 +422,7 @@
       <Text>Rijke landeigenaren wijten de dodelijke ziekte aan het miasma, de rottende dampen die in de volle steden hangen. Ze vluchten massaal naar hun landgoederen, nemen hun gevolg mee en laten de straten over aan armen en daklozen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_NOBILITY_FLEES_EFFECT">
-      <Text>Angst drijft een deel van de bevolking naar je steden toe en een ander deel eruit weg. Met nieuw beleid kies je welke groep je steunt.</Text>
+      <Text>Angst drijft een deel van de bevolking naar je steden toe en jaagt een ander deel juist weg. Met nieuw beleid kies je welke groep je steunt.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_POPUP_SCENARIO_FALSE_CURES_TITLE">
       <Text>Valse remedies, loze beloften</Text>

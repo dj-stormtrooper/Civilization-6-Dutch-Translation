@@ -152,7 +152,7 @@
       <Text>Ik doorzie je plannen en intriges en wil er niets mee te maken hebben.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_NADER_SHAH_ANY">
-      <Text>Je delegatie is teruggekeerd, verblind door juwelen en verdoofd door het gebrul van onze militaire formaties.</Text>
+      <Text>Je delegatie is teruggekeerd, verblind door juwelen en doof van het gebrul van onze militaire formaties.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_NADER_SHAH_ANY">
       <Text>Mij rijkdommen sturen is water naar de oceaan dragen. Verwacht je dat de oceaan onder de indruk is?</Text>

@@ -86,7 +86,7 @@
       <Text>Frankische</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_FRANKISH_DESCRIPTION">
-      <Text>Het wonder Mont Saint-Michel staat in Rouen.</Text>
+      <Text>Het wonder Mont St. Michel staat in Rouen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_SCENARIO_MOORISH_NAME">
       <Text>Moorse</Text>
@@ -104,16 +104,16 @@
       <Text>Noordzeerijk</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_EXTRA_MILITARY_SLOT_DESCRIPTION">
-      <Text>Heeft een extra militaire beleidsplaats. Kan de kolonist, het Vikinglangschip, missionarissen en de haven bouwen.</Text>
+      <Text>Heeft een extra militaire beleidsplaats. Kan de kolonist, het Vikingschip, missionarissen en de haven bouwen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_FASTER_SHIPS_DESCRIPTION">
-      <Text>Marine-eenheden hebben +2 verplaatsing. Kan de kolonist, het Vikinglangschip, missionarissen en de haven bouwen.</Text>
+      <Text>Zeevarende eenheden hebben +2 verplaatsing. Kan de kolonist, het Vikingschip, missionarissen en de haven bouwen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_EXTRA_ECONOMIC_SLOT_NAME">
       <Text>Schatkoning</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_EXTRA_ECONOMIC_SLOT_DESCRIPTION">
-      <Text>Heeft een extra economische beleidsplaats. Kan de kolonist, het Vikinglangschip, missionarissen en de haven bouwen.</Text>
+      <Text>Heeft een extra economische beleidsplaats. Kan de kolonist, het Vikingschip, missionarissen en de haven bouwen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_PIOUS_NAME">
       <Text>Vroom</Text>
@@ -155,7 +155,7 @@
       <Text>Unieke Byzantijnse eenheid. Eerste zeevarende afstandseenheid.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DISTRICT_SCENARIO_HARBOR_DESCRIPTION">
-      <Text>Een wijk die uniek is voor de Vikingen, voor maritieme activiteiten in je stad. Heft ook de straf op [ICON_Movement] verplaatsing op bij het in- en ontschepen van en naar dit gebiedsdeel. Moet op kust of meer naast land worden gebouwd.[NEWLINE][NEWLINE]+1 capaciteit voor [ICON_TradeRoute] handelsroutes, als deze stad nog geen Commercieel centrum heeft. [NEWLINE][NEWLINE]Nabijheid: standaardbonus op [ICON_Gold] goud voor elke aangrenzende hulpbron aan de kust. Kleine bonus op [ICON_Gold] goud voor aangrenzende wijken.</Text>
+      <Text>Een wijk die uniek is voor de Vikingen, voor maritieme activiteiten in je stad. Heft ook de [ICON_Movement] verplaatsingsstraf op bij het in- en ontschepen van en naar dit gebiedsdeel. Moet op kust of meer naast land worden gebouwd.[NEWLINE][NEWLINE]+1 capaciteit voor [ICON_TradeRoute] handelsroutes, als deze stad nog geen Commercieel centrum heeft. [NEWLINE][NEWLINE]Nabijheid: standaardbonus op [ICON_Gold] goud voor elke aangrenzende hulpbron aan de kust. Kleine bonus op [ICON_Gold] goud voor aangrenzende wijken.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SCENARIO_ALCAZAR_NAME">
       <Text>Alcázar</Text>

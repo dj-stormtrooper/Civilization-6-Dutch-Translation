@@ -8,7 +8,7 @@
       <Text>Strijd tussen twee spelers langs de Nijl, Egypte tegen Nubië. Duurt maximaal 125 beurten.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_DESCRIPTION">
-      <Text>Het volk van de Nijl beschouwt het getal 7 als een groot geluksgetal.[NEWLINE][NEWLINE]Het is zowel een symbool van perfectie …[NEWLINE][NEWLINE]… als een teken van voltooiing.[NEWLINE][NEWLINE]Zo zal het zijn: de speler die 7 tempels voor Amon voltooit voordat de tijd om is (125 beurten), verdient de gunst van die god en zegeviert in deze strijd tussen de rivalen van de Nijl.[NEWLINE][NEWLINE][NEWLINE]SPECIALE REGELS:[NEWLINE]— Egypte en Nubië mogen elkaar pas vanaf beurt 20 de oorlog verklaren.[NEWLINE]— Een eenmaal verklaarde oorlog kan niet worden beëindigd.[NEWLINE]— Gebouwen in de Heilige Plaats kunnen alleen met [ICON_Faith] geloof worden gekocht.</Text>
+      <Text>Het volk van de Nijl beschouwt het getal 7 als een groot geluksgetal.[NEWLINE][NEWLINE]Het is zowel een symbool van perfectie …[NEWLINE][NEWLINE]… als een teken van voltooiing.[NEWLINE][NEWLINE]Zo zal het zijn: de speler die 7 tempels van Amon voltooit voordat de tijd om is (125 beurten), verdient de gunst van die god en zegeviert in deze strijd tussen de rivalen van de Nijl.[NEWLINE][NEWLINE][NEWLINE]SPECIALE REGELS:[NEWLINE]— Egypte en Nubië mogen elkaar pas vanaf beurt 20 de oorlog verklaren.[NEWLINE]— Een eenmaal verklaarde oorlog kan niet worden beëindigd.[NEWLINE]— Gebouwen in de Heilige Plaats kunnen alleen met [ICON_Faith] geloof worden gekocht.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_NUBIA_SCENARIO_MAP_NAME">
       <Text>Kaart van Nubië</Text>

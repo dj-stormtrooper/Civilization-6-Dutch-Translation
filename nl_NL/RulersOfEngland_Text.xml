@@ -110,7 +110,7 @@
       <Text>Haralds saga</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_AGENDA_SAGA_DESCRIPTION">
-      <Text>Legt de nadruk op protectoraatsoorlogen. Bewondert beschavingen die protectoraatsoorlogen beginnen. Houdt niet van beschavingen die stadstaten aanvallen.</Text>
+      <Text>Legt de nadruk op beschermingsoorlogen. Bewondert beschavingen die beschermingsoorlogen beginnen. Houdt niet van beschavingen die stadstaten aanvallen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_HARALD_ALT_ANY">
       <Text>{LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_HARDRADA_ANY}</Text>

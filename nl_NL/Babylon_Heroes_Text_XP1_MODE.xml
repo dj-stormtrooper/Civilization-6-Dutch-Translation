@@ -59,7 +59,7 @@
       <Text>Een held is teruggekeerd om onze beschaving te dienen!</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_MOMENT_HERO_RECALLED_INSTANCE_DESCRIPTION">
-      <Text>De held {HeroClassName} {HeroClassName: plural 1?heeft; other?hebben;} gehoor gegeven aan de roep van het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} en dient het opnieuw.</Text>
+      <Text>{HeroClassName} {HeroClassName: plural 1?heeft; other?hebben;} gehoor gegeven aan de roep van het volk van {LOC_GRAMMAR_CIVNAME &lt;&lt; {ActingPlayerCivName}} om het opnieuw te dienen.</Text>
     </Replace>
   </LocalizedText>
 </GameData>

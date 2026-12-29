@@ -113,7 +113,7 @@
       <Text>Orléans</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CITY_NAME_CHARTES">
-      <Text>Chartes</Text>
+      <Text>Chartres</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CITY_NAME_KOLN">
       <Text>Keulen</Text>

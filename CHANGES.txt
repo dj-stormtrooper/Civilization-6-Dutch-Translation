@@ -162,8 +162,9 @@ translation (only names and clear errors were corrected there). Leader names are
 partly English. Most promotion and belief names and many quotes are still English.
 
 Added, in new files named after the DLC (6,911 entries): all game-screen text that was
-still missing from every DLC other than Gathering Storm. New text by one translator, not
-yet read by a second one.
+still missing from every DLC other than Gathering Storm. Other readers then compared it
+with the English text (city and citizen names were only spot-checked); 146 entries
+were corrected.
 - Civilizations and leaders: Australia, Persia and Macedon, Nubia, Khmer and Indonesia,
   the Catherine de Medici and Teddy Roosevelt persona packs, Maya and Gran Colombia,
   Ethiopia, Byzantium and Gaul, Babylon, Vietnam and Kublai Khan, Portugal, Julius Caesar,

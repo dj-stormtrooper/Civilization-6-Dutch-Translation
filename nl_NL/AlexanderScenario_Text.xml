@@ -113,7 +113,7 @@
       <Text>Ontvang een gratis eenheid als je een stad met een Paleis of wonder inneemt terwijl Alexander binnen één gebiedsdeel is, en wel als volgt:</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_ALEXANDER_SCENARIO_WORLD_RANKING_5">
-      <Text>[NEWLINE][ICON_Bullet]Athene: 2 hoplieten[NEWLINE][ICON_Bullet]Babylon: 1 boogschutter[NEWLINE][ICON_Bullet]Halicarnassus: 1 galei[NEWLINE][ICON_Bullet]Marakanda: 1 Scytheense bereden boogschutter[NEWLINE][ICON_Bullet]Memphis: 1 Maryannu wagenboogschutter[NEWLINE][ICON_Bullet]Parsa: 2 Onsterfelijken[NEWLINE][ICON_Bullet]Patala: 1 varu</Text>
+      <Text>[NEWLINE][ICON_Bullet]Athene: 2 hoplieten[NEWLINE][ICON_Bullet]Babylon: 1 boogschutter[NEWLINE][ICON_Bullet]Halicarnassus: 1 galei[NEWLINE][ICON_Bullet]Marakanda: 1 Scythische bereden boogschutter[NEWLINE][ICON_Bullet]Memphis: 1 Maryannu wagenboogschutter[NEWLINE][ICON_Bullet]Parsa: 2 Onsterfelijken[NEWLINE][ICON_Bullet]Patala: 1 varu</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_ALEXANDER_SCENARIO_WORLD_RANKING_6">
       <Text>Nog te veroveren steden: {1_Cities}</Text>

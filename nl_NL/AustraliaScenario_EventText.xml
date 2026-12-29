@@ -527,7 +527,7 @@
       <Text>Misschien hadden ze gelijk. Perspectief is iets vreemds in de outback.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_10">
-      <Text>Jammer dat het op het lijk van een mislukte ontdekkingsreiziger lag.</Text>
+      <Text>Jammer dat hij op het lijk van een mislukte ontdekkingsreiziger lag.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_11">
       <Text>We konden onze groep splitsen om meer terrein te bestrijken.</Text>
@@ -632,7 +632,7 @@
       <Text>Voor de middag al twee keer het pad van gisteren gekruist. Moreel laag.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_JOURNAL_5">
-      <Text>De dichtstbijzijnde veehouderij heeft er straks veedrijvers bij.</Text>
+      <Text>Het dichtstbijzijnde outbackstation heeft er straks veedrijvers bij.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_JOURNAL_6">
       <Text>Waterzakken en buiken tot barstens toe gevuld. Moreel hoog.</Text>

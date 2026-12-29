@@ -38,13 +38,13 @@
       <Text>Païtiti</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_FEATURE_PAITITI_DESCRIPTION">
-      <Text>Ondoordringbaar natuurlijk wonder van drie gebiedsdelen. Geeft +3 [ICON_Gold] goud en +2 [ICON_Culture] cultuur aan aangrenzende gebiedsdelen. De stad die het gebiedsdeel bezit, krijgt +4 [ICON_Gold] goud voor uitgaande internationale [ICON_TradeRoute] handelsroutes.</Text>
+      <Text>Onbegaanbaar natuurlijk wonder van drie gebiedsdelen. Geeft +3 [ICON_Gold] goud en +2 [ICON_Culture] cultuur aan aangrenzende gebiedsdelen. De stad die het gebiedsdeel bezit, krijgt +4 [ICON_Gold] goud voor uitgaande internationale [ICON_TradeRoute] handelsroutes.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_HACIENDA_NAME">
       <Text>Hacienda</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_HACIENDA_DESCRIPTION">
-      <Text>Geeft de bouwer de mogelijkheid een hacienda te bouwen, uniek voor Groot-Colombia.[NEWLINE][NEWLINE]+2 [ICON_GOLD] goud, +1 [ICON_PRODUCTION] productie en +0,5 [Icon_Housing] huisvesting. +1 [ICON_Food] voedsel voor elke twee aangrenzende plantages (met Vervangbare delen voor elke plantage). Plantages en hacienda's krijgen +1 [ICON_Production] productie voor elke twee aangrenzende hacienda's (met Snelle ontplooiing voor elke hacienda). Kan alleen op vlakte, vlakteheuvels, grasland en graslandheuvels worden gebouwd.</Text>
+      <Text>Geeft de bouwer de mogelijkheid een hacienda te bouwen, uniek voor Groot-Colombia.[NEWLINE][NEWLINE]+2 [ICON_GOLD] goud, +1 [ICON_PRODUCTION] productie en +0,5 [Icon_Housing] huisvesting. +1 [ICON_Food] voedsel voor elke twee aangrenzende plantages (met Verwisselbare onderdelen voor elke plantage). Plantages en hacienda's krijgen +1 [ICON_Production] productie voor elke twee aangrenzende hacienda's (met Snelle ontplooiing voor elke hacienda). Kan alleen op vlakte, vlakteheuvels, grasland en graslandheuvels worden gebouwd.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LEADER_SIMON_BOLIVAR_NAME">
       <Text>Simón Bolívar</Text>
@@ -92,7 +92,7 @@
       <Text>Vrouwe Zes Hemel</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_LADY_SIX_SKY">
-      <Text>Vrouwe Zes Hemel, grote strijdende moeder van Dos Pilas en Wak Kab'nal, leid je volk naar een nieuwe dynastie. Laat je invloed ver reiken, zodat je je vijanden dichtbij en ver weg kunt veroveren. De goden zullen je leiden, en jij leidt op jouw beurt je trouwe burgers naar de overwinning.</Text>
+      <Text>Vrouwe Zes Hemel, grote strijdende moeder van Dos Pilas en Wak Kab'nal, leid je volk naar een nieuwe dynastie. Laat je invloed ver reiken, zodat je je vijanden dichtbij en ver weg kunt overwinnen. De goden zullen je leiden, en jij leidt op jouw beurt je trouwe burgers naar de overwinning.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_ABILITY_MUTAL_COMBAT_STRENGTH_NEAR_CAPITAL_NAME">
       <Text>Mutal</Text>
