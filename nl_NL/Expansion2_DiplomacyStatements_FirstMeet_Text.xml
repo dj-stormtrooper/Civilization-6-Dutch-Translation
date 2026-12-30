@@ -5,10 +5,10 @@
 			<Text>Ik, Dido, koningin en moeder van Carthago, begroet je namens de Feniciërs.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_ELEANOR_ENGLAND_ANY">
-			<Text>Welkom aan het hof van Eleanor, hertogin van Aquitanië, koningin-gemalin van Frankrijk en Engeland, rechter over de liefde. Wat voor nieuws breng je?</Text>
+			<Text>Welkom aan het hof van Eleonora, hertogin van Aquitanië, koningin-gemalin van Frankrijk en Engeland, rechter over de liefde. Wat voor nieuws breng je?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_ELEANOR_FRANCE_ANY">
-			<Text>Welkom aan het hof van Eleanor, hertogin van Aquitanië, koningin-gemalin van Frankrijk en Engeland, rechter over de liefde. Wat voor nieuws breng je?</Text>
+			<Text>Welkom aan het hof van Eleonora, hertogin van Aquitanië, koningin-gemalin van Frankrijk en Engeland, rechter over de liefde. Wat voor nieuws breng je?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_KRISTINA_ANY">
 			<Text>Ik ben Kristina, koningin van Zweden, beschermvrouwe van kunst en letteren. Begroet ik een medeliefhebber van de geleerdheid?</Text>

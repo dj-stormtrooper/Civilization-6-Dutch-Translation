@@ -260,10 +260,10 @@
 			<Text>Als je een [ICON_TradeRoute] handelsroute begint, ontstaat er direct een [ICON_TradingPost] handelspost in de stad van bestemming. Krijg een extra niveau [ICON_VisLimited] diplomatieke zichtbaarheid als je een [ICON_TradingPost] handelspost hebt in een stad van een beschaving. Alle Mongoolse eenheden krijgen het dubbele van de gebruikelijke [ICON_Strength] gevechtsbonus voor een hoger niveau [ICON_VisLimited] diplomatieke zichtbaarheid dan de tegenstander.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_GENGHIS_KHAN_NAME">
-			<Text>Genghis Khan</Text>
+			<Text>Dzjengis Khan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_GENGHIS_KHAN_TITLE">
-			<Text>Genghis Khan</Text>
+			<Text>Dzjengis Khan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_GENGHIS_KHAN_ABILITY_NAME">
 			<Text>Mongoolse Horde</Text>

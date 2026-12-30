@@ -98,7 +98,7 @@
       <Text>Ik zie hier het voordeel van in.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_ABILITY_NADER_SHAH_COMBAT_DESCRIPTION">
-      <Text>+5 [ICON_Strength] gevechtskracht bij een aanval op eenheden met volle gezondheid. (Nader Shah)</Text>
+      <Text>+5 [ICON_Strength] gevechtskracht bij een aanval op eenheden met volle gezondheid. (Nadir Sjah)</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_AGENDA_PREFER_LANDPOWER_NAME">
       <Text>Jazayerchi</Text>
@@ -113,13 +113,13 @@
       <Text>(Je leger heeft te weinig landeenheden.)</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_LANDPOWER_LEADING">
-      <Text>Nader Shah is blij met je grote staande leger</Text>
+      <Text>Nadir Sjah is blij met je grote staande leger</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_LANDPOWER_LAGGING">
-      <Text>Nader Shah is ontevreden dat je geen groot staand leger hebt</Text>
+      <Text>Nadir Sjah is ontevreden dat je geen groot staand leger hebt</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_NADER_SHAH_ANY">
-      <Text>Opnieuw doet hoefgetrappel de vlakte beven, en de wereld houdt haar adem in bij de naam Nader Shah.</Text>
+      <Text>Opnieuw doet hoefgetrappel de vlakte beven, en de wereld houdt haar adem in bij de naam Nadir Sjah.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_NADER_SHAH_ANY">
       <Text>Ik verlang naar deze oorlog.</Text>

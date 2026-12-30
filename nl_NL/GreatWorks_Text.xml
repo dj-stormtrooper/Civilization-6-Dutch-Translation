@@ -236,7 +236,7 @@
 			<Text>Three Sisters Playing Chess</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_ANGUISSOLA_2_NAME">
-			<Text>Philip II of Spain</Text>
+			<Text>Filips II van Spanje</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_ANGUISSOLA_3_NAME">
 			<Text>A Monk</Text>
@@ -290,7 +290,7 @@
 			<Text>Portrait of Pierre Etienne Falconet</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_COLLOT_2_NAME">
-			<Text>Portrait of Catherine II</Text>
+			<Text>Portrait of Catharina II</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_COLLOT_3_NAME">
 			<Text>Portrait of Marie Cathcart</Text>

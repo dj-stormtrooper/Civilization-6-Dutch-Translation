@@ -5,10 +5,10 @@
 			<Text>een vertegenwoordiger</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_BARBAROSSA_NAME">
-			<Text>Frederick Barbarossa</Text>
+			<Text>Frederik Barbarossa</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_CATHERINE_DE_MEDICI_NAME">
-			<Text>Catherine de Medici</Text>
+			<Text>Catharina de' Medici</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_CLEOPATRA_NAME">
 			<Text>Cleopatra</Text>
@@ -41,7 +41,7 @@
 			<Text>Peter</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_PHILIP_II_NAME">
-			<Text>Philip II</Text>
+			<Text>Filips II</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_QIN_NAME">
 			<Text>Qin Shi Huang</Text>
@@ -53,7 +53,7 @@
 			<Text>Tomyris</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAJAN_NAME">
-			<Text>Trajan</Text>
+			<Text>Trajanus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_T_ROOSEVELT_NAME">
 			<Text>Teddy Roosevelt</Text>
@@ -599,7 +599,7 @@
 			<Text>De eerste keizer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_FLYING_SQUADRON_NAME">
-			<Text>Het vliegende eskader van Catherine</Text>
+			<Text>Het vliegende eskader van Catharina</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_TRAJANS_COLUMN_NAME">
 			<Text>Zuil van Trajanus</Text>

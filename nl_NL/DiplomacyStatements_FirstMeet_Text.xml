@@ -5,13 +5,13 @@
 			<Text>Ik ben Mvemba a Nzinga en ik groet je als een vriend. Ik zie dat je door God gezegend bent. Ben je hier om je verlichting te delen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_CATHERINE_DE_MEDICI_ANY">
-			<Text>Ik ben Catherine, koningin-moeder van Frankrijk, en ik heet je welkom in mijn rijk. Ik verheug me er zo op alles over je te weten te komen.</Text>
+			<Text>Ik ben Catharina, koningin-moeder van Frankrijk, en ik heet je welkom in mijn rijk. Ik verheug me er zo op alles over je te weten te komen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_CLEOPATRA_ANY">
 			<Text>Ik ben de herboren Isis, ik ben de levende Nijl. Ik ben Cleopatra, en een bondgenoot, als je het waard bent.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_BARBAROSSA_ANY">
-			<Text>Gegroet. Ik ben Frederick, keizer van het Heilige Roomse Rijk, koning van Duitsland, Italië, Bourgondië en nog veel meer. Ik neem aan dat je je landen regeert zoals ik: met macht.</Text>
+			<Text>Gegroet. Ik ben Frederik, keizer van het Heilige Roomse Rijk, koning van Duitsland, Italië, Bourgondië en nog veel meer. Ik neem aan dat je je landen regeert zoals ik: met macht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_GANDHI_ANY">
 			<Text>Hallo, ik ben Mohandas Gandhi. Mijn volk noemt me Bapu, maar noem mij alsjeblieft vriend.</Text>
@@ -53,7 +53,7 @@
 			<Text>Laat dit duidelijk zijn tussen ons: verraad vergeld ik met bloed! Maar als je een ware vriend bent, zal er vrede zijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_TRAJAN_ANY">
-			<Text>Gegroet, vreemdeling. Ik ben imperator caesar Trajan van het wijdvertakte Rome. Wie ben jij en welke landen kun jij de jouwe noemen?</Text>
+			<Text>Gegroet, vreemdeling. Ik ben imperator caesar Trajanus van het wijdvertakte Rome. Wie ben jij en welke landen kun jij de jouwe noemen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_VICTORIA_ANY">
 			<Text>Gegroet. Wij zijn, bij de gratie Gods, Victoria, koningin van het Verenigd Koninkrijk van Groot-Brittannië en Ierland. En binnenkort, durf ik te zeggen, van het hele wereldrijk.</Text>
