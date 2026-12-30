@@ -17,7 +17,7 @@
 			<Text>Een wijk op een overstromingsvlakte die het leven langs deze rivier aangenamer maakt. Voorkomt schade door overstroming van deze rivier (maar de opbrengst van overstromingen daalt met 50%). Voorkomt [ICON_Food] voedselverlies bij droogte. Per overstromingsvlakte van een rivier kan er maar één worden gebouwd (door de speler die hem het eerst voltooit) en de rivier moet langs minstens twee zijden van het gebiedsdeel van de dam lopen. Militair ingenieurs kunnen een bouwactie gebruiken om 20% van de productie van een dam te voltooien.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_SPACEPORT_DESCRIPTION_XP2">
-			<Text>Een wijk die nodig is om de projecten voor de wetenschapsoverwinning te bouwen. Dat zijn {LOC_PROJECT_LAUNCH_EARTH_SATELLITE_NAME}, {LOC_PROJECT_LAUNCH_MOON_LANDING_NAME}, {LOC_PROJECT_LAUNCH_MARS_BASE_NAME} en {LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_NAME}. Kan niet op heuvels worden gebouwd.</Text>
+			<Text>Een wijk die nodig is om de projecten voor de wetenschappelijke overwinning te bouwen. Dat zijn {LOC_PROJECT_LAUNCH_EARTH_SATELLITE_NAME}, {LOC_PROJECT_LAUNCH_MOON_LANDING_NAME}, {LOC_PROJECT_LAUNCH_MARS_BASE_NAME} en {LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_NAME}. Kan niet op heuvels worden gebouwd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_DESERT_HILLS_FAITH">
 			<Text>+{1_num} [ICON_Faith] geloof van {1_Num : plural 1?het aangrenzende gebiedsdeel; other?de aangrenzende gebiedsdelen;} met woestijnheuvels.</Text>
@@ -131,10 +131,10 @@
 			<Text>Lanceer Marskolonie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_MARS_BASE_DESCRIPTION">
-			<Text>Ruimtewedloopproject dat een kleine basis voor mensen op het oppervlak van Mars sticht. De derde stap naar de wetenschapsoverwinning.</Text>
+			<Text>Ruimtewedloopproject dat een kleine basis voor mensen op het oppervlak van Mars sticht. De derde stap naar de wetenschappelijke overwinning.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_MARS_BASE_POPUP">
-			<Text>Je hebt een kolonie op Mars gesticht! Dit is de derde stap naar de wetenschapsoverwinning.</Text>
+			<Text>Je hebt een kolonie op Mars gesticht! Dit is de derde stap naar de wetenschappelijke overwinning.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_NAME">
 			<Text>Lanceer exoplaneetexpeditie</Text>
@@ -143,10 +143,10 @@
 			<Text>Exoplaneetexpeditie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_DESCRIPTION">
-			<Text>Ruimtewedloopproject dat met 1 lichtjaar per beurt door de verre ruimte reist om de mensheid naar een ander planetenstelsel te brengen. Levert bij aankomst de wetenschapsoverwinning op. Kan door andere projecten worden versneld.</Text>
+			<Text>Ruimtewedloopproject dat met 1 lichtjaar per beurt door de verre ruimte reist om de mensheid naar een ander planetenstelsel te brengen. Levert bij aankomst de wetenschappelijke overwinning op. Kan door andere projecten worden versneld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_POPUP">
-			<Text>Je zaadschip is onderweg naar een ander planetenstelsel! Levert bij aankomst de wetenschapsoverwinning op. Reist 1 lichtjaar per beurt en kan door andere projecten worden versneld.</Text>
+			<Text>Je zaadschip is onderweg naar een ander planetenstelsel! Levert bij aankomst de wetenschappelijke overwinning op. Reist 1 lichtjaar per beurt en kan door andere projecten worden versneld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_ORBITAL_LASER_NAME">
 			<Text>Lanceer Lagrange-laserstation</Text>
@@ -155,10 +155,10 @@
 			<Text>Lagrange-laserstation</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_ORBITAL_LASER_DESCRIPTION">
-			<Text>Vereist 30 [ICON_RESOURCE_ALUMINUM] aluminium om met de bouw te beginnen. Ruimtewedloopproject dat je exoplaneetexpeditie +1 lichtjaar per beurt sneller maakt, zodat je wetenschapsoverwinning dichterbij komt.</Text>
+			<Text>Vereist 30 [ICON_RESOURCE_ALUMINUM] aluminium om met de bouw te beginnen. Ruimtewedloopproject dat je exoplaneetexpeditie +1 lichtjaar per beurt sneller maakt, zodat je wetenschappelijke overwinning dichterbij komt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_ORBITAL_LASER_POPUP">
-			<Text>Je hebt een Lagrange-laserstation in een baan gebracht. Je exoplaneetexpeditie gaat 1 lichtjaar per beurt sneller en je wetenschapsoverwinning komt dichterbij!</Text>
+			<Text>Je hebt een Lagrange-laserstation in een baan gebracht. Je exoplaneetexpeditie gaat 1 lichtjaar per beurt sneller en je wetenschappelijke overwinning komt dichterbij!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_TERRESTRIAL_LASER_NAME">
 			<Text>Bouw laserstation op aarde</Text>
@@ -167,10 +167,10 @@
 			<Text>Laserstation op aarde</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_TERRESTRIAL_LASER_DESCRIPTION">
-			<Text>Na voltooiing heeft deze stad 5 extra [ICON_Power] stroom nodig. Ruimtewedloopproject dat je exoplaneetexpeditie +1 lichtjaar per beurt sneller maakt zolang de stad van [ICON_Power] stroom wordt voorzien, zodat je wetenschapsoverwinning dichterbij komt.</Text>
+			<Text>Na voltooiing heeft deze stad 5 extra [ICON_Power] stroom nodig. Ruimtewedloopproject dat je exoplaneetexpeditie +1 lichtjaar per beurt sneller maakt zolang de stad van [ICON_Power] stroom wordt voorzien, zodat je wetenschappelijke overwinning dichterbij komt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_TERRESTRIAL_LASER_POPUP">
-			<Text>Je hebt in de ruimtehaven een laserstation op aarde gebouwd. Je exoplaneetexpeditie gaat 1 lichtjaar per beurt sneller en je wetenschapsoverwinning komt dichterbij!</Text>
+			<Text>Je hebt in de ruimtehaven een laserstation op aarde gebouwd. Je exoplaneetexpeditie gaat 1 lichtjaar per beurt sneller en je wetenschappelijke overwinning komt dichterbij!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_SEND_AID_NAME">
 			<Text>Stuur hulp</Text>

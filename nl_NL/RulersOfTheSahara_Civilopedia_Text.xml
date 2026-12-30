@@ -29,7 +29,7 @@
       <Text>Wie zegt dat wonderen hun eigen beloning zijn? Zo is het ook met Ramses, die veel [Icon_Culture] cultuur krijgt voor het voltooien van wonderen en een beetje voor gewone gebouwen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_RAMSES_CHAPTER_DETAILED_BODY">
-      <Text>Met een mooie start aan een rivier krijgt Egypte bonussen voor wonderen en wijken. Dankzij Ramses' vermogen Aboe Simbel zijn wonderen een geweldige bron van [Icon_Culture] cultuur: je krijgt 30% van de bouwkosten als [Icon_Culture] cultuur. De Sfinx geeft nog meer [Icon_Culture] cultuur als je die aangrenzend aan deze wonderen plaatst. De Maryannu wagenboogschutter beschermt Egypte terwijl het bouwt, op weg naar een cultuuroverwinning.</Text>
+      <Text>Met een mooie start aan een rivier krijgt Egypte bonussen voor wonderen en wijken. Dankzij Ramses' vermogen Aboe Simbel zijn wonderen een geweldige bron van [Icon_Culture] cultuur: je krijgt 30% van de bouwkosten als [Icon_Culture] cultuur. De Sfinx geeft nog meer [Icon_Culture] cultuur als je die aangrenzend aan deze wonderen plaatst. De Maryannu wagenboogschutter beschermt Egypte terwijl het bouwt, op weg naar een culturele overwinning.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUNDIATA_KEITA_TITLE">
       <Text>Sundiata Keita</Text>
@@ -65,7 +65,7 @@
       <Text>Sundiata Keita is niet zo rijk als zijn nakomeling, maar rijk genoeg om met Rusland te wedijveren om Grote Schrijvers.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUNDIATA_KEITA_CHAPTER_DETAILED_BODY">
-      <Text>Sundiata Keita is het best in twee dingen: [ICON_Gold] goud en [ICON_GreatWork_Writing] Grootse Werken van schrijfkunst. Mali's Liederen van de Jeli schaden zijn [ICON_Production] productie, maar leveren daar [ICON_Gold] goud voor terug. Nog meer [ICON_Gold] goud krijgt hij uit de nabijheidsbonussen van de Suguba en het [ICON_Gold] goud dat de Mandekalu-cavalerie krijgt voor gedode eenheden. Sundiata Keita kan Belangrijke Personen goedkoper kopen, een vermogen dat je het best voor Grote Schrijvers gebruikt. Zij kunnen nog krachtigere [ICON_GreatWork_Writing] Grootse Werken van schrijfkunst maken. De beste aankoop die Sundiata Keita kan doen is een cultuuroverwinning.</Text>
+      <Text>Sundiata Keita is het best in twee dingen: [ICON_Gold] goud en [ICON_GreatWork_Writing] Grootse Werken van schrijfkunst. Mali's Liederen van de Jeli schaden zijn [ICON_Production] productie, maar leveren daar [ICON_Gold] goud voor terug. Nog meer [ICON_Gold] goud krijgt hij uit de nabijheidsbonussen van de Suguba en het [ICON_Gold] goud dat de Mandekalu-cavalerie krijgt voor gedode eenheden. Sundiata Keita kan Belangrijke Personen goedkoper kopen, een vermogen dat je het best voor Grote Schrijvers gebruikt. Zij kunnen nog krachtigere [ICON_GreatWork_Writing] Grootse Werken van schrijfkunst maken. De beste aankoop die Sundiata Keita kan doen is een culturele overwinning.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CLEOPATRA_ALT_TITLE">
       <Text>Cleopatra (Ptolemaeïsch)</Text>
@@ -74,10 +74,10 @@
       <Text>Alle vreemde en vreselijke gebeurtenissen zijn welkom, maar troost verachten wij.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CLEOPATRA_ALT_CHAPTER_CAPSULE_BODY">
-      <Text>Als je de Ptolemeïsche Cleopatra speelt, stromen [ICON_FOOD] voedsel en [ICON_CULTURE] cultuur met de grote rivier de Nijl mee.</Text>
+      <Text>Als je de Ptolemaeïsche Cleopatra speelt, stromen [ICON_FOOD] voedsel en [ICON_CULTURE] cultuur met de grote rivier de Nijl mee.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CLEOPATRA_ALT_CHAPTER_DETAILED_BODY">
-      <Text>Sticht als Ptolemeïsche Cleopatra steden met veel rivieren en uiterwaarden. Als je je onder haar leiding met Egypte aan een rivier vestigt, heb je alles wat een beschaving nodig heeft om de tand des tijds te doorstaan: [ICON_Production] productie, [ICON_Culture] cultuur, [ICON_Food] voedsel en aantrekkingskracht. Het vermogen Iteru geeft deze steden aan rivieren ook [ICON_Production] productie en bescherming tegen overstromingen. Haar leidersvermogen geeft riviersteden [ICON_Culture] cultuur, aantrekkingskracht en [ICON_FOOD] voedsel. Nog meer [ICON_Culture] cultuur voor riviersteden krijg je als je het raadsel van de Sfinx oplost (door er een paar te bouwen, dus). Cleopatra richt zich vooral op een cultuuroverwinning, met [ICON_Culture] cultuur van de Sfinx en haar leidersvermogen.</Text>
+      <Text>Sticht als Ptolemaeïsche Cleopatra steden op plekken met veel rivieren en overstromingsvlakten. Als je je onder haar leiding met Egypte aan een rivier vestigt, heb je alles wat een beschaving nodig heeft om de tand des tijds te doorstaan: [ICON_Production] productie, [ICON_Culture] cultuur, [ICON_Food] voedsel en aantrekkingskracht. Het vermogen Iteru geeft deze steden aan rivieren ook [ICON_Production] productie en bescherming tegen overstromingen. Haar leidersvermogen geeft riviersteden [ICON_Culture] cultuur, aantrekkingskracht en [ICON_FOOD] voedsel. Nog meer [ICON_Culture] cultuur voor riviersteden krijg je als je het raadsel van de Sfinx oplost (door er een paar te bouwen, dus). Cleopatra richt zich vooral op een culturele overwinning, met [ICON_Culture] cultuur van de Sfinx en haar leidersvermogen.</Text>
     </Replace>
   </LocalizedText>
 </GameData>

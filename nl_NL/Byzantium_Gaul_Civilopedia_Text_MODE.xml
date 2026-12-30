@@ -26,13 +26,13 @@
       <Text>Als je in het vorige tijdperk meer tijdperkscore hebt gehaald dan nodig is voor een [ICON_GLORY_GOLDEN_AGE] Gouden Eeuw, oefenen je burgers tijdens je Gouden Eeuw extra loyaliteitsdruk uit. Elk punt tijdperkscore geeft 5% meer druk van je burgers. Boven de 50% kun je nog steeds extra druk krijgen, maar steeds minder.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_GOLDENAGES_PARA_2">
-      <Text>Gouden Eeuwen geven toegang tot krachtig gouden beleid, dat je in regeringsplaatsen voor vrije keuze kunt zetten.</Text>
+      <Text>Gouden Eeuwen geven toegang tot krachtig gouden beleid, dat je op de plaatsen voor vrije keuze van je regering kunt zetten.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_DARKAGES_TITLE">
       <Text>Donkere Eeuwen</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_DARKAGES_PARA_1">
-      <Text>[ICON_GLORY_DARK_AGE] Donkere Eeuwen geven toegang tot duister beleid, dat je in regeringsplaatsen voor vrije keuze kunt zetten. Dit beleid is krachtig, maar heeft een nadeel. Een deel is hetzelfde als in een gewoon spel, een ander deel is aangepast of helemaal nieuw.</Text>
+      <Text>[ICON_GLORY_DARK_AGE] Donkere Eeuwen geven toegang tot duister beleid, dat je op de plaatsen voor vrije keuze van je regering kunt zetten. Dit beleid is krachtig, maar heeft een nadeel. Een deel is hetzelfde als in een gewoon spel, een ander deel is aangepast of helemaal nieuw.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_DARKAGES_PARA_2">
       <Text>Bij het begin van een Donkere Eeuw komt ook meteen minstens 1 stad in opstand. Zulke steden worden Vrije Steden. Steden met de laagste loyaliteitsdruk van nabije bevriende steden lopen het meeste risico, en die liggen meestal aan de rand van je rijk. Je [ICON_Capital] hoofdstad is wel altijd veilig.</Text>
@@ -92,7 +92,7 @@
       <Text>Tijdens de Koude Oorlog oefenden staten op allerlei manieren ideologische druk uit op hun buren. Denk aan propaganda-uitzendingen over de grens, uitgestrooide pamfletten, geheime ideologische cellen en natuurlijk de stroom hardrock en spijkerbroeken naar Oost-Europa. Dit soort “soft power” werd vaak op het hoogste niveau georganiseerd en had een enorme invloed op de uiteindelijke val van de Berlijnse Muur en de Sovjet-Unie.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_SOFT_TARGETS_CHAPTER_HISTORY_PARA_1">
-      <Text>Een gedisciplineerd leger, dat niet zomaar plundert en rooft, is het kenmerk van een goed draaiende samenleving. Maar in een Donkere Eeuw kunnen de normen vervagen. In een leger dat zachte, burgerlijke doelen verkiest en buit als deel van de soldij ziet, jagen soldaten misschien liever op makkelijk mee te nemen buit dan op strategische doelen. Dat kan leiden tot meer schade aan steden en burgers, maar tot minder slagkracht in de oorlog.</Text>
+      <Text>Een gedisciplineerd leger, dat niet zomaar plundert en rooft, is het kenmerk van een goed draaiende samenleving. Maar in een Donkere Eeuw kunnen de normen vervagen. In een leger dat zachte doelwitten onder de burgers verkiest en buit als deel van de soldij ziet, jagen soldaten misschien liever op makkelijk mee te nemen buit dan op strategische doelen. Dat kan leiden tot meer schade aan steden en burgers, maar tot minder slagkracht in de oorlog.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_SAMODERZHAVIYE_CHAPTER_HISTORY_PARA_1">
       <Text>Samoderzjavië, autocratie, was een van de belangrijkste pijlers van het conservatieve denken in tsaristisch Rusland. Waar andere mogendheden experimenteerden met macht verdelen onder adviseurs of het volk, gold bij samoderzjavië wat de tsaar zei. En als de tsaar lui, onbekwaam of slecht geïnformeerd was, werd dat een probleem.</Text>
