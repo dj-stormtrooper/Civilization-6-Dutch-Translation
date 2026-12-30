@@ -83,7 +83,7 @@
       <Text>Kozakkenhetmanaat</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BARBARIAN_KNIGHTS_1">
-      <Text>Teutoonse ridders</Text>
+      <Text>Ridders van de Duitse Orde</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_BARBARIAN_KNIGHTS_2">
       <Text>Duitse Orde</Text>

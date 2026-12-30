@@ -11,7 +11,7 @@
 			<Text>Cultuurbom op aangrenzende gebiedsdelen bij het voltooien van een industriegebied in een willekeurige stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_TIMUR_NAME">
-			<Text>Timur</Text>
+			<Text>Timoer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_TIMUR_ACTIVE">
 			<Text>Geeft een militaire landeenheid 1 promotieniveau en +25% gevechtservaring.</Text>

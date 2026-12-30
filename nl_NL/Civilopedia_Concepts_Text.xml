@@ -1055,7 +1055,7 @@
 			<Text>Invoering</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_1_CHAPTER_CONTENT_PARA_1">
-			<Text>[ICON_Tourism] Toerisme is nodig om een cultuuroverwinning te winnen. Je kunt [ICON_Tourism] toerisme genereren via Great Works, wonderen, heilige plaatsen, [ICON_GreatWork_Relic] relikwieën, [ICON_GreatWork_Artifact] artefacten, badplaatsen en nationale parken. Je kunt je [ICON_Tourism] -toerisme een boost geven via [ICON_TradeRoute] handelsroutes, open grenzen, fantastische mensen, beleid en gedeelde (of conflicterende) laatspelbesturen.</Text>
+			<Text>[ICON_Tourism] Toerisme is nodig om een culturele overwinning te winnen. Je kunt [ICON_Tourism] toerisme genereren via Great Works, wonderen, heilige plaatsen, [ICON_GreatWork_Relic] relikwieën, [ICON_GreatWork_Artifact] artefacten, badplaatsen en nationale parken. Je kunt je [ICON_Tourism] -toerisme een boost geven via [ICON_TradeRoute] handelsroutes, open grenzen, fantastische mensen, beleid en gedeelde (of conflicterende) laatspelbesturen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_2_CHAPTER_CONTENT_TITLE">
 			<Text>Fantastische werken, relikwieën en artefacten</Text>
@@ -1151,10 +1151,10 @@
 			<Text></Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_4_CHAPTER_CONTENT_TITLE">
-			<Text>Cultuur overwinning</Text>
+			<Text>Culturele overwinning</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_4_CHAPTER_CONTENT_PARA_1">
-			<Text>Als je het culturele epicentrum van de wereld wilt zijn, is dit de overwinning voor jou. De eerste beschaving die een totaal aantal [ICON_Tourism] bezoekende toeristen bezit die de [ICON_Tourism] binnenlandse toeristen van elkaars beschaving overtreft, wint de cultuuroverwinning.</Text>
+			<Text>Als je het culturele epicentrum van de wereld wilt zijn, is dit de overwinning voor jou. De eerste beschaving die een totaal aantal [ICON_Tourism] bezoekende toeristen bezit die de [ICON_Tourism] binnenlandse toeristen van elkaars beschaving overtreft, wint de culturele overwinning.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_4_CHAPTER_CONTENT_PARA_2">
 			<Text>[ICON_Tourism] Toerisme wordt gegenereerd door [ICON_TradeRoute] Handelsroutes, gedeelde laatspelregeringen, open grenzen, Great Works gehuisvest in je beschaving, [ICON_GreatWork_Relic] Relieken gehuisvest in je beschaving, Heilige Plaatsen, Nationale Parken, [ICON_GreatWork_Artifact] Kunstvoorwerpen en wonderen.</Text>
