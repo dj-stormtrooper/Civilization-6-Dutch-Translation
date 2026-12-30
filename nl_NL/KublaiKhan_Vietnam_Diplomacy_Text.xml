@@ -134,7 +134,7 @@
       <Text>Er komt een dag dat je koninkrijk wordt verteerd als gras in een steppebrand. Op die dag zal ik juichen. (Veroordeelt je).</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_KUBLAI_KHAN_CHINA_ANY">
-      <Text>Ik ben Kublai. Straks kent de hele wereld me als keizer en grote khan.</Text>
+      <Text>Ik ben Koeblai. Straks kent de hele wereld me als keizer en grote khan.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_KUBLAI_KHAN_CHINA_ANY">
       <Text>In mijn hoofdstad heb ik een worstelwedstrijd tussen onze twee sterkste krijgers geregeld. Kom gefermenteerde merriemelk met me drinken!</Text>
@@ -230,7 +230,7 @@
       <Text>Er komt een dag dat je koninkrijk wordt verteerd als gras in een steppebrand. Op die dag zal ik juichen. (Veroordeelt je).</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
-      <Text>Ik ben Kublai. Straks kent de hele wereld me als keizer en grote khan.</Text>
+      <Text>Ik ben Koeblai. Straks kent de hele wereld me als keizer en grote khan.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_KUBLAI_KHAN_MONGOLIA_ANY">
       <Text>In mijn hoofdstad heb ik een worstelwedstrijd tussen onze twee sterkste krijgers geregeld. Kom gefermenteerde merriemelk met me drinken!</Text>
@@ -317,13 +317,13 @@
       <Text>Houdt van beschavingen met een sterk leger en een hoge opbrengst aan goud per beurt. Houdt niet van beschavingen met een zwak leger of lage inkomsten.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_KUBLAI_PAX_POSITIVE">
-      <Text>Kublai Khan respecteert je kracht en inkomsten</Text>
+      <Text>Koeblai Khan respecteert je kracht en inkomsten</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_KUBLAI_PAX_NEGATIVE">
-      <Text>Kublai Khan overlaadt de zwakken en armen met minachting</Text>
+      <Text>Koeblai Khan overlaadt de zwakken en armen met minachting</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_KUBLAI_PAX">
-      <Text>Kublai Khan mag rijke en sterke beschavingen</Text>
+      <Text>Koeblai Khan mag rijke en sterke beschavingen</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TOOLTIP_KUDO_EXIT_KUBLAI_KHAN_CHINA_ANY">
       <Text>Je kracht en rijkdom strekken je tot eer</Text>

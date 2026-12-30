@@ -866,10 +866,10 @@
 			<Text>Geeft belegeringseenheden binnen 1 gebiedsdeel +5 [ICON_Bombard] bombardeerkracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_GENGHIS_KHAN_CAVALRY_BONUS_DESCRIPTION">
-			<Text>+3 [ICON_Strength] gevechtskracht (Genghis Khan).</Text>
+			<Text>+3 [ICON_Strength] gevechtskracht (Dzjengis Khan).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_GENGHIS_KHAN_CAVALRY_CAPTURE_CAVALRY_DESCRIPTION">
-			<Text>Kan verslagen cavalerie-eenheden gevangennemen (Genghis Khan).</Text>
+			<Text>Kan verslagen cavalerie-eenheden gevangennemen (Dzjengis Khan).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_REEF_NAME">
 			<Text>Rif</Text>

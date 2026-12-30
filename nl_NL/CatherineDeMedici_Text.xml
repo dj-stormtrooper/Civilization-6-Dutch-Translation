@@ -65,7 +65,7 @@
       <Text>Ik ben dol op architectuur. Vertel eens, heeft jouw hoofdstad triomfbogen of grote metalen torens?</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_CATHERINE_DE_MEDICI_ALT_ANY">
-      <Text>Ik ben Catherine, de koningin-moeder van Frankrijk, en ik verwelkom je in het rijk. Ik kijk er echt naar uit om alles te leren wat er over je te weten valt.</Text>
+      <Text>Ik ben Catharina, de koningin-moeder van Frankrijk, en ik verwelkom je in het rijk. Ik kijk er echt naar uit om alles te leren wat er over je te weten valt.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_GREETING_LEADER_CATHERINE_DE_MEDICI_ALT_ANY">
       <Text>Een groot plezier, zoals altijd.</Text>
@@ -95,10 +95,10 @@
       <Text>Denk je dat je ons intimideert met je machtsvertoon? Dit loopt helemaal niet goed voor je af.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_MAGNIFICENCES_POSITIVE_TRADE">
-      <Text>Catherine is blij dat je via handel luxe hulpbronnen aan haar levert.</Text>
+      <Text>Catharina is blij dat je via handel luxe hulpbronnen aan haar levert.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_MAGNIFICENCES_NEGATIVE_TRADE">
-      <Text>Catherine is boos dat je luxe hulpbronnen oppot die ze liever zelf had gehad.</Text>
+      <Text>Catharina is boos dat je luxe hulpbronnen oppot die ze liever zelf had gehad.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DIPLO_KUDO_EXIT_LEADER_CATHERINE_DE_MEDICI_ALT_ANY">
       <Text>Al mijn minnaars vermoorden elkaar zowat om wat van je goederen te bemachtigen. Wat enig!</Text>

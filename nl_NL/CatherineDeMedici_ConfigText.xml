@@ -2,10 +2,10 @@
 <GameData>
   <LocalizedText>
     <Replace Language="nl_NL" Tag="LOC_LEADER_CATHERINE_DE_MEDICI_ALT_NAME">
-      <Text>Catherine de Medici (Magnificentie)</Text>
+      <Text>Catharina de' Medici (Magnificentie)</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LEADER_CATHERINE_DE_MEDICI_EXPANDED_NAME">
-      <Text>Catherine de Medici (Zwarte Koningin)</Text>
+      <Text>Catharina de' Medici (Zwarte Koningin)</Text>
     </Replace>
   </LocalizedText>
 </GameData>

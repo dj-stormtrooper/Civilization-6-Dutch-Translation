@@ -146,10 +146,10 @@
 			<Text>Gandhi is boos op je oorlogszucht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_COUNTER_REFORMER_SAME">
-			<Text>Philip is blij dat jullie dezelfde religie hebben</Text>
+			<Text>Filips is blij dat jullie dezelfde religie hebben</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_COUNTER_REFORMER_ENCROACHING">
-			<Text>Philip is woedend dat jouw religie in zijn rijk aanwezig is</Text>
+			<Text>Filips is woedend dat jouw religie in zijn rijk aanwezig is</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_DELIAN_NOT_COMPETING">
 			<Text>Pericles is blij dat je niet om stadstaten concurreert</Text>

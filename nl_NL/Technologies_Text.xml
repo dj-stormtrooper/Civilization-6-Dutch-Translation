@@ -35,7 +35,7 @@
 			<Text>+1 [ICON_Production] productie voor de mijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_CASTLES_DESCRIPTION">
-			<Text>Bonus [ICON_Culture] cultuur voor aangrenzende delen van de Grote Muur. Ontvang een gratis spion als je speelt als Catherine de Medici.</Text>
+			<Text>Bonus [ICON_Culture] cultuur voor aangrenzende delen van de Grote Muur. Ontvang een gratis spion als je speelt als Catharina de' Medici.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_CARTOGRAPHY_DESCRIPTION">
 			<Text>+2 [ICON_Gold] goud van vissersboten. Alle zeevarende en ingescheepte eenheden kunnen over oceaangebiedsdelen varen.</Text>

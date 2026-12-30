@@ -32,7 +32,7 @@
 			<Text>Hof van de Liefde</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_ELEANOR_LOYALTY_DESCRIPTION">
-			<Text>Elk Groots Werk in Eleanor's steden veroorzaakt -1 loyaliteit per beurt in buitenlandse steden binnen 9 gebiedsdelen. Een stad die een andere beschaving door verlies van loyaliteit verlaat en op dat moment de meeste loyaliteit per beurt van Eleanor's beschaving krijgt, slaat de stap van Vrije Stad over en sluit zich meteen bij deze beschaving aan.</Text>
+			<Text>Elk Groots Werk in Eleonora's steden veroorzaakt -1 loyaliteit per beurt in buitenlandse steden binnen 9 gebiedsdelen. Een stad die een andere beschaving door verlies van loyaliteit verlaat en op dat moment de meeste loyaliteit per beurt van Eleonora's beschaving krijgt, slaat de stap van Vrije Stad over en sluit zich meteen bij deze beschaving aan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_GOLDEN_AGE_QUESTS_EXPANSION2_DESCRIPTION">
 			<Text>Bij het kiezen van een toewijding aan het begin van een Gouden Eeuw of Heroïsche Eeuw krijg je naast de andere bonus ook de bonus van een Normale Tijd voor het verhogen van je tijdperkscore. +50% [ICON_Production] productie voor verdedigingsgebouwen.</Text>
@@ -326,7 +326,7 @@
 			<Text>Zwaard van Perzië</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_NADER_SHAH_DESCRIPTION">
-			<Text>+5 [ICON_Strength] gevechtskracht bij het aanvallen van eenheden met volledige gezondheid. Steden die niet door Nader Shah zijn gesticht, krijgen +2 [Icon_Faith] geloof en +3 [Icon_Gold] goud op binnenlandse [ICON_TradeRoute] handelsroutes.</Text>
+			<Text>+5 [ICON_Strength] gevechtskracht bij het aanvallen van eenheden met volledige gezondheid. Steden die niet door Nadir Sjah zijn gesticht, krijgen +2 [Icon_Faith] geloof en +3 [Icon_Gold] goud op binnenlandse [ICON_TradeRoute] handelsroutes.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SULEIMAN_ALT_NAME">
 			<Text>De Prachtlievende</Text>

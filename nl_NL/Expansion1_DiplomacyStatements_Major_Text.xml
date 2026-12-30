@@ -689,7 +689,7 @@
 			<Text>Ik, Seondeok van Korea, begroet je. Onze ontmoeting was voorzien.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_GENGHIS_KHAN_ANY">
-			<Text>Ik ben Genghis Khan. Voor me ligt toekomstig Mongools land. Achter me staat de enige cavalerie die ertoe doet.</Text>
+			<Text>Ik ben Dzjengis Khan. Voor me ligt toekomstig Mongools land. Achter me staat de enige cavalerie die ertoe doet.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_FIRST_MEET_LEADER_SHAKA_ANY">
 			<Text>Je staat voor Shaka van de Zoeloes. Durf je mijn legers de rug toe te keren? Die fout zal ik niet maken.</Text>

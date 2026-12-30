@@ -2,13 +2,13 @@
 <GameData>
   <LocalizedText>
     <Replace Language="nl_NL" Tag="LOC_CATHERINE_DE_MEDICI_MOD_TITLE">
-      <Text>Personapakket Catherine de Medici</Text>
+      <Text>Personapakket Catharina de' Medici</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CATHERINE_DE_MEDICI_MOD_TEASER">
-      <Text>Persona's Catherine de Medici (Zwarte Koningin) en Catherine de Medici (Magnificentie)</Text>
+      <Text>Persona's Catharina de' Medici (Zwarte Koningin) en Catharina de' Medici (Magnificentie)</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_CATHERINE_DE_MEDICI_MOD_DESCRIPTION">
-      <Text>Bevat de persona's Catherine de Medici (Zwarte Koningin) en Catherine de Medici (Magnificentie), elk met een eigen uiterlijk, vaardigheid en speelstijl.</Text>
+      <Text>Bevat de persona's Catharina de' Medici (Zwarte Koningin) en Catharina de' Medici (Magnificentie), elk met een eigen uiterlijk, vaardigheid en speelstijl.</Text>
     </Replace>
   </LocalizedText>
 </GameData>

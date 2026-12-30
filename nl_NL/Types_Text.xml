@@ -1016,7 +1016,7 @@
 			<Text>El Cid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_GENGHIS_KHAN_NAME">
-			<Text>Genghis Khan</Text>
+			<Text>Dzjengis Khan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_GUSTAVUS_ADOLPHUS_NAME">
 			<Text>Gustaaf Adolf</Text>

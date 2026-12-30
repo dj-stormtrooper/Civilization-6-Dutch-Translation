@@ -2,19 +2,19 @@
 <GameData>
   <LocalizedText>
     <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_KUBLAI_KHAN_CHINA">
-      <Text>Kublai Khan, kleinzoon van Genghis Khan, je zult een rijk opbouwen dat het zijne evenaart. Je weet wanneer je moet buigen en wanneer je moet toeslaan om in het voordeel te komen. Je scherpzinnigheid en politieke talent zullen je van pas komen, net als je krijgskunst bij je veroveringen.</Text>
+      <Text>Koeblai Khan, kleinzoon van Dzjengis Khan, je zult een rijk opbouwen dat het zijne evenaart. Je weet wanneer je moet buigen en wanneer je moet toeslaan om in het voordeel te komen. Je scherpzinnigheid en politieke talent zullen je van pas komen, net als je krijgskunst bij je veroveringen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_KUBLAI_KHAN_MONGOLIA">
-      <Text>Kublai Khan, kleinzoon van Genghis Khan, je zult een rijk opbouwen dat het zijne evenaart. Je weet wanneer je moet buigen en wanneer je moet toeslaan om in het voordeel te komen. Je scherpzinnigheid en politieke talent zullen je van pas komen, net als je krijgskunst bij je veroveringen.</Text>
+      <Text>Koeblai Khan, kleinzoon van Dzjengis Khan, je zult een rijk opbouwen dat het zijne evenaart. Je weet wanneer je moet buigen en wanneer je moet toeslaan om in het voordeel te komen. Je scherpzinnigheid en politieke talent zullen je van pas komen, net als je krijgskunst bij je veroveringen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LOADING_INFO_LEADER_LADY_TRIEU">
       <Text>Bà Triệu, je volk zal je als een godin gedenken. Houd stand tegen wie je storm wil beteugelen en hef je zwaard vol verzet. Familie noch vijand zal je tegenhouden.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LEADER_KUBLAI_KHAN_C_NAME">
-      <Text>Kublai Khan (China)</Text>
+      <Text>Koeblai Khan (China)</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_LEADER_KUBLAI_KHAN_NAME">
-      <Text>Kublai Khan (Mongolië)</Text>
+      <Text>Koeblai Khan (Mongolië)</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_DISTRICT_THANH_NAME">
       <Text>Thành</Text>

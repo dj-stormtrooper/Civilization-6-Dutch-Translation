@@ -326,7 +326,7 @@
 			<Text>Delegatie of ambassade gestuurd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_TRAIT">
-			<Text>Catherine's Flying Squadron</Text>
+			<Text>Catharina's Flying Squadron</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_ALLY">
 			<Text>Bondgenootschap van kracht</Text>
@@ -347,7 +347,7 @@
 			<Text>Stuur een delegatie of richt een ambassade op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_ACTION_TRAIT">
-			<Text>Speel als Catherine de Medici.</Text>
+			<Text>Speel als Catharina de' Medici.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VIZSOURCE_ACTION_ALLY">
 			<Text>Word bondgenoten (vereist Ambtenarij).</Text>
