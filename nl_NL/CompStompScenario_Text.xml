@@ -5,13 +5,13 @@
 			<Text>Kunstmatige onverzettelijkheid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COMPSTOMP_RULESET_TEASER">
-			<Text>Verpletter de AI met je vrienden in dit coöperatieve, gevechtsgerichte scenario. Gaat door tot elke AI-speler verslagen is.[NEWLINE]Overwinningsvoorwaarden[NEWLINE]Versla alle AI-spelers! De menselijke speler die de meeste AI-gecontroleerde steden vangt, wint.</Text>
+			<Text>Verpletter de AI met je vrienden in dit coöperatieve gevechtsscenario. Gaat door tot elke AI-speler is verslagen.[NEWLINE]Overwinningsvoorwaarden[NEWLINE]Versla alle AI-spelers! De menselijke speler die de meeste AI-steden verovert, wint.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COMPSTOMP_VICTORY_TITLE">
-			<Text>Stomped de AI</Text>
+			<Text>AI verpletterd</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COMPSTOMP_VICTORY_DESC">
-			<Text>Versla alle AI-spelers! De menselijke speler die de meeste AI-gecontroleerde steden vangt, wint.</Text>
+			<Text>Versla alle AI-spelers! De menselijke speler die de meeste AI-steden verovert, wint.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COMPSTOMP_VICTORY_WIN_BLURB">
 			<Text>"Ik ben niet bang voor computers, ik vrees het gebrek daaraan." -Isaac Asimov</Text>
@@ -20,10 +20,10 @@
 			<Text>Scenario voor meerdere spelers: kunstmatige onverzettelijkheid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COMPSTOMP_MOD_TEASER">
-			<Text>Verpletter de AI met je vrienden in dit coöperatieve, gevechtsgerichte scenario. Gaat door tot elke AI-speler verslagen is.</Text>
+			<Text>Verpletter de AI met je vrienden in dit coöperatieve gevechtsscenario. Gaat door tot elke AI-speler is verslagen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COMPSTOMP_MOD_DESCRIPTION">
-			<Text>Overwinningsvoorwaarden[NEWLINE]Versla alle AI-spelers! De menselijke speler die de meeste AI-gecontroleerde steden vangt, wint.</Text>
+			<Text>Overwinningsvoorwaarden[NEWLINE]Versla alle AI-spelers! De menselijke speler die de meeste AI-steden verovert, wint.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VICTORY_COMPSTOMP_PROGRESS">
 			<Text>AI-steden veroverd {AICitiesCaptured} / {TotalAICities} {CompStompIcon}</Text>

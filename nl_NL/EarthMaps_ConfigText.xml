@@ -13,5 +13,29 @@
 		<Replace Language="nl_NL" Tag="LOC_EARTH_MAP_STANDARD_DESCRIPTION">
 			<Text>Een weergave van de aarde met hulpbronnen, terrein en landschapskenmerken op hun historische locaties.</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EARTH_MAP_HUGE_NAME">
+			<Text>Aarde, enorm</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EARTH_MAP_HUGE_DESCRIPTION">
+			<Text>Een grotere weergave van de aarde, met hulpbronnen, terrein en landschapskenmerken op hun historische plaats.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TSL_EARTH_MAP_HUGE_NAME">
+			<Text>Aarde, enorm, met historische startlocaties</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TSL_EARTH_MAP_HUGE_DESCRIPTION">
+			<Text>Beschavingen beginnen op de enorme aardekaart op de plek van hun historische hoofdstad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MEDITERRANEAN_LARGE_NAME">
+			<Text>Middellandse Zee, groot</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MEDITERRANEAN_LARGE_DESCRIPTION">
+			<Text>Een grote kaart van het Middellandse Zeegebied, met hulpbronnen, terrein en landschapskenmerken op hun historische plaats.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TSL_MEDITERRANEAN_LARGE_NAME">
+			<Text>Middellandse Zee met historische startlocaties</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TSL_MEDITERRANEAN_LARGE_DESCRIPTION">
+			<Text>Beschavingen beginnen op de grote kaart van de Middellandse Zee op de plek van hun historische hoofdstad.</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

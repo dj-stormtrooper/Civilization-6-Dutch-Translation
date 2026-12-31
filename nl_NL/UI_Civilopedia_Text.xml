@@ -283,5 +283,20 @@
 		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_MOVEMENT_CHANGE">
 			<Text>[ICON_Movement] Verplaatsing: {1_Amount}</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_ESPIONAGE_MISSIONS">
+			<Text>Spionagemissies</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_TURNS">
+			<Text>Beurten: {1_Name} (standaardsnelheid)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_BASE_PROBABILITY">
+			<Text>Basiskans: {1_Name}%</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_TARGET_DISTRICT">
+			<Text>Doelwijk: {1_Name}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_PEDIA_VALID_RESOURCES">
+			<Text>Geschikte hulpbronnen</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

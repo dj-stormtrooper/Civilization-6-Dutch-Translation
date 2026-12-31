@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_JULIUS_CAESAR_MOD_TITLE">
+			<Text>Leiderspakket Julius Caesar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_JULIUS_CAESAR_MOD_TEASER">
+			<Text>Nieuwe alternatieve leider: Julius Caesar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_JULIUS_CAESAR_MOD_DESCRIPTION">
+			<Text>Bevat een nieuwe alternatieve leider voor Rome: Julius Caesar</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

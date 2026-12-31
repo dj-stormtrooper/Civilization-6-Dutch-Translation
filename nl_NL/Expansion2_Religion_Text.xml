@@ -14,7 +14,7 @@
 			<Text>+1 [ICON_GreatPerson] punt voor Belangrijke Personen van Heilige Plaatsen (profeet), campussen met een bibliotheek (wetenschapper) en theaterpleinen met een amfitheater (schrijver).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_EARTH_GODDESS_EXPANSION2_DESCRIPTION">
-			<Text>+2 geloof [ICON_Faith] van gebiedsdelen met adembenemende aantrekkingskracht.</Text>
+			<Text>+1 geloof [ICON_Faith] van gebiedsdelen met adembenemende aantrekkingskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_GODDESS_OF_THE_HUNT_EXPANSION2_DESCRIPTION">
 			<Text>+1 [ICON_Food] voedsel en +1 [ICON_Production] productie van kampen.</Text>
@@ -32,7 +32,7 @@
 			<Text>+2 [ICON_Amenities] voorzieningen en +2 [ICON_Housing] huisvesting voor steden met een Heilige Plaats naast een rivier.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BELIEF_LADY_OF_THE_REEDS_AND_MARSHES_EXPANSION2_DESCRIPTION">
-			<Text>+1 [ICON_Production] productie van moeras, oases en overstromingsvlakten in de woestijn.</Text>
+			<Text>+2 [ICON_Production] productie van moeras, oases en overstromingsvlakten in de woestijn.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

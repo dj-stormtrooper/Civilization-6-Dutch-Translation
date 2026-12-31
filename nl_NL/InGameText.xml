@@ -3656,7 +3656,7 @@
 			<Text>Hoeveel [COLOR:ResCultureLabelCS]BEZOEKENDE TOERISTEN[ENDCOLOR] je naar je beschaving kunt lokken, hangt af van het verschil tussen je eigen [ICON_Culture] cultuurproductie en die van de beschaving waarvan je de [COLOR:ResCultureLabelCS]BINNENLANDSE TOERISTEN[ENDCOLOR] probeert te lokken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_CULTURE_VICTORY_DETAILS">
-			<Text>Om een [COLOR:ResCultureLabelCS]CULTURELE[ENDCOLOR] overwinning te behalen moet je [COLOR:ResCultureLabelCS]BEZOEKENDE TOERISTEN[ENDCOLOR] lokken door veel [ICON_Culture] cultuur en [ICON_Tourism] toerisme te genereren. De overwinning is behaald als je meer [COLOR:ResCultureLabelCS]BEZOEKENDE TOERISTEN[ENDCOLOR] naar je beschaving lokt dan elke andere beschaving aan [COLOR:ResCultureLabelCS]BINNENLANDSE TOERISTEN[ENDCOLOR] heeft.</Text>
+			<Text>Om een [COLOR:ResCultureLabelCS]CULTURELE[ENDCOLOR] overwinning te behalen moet je [COLOR:ResCultureLabelCS]CULTUREEL DOMINANT[ENDCOLOR] worden over alle andere beschavingen. Je bent cultureel dominant als je meer [COLOR:ResCultureLabelCS]BEZOEKENDE TOERISTEN[ENDCOLOR] naar je beschaving lokt dan de andere beschaving thuis aan [COLOR:ResCultureLabelCS]BINNENLANDSE TOERISTEN[ENDCOLOR] heeft.[NEWLINE][NEWLINE]Door veel [ICON_Culture] cultuur en [ICON_Tourism] toerisme te genereren, krijg je zowel meer binnenlandse toeristen als meer bezoekende toeristen uit andere beschavingen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_CULTURE_DETAILS_DOMESTIC_TOURISTS">
 			<Text>Je [COLOR:ResCultureLabelCS]BINNENLANDSE TOERISTEN[ENDCOLOR] zijn de toeristen uit je eigen beschaving die op dit moment tevreden vakantie vieren binnen je grenzen.</Text>
@@ -5111,7 +5111,7 @@
 			<Text>{Value : number +#.#;-#.#} voor eenheden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_YIELD_FROM_BUILDING_PRODUCTION_BONUS">
-			<Text>{Value : number +#.#;-#.#} voor gebouwen</Text>
+			<Text>{Value : number +#.#;-#.#} voor gebouwen, wijken en wonderen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_YIELD_FROM_DISTRICT_PRODUCTION_BONUS">
 			<Text>{Value : number +#.#;-#.#} voor wijken</Text>
@@ -5520,6 +5520,948 @@
 		</Replace>
 		<Replace Language="nl_NL" Tag="TXT_KEY_MP_LAST_PLAYER_TITLE">
 			<Text>Helemaal alleen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_PBC_DELETE">
+			<Text>Spel verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_PBC_DELETE_TOOLTIP">
+			<Text>Verwijder dit spel via de cloud. Het spel eindigt dan voor alle spelers.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_PBC_QUIT">
+			<Text>Spel verlaten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_PBC_QUIT_TOOLTIP">
+			<Text>Verlaat dit spel via de cloud. Je verliest je voortgang en wordt uit het spel verwijderd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_QUIT_TITLE">
+			<Text>Spel verlaten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_PBC_DELETE_WARNING">
+			<Text>Weet je zeker dat je dit multiplayerspel wilt verwijderen? Het spel eindigt dan voor alle spelers.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_PBC_QUIT_WARNING">
+			<Text>Weet je zeker dat je dit multiplayerspel wilt verlaten? Je verliest je voortgang en wordt uit het spel verwijderd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_QUITING_GAME_STARTED">
+			<Text>Spel verlaten...</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_QUITING_GAME_FAIL">
+			<Text>Er is iets misgegaan bij het verlaten van het spel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_QUITING_GAME_FAIL_ACCEPT">
+			<Text>OK</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_QUITING_GAME_SUCCESS">
+			<Text>Je hebt het spel verlaten. Je gaat terug naar het hoofdmenu.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_DELETE_GAME_STARTED">
+			<Text>Spel verwijderen...</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_DELETE_GAME_FAIL">
+			<Text>Er is iets misgegaan bij het verwijderen van het spel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_DELETE_GAME_FAIL_ACCEPT">
+			<Text>OK</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_DELETE_GAME_SUCCESS">
+			<Text>Spel verwijderd. Je gaat terug naar het hoofdmenu.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_END_GAME_MENU_OBSERVE">
+			<Text>Toekijken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_OBSERVING">
+			<Text>TOESCHOUWER</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_END_OBSERVER_MODE">
+			<Text>Stoppen met toekijken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_PANEL_LIFESPAN">
+			<Text>Levensduur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_PANEL_LINKED">
+			<Text>GEKOPPELD</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_PANEL_SETTLING_LOCATION_GUIDE">
+			<Text>GIDS VOOR STADSLOCATIES</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_PANEL_TOOLTIP_VALID_LOCATION">
+			<Text>Geschikte plek voor een stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COMBAT_PREVIEW_NUMBER_MILITARY_POLICIES_BONUS_DESC">
+			<Text>+{1_Value} van ingestelde militaire beleidskaarten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_GREAT_PERSON_WILL_RETIRE">
+			<Text>[COLOR_RED]Hierdoor wordt de Belangrijke Persoon verbruikt.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_GREAT_PERSON_WILL_INVALIDATE_BUILDS">
+			<Text>[COLOR_RED]Hierna kan de Belangrijke Persoon geen landverbeteringen meer bouwen.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_REQUIRES_NO_GREAT_PERSON_ACTIVATION">
+			<Text>Deze Belangrijke Persoon heeft al een van zijn of haar ladingen gebruikt en kan daarom niets bouwen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_INDUSTRY_INVALID_ALREADY_HAVE_RESOURCE_INDUSTRY">
+			<Text>Je hebt al een industrie voor deze hulpbron.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_INDUSTRY_INVALID_ALREADY_HAVE_RESOURCE_CORPORATION">
+			<Text>Je hebt al een corporatie voor deze hulpbron.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_INDUSTRY_INVALID_RESOURCE_AMOUNT">
+			<Text>Je hebt minstens {1_AmountNeeded} verbeterde gebiedsdelen van een luxe hulpbron nodig om een industrie op te richten. Je hebt er nu {2_AmountControlled} van deze hulpbron.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_INDUSTRY_INVALID_RESOURCE_CLASS">
+			<Text>Je kunt een industrie alleen op een luxe hulpbron oprichten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_INDUSTRY_INVALID_ALREADY_HAVE_CITY_INDUSTRY">
+			<Text>Deze stad heeft al een industrie en kan er niet nog een aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_CORPORATION_INVALID_ALREADY_HAVE_RESOURCE_CORPORATION">
+			<Text>Je hebt al een corporatie voor deze hulpbron.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_CORPORATION_INVALID_RESOURCE_AMOUNT_TO_STEAL">
+			<Text>Een andere speler bezit deze corporatie al, met {1_OtherPlayerAmountControlled} van de hulpbron. Om de corporatie over te nemen moet je meer van de hulpbron hebben dan die speler. Je hebt nu {2_AmountControlled} verbeterde gebiedsdelen met deze hulpbron.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_CORPORATION_INVALID_NEED_RESOURCE_INDUSTRY">
+			<Text>Je moet eerst met een bouwer een industrie voor deze hulpbron oprichten voordat een corporatie mogelijk is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_CORPORATION_INVALID_RESOURCE_AMOUNT">
+			<Text>Je hebt minstens {1_AmountNeeded} verbeterde gebiedsdelen van een luxe hulpbron nodig om een corporatie op te richten. Je hebt er nu {2_AmountControlled} van deze hulpbron.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_ACTION_CORPORATION_INVALID_NEED_INDUSTRY_TILE">
+			<Text>Je kunt een corporatie alleen oprichten op een gebiedsdeel waar al een industrie staat.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_FAILURE_NO_BUILDING_FOR_PRODUCT">
+			<Text>Er is geen plaats in een gebouw om dit product te verkopen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_FAILURE_MAX_PRODUCTS_REACHED">
+			<Text>Het maximale aantal producten voor deze hulpbron is bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_AMENITIES_FROM_DISTRICTS">
+			<Text>Voorzieningen van wijken:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_AMENITIES_FROM_NATURAL_WONDERS">
+			<Text>Voorzieningen van natuurlijke wonderen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_CITY_AMENITIES_FROM_TRAITS">
+			<Text>Voorzieningen van eigenschappen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MINIMAP_OWNER_TOOLTIP">
+			<Text>Eigenaar: {1_PlayerName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MINIMAP_UNCLAIMED_TOOLTIP">
+			<Text>Niet-opgeëist gebied</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MINIMAP_FOG_OF_WAR_TOOLTIP">
+			<Text>Onontdekt gebied</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_RIBBON_STRENGTH">
+			<Text>Militaire kracht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_RIBBON_SCIENCE">
+			<Text>Wetenschap per beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_RIBBON_CULTURE">
+			<Text>Cultuur per beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_RIBBON_GOLD">
+			<Text>Goudsaldo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_RIBBON_FAITH">
+			<Text>Geloofssaldo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_RIBBON_REDDEATH_ELIMINATED">
+			<Text>Opgeslokt door de Rode Dood</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_RIBBON_MODE_STATS_ALWAYS_HIDE">
+			<Text>Statistieken altijd verbergen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_RIBBON_MODE_STATS_HIDE">
+			<Text>Statistieken verbergen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_RIBBON_MODE_STATS_ALWAYS_SHOW">
+			<Text>Statistieken altijd tonen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYERNAME_AUTOPLAY_OBSERVER">
+			<Text>Toeschouwer (AutoPlay)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYERNAME_UNKNOWN">
+			<Text>Onbekend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_CONSTRUCT_REQUIRES_TWO_BUILDINGS">
+			<Text>Voor dit gebouw is {LOC_GRAMMAR_A_AN &lt;&lt; {1_Building}} of {LOC_GRAMMAR_A_AN &lt;&lt; {2_BuildingTheSecond}} nodig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_CONSTRUCT_REQUIRE_WALL_REPAIR">
+			<Text>{1_Building}: reparatie nodig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_CONSTRUCT_TURNS_UNTIL_CAN_BE_REPAIRED">
+			<Text>{1_Building}: reparatie mogelijk over {2_Turns} [ICON_Turn] {2_Turns : plural 1?beurt; other?beurten;}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FOUND_CITY_CONFIRM_POPUP">
+			<Text>Wil je hier een stad stichten?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FOUND_CITY_WILL_REMOVE_FEATURE">
+			<Text>{1_Feature} op dit gebiedsdeel verdwijnt dan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_FAILED_RESOURCE_REQUIREMENT">
+			<Text>Dit project heeft {1_ResourceName} nodig om verder te gaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_FAILED_PREREQ_PILLAGED">
+			<Text>Dit is nodig, maar geplunderd: {1_ObjectName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PROJECT_FAILED_PRODUCT_CORPORATION_PILLAGED">
+			<Text>De benodigde corporatie is geplunderd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_MANAGER_NO_CURRENT_PRODUCTION">
+			<Text>Deze stad produceert op dit moment niets.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_SCROLL_TO_BUILDINGS">
+			<Text>Naar gebouwen en wijken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_SCROLL_TO_WONDERS">
+			<Text>Naar wonderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_SCROLL_TO_UNITS">
+			<Text>Naar eenheden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_SCROLL_TO_PROJECTS">
+			<Text>Naar projecten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_MULTI_QUEUE">
+			<Text>Meerdere wachtrijen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_QUEUE_WITH_COUNT">
+			<Text>Wachtrij ({1_QueueSize})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_TRASH_TOOLTIP">
+			<Text>Sleep onderdelen uit de wachtrij hierheen om ze te verwijderen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_EMPIRE_LENS">
+			<Text>Rijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_POWER_LENS">
+			<Text>Stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_EMPIRE_LENS_TOOLTIP">
+			<Text>Toon je stadsgrenzen, de plek van je wijken en de nabijheidsbonussen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_POWER_LENS_TOOLTIP">
+			<Text>Toon de stroombronnen in je steden en hun regionale bereik.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH">
+			<Text>Zoeken op de kaart</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_IN_PROGRESS">
+			<Text>Zoeken...</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_UPDATING">
+			<Text>Bijwerken...</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_WAITING_FOR_TURN">
+			<Text>Wachten op volgende beurt...</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_RESULTS">
+			<Text>{1_Count : plural 1?{1_Count} resultaat gevonden; other?{1_Count} resultaten gevonden;}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_BEGIN_SEARCH">
+			<Text>ZOEKEN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_CLEAR_SEARCH">
+			<Text>WISSEN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_NO_SEARCH_TERMS_TOOLTIP">
+			<Text>Vul minstens één zoekterm in om te zoeken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TOOLTIP">
+			<Text>Zoektermen[NEWLINE]De resultaten bevatten ALLE termen die je hier invult.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_FILTER_TOOLTIP">
+			<Text>Zoekfilter[NEWLINE]De resultaten bevatten GEEN van de termen die je hier invult.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_MOUNTAIN">
+			<Text>Berg</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_HILL">
+			<Text>Heuvel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_WATER">
+			<Text>Water</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_FEATURE">
+			<Text>Landschapskenmerk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_IMPROVEMENT">
+			<Text>Landverbetering</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_OWNED">
+			<Text>In bezit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_UNCLAIMED">
+			<Text>Niet opgeëist</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_PILLAGED">
+			<Text>Geplunderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_NATIONAL_PARK">
+			<Text>Nationaal park</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_UNDER_CONSTRUCTION">
+			<Text>In aanbouw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_CONTAMINATION">
+			<Text>Verontreiniging</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_MAP_SEARCH_TERMS_SPECIALIST">
+			<Text>Specialist</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_BOOST_TRADING_POST">
+			<Text>Je kooplieden brengen nieuwe wetenschappelijke ideeën mee uit verre landen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_BOOST_BARBARIAN_CLAN_STEAL">
+			<Text>Tussen de resten van het kamp vind je geheimen die uit verre landen zijn gestolen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVIC_BOOST_TRADING_POST">
+			<Text>Je kooplieden brengen nieuwe culturele ideeën mee uit verre landen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAY_BY_CLOUD_PANEL">
+			<Text>Paneel Spelen via de cloud</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_FILTER_BACK_HELP">
+			<Text>Schuif de lijst met beleidstypen naar links.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOVT_FILTER_FORWARD_HELP">
+			<Text>Schuif de lijst met beleidstypen naar rechts.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITOPERATION_EXECUTE_SCRIPT_DESCRIPTION">
+			<Text>Speciale operatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_ACTIVATE_GREAT_PERSON_REQUIRES_ENEMY_TERRITORY">
+			<Text>Moet op een gebiedsdeel in vijandelijk gebied staan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_ACTIVATE_GREAT_PERSON_REQUIRES_NONHOSTILE_TERRITORY">
+			<Text>Moet op een gebiedsdeel van een niet-vijandige buitenlandse macht staan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_ACTIVATE_GREAT_PERSON_REQUIRES_CITY_STATE_TERRITORY">
+			<Text>Moet op een gebiedsdeel van een stadstaat staan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_ACTIVATE_GREAT_PERSON_REQUIRES_SUZERAIN_TERRITORY">
+			<Text>Moet op het grondgebied staan van een stadstaat waarvan je suzerein bent.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_ACTIVATE_GREAT_PERSON_REQUIRES_EXPERIENCE_UNIT">
+			<Text>Moet op een gebiedsdeel staan met een eenheid die ervaring kan opdoen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_ACTIVATE_GREAT_PERSON_REQUIRES_NEARBY_VALID_UNIT">
+			<Text>Moet binnen 2 gebiedsdelen van een geschikte eenheid staan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_EXECUTE_SCRIPT_DESCRIPTION">
+			<Text>Speciale actie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_PET_THE_DOG_DESCRIPTION">
+			<Text>Aaien</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNITCOMMAND_PET_THE_CAT_DESCRIPTION">
+			<Text>Een kat aai je niet zomaar.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_LIFESPAN">
+			<Text>[ICON_Lifespan] Levensduur: {1_Amount}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_ACTION_CHARGES">
+			<Text>[ICON_Charges] Ladingen: {1_Amount}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_BUILDING_CITIZEN_YIELDS_HEADER">
+			<Text>Opbrengst van inwoners (per inwoner in deze wijk):</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_BONUS_STRATEGIC">
+			<Text>Strategische hulpbron</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_CLIFF">
+			<Text>Klif</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_TOURISM_BONUS_YIELD">
+			<Text>{1_Amount: number +#,###;-#,###}% [ICON_TOURISM] toerisme van {2_YieldIcon} {3_YieldName} (vereist {4_TechOrCivicName})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_TOURISM_BONUS_APPEAL_NO_REQUIREMENT">
+			<Text>{1_Amount: number +#,###;-#,###}% [ICON_TOURISM] toerisme van aantrekkingskracht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_TOURISM_BONUS_YIELD_NO_REQUIREMENT">
+			<Text>{1_Amount: number +#,###;-#,###}% [ICON_TOURISM] toerisme van {2_YieldIcon} {3_YieldName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_HOUSING_WITH_REQUIREMENT">
+			<Text>{1_Amount: number +#,###.#;-#,###.#} [ICON_Housing] huisvesting (vereist {2_TechOrCivicName})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_APPEAL">
+			<Text>Aantrekkingskracht voor aangrenzende gebiedsdelen: {1_Amount}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_AMENITY">
+			<Text>{1_Amount: number +#,###;-#,###} [ICON_Amenities] {1_Amount : plural 1?voorziening; other?voorzieningen;}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_GREAT_WORKS_PRODUCT_SLOTS">
+			<Text>{1_Amount: number +#,###;-#,###} [ICON_GreatWork_Product] {1_Amount : plural 1?productplaats; other?productplaatsen;}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_ADJACENT_BONUS_ONCE">
+			<Text>{1_Amount: number +#,###.#;-#,###.#} {2_YieldIcon} {3_YieldName} als er een gebiedsdeel met {5_AdjacentObject} aan grenst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_ADJACENT_AMENITY_BONUS_ONCE">
+			<Text>{1_Amount: number +#,###.#;-#,###.#} [ICON_Amenities] {1_Amount : plural 1?voorziening; other?voorzieningen;} als er een gebiedsdeel met {2_AdjacentObject} aan grenst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_ADJACENT_AMENITY_BONUS">
+			<Text>{1_Amount: number +#,###.#;-#,###.#} [ICON_Amenities] {1_Amount : plural 1?voorziening; other?voorzieningen;} van elk aangrenzend gebiedsdeel met {2_AdjacentObject}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_ADJACENT_AMENITY_BONUS_PER">
+			<Text>{1_Amount: number +#,###.#;-#,###.#} [ICON_Amenities] {1_Amount : plural 1?voorziening; other?voorzieningen;} per {2_Count} aangrenzende gebiedsdelen met {3_AdjacentObject}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOOLTIP_BONUS">
+			<Text>strategische hulpbron</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_PILLAGE_AWARD">
+			<Text>Beloning voor plunderen: {1_AwardIcon} {2_AwardText}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_PILLAGE_AWARD_NO_ICON">
+			<Text>Beloning voor plunderen: {1_AwardText}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_PILLAGE_AWARD_HEALING">
+			<Text>Genezing</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_CANNOT_EARN_EXPERIENCE">
+			<Text>Kan geen XP of promoties verdienen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UI_RELIGION_RESELECT_PANTHEON">
+			<Text>Kies pantheon opnieuw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_OVERVIEW_CULTURE_NUM_WE_DOMINATE">
+			<Text>We zijn cultureel dominant over {1_Num} {1_Num : plural 1?beschaving; other?beschavingen;}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_OVERVIEW_CULTURE_NUM_DOMINATE_US">
+			<Text>{1_Num} {1_Num : plural 1?beschaving is; other?beschavingen zijn;} cultureel dominant over ons.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_OVERVIEW_CULTURE_WE_ARE_DOMINANT">
+			<Text>We zijn cultureel dominant over deze beschaving</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_OVERVIEW_CULTURE_THEY_ARE_DOMINANT">
+			<Text>Deze beschaving is cultureel dominant over ons</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_CULTURAL_VICTORY_TURNS">
+			<Text>Overwinning: [ICON_Turn] {1_Turns}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_RANKINGS_CULTURAL_VICTORY_TURNS_TT">
+			<Text>Deze speler behaalt over {1_Turns : plural 1?{1_Turns} beurt; other?{1_Turns} beurten;} een culturele overwinning.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EVENT_POPUP_UNLOCKED">
+			<Text>ONTSLOTEN:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EVENT_POPUP_CHOICE_UNLOCKS">
+			<Text>{1_Choice} ONTSLUIT:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLICK_TO_DRAG">
+			<Text>Klik en houd vast om te slepen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLICK_TO_RESIZE">
+			<Text>Klik om de grootte te wijzigen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_COLLAPSE_AND_RESET">
+			<Text>Klap het chatpaneel in en herstel het</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYERACTION_STARTKICKVOTE">
+			<Text>Stemming over verwijderen starten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYERACTION_STARTKICKVOTE_TOOLTIP">
+			<Text>Start een stemming om deze speler uit het spel te verwijderen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CONFIRM_START_KICK_VOTE_DESC">
+			<Text>Weet je zeker dat je een stemming wilt starten om {1_player} uit het spel te verwijderen?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_KICK_VOTE_STARTED_CHAT_ENTRY">
+			<Text>[COLOR:ChatMessage_Help]Er is een stemming gestart om {1_player} te verwijderen.[NEWLINE]Reden: {2_reason}.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_KICK_VOTE_SUCCEEDED_CHAT_ENTRY">
+			<Text>[COLOR:ChatMessage_Help]De stemming is geslaagd.[NEWLINE]{1_player} is uit het spel verwijderd.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_KICK_VOTE_FAILED_CHAT_ENTRY">
+			<Text>[COLOR:ChatMessage_Help]De stemming om {1_player} te verwijderen heeft geen meerderheid gehaald.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_KICK_VOTE_TIME_ELAPSED_CHAT_ENTRY">
+			<Text>[COLOR:ChatMessage_Help]De stemming om {1_player} te verwijderen is verlopen.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_KICK_VOTE_NOT_ENOUGH_PLAYERS_CHAT_ENTRY">
+			<Text>[COLOR:ChatMessage_Help]De stemming om {1_player} te verwijderen is geannuleerd. Er zijn niet genoeg spelers om te stemmen.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_KICK_VOTE_REASON_AFK">
+			<Text>Afwezig</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_KICK_VOTE_REASON_CHEATING">
+			<Text>Valsspelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_KICK_VOTE_REASON_GRIEFING">
+			<Text>Spel verpesten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_KICK_VOTE_LABEL">
+			<Text>{1_player} verwijderen?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_KICK_VOTE_YES_BUTTON_TOOLTIP">
+			<Text>Stem voor het verwijderen van {1_player}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_KICK_VOTE_NO_BUTTON_TOOLTIP">
+			<Text>Stem tegen het verwijderen van {1_player}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_PAUSED_TITLE">
+			<Text>Spel gepauzeerd!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROUTECHOOSER_BONUS_ICON_TOOLTIP">
+			<Text>Extra opbrengst van watergebiedsdelen, spoorwegen, kanalen, bergtunnels of handelsposten langs deze route.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROUTECHOOSER_TRADING_POST_TOOLTIP">
+			<Text>Je hebt een handelspost in deze stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ROUTECHOOSER_YIELD_SOURCE_MULTIPLIERS">
+			<Text>{4_PercentAmount : number +#;-#}% {2_YieldIconString} {3_YieldName} ({1_YieldAmount : number +#.#;-#.#}) van algemene procentuele effecten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_STOP_ASKING_POPUP_BODY">
+			<Text>Weet je zeker dat je wilt dat {1_PlayerName} niet meer om vriendschap vraagt?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PARTIALSCREEN_REPORTS_TOOLTIP">
+			<Text>Lijst met rapporten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PARTIALSCREEN_REPORTS_CITY_STATUS">
+			<Text>Stadsstatus</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PARTIALSCREEN_REPORTS_NOTIFICATIONS">
+			<Text>Meldingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PARTIALSCREEN_REPORTS_GOSSIP">
+			<Text>Geruchten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PARTIALSCREEN_REPORTS_YIELDS">
+			<Text>Opbrengsten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PARTIALSCREEN_REPORTS_RESOURCES">
+			<Text>Hulpbronnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_LIST_EMPIRE">
+			<Text>Rijk:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_PRIORITY">
+			<Text>Prioriteit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_PLAYER_FILTER_ALL">
+			<Text>Alle</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_FILTER_ALL">
+			<Text>[ICON_GOSSIP_ALL] Alles</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_FILTER_DIPLOMACY">
+			<Text>[ICON_GOSSIP_DIPLOMACY] Diplomatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_FILTER_MILITARY">
+			<Text>[ICON_GOSSIP_MILITARY] Militair</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_FILTER_DISCOVER">
+			<Text>[ICON_GOSSIP_DISCOVER] Ontdekking</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_FILTER_ESPIONAGE">
+			<Text>[ICON_GOSSIP_ESPIONAGE] Spionage</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_FILTER_SCIENCE">
+			<Text>[ICON_GOSSIP_SCIENCE] Wetenschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_FILTER_RELIGION">
+			<Text>[ICON_GOSSIP_RELIGION] Religie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_FILTER_CULTURE">
+			<Text>[ICON_GOSSIP_CULTURE] Cultuur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_FILTER_GREATPERSON">
+			<Text>[ICON_GOSSIP_GREATPERSON] Belangrijk Persoon</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_FILTER_VICTORY">
+			<Text>[ICON_GOSSIP_VICTORY] Overwinning</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_FILTER_SETTLEMENT">
+			<Text>[ICON_GOSSIP_SETTLEMENT] Nederzetting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_FILTER_CITY">
+			<Text>[ICON_GOSSIP_CITY] Stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_FILTER_BARBARIAN">
+			<Text>[ICON_GOSSIP_BARBARIAN] Barbaren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_DATE">
+			<Text>Datum</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_TURN">
+			<Text>Beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_LEADER">
+			<Text>Leider</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_GOSSIP_TYPE">
+			<Text>Type</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_NOTIFICATION_ICON">
+			<Text>Melding</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_NOTIFICATION_DESCRIPTION">
+			<Text>Beschrijving</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_LIST_GLOBAL">
+			<Text>Wereldwijd:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GLOBAL_RESOURCES_TITLE">
+			<Text>Wereldwijd hulpbronnenrapport</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GLOBAL_OVERVIEW_TITLE">
+			<Text>Wereldwijd overzichtsrapport</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_LIST_OVERVIEW">
+			<Text>Overzicht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_CITY_AMENITIES">
+			<Text>{1_Amount} {1_Amount: plural 1?stad; other?steden;}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_STATUS_ACCELERATED">
+			<Text>Versneld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_TAB_NOTIFICATIONS">
+			<Text>Meldingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_REPORTS_TAB_GOSSIP">
+			<Text>Geruchten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_STRATEGIC_RESOURCES">
+			<Text>Strategische hulpbronnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_LUXURY_RESOURCES">
+			<Text>Luxe hulpbronnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_POWER_RESOURCES">
+			<Text>Stroombronnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_ARTIFACTS">
+			<Text>Artefacten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_OTHER_RESOURCES">
+			<Text>Overige hulpbronnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_BONUS_RESOURCES">
+			<Text>Bonushulpbronnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_SHOW_CITYSTATES">
+			<Text>Toon stadstaten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_CITIES">
+			<Text>Steden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_HIDE_CITYSTATES">
+			<Text>Verberg stadstaten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_SHOW_MY_CIV">
+			<Text>Toon mijn beschaving</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_HIDE_MY_CIV">
+			<Text>Verberg mijn beschaving</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_SHOW_OWNED_BY_ME">
+			<Text>Toon hulpbronnen die ik bezit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_HIDE_OWNED_BY_ME">
+			<Text>Verberg hulpbronnen die ik bezit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_SHOW_ONLY_NOT_OWNED">
+			<Text>Toon alleen hulpbronnen die ik niet bezit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_ORDER_CIVS_BY">
+			<Text>Beschavingen sorteren op</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_ORDER_AMOUNT">
+			<Text>Hoeveelheid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_ORDER_PLAYER">
+			<Text>Speler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_ORDER_PLAYER_SLOT">
+			<Text>Spelersplaats</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_SORT_BY">
+			<Text>Sorteer op</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_SORT_NAME">
+			<Text>Naam</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_SORT_TYPE">
+			<Text>Type</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_SORT_SCARCITY">
+			<Text>Schaarste</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_SORT_BY_RESOURCE_NAME">
+			<Text>Sorteer op naam van de hulpbron</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_SORT_BY_RESOURCE_TYPE">
+			<Text>Sorteer op type hulpbron</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_SORT_BY_RESOURCE_SCARCITY">
+			<Text>Sorteer op schaarste</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_ALIGN_LEADERS">
+			<Text>Leiders uitlijnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_ALIGN_LEADERS_TOOLTIP">
+			<Text>Zet elke leider in elke rij op dezelfde plek.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_SELECT_TO_TRADE">
+			<Text>Kies om te handelen met [1_LeaderName]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_CIVS_NO_RESOURCES">
+			<Text>Je kent geen beschavingen die hulpbronnen bezitten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_CIVS_NO_LUXURY_RESOURCES">
+			<Text>Je kent geen beschavingen die luxe hulpbronnen bezitten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_CIVS_NO_STRATEGIC_RESOURCES">
+			<Text>Je kent geen beschavingen die strategische hulpbronnen bezitten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_CIVS_NO_POWER_RESOURCES">
+			<Text>Je kent geen beschavingen die stroombronnen bezitten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_CIVS_NO_OTHER_RESOURCES">
+			<Text>Je kent geen beschavingen die andere hulpbronnen bezitten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_REPORTS_CIVS_NO_POSSESS_RESOURCE">
+			<Text>Je kent geen beschavingen die deze hulpbron bezitten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYER_YIELD_GOLD_FROM_INTEREST">
+			<Text>{Value : number +#.#;-#.#} van rente op je schatkist (tot 1000)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_YIELD_FROM_FAITH">
+			<Text>{Value : number +#.#;-#.#} van geloof</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_YIELD_FROM_MAJOR_TRADE_PARTNERS_TOOLTIP">
+			<Text>{Value : number +#.#;-#.#} van het aantal beschavingen waarmee deze stad handelsroutes heeft</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDTRACKER_UNIT_LIST">
+			<Text>Lijst met eenheden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDTRACKER_NO_UNITS">
+			<Text>Geen eenheden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDTRACKER_UNITS_SEARCH_TT">
+			<Text>Eenheden zoeken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDTRACKER_NO_ROOM">
+			<Text>Niet genoeg ruimte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TOURISM_LENS_DISTRICT_YIELDS_TOOLTIP">
+			<Text>{1_TourismInfo}Toerisme door opbrengsten van wijken: +{2_DistrictTourism} [ICON_Tourism] toerisme[NEWLINE]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_ADVISOR_SAYS">
+			<Text>Je adviseur zegt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_TOTAL_YIELD">
+			<Text>REGIONALE OPBRENGST</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_INNER_YIELD">
+			<Text>OPBRENGST BINNENRING</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_FRESH_WATER">
+			<Text>ZOET WATER</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_NEW_RESOURCES">
+			<Text>NIEUWE HULPBRONNEN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_COAST">
+			<Text>KUST</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_RESOURCES">
+			<Text>HULPBRONNEN VOOR HET BEGIN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_LUXURY_RESOURCES">
+			<Text>HULPBRONNEN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_STRATEGIC_RESOURCES">
+			<Text>HULPBRONNEN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_FEATURES">
+			<Text>BIJZONDERE LANDSCHAPPEN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_FOREIGN_CONTINENT">
+			<Text>BUITENLANDS CONTINENT</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_NEAREST_CITY">
+			<Text>DICHTSTBIJZIJNDE STAD</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_DANGER">
+			<Text>ongebruikt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_POOR_TOTAL_YIELD">
+			<Text>Lage opbrengst binnen 3 gebiedsdelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_POOR_INNER_YIELD">
+			<Text>Lage opbrengst direct rond deze plek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_POOR_FRESH_WATER">
+			<Text>Geen zoet water op deze plek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_POOR_NEW_RESOURCES">
+			<Text>Weinig nieuwe hulpbronnen hier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_POOR_COAST">
+			<Text>Deze plek ligt landinwaarts</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_POOR_RESOURCES">
+			<Text>Weinig paarden, ijzer of salpeter te zien</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_POOR_STRATEGIC_RESOURCES">
+			<Text>Weinig luxe of strategische hulpbronnen dichtbij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_POOR_FEATURES">
+			<Text>Geen bijzondere landschapskenmerken dichtbij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_POOR_FOREIGN_CONTINENT">
+			<Text>Geen voordeel van een nieuw continent</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_POOR_NEAREST_CITY">
+			<Text>Ver van andere bevriende steden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_GOOD_TOTAL_YIELD">
+			<Text>Hoge opbrengst binnen 3 gebiedsdelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_GOOD_INNER_YIELD">
+			<Text>Hoge opbrengst direct rond deze plek</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_GOOD_FRESH_WATER">
+			<Text>Deze plek heeft zoet water</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_GOOD_NEW_RESOURCES">
+			<Text>Grote kans op nieuwe hulpbronnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_GOOD_COAST">
+			<Text>Deze plek ligt aan de kust</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_GOOD_RESOURCES">
+			<Text>Paarden, ijzer of salpeter dichtbij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_GOOD_STRATEGIC_RESOURCES">
+			<Text>Nieuwe luxe en strategische hulpbronnen dichtbij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_GOOD_FEATURES">
+			<Text>Gunstige landschapskenmerken dichtbij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_GOOD_FOREIGN_CONTINENT">
+			<Text>Een nieuw continent bewonen is gunstig</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETTLEMENT_RECOMMENDATION_GOOD_NEAREST_CITY">
+			<Text>Dicht bij een bevriende stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_SHOW_QUEUE">
+			<Text>Wachtrij tonen ({1_QueueSize})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_HIDE_QUEUE">
+			<Text>Wachtrij verbergen ({1_QueueSize})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_LOCK_SHOW_QUEUE">
+			<Text>Vergrendel de wachtrij, zodat die altijd zichtbaar is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_UNLOCK_AUTOHIDE_QUEUE">
+			<Text>Ontgrendel de wachtrij, zodat die verdwijnt als je het productiepaneel sluit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_TOGGLE_AUTOHIDE_QUEUE">
+			<Text>Automatisch verbergen van de wachtrij aan/uit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_REMOVE_ITEM">
+			<Text>Verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_MOVE_LEFT_ITEM">
+			<Text>Naar links</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_MOVE_RIGHT_ITEM">
+			<Text>Naar rechts</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_BUTTON_TEXT">
+			<Text>Beheer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_BUILDINGS_TOOLTIP">
+			<Text>Wijken en gebouwen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_WONDERS_TOOLTIP">
+			<Text>Wonderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TYPE_TRAIT_TOURISM_BONUS_APPEAL">
+			<Text>{1_Amount: number +#,###;-#,###}% [ICON_TOURISM] toerisme van aantrekkingskracht (vereist {4_TechOrCivicName})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_UNITS_TOOLTIP">
+			<Text>Eenheden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_PANEL_PROJECTS_TOOLTIP">
+			<Text>Projecten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_MANAGER_TITLE">
+			<Text>Productiebeheer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_MANAGER_SORT_BY">
+			<Text>Sorteer op: {1_SortType}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_MANAGER_FILTER_FOUNDING">
+			<Text>Stichting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_MANAGER_FILTER_NAME">
+			<Text>Naam</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_MANAGER_FILTER_POPULATION">
+			<Text>Bevolking</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRODUCTION_QUEUE_BEHAVIOR_TT">
+			<Text>In het optiemenu kun je instellen of de productiewachtrij standaard zichtbaar of verborgen is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_FULLSCREEN_MAP">
+			<Text>Toon kaart op volledig scherm</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_VIEW_PAST_GOSSIP">
+			<Text>Bekijk eerdere geruchten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_VIEW_GOSSIP">
+			<Text>Bekijk geruchten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_VIEW_PAST_RUMORS">
+			<Text>Bekijk eerdere geruchten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_VIEW_RUMORS">
+			<Text>Bekijk geruchten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_TURN">
+			<Text>Beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_RUMOR">
+			<Text>Gerucht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_GOSSIP">
+			<Text>Geruchten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_GOSSIP_CLOSE">
+			<Text>Sluiten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_COLLAPSE_LIST">
+			<Text>Klik om de lijst in te klappen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_EXPAND_LIST">
+			<Text>Klik om de lijst uit te klappen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_GOSSIP_DISMISS_DETAILS">
+			<Text>Klik op het bericht om het te sluiten.[NEWLINE]Eerdere berichten vind je terug in de rapporten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_STATUSMESSAGE_DISMISS_DETAILS">
+			<Text>Klik op het bericht om het te sluiten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_PANEL_ABILITIES_HEADER">
+			<Text>Bekwaamheden:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVICS_TREE_NOT_REVEALED_CIVIC">
+			<Text>Nog niet onthuld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVICS_TREE_NOT_REVEALED_TOOLTIP">
+			<Text>Onderzoek eerdere ontplooiingen om deze ontplooiing en wat ze ontsluit te onthullen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_TREE_NOT_REVEALED_TECH">
+			<Text>Nog niet onthuld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_TREE_NOT_REVEALED_TOOLTIP">
+			<Text>Onderzoek eerdere technologieën om deze technologie en wat ze ontsluit te onthullen.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

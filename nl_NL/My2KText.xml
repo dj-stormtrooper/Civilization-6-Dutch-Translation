@@ -91,5 +91,20 @@
 		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_MODE_LINKED_OFFLINE">
 			<Text>Gekoppeld - offline</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_ADDITION_LOGIN_PENDING">
+			<Text>Bezig met aanmelden bij account</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_MODE_AGE_RESTRICTED">
+			<Text>Leeftijdsgrens</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_MODE_AGE_RESTRICTED_TOOLTIP">
+			<Text>De leeftijd bij dit gekoppelde 2K-account voldoet niet aan de wettelijke eis om bepaalde delen van het spel te gebruiken. Neem contact op met de klantenservice voor hulp.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_MODE_UNLINKED_TOOLTIP">
+			<Text>Maak een 2K-account aan om de beloningen Verkenningskat en Julius Caesar te ontgrendelen (herstart van het spel vereist) en om via de cloud op meerdere platforms op te slaan, zodat je een spel kunt beginnen en op andere platforms kunt voortzetten. Bovendien ontvang je het laatste nieuws over Sid Meier’s Civilization!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_MY2K_MODE_LINKED_TOOLTIP">
+			<Text>2K-account gekoppeld. Je kunt in de cloud opslaan voor meerdere platforms. De beloningen Verkenningskat en Julius Caesar zijn ontgrendeld (kijk bij “Aanvullende inhoud”).</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

@@ -2,76 +2,76 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_RULESET_TITLE">
-			<Text>Cavalry and Cannonades</Text>
+			<Text>Cavalerie en kanonnades</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_RULESET_TEASER">
-			<Text>Claw territory from your enemies in this combat-focused scenario set in the Industrial Era. Lasts 50 Turns.[NEWLINE]Victory Conditions[NEWLINE][ICON_Bullet]Prove yourself the grandest strategist of the Industrial Era by possessing the most territory at the turn limit.[NEWLINE]Gameplay Changes[NEWLINE][ICON_Bullet]Greatly reduced unit maintanence costs.[NEWLINE][ICON_Bullet]Units no longer require strategic resources to be built.</Text>
+			<Text>Ontworstel je vijanden hun grondgebied in dit gevechtsscenario uit het industriële tijdperk. Duurt 50 beurten.[NEWLINE]Overwinningsvoorwaarden[NEWLINE][ICON_Bullet]Bewijs dat je de grootste strateeg van het industriële tijdperk bent door bij de beurtlimiet het meeste grondgebied te bezitten.[NEWLINE]Wijzigingen in het spel[NEWLINE][ICON_Bullet]Veel lagere onderhoudskosten voor eenheden.[NEWLINE][ICON_Bullet]Eenheden kosten geen strategische hulpbronnen meer.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_VICTORY_TITLE">
-			<Text>No Waterloo For You</Text>
+			<Text>Voor jou geen Waterloo</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_VICTORY_TITLE_ALT">
-			<Text>For Iron, Land, and Glory!</Text>
+			<Text>Voor ijzer, land en glorie!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_VICTORY_DESC">
-			<Text>Prove yourself the grandest strategist of the Industrial Era by possessing the most territory at the turn limit.</Text>
+			<Text>Bewijs dat je de grootste strateeg van het industriële tijdperk bent door bij de beurtlimiet het meeste grondgebied te bezitten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_VICTORY_WIN_BLURB">
-			<Text>"The battlefield is a scene of constant chaos. The winner will be the one who controls that chaos, both his own and the enemies." —Napoleon Bonaparte</Text>
+			<Text>"Het slagveld is één grote chaos. De winnaar is degene die deze chaos beheerst, zowel die van zichzelf als die van de vijand." —Napoleon Bonaparte</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_MOD_TITLE">
-			<Text>Multiplayer Scenario: Cavalry and Cannonades</Text>
+			<Text>Scenario voor meerdere spelers: Cavalerie en kanonnades</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_MOD_TEASER">
-			<Text>Claw territory from your enemies in this combat-focused scenario set in the Industrial Era. Lasts 50 Turns.</Text>
+			<Text>Ontworstel je vijanden hun grondgebied in dit gevechtsscenario uit het industriële tijdperk. Duurt 50 beurten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_MOD_DESCRIPTION">
-			<Text>Victory Conditions[NEWLINE]Prove yourself the grandest strategist of the Industrial Era by possessing the most territory at the turn limit.</Text>
+			<Text>Overwinningsvoorwaarden[NEWLINE]Bewijs dat je de grootste strateeg van het industriële tijdperk bent door bij de beurtlimiet het meeste grondgebied te bezitten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VICTORY_NAPOLEON_PROGRESS">
-			<Text>Territory Size {TerritorySize} {TerritorySizeIcon}</Text>
+			<Text>Grootte van het grondgebied {TerritorySize} {TerritorySizeIcon}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_MAX_TURNS_REACHED_PROGRESS">
-			<Text>Turn Limit {ElapsedTurns}/{MaxGameTurn} {StatusIcon}</Text>
+			<Text>Beurtlimiet {ElapsedTurns}/{MaxGameTurn} {StatusIcon}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_ENDGAME_RANKING_LEADER_QUOTE">
-			<Text>"Victory belongs to the most persevering." —Napoleon Bonaparte</Text>
+			<Text>"De overwinning is aan wie het langst volhoudt." —Napoleon Bonaparte</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_ENDGAME_RANKING_LEADER_1_NAME">
-			<Text>The Emperor Napoleon I</Text>
+			<Text>Keizer Napoleon I</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_ENDGAME_RANKING_LEADER_2_NAME">
-			<Text>First Consul Bonaparte</Text>
+			<Text>Eerste consul Bonaparte</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_ENDGAME_RANKING_LEADER_3_NAME">
-			<Text>Napoleon, General of the Interior</Text>
+			<Text>Napoleon, generaal van het binnenlandse leger</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_ENDGAME_RANKING_LEADER_4_NAME">
-			<Text>Brigadier General Bonaparte</Text>
+			<Text>Brigadegeneraal Bonaparte</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_ENDGAME_RANKING_LEADER_5_NAME">
-			<Text>Lieutenant Napoleon Bonaparte</Text>
+			<Text>Luitenant Napoleon Bonaparte</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_ENDGAME_RANKING_LEADER_6_NAME">
 			<Text>Napoleone di Buonaparte</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_ENDGAME_RANKING_LEADER_1_NAME_ALT">
-			<Text>Sovereign of the Iron Empire</Text>
+			<Text>Heerser van het IJzeren Rijk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_ENDGAME_RANKING_LEADER_2_NAME_ALT">
-			<Text>Grand Admiral of the Fleet</Text>
+			<Text>Grootadmiraal van de vloot</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_ENDGAME_RANKING_LEADER_3_NAME_ALT">
-			<Text>Brigadier General of the Army</Text>
+			<Text>Brigadegeneraal van het leger</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_ENDGAME_RANKING_LEADER_4_NAME_ALT">
-			<Text>Cavalry Colonel</Text>
+			<Text>Kolonel der cavalerie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_ENDGAME_RANKING_LEADER_5_NAME_ALT">
-			<Text>Captain of Artillery</Text>
+			<Text>Kapitein der artillerie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_NAPOLEON_ENDGAME_RANKING_LEADER_6_NAME_ALT">
-			<Text>Lieutenant Martinet</Text>
+			<Text>Luitenant Drilmeester</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

@@ -2,46 +2,46 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_COLDWAR_PROXYWAR_VICTORY_TITLE">
-			<Text>Proxy War</Text>
+			<Text>Oorlog bij volmacht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COLDWAR_PROXYWAR_VICTORY_DESC">
-			<Text>Leg drie stadstaten vast.</Text>
+			<Text>Verover drie stadstaten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COLDWAR_PROXYWAR_VICTORY_BLURB">
-			<Text>Dit is mijn strategie voor de Koude Oorlog: we winnen, ze verliezen. -  Ronald Reagan</Text>
+			<Text>Dit is mijn strategie voor de Koude Oorlog: wij winnen, zij verliezen. -  Ronald Reagan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COLDWAR_ARMAGEDDON_VICTORY_TITLE">
-			<Text>Lord of the Armageddon</Text>
+			<Text>Heer van het Armageddon</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COLDWAR_ARMAGEDDON_VICTORY_DESC">
-			<Text>Als een stadscentrum is vernietigd, vernietig dan de meeste stadscentra met de beurtlimiet.</Text>
+			<Text>Als er een stadscentrum met een kernwapen is getroffen, tref dan voor de beurtlimiet zelf de meeste stadscentra met kernwapens.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COLDWAR_ARMAGEDDON_VICTORY_BLURB">
-			<Text>De enige manier om te winnen is door niet te spelen.</Text>
+			<Text>De enige manier om te winnen is niet te spelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COLDWAR_TANKBANKER_VICTORY_TITLE">
-			<Text>Tank Banker</Text>
+			<Text>Tankbankier</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COLDWAR_TANKBANKER_VICTORY_DESC">
-			<Text>Als er geen stadscentra worden genaaid, hebben de meeste tanks de beurtlimiet.</Text>
+			<Text>Als er geen stadscentra met kernwapens zijn getroffen, heb dan bij de beurtlimiet de meeste tanks.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COLDWAR_TANKBANKER_VICTORY_BLURB">
-			<Text>Je hebt de meeste tanks aan het einde van het spel! Jij wint!</Text>
+			<Text>Je hebt aan het einde van het spel de meeste tanks! Je wint!</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COLDWAR_RULESET_TITLE">
 			<Text>Wereldwijde thermonucleaire oorlog</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COLDWAR_RULESET_DESCRIPTION">
-			<Text>De Koude Oorlog is hot in dit gevechtsgebaseerde scenario uit de Atomic Era. Duur 50 omwentelingen.[NEWLINE]Overwinningsvoorwaarden[NEWLINE][ICON_Bullet] Lord of the Armageddon: als een stadscentrum is genucleëerd, vernietig dan de meeste stadscentra met de beurtlimiet.[NEWLINE][ICON_Bullet] Tankbankier: Als er geen stadscentra zijn zijn nuked, hebben de meeste tanks bij de turn limiet.[NEWLINE][ICON_Bullet] Proxy War: Capture 3 city-states.[NEWLINE]Gameplay Changes[NEWLINE][ICON_Bullet] Units en nucleaire apparaten zijn goedkoper te bouwen en te onderhouden. Ze hebben geen strategische bronnen nodig.[NEWLINE][ICON_Bullet] Uitgebreide reeksen voor WMD-aanvallen en bommenwerpers.[NEWLINE][ICON_Bullet] Bouwers hebben meer kosten voor snellere stadsontwikkeling.[NEWLINE][ICON_Bullet] De kaart wordt onthuld.[NEWLINE][ICON_Bullet] Geen stammendorpen.[NEWLINE][ICON_Bullet] Geen barbaren.[NEWLINE][ICON_Bullet] War-vermoeidheid is uitgeschakeld.</Text>
+			<Text>De Koude Oorlog loopt hoog op in dit gevechtsscenario uit het atoomtijdperk. Duurt 50 beurten.[NEWLINE]Overwinningsvoorwaarden[NEWLINE][ICON_Bullet]Heer van het Armageddon: als er een stadscentrum met een kernwapen is getroffen, tref dan voor de beurtlimiet zelf de meeste stadscentra met kernwapens.[NEWLINE][ICON_Bullet]Tankbankier: als er geen stadscentra met kernwapens zijn getroffen, heb dan bij de beurtlimiet de meeste tanks.[NEWLINE][ICON_Bullet]Oorlog bij volmacht: verover 3 stadstaten.[NEWLINE]Wijzigingen in het spel[NEWLINE][ICON_Bullet]Eenheden en kernwapens zijn goedkoper om te bouwen en te onderhouden. Ze kosten geen strategische hulpbronnen.[NEWLINE][ICON_Bullet]Groter bereik voor WMD-aanvallen en bommenwerpers.[NEWLINE][ICON_Bullet]Bouwers hebben meer bouwacties, zodat steden zich sneller ontwikkelen.[NEWLINE][ICON_Bullet]De kaart is vanaf het begin onthuld.[NEWLINE][ICON_Bullet]Geen stamdorpen.[NEWLINE][ICON_Bullet]Geen barbaren.[NEWLINE][ICON_Bullet]Oorlogsmoeheid is uitgeschakeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COLDWAR_MOD_TITLE">
 			<Text>Scenario voor meerdere spelers: wereldwijde thermonucleaire oorlog</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COLDWAR_MOD_TEASER">
-			<Text>De Koude Oorlog is hot in dit gevechtsgebaseerde scenario uit de Atomic Era. Duurt 50 beurten.</Text>
+			<Text>De Koude Oorlog loopt hoog op in dit gevechtsscenario uit het atoomtijdperk. Duurt 50 beurten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_COLDWAR_MOD_DESCRIPTION">
-			<Text>De Koude Oorlog is hot in dit gevechtsgebaseerde scenario uit de Atomic Era. Duur 50 omwentelingen.[NEWLINE]Overwinningsvoorwaarden[NEWLINE][ICON_Bullet] Lord of the Armageddon: als een stadscentrum is genucleëerd, vernietig dan de meeste stadscentra met de beurtlimiet.[NEWLINE][ICON_Bullet] Tankbankier: Als er geen stadscentra zijn zijn nuked, hebben de meeste tanks bij de turn limiet.[NEWLINE][ICON_Bullet] Proxy War: Capture 3 city-states.[NEWLINE]Gameplay Changes[NEWLINE][ICON_Bullet] Units en nucleaire apparaten zijn goedkoper te bouwen en te onderhouden. Ze hebben geen strategische bronnen nodig.[NEWLINE][ICON_Bullet] Uitgebreide reeksen voor WMD-aanvallen en bommenwerpers.[NEWLINE][ICON_Bullet] Bouwers hebben meer kosten voor snellere stadsontwikkeling.[NEWLINE][ICON_Bullet] De kaart wordt onthuld.[NEWLINE][ICON_Bullet] Geen stammendorpen.[NEWLINE][ICON_Bullet] Geen barbaren.[NEWLINE][ICON_Bullet] War-vermoeidheid is uitgeschakeld.</Text>
+			<Text>De Koude Oorlog loopt hoog op in dit gevechtsscenario uit het atoomtijdperk. Duurt 50 beurten.[NEWLINE]Overwinningsvoorwaarden[NEWLINE][ICON_Bullet]Heer van het Armageddon: als er een stadscentrum met een kernwapen is getroffen, tref dan voor de beurtlimiet zelf de meeste stadscentra met kernwapens.[NEWLINE][ICON_Bullet]Tankbankier: als er geen stadscentra met kernwapens zijn getroffen, heb dan bij de beurtlimiet de meeste tanks.[NEWLINE][ICON_Bullet]Oorlog bij volmacht: verover 3 stadstaten.[NEWLINE]Wijzigingen in het spel[NEWLINE][ICON_Bullet]Eenheden en kernwapens zijn goedkoper om te bouwen en te onderhouden. Ze kosten geen strategische hulpbronnen.[NEWLINE][ICON_Bullet]Groter bereik voor WMD-aanvallen en bommenwerpers.[NEWLINE][ICON_Bullet]Bouwers hebben meer bouwacties, zodat steden zich sneller ontwikkelen.[NEWLINE][ICON_Bullet]De kaart is vanaf het begin onthuld.[NEWLINE][ICON_Bullet]Geen stamdorpen.[NEWLINE][ICON_Bullet]Geen barbaren.[NEWLINE][ICON_Bullet]Oorlogsmoeheid is uitgeschakeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CW_GAME_TURN_LIMIT_REACHED_PROGRESS">
 			<Text>Beperking afslaan {ElapsedTurns} / {MinGameTurn} {StatusIcon}</Text>
@@ -53,7 +53,7 @@
 			<Text>City Centers Nuked {NukedCityCenters} {NukeCountStatusIcon}[NEWLINE]Elke City Centre Nuked {NukeWarStatusIcon}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VICTORY_TANKBANKER_REQUIRES_PLAYER_HAS_MOST_TANKS_PROGRESS">
-			<Text>Tanks Possessed {NumPromotionClass} {PromotionStatusIcon}[NEWLINE]Geen stadscentra Nuked {NoNukeWarStatusIcon}</Text>
+			<Text>Tanks in bezit {NumPromotionClass} {PromotionStatusIcon}[NEWLINE]Geen stadscentra getroffen door kernwapens {NoNukeWarStatusIcon}</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

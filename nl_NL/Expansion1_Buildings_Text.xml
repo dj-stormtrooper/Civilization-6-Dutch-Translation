@@ -29,7 +29,7 @@
 			<Text>Koninklijk Genootschap</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_TALL_DESCRIPTION">
-			<Text>+1 [ICON_Amenities] voorziening en +3 [ICON_Housing] huisvesting in steden met een [ICON_Governor] gouverneur[NEWLINE]-2 loyaliteit in steden zonder [ICON_Governor] gouverneur.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
+			<Text>+2 [ICON_Amenities] voorzieningen en +4 [ICON_Housing] huisvesting in steden met een [ICON_Governor] gouverneur.[NEWLINE]-2 loyaliteit in steden zonder [ICON_Governor] gouverneur.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_WIDE_DESCRIPTION">
 			<Text>50% meer [ICON_Production] productie voor kolonisten in deze stad.[NEWLINE]Nieuwe steden krijgen een gratis bouwer.[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>

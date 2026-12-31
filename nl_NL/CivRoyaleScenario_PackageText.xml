@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_MOD_TITLE">
+			<Text>Multiplayerscenario: Rode Dood (battle royale)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_MOD_TEASER">
+			<Text>In dit multiplayerscenario moet je niet alleen de andere facties overleven, die ook een plek op het laatste kolonieschip willen, maar ook de planeet zelf. Een ronde duurt meestal 20-45 minuten, afhankelijk van de grootte van het spel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_MOD_DESCRIPTION_BASIC">
+			<Text>Onze leiders hebben gefaald. De Rode Dood komt ons allemaal halen. Onze oude beschaving kon de tand des tijds niet doorstaan. [NEWLINE][NEWLINE]Onze enige hoop is één kolonieschip dat in een baan om de planeet wacht op de laatste overlevenden van deze wereld. We kunnen het landingsschip op afstand besturen, maar de andere facties storen ons signaal. We overleven dit alleen als we de andere facties uitschakelen.[NEWLINE][NEWLINE]Welkom bij de laatste beschaving van deze wereld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIV_ROYALE_MOD_DESCRIPTION_TUTORIAL">
+			<Text>Onze leiders hebben gefaald. De Rode Dood komt ons allemaal halen. Onze oude beschaving kon de tand des tijds niet doorstaan.[NEWLINE][NEWLINE]Onze enige hoop is één kolonieschip dat in een baan om de planeet wacht op de laatste overlevenden van deze wereld. We kunnen het landingsschip op afstand besturen, maar de andere facties storen ons signaal. We overleven dit alleen als we de andere facties uitschakelen.[NEWLINE][NEWLINE]Welkom bij de laatste beschaving van deze wereld.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

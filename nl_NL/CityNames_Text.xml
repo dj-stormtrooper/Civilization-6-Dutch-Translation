@@ -1832,10 +1832,10 @@
 			<Text>La Venta</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_NAME_LISBON_1">
-			<Text>Lissabon</Text>
+			<Text>Mogadishu</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_NAME_LISBON">
-			<Text>Lissabon</Text>
+			<Text>Mogadishu</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_NAME_MOHENJO_DARO_1">
 			<Text>Mohenjo-Daro</Text>
@@ -1899,6 +1899,9 @@
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_NAME_BANDAR_BRUNEI">
 			<Text>Bandar Seri Begawan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_NAME_COLOGNE">
+			<Text>Keulen</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

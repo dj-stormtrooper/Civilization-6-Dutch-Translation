@@ -487,5 +487,23 @@
 		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_SPY_TRADE_DISABLED_AT_WAR">
 			<Text>[COLOR_RED]Onderhandelen over {1_SpyName} is momenteel niet mogelijk. Je bent in oorlog met {2_CivName}.</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEPOPUP_MISSION_DETAILS">
+			<Text>MISSIEDETAILS</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEPOPUP_RENEW_MISSION">
+			<Text>MISSIE VERLENGEN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ESPIONAGEOVERVIEW_MISSIONOUTCOME_SUCCESS_COUNTERSPY">
+			<Text>De missie om {1_CityName} op vijandelijke activiteiten te controleren is voltooid. Er zijn geen spionnen ontdekt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_NO_OPERATIVES">
+			<Text>Leid in een van je steden een spion op om hier de status te zien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_NO_CITIES">
+			<Text>Bouw zelf een stad of ontdek een stad van een andere beschaving om hier de spionageactiviteiten te zien.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ESPIONAGE_NO_HISTORY">
+			<Text>Voer spionagemissies uit om hier je missiegeschiedenis te zien.</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

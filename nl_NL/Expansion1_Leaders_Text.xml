@@ -2,37 +2,37 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ANTIOCH_NAME">
-			<Text>Antiochië</Text>
+			<Text>Venetië</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CITY_NAME_ANTIOCH">
-			<Text>Antiochië</Text>
+			<Text>Venetië</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ANTIOCH_DESCRIPTION">
-			<Text>Stadstaat Antiochië</Text>
+			<Text>Stadstaat Venetië</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_ANTIOCH_NAME">
-			<Text>Suzereinbonus van Antiochië</Text>
+			<Text>Suzereinbonus van Venetië</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_ANTIOCH_DESCRIPTION">
 			<Text>Je [ICON_TradeRoute] handelsroutes naar buitenlandse steden leveren +1 [ICON_Gold] goud op voor elke luxe hulpbron op de bestemming.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ANTIOCH_ADJECTIVE">
-			<Text>Antiocheense</Text>
+			<Text>Venetiaanse</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BABYLON_NAME">
-			<Text>Babylon</Text>
+			<Text>Anshan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BABYLON_DESCRIPTION">
-			<Text>Stadstaat Babylon</Text>
+			<Text>Stadstaat Anshan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_BABYLON_NAME">
-			<Text>Suzereinbonus van Babylon</Text>
+			<Text>Suzereinbonus van Anshan</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_BABYLON_DESCRIPTION">
 			<Text>+2 [ICON_SCIENCE] wetenschap van elk [ICON_GreatWork_WRITING] Groots Werk van literatuur. +1 [ICON_SCIENCE] wetenschap van elke [ICON_GreatWork_RELIC] relikwie en elk [ICON_GreatWork_Artifact] artefact.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BABYLON_ADJECTIVE">
-			<Text>Babylonische</Text>
+			<Text>Anshanitische</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_CAVALRY_COMBAT_BONUS_PREVIEW_TEXT">
 			<Text>+{1_Amount} Mongoolse Horde</Text>

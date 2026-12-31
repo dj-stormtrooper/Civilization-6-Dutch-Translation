@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_GREAT_WARLORDS_MOD_TITLE">
+			<Text>Leiderspakket Grote Bevelhebbers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREAT_WARLORDS_MOD_TEASER">
+			<Text>Nieuwe alternatieve leiders: Tokugawa van Japan, Nadir Sjah van Perzië en Suleiman (Muhteşem) van de Ottomanen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREAT_WARLORDS_MOD_DESCRIPTION">
+			<Text>Bevat 3 nieuwe alternatieve leiders voor bestaande beschavingen: Tokugawa, Nadir Sjah en Suleiman (Muhteşem).</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_GREAT_BUILDERS_MOD_TITLE">
+			<Text>Leiderspakket Grote Bouwers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREAT_BUILDERS_MOD_TEASER">
+			<Text>Nieuwe alternatieve leiders: Sejong van Korea, Ludwig II van Duitsland en Theodora van Byzantium</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREAT_BUILDERS_MOD_DESCRIPTION">
+			<Text>Bevat 3 nieuwe alternatieve leiders voor bestaande beschavingen: Sejong, Ludwig II en Theodora.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

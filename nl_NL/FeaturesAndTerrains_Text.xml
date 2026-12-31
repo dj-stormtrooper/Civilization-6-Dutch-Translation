@@ -8,13 +8,13 @@
 			<Text>De ontdekking van een natuurlijk wonder geeft verkenners een ervaringsbonus. Natuurlijke wonderen geven ook een nabijheidsbonus aan Heilige Plaats-wijken. Alle aangrenzende gebiedsdelen ontvangen +2 aantrekkingskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_BARRIER_REEF_DESCRIPTION">
-			<Text>Natuurlijk wonder van twee gebiedsdelen. Het is te vinden in kustgebied en geeft +3 [ICON_Food] voedsel en +2 [ICON_Science] wetenschap.</Text>
+			<Text>Natuurlijk wonder van twee gebiedsdelen. Het is te vinden in kustgebied en geeft +3 [ICON_Food] voedsel en +2 [ICON_Science] wetenschap. Grote nabijheidsbonus voor de campus.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_CLIFFS_DOVER_DESCRIPTION">
-			<Text>Natuurlijk wonder van twee gebiedsdelen. Het verschijnt met kliffen aan het water en geeft +3 [ICON_Culture] cultuur en +2 [ICON_Gold] goud.</Text>
+			<Text>Natuurlijk wonder van twee gebiedsdelen. Het verschijnt met kliffen aan het water en geeft +3 [ICON_Culture] cultuur, +3 [ICON_Gold] goud en +2 [ICON_Food] voedsel. Er kunnen geen verbeteringen op worden geplaatst.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_CRATER_LAKE_DESCRIPTION">
-			<Text>Natuurlijk wonder dat als meer verschijnt en voorziet in +4 [ICON_Faith] geloof, +1 [ICON_Science] wetenschap en zoet water.</Text>
+			<Text>Natuurlijk wonder van één gebiedsdeel. Het verschijnt als een meer en geeft +5 [ICON_Faith] geloof, +1 [ICON_Science] wetenschap en zoet water.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_FEATURE_DEAD_SEA_DESCRIPTION">
 			<Text>Natuurlijk wonder van twee gebiedsdelen. Het verschijnt als meer en geeft +2 [ICON_Faith] geloof en +2 [ICON_Culture] cultuur. Eenheden genezen volledig als ze één beurt genezen naast de Dode Zee. Geeft geen zoet water.</Text>

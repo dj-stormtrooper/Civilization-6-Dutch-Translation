@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_GREAT_NEGOTIATORS_MOD_TITLE">
+			<Text>Leiderspakket Grote Onderhandelaars</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREAT_NEGOTIATORS_MOD_TEASER">
+			<Text>Nieuwe alternatieve leiders: Abraham Lincoln van Amerika, Nzinga Mbande van Kongo en Saladin (Sultan) van Arabië</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREAT_NEGOTIATORS_MOD_DESCRIPTION">
+			<Text>Bevat 3 nieuwe alternatieve leiders voor bestaande beschavingen: Abraham Lincoln, Nzinga Mbande en Saladin (Sultan).</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -211,5 +211,20 @@
 		<Replace Language="nl_NL" Tag="LOC_GOVERNMENT_ANARCHY_TURNS">
 			<Text>Anarchie ({1_num} {1_Num : plural 1?beurt; other?beurten;})</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ADVISOR_DENOUNCE_THEM">
+			<Text>Veroordeel deze leider.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ADVISOR_REJECT_PROMISE">
+			<Text>Weiger een belofte te doen waar deze leider om vroeg.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_ADVISOR_BREAK_PROMISE">
+			<Text>Breek een belofte die je aan deze leider hebt gedaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DRAG_BUTTON_TOOLTIP">
+			<Text>Sleep om de grootte te wijzigen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DRAG_BUTTON_CLICK_TOOLTIP">
+			<Text>Klik om de grootte te wijzigen</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

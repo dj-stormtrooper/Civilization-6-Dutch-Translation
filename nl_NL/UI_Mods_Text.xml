@@ -211,5 +211,35 @@
 		<Replace Language="nl_NL" Tag="LOC_MOD_AUTHORS_FIRAXIS">
 			<Text>Firaxis</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MODS_UNSUBSCRIBE">
+			<Text>Abonnement opzeggen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MODS_WORLDBUILDER_CONTENT">
+			<Text>Kaart uit World Builder</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_CREATED">
+			<Text>Gemaakt:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_COMPATIBLE_NOT">
+			<Text>Niet compatibel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MODS_ENABLE_WARNING_NOT_COMPATIBLE">
+			<Text>Deze mod is niet aangemerkt als compatibel met deze spelversie. Wil je doorgaan?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MODS_ENABLE_WARNING_NOT_COMPATIBLE_MANY">
+			<Text>Een of meer mods zijn niet aangemerkt als compatibel met deze spelversie. Wil je doorgaan?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MODS_WARNING_WHITELIST">
+			<Text>Negeer deze waarschuwing voor deze mod.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MODS_WARNING_WHITELIST_MANY">
+			<Text>Negeer deze waarschuwing voor deze mods.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_COMPATIBILITY_WHITELIST_PROMPT">
+			<Text>Negeer waarschuwingen over compatibiliteit voor deze mod.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MODS_DETAILS_NOT_COMPATIBLE_WARNING">
+			<Text>[COLOR_RED]Deze mod geeft niet aan dat hij compatibel is met de huidige spelversie.[ENDCOLOR]</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

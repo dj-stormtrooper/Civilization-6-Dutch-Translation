@@ -56,7 +56,7 @@
 			<Text>Maakt het kopen van missionarissen mogelijk. Missionarissen kunnen alleen worden gekocht met [ICON_Faith] geloof.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_STABLE_DESCRIPTION">
-			<Text>+25% gevechtservaring voor alle cavalerie-eenheden getraind in deze stad. Kan niet worden gebouwd in een kampement dat al een kazerne heeft.</Text>
+			<Text>+25% gevechtservaring voor alle cavalerie- en belegeringseenheden getraind in deze stad. Kan niet worden gebouwd in een kampement dat al een kazerne heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_SHIPYARD_DESCRIPTION">
 			<Text>+25% gevechtservaring voor alle zeevarende eenheden getraind in deze stad. Bonus [ICON_Production] productie gelijk aan de nabijheidsbonus van de havenwijk.</Text>
@@ -65,7 +65,7 @@
 			<Text>Bonus geldt voor elk stadscentrum binnen 6 gebiedsdelen. Een stad krijgt deze bonus maar één keer; meerdere van deze gebouwen binnen 6 gebiedsdelen van een stadscentrum geven geen extra bonus.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_STAR_FORT_DESCRIPTION">
-			<Text>Vergroot de kracht van je buitendefensie tot het hoogst mogelijke niveau.</Text>
+			<Text>Vergroot de kracht van je buitendefensie tot het hoogst mogelijke niveau. Geeft 3 [ICON_TOURISM] toerisme na het voltooien van de ontplooiing Natuurbehoud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_STAVE_CHURCH_DESCRIPTION">
 			<Text>Een gebouw uniek voor Noorwegen. Vereist om apostelen en inquisiteurs met [ICON_Faith] geloof te kopen. Heilige Plaats-wijken krijgen een extra standaard nabijheidsbonus van bossen. +1 [ICON_PRODUCTION] productie voor elk kustgebiedsdeel met een hulpbron in deze stad.</Text>

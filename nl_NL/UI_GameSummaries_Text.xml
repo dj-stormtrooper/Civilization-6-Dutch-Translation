@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_TITLE">
+			<Text>Eregalerij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_OVERVIEW">
+			<Text>Overzicht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_HISTORY">
+			<Text>Geschiedenis</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_MAP">
+			<Text>Kaart</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_GRAPHS">
+			<Text>Grafieken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_REPORTS">
+			<Text>Rapporten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_VICTORY">
+			<Text>GEWONNEN!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_DEFEAT">
+			<Text>[COLOR_RED]VERLOREN[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_YOU">
+			<Text>Jij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_NOBODY_WON">
+			<Text>Niemand heeft gewonnen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_TURNS">
+			<Text>[ICON_TURN] {1_Turns} beurten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_ERA_STARTED">
+			<Text>Begonnen in: {1_EraName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_LAST_PLAYED">
+			<Text>Laatst gespeeld: {1_Time: datetime short}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_CONTEXT">
+			<Text>{1_PlayerName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_CONTEXT_GLOBAL">
+			<Text>Algemeen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_CONTEXT_LOCAL">
+			<Text>{1_PlayerName} (jij)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_CONTEXT_LOCAL_WINNER">
+			<Text>{1_PlayerName} (jij - winnaar)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_CONTEXT_WINNER">
+			<Text>{1_PlayerName} (winnaar)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_VICTORYPROGRESS_COUNT">
+			<Text>{1_Count} keer behaald.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_VICTORYPROGRESS_LEADER">
+			<Text>Laatst behaald als {1_LeaderName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_LEADERPROGRESS_PLAYCOUNT">
+			<Text>{1_Num} spellen gespeeld.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_LEADERPROGRESS_WINCOUNT">
+			<Text>{1_NumVictories} van de {2_NumPlayed} spellen gewonnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_LEADERPROGRESS_VICTORY">
+			<Text>Laatste overwinning: {1_Victory}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_UNKNOWN">
+			<Text>Onbekend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_HIGHLIGHTS">
+			<Text>Hoogtepunten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_PLAYERS">
+			<Text>Spelers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_VICTORYPROGRESS">
+			<Text>Behaalde overwinningen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_LEADERPROGRESS">
+			<Text>Voortgang per leider</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_HISTORY_SCORE">
+			<Text>Score</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_HISTORY_YOU">
+			<Text>Jij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_HISTORY_RESULTS">
+			<Text>Resultaten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_HISTORY_VICTORY">
+			<Text>Overwinning</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_HISTORY_SETTINGS">
+			<Text>Instellingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_VIEWDETAILS">
+			<Text>Speldetails</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_DELETE_GAME">
+			<Text>Spel verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_DELETE_GAME_PROMPT">
+			<Text>Weet je zeker dat je dit spel wilt verwijderen?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_DELETE_GAME_TOOLTIP">
+			<Text>Het spel verdwijnt uit de eregalerij. De statistieken en de voortgang per leider en overwinning worden aangepast.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_LOADCONFIGURATION">
+			<Text>Configuratie laden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_NOREPORTDATA">
+			<Text>Geen rapportgegevens</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_NOGRAPHDATA">
+			<Text>Geen grafiekgegevens</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_CATEGORY_GENERAL">
+			<Text>Algemeen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_CATEGORY_COMBAT">
+			<Text>Gevecht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_CATEGORY_PROSPERITY">
+			<Text>Welvaart</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_CATEGORY_DIPLOMACY">
+			<Text>Diplomatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_CATEGORY_DISCOVERY">
+			<Text>Ontdekking</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_CATEGORY_RELIGION">
+			<Text>Religie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_CATEGORY_EXTRA">
+			<Text>Extra</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAMESUMMARY_CATEGORY_ENABLED_GAMEMODES">
+			<Text>Ingeschakelde spelmodi</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_MATCHMAKE_PIRATES">
+			<Text>Piraten spelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_MATCHMAKE_PIRATES_OFFLINE">
+			<Text>[ICON_CheckFail]Piraten spelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_MATCHMAKE_PIRATES_NEW_MODE">
+			<Text>[ICON_Exclamation]Piraten spelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_MATCHMAKE_PIRATES_TT">
+			<Text>Zoek automatisch een spel Piraten en doe mee.[NEWLINE][NEWLINE]Plunder de open zee tijdens de gouden eeuw van de piraterij.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_MATCHMAKE_PIRATES_OFFLINE_TT">
+			<Text>Piraten in multiplayer is niet beschikbaar zolang Steam offline is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_HOWTOPLAY_PIRATES">
+			<Text>Zo speel je Piraten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_HOWTOPLAY_PIRATES_TT">
+			<Text>Bekijk een korte uitleg over Piraten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAINMENU_MULTIPLAYER_PIRATES_NEW_MODE_TT">
+			<Text>Nieuwe modus Piraten beschikbaar!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PIRATES_INTRO_NEXT">
+			<Text>Volgende</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PIRATES_INTRO_PREVIOUS">
+			<Text>Vorige</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PIRATES_INTRO_PLAY">
+			<Text>Piraten spelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PIRATES_INTRO_BODY">
+			<Text>Piraten is een snel scenario van 60 beurten over het tijdperk van de piraterij, voor 1 tot 4 spelers. Het doel is om binnen het aantal beurten de meeste beruchtheid te verzamelen. Je kunt spelen in de historische Cariben of op de willekeurig gegenereerde Pirateneilanden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PIRATES_INTRO_DETAILS">
+			<Text>Piraten hebben geen steden nodig. Je begint met een zeewaardig vlaggenschip en steelt er gaandeweg schepen bij.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PIRATES_CREW_BODY">
+			<Text>Hoe groter de vloot, hoe groter de buit. Met je bemanning verover je beschadigde vijandelijke schepen en voeg je ze toe aan je groeiende piratenrijk. Ook kun je je bemanning inzetten als landingsploeg om verborgen schatten te zoeken en te begraven. Je werft bemanning met de actie Bezoek taveerne, als je schip naast het stadscentrum van een haven ligt. Bij elk bezoek aan een taveerne krijg je ook een nieuwe schatkaart.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PIRATES_CREW_DETAILS">
+			<Text>Pas op! Je piraten willen winst en avontuur. Je verliest elke beurt goud voor elk schip in je vloot. Als de kist te lang leeg blijft, slaan je schepen aan het muiten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PIRATES_TREASURE_BODY">
+			<Text>In een piratenleven draait alles om schatten. Schatkisten drijven op zee of liggen begraven op het land. Door een schat te begraven zet je goud om in beruchtheid. In schatkisten zitten goud en piratenrelikwieën. Verstop je schat goed, want andere piraten hebben het op je goud en beruchtheid voorzien.[NEWLINE][NEWLINE]Piratenrelikwieën zijn krachtige voorwerpen met bijzondere effecten en bonussen. Je vindt ze soms in schatkisten, op schatschepen en tijdens een bezoek aan een taveerne. Je kunt drie relikwieën tegelijk dragen en ze altijd wisselen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PIRATES_TREASURE_DETAILS">
+			<Text>Af en toe zet een schatvloot koers naar Europa. Schatvloten vervoeren veel goud en relikwieën, maar worden goed bewaakt.[NEWLINE][NEWLINE]Ook beruchte piraten uit de geschiedenis bevaren deze gevaarlijke zeeën. Breng ze tot zinken om je eigen beruchtheid te vergroten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_PIRATES_SCORING_BODY">
+			<Text>Je verdient beruchtheid in drie categorieën:[NEWLINE]Schatten, Beruchte piraat en Vechten.[NEWLINE][NEWLINE]Schatten[NEWLINE][ICON_Bullet]+30 - Een schatkist begraven[NEWLINE][ICON_Bullet]+20 - Een schatschip tot zinken brengen[NEWLINE][ICON_Bullet]+5 - Een schatkist plunderen[NEWLINE][ICON_Bullet]+2 - Een gebouw of wijk plunderen[NEWLINE][ICON_Bullet]+1 - Een handelsroute plunderen[NEWLINE][ICON_Bullet]+1 - Een landverbetering plunderen[NEWLINE][ICON_Bullet][NEWLINE][NEWLINE]Beruchte piraat[NEWLINE][ICON_Bullet]+15 - Een haven plunderen[NEWLINE][ICON_Bullet]+20-50 - Een beruchte piraat tot zinken brengen[NEWLINE][ICON_Bullet]+5 - Een boekaniersfort opruimen[NEWLINE][NEWLINE]Vechten[NEWLINE][ICON_Bullet]+10 - Een eenheid van een andere piratenspeler vernietigen of veroveren[NEWLINE][ICON_Bullet]+5 - Een koloniale eenheid vernietigen of veroveren[NEWLINE][ICON_Bullet]+5 - Een boekanierseenheid vernietigen of veroveren[NEWLINE][ICON_Bullet]+1 - Een gevecht overleven</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

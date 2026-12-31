@@ -302,7 +302,7 @@
 			<Text>Alle steden met een wijk krijgen +1 [ICON_Housing] huisvesting en +1 [ICON_Amenities] voorziening.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_MONARCHY_XP1">
-			<Text>+1 [ICON_Housing] huisvesting per niveau van de muren.</Text>
+			<Text>+1 [ICON_Housing] huisvesting per niveau van de muren. +2 [ICON_Favor] diplomatieke gunst voor elke renaissancemuur.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVT_INHERENT_BONUS_THEOCRACY_XP1">
 			<Text>+5 [ICON_Religion] religieuze kracht in theologische strijd.[NEWLINE]+0,5 [ICON_Faith] geloof per [ICON_Citizen] burger in steden met [ICON_Governor] gouverneurs.</Text>
@@ -599,7 +599,7 @@
 			<Text>Beschermheilige</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_BISHOP_DESCRIPTION">
-			<Text>De religieuze druk van deze stad op aangrenzende steden is 100% sterker.</Text>
+			<Text>De religieuze druk van deze stad op aangrenzende steden is 100% sterker. +2 [ICON_Faith] geloof voor elke gespecialiseerde wijk in deze stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GOVERNOR_PROMOTION_CARDINAL_GRAND_INQUISITOR_DESCRIPTION">
 			<Text>+10 [ICON_Religion] religieuze kracht in theologische strijd in gebiedsdelen van deze stad.</Text>
@@ -854,7 +854,7 @@
 			<Text>Kan vanaf een bevriend gebiedsdeel per parachute landen op een locatie tot 7 gebiedsdelen verderop (12 vanaf een vliegveld of landingsbaan).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_TOQUI_XP_FROM_GOVERNOR_DESCRIPTION">
-			<Text>+25% ervaring uit gevechten (Toqui)</Text>
+			<Text>+10% ervaring uit gevechten (Toqui)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_TOQUI_COMBAT_BUFF_VS_GOLDEN_AGE_DESCRIPTION">
 			<Text>+10 [ICON_Strength] gevechtskracht tegen beschavingen in een Gouden Eeuw.[NEWLINE]</Text>

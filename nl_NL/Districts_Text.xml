@@ -74,7 +74,7 @@
 			<Text>Nabijheid: grote [ICON_Production] productiebonus indien grenzend aan een commercieel centrum, aquaduct, kanaal of dam. Standaard [ICON_Production] productiebonus voor iedere aangrenzende hulpbron. Kleine [ICON_Production] productiebonus voor aangrenzende wijkgebiedsdelen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_LAVRA_DESCRIPTION">
-			<Text>Een wijk uniek voor Rusland voor religieuze activiteit. Vervangt de Heilige Plaats en is goedkoper om te bouwen.[NEWLINE][NEWLINE]Iedere keer dat je in deze stad een Belangrijk Persoon verbruikt, breidt het stadsgebied zich met één gebiedsdeel uit.</Text>
+			<Text>Een wijk uniek voor Rusland voor religieuze activiteit. Vervangt de Heilige Plaats en is goedkoper om te bouwen.[NEWLINE][NEWLINE]Iedere keer dat je in deze stad een Belangrijk Persoon verbruikt, breidt het stadsgebied zich met één gebiedsdeel uit. De lavra geeft per beurt +1 [ICON_GreatWriter] punt voor Grote Schrijvers met een schrijn, +1 [ICON_GreatArtist] punt voor Grote Kunstenaars met een tempel en +1 [ICON_GreatMusician] punt voor Grote Musici met een aanbiddingsgebouw.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_MBANZA_DESCRIPTION">
 			<Text>Een wijk uniek voor Kongo, alleen te bouwen in bos of regenwoud. Vervangt de woonwijk, maar is eerder beschikbaar en goedkoper om te bouwen. Voorziet in +5 [ICON_Housing] huisvesting, +2 [ICON_Food] voedsel en +4 [ICON_Gold] goud, ongeacht aantrekkingskracht.</Text>
@@ -252,6 +252,15 @@
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_OK_HARVEST_RESOURCE">
 			<Text>[COLOR_RED]Als je de wijk hier aanlegt, wordt {1_ResourceName} verwijderd. [ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_BARRIER_REEF_SCIENCE">
+			<Text>+{1_num} [ICON_SCIENCE] wetenschap van het aangrenzende natuurlijke wonder Great Barrier Reef.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_FARM">
+			<Text>+{1_num} [ICON_Science] wetenschap van {1_Num : plural 1?het aangrenzende boerderijgebiedsdeel; other?de aangrenzende boerderijgebiedsdelen;}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_PLANTATION">
+			<Text>+{1_num} [ICON_Science] wetenschap van {1_Num : plural 1?het aangrenzende plantagegebiedsdeel; other?de aangrenzende plantagegebiedsdelen;}.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

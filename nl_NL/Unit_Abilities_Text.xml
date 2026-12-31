@@ -170,7 +170,7 @@
 			<Text>+1 [ICON_Movement] verplaatsing bij een start in woestijn, vlakte, grasland of toendra.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_RELIGIOUS_IGNORE_TERRAIN_COST_DESCRIPTION">
-			<Text>Bos, regenwoud, heuvels en moeras kosten slechts 1 [ICON_Movement] verplaatsing. Ontgrendeld door de geloofsovertuiging Missionary Zeal.</Text>
+			<Text>Bos, regenwoud, heuvels en moeras kosten slechts 1 [ICON_Movement] verplaatsing. Ontgrendeld door de geloofsovertuiging Zendingsijver.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_IGNORE_ZOC_DESCRIPTION">
 			<Text>Wordt niet beïnvloed door vijandelijke controlezones.</Text>
@@ -275,7 +275,7 @@
 			<Text>+10 [ICON_Strength] gevechtskracht bij verdediging tegen afstandseenheden.[NEWLINE][ICON_Bullet]Kan door terreinkenmerken heen zien.[NEWLINE][ICON_Bullet]Kan zonder extra [ICON_Movement] verplaatsingskosten door bos en regenwoud.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_CONQUISTADOR_DESCRIPTION">
-			<Text>+10 [ICON_Strength] gevechtskracht als er een religieuze eenheid op hetzelfde gebiedsdeel staat.[NEWLINE][ICON_Bullet]Als deze eenheid een stad verovert of naast een stad staat wanneer die wordt veroverd, wordt de stad automatisch bekeerd tot de meerderheidsreligie van de Conquistador-speler.</Text>
+			<Text>+10 [ICON_Strength] gevechtskracht als er een religieuze eenheid binnen 1 gebiedsdeel staat.[NEWLINE][ICON_Bullet]Als deze eenheid een stad verovert of naast een stad staat wanneer die wordt veroverd, wordt de stad automatisch bekeerd tot de meerderheidsreligie van de Conquistador-speler.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_GARDE_DESCRIPTION">
 			<Text>+10 [ICON_Strength] gevechtskracht op hetzelfde continent als de [ICON_Capital] hoofdstad.[NEWLINE][ICON_Bullet]+10 [ICON_GreatGeneral] punten voor Grote Generaals voor gedode eenheden.</Text>
@@ -287,7 +287,7 @@
 			<Text>+10 [ICON_Strength] gevechtskracht in gevechten op de oceaan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ROUGH_RIDER_DESCRIPTION">
-			<Text>Als je een vijandelijke eenheid verslaat op het continent van je [ICON_Capital] hoofdstad, krijg je [ICON_Culture] cultuur gelijk aan 50% van de basis-[ICON_Strength] gevechtskracht van die eenheid.[NEWLINE][ICON_Bullet]+10 [ICON_Strength] gevechtskracht bij gevechten op heuvels.</Text>
+			<Text>Als je een vijandelijke eenheid verslaat op het continent van je [ICON_Capital] hoofdstad, krijg je [ICON_Culture] cultuur gelijk aan 50% van de basis-[ICON_Strength] gevechtskracht van die eenheid (op standaardsnelheid).[NEWLINE][ICON_Bullet]+10 [ICON_Strength] gevechtskracht bij gevechten op heuvels.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_MUSTANG_DESCRIPTION">
 			<Text>+5 [ICON_Strength] gevechtskracht tegen jachtvliegtuigen.[NEWLINE][ICON_Bullet]+50% ervaring uit gevechten.</Text>
@@ -410,7 +410,7 @@
 			<Text>+{1_Amount} [ICON_Strength] gevechtskracht bij verdediging tegen afstandsaanvallen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_CONQUISTADOR_SPECIFIC_UNIT_COMBAT_MODIFIER_DESCRIPTION">
-			<Text>+{1_Amount} [ICON_Strength] gevechtskracht als er een religieuze eenheid op hetzelfde gebiedsdeel staat</Text>
+			<Text>+{1_Amount} [ICON_Strength] gevechtskracht als er een religieuze eenheid binnen 1 gebiedsdeel staat</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_GARDE_CONTINENT_COMBAT_MODIFIER_DESCRIPTION">
 			<Text>+{1_Amount} [ICON_Strength] gevechtskracht op hetzelfde continent als je hoofdstad</Text>
@@ -444,6 +444,129 @@
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_ABILITY_ARCHAEOLOGIST_ENTER_FOREIGN_LANDS_DESCRIPTION">
 			<Text>Zelfs zonder open grenzen kan deze eenheid buitenlands gebied betreden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_OBSERVATION_STRENGTH_BONUS_DESCRIPTION">
+			<Text>Geeft +1 [ICON_Range] bereik aan belegeringseenheden binnen 1 gebiedsdeel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_MELEE_COASTAL_RAID_NAME_DESCRIPTION">
+			<Text>Kan aan de kust gebouwen en landverbeteringen plunderen en burgereenheden gevangennemen. (Hardrada)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_BARRACKS_TRAINED_UNIT_XP_DESCRIPTION">
+			<Text>+25% ervaring dankzij de kazerne</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_STABLE_TRAINED_UNIT_XP_DESCRIPTION">
+			<Text>+25% ervaring dankzij de stal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ARMORY_TRAINED_UNIT_XP_DESCRIPTION">
+			<Text>+25% ervaring dankzij de wapenzaal</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_MILITARY_ACADEMY_TRAINED_UNIT_XP_DESCRIPTION">
+			<Text>+25% ervaring dankzij de militaire academie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_LIGHTHOUSE_TRAINED_UNIT_XP_DESCRIPTION">
+			<Text>+25% ervaring dankzij de vuurtoren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_SHIPYARD_TRAINED_UNIT_XP_DESCRIPTION">
+			<Text>+25% ervaring dankzij de scheepswerf</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_SEAPORT_TRAINED_UNIT_XP_DESCRIPTION">
+			<Text>+25% ervaring dankzij de zeehaven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_HANGAR_TRAINED_AIRCRAFT_XP_DESCRIPTION">
+			<Text>+25% ervaring dankzij de hangaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_AIRPORT_TRAINED_AIRCRAFT_XP_DESCRIPTION">
+			<Text>+50% ervaring dankzij de luchthaven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ROYAL_NAVY_DOCKYARD_MOVEMENT_BONUS_DESCRIPTION">
+			<Text>+1 [ICON_Movement] verplaatsing van de Royal Navy Dockyard.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ROMAN_LEGION_BUILD_DESCRIPTION">
+			<Text>Kan de unieke landverbetering Romeins fort bouwen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GREAT_LIGHTHOUSE_MOVEMENT_DESCRIPTION">
+			<Text>+1 [ICON_Movement] verplaatsing van de Grote Vuurtoren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GREAT_LIGHTHOUSE_EMBARKED_MOVEMENT_DESCRIPTION">
+			<Text>+1 [ICON_Movement] verplaatsing als deze eenheid is ingescheept, van de Grote Vuurtoren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_RANGED_ATTACK_DISTRICT_DEBUFF_DESCRIPTION">
+			<Text>[COLOR_RED]-17 [ICON_Ranged][ENDCOLOR]afstandskracht tegen wijken en zee-eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_BOMBARD_ATTACK_UNIT_DEBUFF_DESCRIPTION">
+			<Text>[COLOR_RED]-17 [ICON_Bombard][ENDCOLOR]bombardeerkracht tegen eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_AIR_FIGHTER_ATTACK_DISTRICT_DEBUFF_DESCRIPTION">
+			<Text>[COLOR_RED]-17 [ICON_Ranged][ENDCOLOR]afstandskracht tegen wijken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_AIR_BOMBER_ATTACK_UNIT_DEBUFF_DESCRIPTION">
+			<Text>[COLOR_RED]-17 [ICON_Bombard][ENDCOLOR]bombardeerkracht tegen eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ANTI_AIR_COVER_DESCRIPTION">
+			<Text>Beschermt tegen luchtaanvallen tot 1 gebiedsdeel afstand.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PREVIEW_MONTEZUMA_COMBAT_BONUS_PER_LUXURY_DESCRIPTION">
+			<Text>+{1_Amount} [ICON_Strength] gevechtskracht van luxe hulpbronnen. (Montezuma)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_PHILIP_II_COMBAT_BONUS_OTHER_RELIGION_DESCRIPTION">
+			<Text>+5 [ICON_Strength] gevechtskracht tegen eenheden met een andere religie. (Filips II)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_BARBAROSSA_COMBAT_BONUS_VS_CITY_STATES_DESCRIPTION">
+			<Text>+7 [ICON_Strength] gevechtskracht tegen stadstaten. (Barbarossa)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_ROOSEVELT_COMBAT_BONUS_HOME_CONTINENT_DESCRIPTION">
+			<Text>+5 [ICON_Strength] gevechtskracht op het thuiscontinent. (Roosevelt)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_TOMYRIS_BONUS_VS_WOUNDED_UNITS_DESCRIPTION">
+			<Text>+5 [ICON_Strength] gevechtskracht tegen gewonde eenheden. (Tomyris)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_TOMYRIS_HEAL_AFTER_DEFEATING_UNIT_DESCRIPTION">
+			<Text>+30 [ICON_Damaged] gezondheid na het verslaan van een vijandelijke eenheid. (Tomyris)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_KNARR_IGNORE_EMBARK_DISEMBARK_COST_DESCRIPTION">
+			<Text>Inschepen en ontschepen kost geen extra verplaatsing. (Knarr)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_RAJENDRA_CHOLA_PLUNDER_BONUS_DESCRIPTION">
+			<Text>+40% beloning voor het plunderen van handelsroutes. (Rajendra Chola)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_FRANCIS_DRAKE_PLUNDER_BONUS_DESCRIPTION">
+			<Text>+50% beloning voor het plunderen van handelsroutes. (Francis Drake)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_CHING_SHIH_PLUNDER_BONUS_DESCRIPTION">
+			<Text>+60% beloning voor het plunderen van handelsroutes. (Ching Shih)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_CLANCY_FERNANDO_BONUS_EXPERIENCE_DESCRIPTION">
+			<Text>+200% ervaring uit gevechten. (Clancy Fernando)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_HORATIO_NELSON_FLANKING_BONUS_DESCRIPTION">
+			<Text>+50% flankeerbonus. (Horatio Nelson)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_LASKARINA_BOUBOULINA_BONUS_EXPERIENCE_DESCRIPTION">
+			<Text>+50% ervaring uit gevechten. (Laskarina Bouboulina)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_SERGEY_GORSHKOV_BONUS_EXPERIENCE_DESCRIPTION">
+			<Text>+100% ervaring uit gevechten. (Sergey Gorshkov)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GEORGY_ZHUKOV_FLANKING_BONUS_DESCRIPTION">
+			<Text>+50% flankeerbonus. (Georgy Zhukov)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_JOHN_MONASH_BONUS_EXPERIENCE_DESCRIPTION">
+			<Text>+75 ervaring uit gevechten. (John Monash)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_VIJAYA_WIMALARATNE_BONUS_EXPERIENCE_DESCRIPTION">
+			<Text>+100 ervaring uit gevechten. (Vijaya Wimalaratne)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_HOJO_TOKIMUNE_COASTAL_COMBAT_BONUS_DESCRIPTION">
+			<Text>+5 [ICON_Strength] gevechtskracht bij gevechten op kustland. (Hojo Tokimune)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_HOJO_TOKIMUNE_SHALLOW_WATER_COMBAT_BONUS_DESCRIPTION">
+			<Text>+5 [ICON_Strength] gevechtskracht bij gevechten in ondiep water. (Hojo Tokimune)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_MONTEZUMA_COMBAT_BONUS_PER_LUXURY_DESCRIPTION">
+			<Text>+1 [ICON_Strength] gevechtskracht voor elke verschillende luxe hulpbron die je bezit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GORGO_POLICY_SLOT_COMBAT_BONUS_DESCRIPTION">
+			<Text>+1 [ICON_Strength] gevechtskracht voor elke militaire beleidskaart in de huidige regering.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

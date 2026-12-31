@@ -14,7 +14,7 @@
 			<Text>Het laatste beste westen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_LAST_BEST_WEST_DESCRIPTION">
-			<Text>Op toendra kunnen boerderijen worden gebouwd. Na het ontgrendelen van Civiele techniek kan dat ook op toendraheuvels. Op sneeuw, toendra, sneeuwheuvels en toendraheuvels geven alle mijnen +1 [ICON_PRODUCTION] productie, houtzagerijen +1 [ICON_PRODUCTION] productie en kampen +1 [ICON_FOOD] voedsel, en worden strategische hulpbronnen 100% sneller verzameld. Gebiedsdelen met dit terrein zijn 50% goedkoper om te kopen.</Text>
+			<Text>Op toendra kunnen boerderijen worden gebouwd. Na het ontgrendelen van Civiele techniek kan dat ook op toendraheuvels. Op sneeuw, toendra, sneeuwheuvels en toendraheuvels geven alle mijnen +2 [ICON_PRODUCTION] productie, houtzagerijen +2 [ICON_PRODUCTION] productie, kampen +2 [ICON_FOOD] voedsel en boerderijen +2 [ICON_FOOD] voedsel, en worden strategische hulpbronnen 100% sneller verzameld. Gebiedsdelen met dit terrein zijn 50% goedkoper om te kopen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_INDUSTRIAL_REVOLUTION_NAME">
 			<Text>Werkplaats van de wereld</Text>
@@ -98,7 +98,7 @@
 			<Text>Grootvizier</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SULEIMAN_GOVERNOR_DESCRIPTION">
-			<Text>Exclusieve unieke gouverneur met militaire en diplomatieke vaardigheden. Je krijgt de unieke eenheid Janitsaar als de technologie Buskruit is onderzocht.</Text>
+			<Text>Exclusieve unieke gouverneur met militaire en diplomatieke vaardigheden. Je krijgt de unieke eenheid Janitsaar en een [Icon_Governor] gouverneurstitel als de technologie Buskruit is onderzocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_MEDITERRANEAN_COLONIES_NAME">
 			<Text>Mediterrane koloniën</Text>
@@ -146,16 +146,16 @@
 			<Text>Je [ICON_TradeRoute] handelsroutes naar andere beschavingen geven Egypte +4 [ICON_Gold] goud. [ICON_TradeRoute] Handelsroutes van andere beschavingen naar Egypte geven hun +2 [ICON_Food] voedsel en Egypte +2 [ICON_Gold] goud. Handel met bondgenoten levert twee keer zoveel extra bondgenootschapspunten op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_ADVENTURES_ENKIDU_EXPANSION2_DESCRIPTION">
-			<Text>In een oorlog tegen een gemeenschappelijke vijand delen Gilgamesh en zijn bondgenoten de opbrengst van plunderingen, en ook gevechtservaring als ze binnen 5 gebiedsdelen van elkaar zijn. Hun bondgenootschappen krijgen bondgenootschapspunten als ze in oorlog zijn met een gemeenschappelijke vijand.</Text>
+			<Text>In een oorlog tegen een gemeenschappelijke vijand delen Gilgamesh en zijn bondgenoten de opbrengst van plunderingen, en ook gevechtservaring als ze binnen 5 gebiedsdelen van elkaar zijn. Hun bondgenootschappen krijgen bondgenootschapspunten als ze in oorlog zijn met een gemeenschappelijke vijand. +5 [ICON_Strength] gevechtskracht tegen eenheden van spelers die in oorlog zijn met jou en je bondgenoot.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_THUNDERBOLT_EXPANSION2_DESCRIPTION">
 			<Text>Alle zeevarende melee-eenheden kunnen kusten plunderen en krijgen +50% [ICON_PRODUCTION] productie. Het plunderen van mijnen, ook vanaf zee, levert naast [ICON_GOLD] goud ook [ICON_SCIENCE] wetenschap op. Het plunderen van steengroeven, weiden, plantages en kampen, ook vanaf zee, levert naast [ICON_FAITH] geloof ook [ICON_CULTURE] cultuur op. Je krijgt de unieke eenheid Vikingschip met Zeilkunst.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_TREASURE_FLEET_EXPANSION2_DESCRIPTION">
-			<Text>Kan eerder dan gebruikelijk vloten en armada's vormen (Mercantilisme). [ICON_TradeRoute] Handelsroutes tussen verschillende continenten krijgen extra [ICON_Gold] goud als ze naar andere beschavingen gaan, en extra [ICON_Food] voedsel en [ICON_Production] productie als ze tussen je eigen steden lopen. +2 loyaliteit per beurt voor steden met een missiepost naast het stadscentrum die niet op het continent van je oorspronkelijke [ICON_Capital] hoofdstad liggen.</Text>
+			<Text>Kan al met Mercantilisme vloten en armada's vormen, in plaats van met Nationalisme en Mobilisatie. [ICON_TradeRoute] Handelsroutes krijgen +3 [ICON_Gold] goud, +2 [ICON_Faith] geloof en +1 [ICON_Production] productie. [ICON_TradeRoute] Handelsroutes tussen verschillende continenten krijgen driemaal zoveel. Steden die niet op het continent van je oorspronkelijke hoofdstad liggen, krijgen +25% [ICON_Production] productie voor wijken en een bouwer als ze worden gesticht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_EL_ESCORIAL_EXPANSION2_DESCRIPTION">
-			<Text>Inquisiteurs kunnen één keer extra ketterij verwijderen. Inquisiteurs verwijderen 100% van de aanwezigheid van andere religies. Gevechtseenheden krijgen +4 [ICON_Strength] gevechtskracht tegen spelers die een andere religie volgen.</Text>
+			<Text>Inquisiteurs kunnen één keer extra ketterij verwijderen. Inquisiteurs verwijderen 100% van de aanwezigheid van andere religies. Gevechtseenheden en religieuze eenheden krijgen +5 [ICON_Strength] gevechtskracht tegen spelers die een andere religie volgen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_LAND_DOWN_UNDER_NAME">
 			<Text>Land Down Under</Text>

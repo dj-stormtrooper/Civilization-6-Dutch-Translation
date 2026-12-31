@@ -826,5 +826,53 @@
 		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_WONDER_FAILED_SUMMARY">
 			<Text>Je hebt het wereldwonder {1_WonderName} niet op tijd kunnen voltooien. Er is echter {2_Production} [ICON_Production] productie gered van de poging en toegekend aan de stad {3_CityName}.</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_CLAIM_GREAT_PERSON_SUMMARY">
+			<Text>Je hebt een Belangrijk Persoon verdiend en moet aangeven of je die accepteert of aan je voorbij laat gaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_UNIT_LOST_TO_WATER_DAMAGE">
+			<Text>Je hebt een eenheid verloren door vergiftigd water: {1_UnitName}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_UNIT_LOST_LIFESPAN_EXPIRED_MESSAGE">
+			<Text>Eenheid overleden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_UNIT_LOST_LIFESPAN_EXPIRED_SUMMARY">
+			<Text>{1_UnitName} heeft het einde van de [ICON_Lifespan] levensduur bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_FLED_CITY_ALLIANCE_SUMMARY">
+			<Text>Je agent {1_unitName} heeft de stad {2_CityName} verlaten vanwege je nieuwe bondgenootschap met de eigenaar.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_SPY_FLED_CITY_ALLIANCE_MESSAGE">
+			<Text>Spion verlaat stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HOST_MIGRATION">
+			<Text>Nieuwe host wordt ingesteld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HOST_MIGRATION_TT">
+			<Text>Het spel gaat over naar een nieuwe host. Je kunt zo weer verder spelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HOST_CHANGED">
+			<Text>Nieuwe host</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_HOST_CHANGED_TT">
+			<Text>{1_playerName} is de nieuwe host van het spel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYBYCLOUD_YOURTURN">
+			<Text>Jouw beurt in de cloud</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYBYCLOUD_YOURTURN_TT">
+			<Text>Je bent aan de beurt in een spel via de cloud. ({1_cloudGameName})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYBYCLOUD_GAMEREADY">
+			<Text>Spel via de cloud klaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYBYCLOUD_GAMEREADY_TT">
+			<Text>Een van je spellen via de cloud kan beginnen. ({1_cloudGameName})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYBYCLOUD_UNSEENCOMPLETE">
+			<Text>Spel via de cloud afgelopen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_PLAYBYCLOUD_UNSEENCOMPLETE_TT">
+			<Text>Een van je spellen via de cloud is onlangs afgelopen. ({1_cloudGameName})</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

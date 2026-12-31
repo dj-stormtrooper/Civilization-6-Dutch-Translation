@@ -38,7 +38,7 @@
 			<Text>Laag</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MEDIUM">
-			<Text>Medium</Text>
+			<Text>Gemiddeld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HIGH">
 			<Text>Hoog</Text>
@@ -116,7 +116,7 @@
 			<Text>MSAA 32X</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MSAA_FULL">
-			<Text>MSAA Full</Text>
+			<Text>MSAA volledig</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CSAA_2X">
 			<Text>CSAA 2X / 4X</Text>
@@ -134,7 +134,7 @@
 			<Text>CSAA 32X / 64X</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CSAA_FULL">
-			<Text>CSAA Full</Text>
+			<Text>CSAA volledig</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_EQAA_2X">
 			<Text>EQAA 2X / 4X</Text>
@@ -152,19 +152,19 @@
 			<Text>EQAA 32X / 64X</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_EQAA_FULL">
-			<Text>EQAA Full</Text>
+			<Text>EQAA volledig</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LOW_MEMORY_OPTIMIZED">
-			<Text>Laag (Memory-Optimized)</Text>
+			<Text>Laag (geheugen geoptimaliseerd)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LOW_PERFORMANCE_OPTIMIZED">
-			<Text>Laag (Performance-Optimized)</Text>
+			<Text>Laag (prestaties geoptimaliseerd)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MEDIUM_MEMORY_OPTIMIZED">
-			<Text>Medium (Memory-Optimized)</Text>
+			<Text>Gemiddeld (geheugen geoptimaliseerd)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MEDIUM_PERFORMANCE_OPTIMIZED">
-			<Text>Medium (Performance-Optimized)</Text>
+			<Text>Gemiddeld (prestaties geoptimaliseerd)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_REFLECTION_1PASS">
 			<Text>1 Passering</Text>
@@ -251,7 +251,7 @@
 			<Text>Beperkt de snelheid waarmee het spel wordt gegenereerd.[NEWLINE][NEWLINE]Vergroot de levensduur van de batterij op draagbare apparaten wanneer deze is ingeschakeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_VIDEO_MSAA_TEXT">
-			<Text>Anti-Aliasing:</Text>
+			<Text>Anti-aliasing:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_VIDEO_MSAA_TOOLTIP">
 			<Text>Maakt gekartelde randen gladder.[NEWLINE][NEWLINE]Lagere waarden [COLOR_Civ6DarkRed] verhogen de prestaties [ENDCOLOR] en [COLOR_Blue] verminderen het geheugengebruik [ENDCOLOR].</Text>
@@ -272,19 +272,19 @@
 			<Text>Verlichting</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LIGHTING_AO_ENABLED_TEXT">
-			<Text>Ambient Occlusion</Text>
+			<Text>Omgevingsocclusie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LIGHTING_AO_ENABLED_TOOLTIP">
 			<Text>Verduistert gebieden van objecten die minder worden blootgesteld aan omgevingslicht.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verhoogt de prestaties[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LIGHTING_AO_DEPTH_RESOLUTION_TEXT">
-			<Text>Ambient Occlusion Depth Resolution:</Text>
+			<Text>Diepteresolutie van omgevingsocclusie:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LIGHTING_AO_DEPTH_RESOLUTION_TOOLTIP">
 			<Text>Wijzigt het detail van de omgevingsocclusie.[NEWLINE][NEWLINE]Lagere waarden [COLOR_Blue] verminderen geheugengebruik [ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LIGHTING_AO_RENDER_RESOLUTION_TEXT">
-			<Text>Omgevingsocclusie Renderresolutie:</Text>
+			<Text>Renderresolutie van omgevingsocclusie:</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LIGHTING_AO_RENDER_RESOLUTION_TOOLTIP">
 			<Text>Verandert de kwaliteit van de omgevingsocclusie.[NEWLINE][NEWLINE]Lagere waarden [COLOR_Blue] verminderen geheugengebruik [ENDCOLOR].</Text>
@@ -326,7 +326,7 @@
 			<Text>Wijzigt de scherpte en details van overlays.[NEWLINE][NEWLINE]Lagere waarden [COLOR_Blue] verminderen geheugengebruik [ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SSOVERLAY_ENABLED_TEXT">
-			<Text>Screen-Space Overlay</Text>
+			<Text>Overlay over het hele scherm</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SSOVERLAY_ENABLED_TOOLTIP">
 			<Text>Tekent de overlays bovenop alles, niet alleen op het terrein.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verhoogt de prestaties[ENDCOLOR].</Text>
@@ -359,10 +359,10 @@
 			<Text>Wijzig de terreinverlichting.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verbetert de prestaties[ENDCOLOR] en [COLOR_Blue]verlaagt het geheugengebruik[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TERRAIN_HIGH_DETAIL_CLUTTER_TEXT">
-			<Text>High-Detail Clutter</Text>
+			<Text>Gedetailleerde begroeiing en ijsschotsen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TERRAIN_HIGH_DETAIL_CLUTTER_TOOLTIP">
-			<Text>Vergroot de hoeveelheid bomen en ijsblokjes.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verhoogt de prestaties[ENDCOLOR].</Text>
+			<Text>Vergroot het aantal bomen en ijsschotsen.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verhoogt de prestaties[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_WATER">
 			<Text>Water</Text>
@@ -434,7 +434,7 @@
 			<Text>Ontplooiingenboom in- / uitschakelen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_GOV">
-			<Text>Toggle Government Screen</Text>
+			<Text>Regeringsscherm omschakelen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_RELIGION">
 			<Text>Religiescherm omschakelen</Text>
@@ -491,7 +491,7 @@
 			<Text>Schakelt de zichtbaarheid van het scherm Handelsroutes in</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_CIVILOPEDIA_HELP">
-			<Text>Opens the Civilopedia</Text>
+			<Text>Opent de Civilopedia</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_CATEGORY_UNIT">
 			<Text>Eenheid acties:</Text>
@@ -812,52 +812,52 @@
 			<Text>9</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_0">
-			<Text>0 (Number Pad)</Text>
+			<Text>0 (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_1">
-			<Text>1 (Number Pad)</Text>
+			<Text>1 (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_2">
-			<Text>2 (Number Pad)</Text>
+			<Text>2 (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_3">
-			<Text>3 (Number Pad)</Text>
+			<Text>3 (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_4">
-			<Text>4 (Number Pad)</Text>
+			<Text>4 (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_5">
-			<Text>5 (Number Pad)</Text>
+			<Text>5 (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_6">
-			<Text>6 (Number Pad)</Text>
+			<Text>6 (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_7">
-			<Text>7 (Number Pad)</Text>
+			<Text>7 (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_8">
-			<Text>8 (Number Pad)</Text>
+			<Text>8 (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_9">
-			<Text>9 (Number Pad)</Text>
+			<Text>9 (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_MULTIPLY">
-			<Text>* (Number Pad)</Text>
+			<Text>* (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_PLUS">
-			<Text>+ (Number Pad)</Text>
+			<Text>+ (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_MINUS">
-			<Text>- (Number Pad)</Text>
+			<Text>- (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_DECIMAL">
-			<Text>. (Number Pad)</Text>
+			<Text>. (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_DIVIDE">
-			<Text>/ (Number Pad)</Text>
+			<Text>/ (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NP_CENTER">
-			<Text>Center (Number Pad)</Text>
+			<Text>Midden (numeriek toetsenblok)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_F1">
 			<Text>F1</Text>
@@ -950,16 +950,16 @@
 			<Text>Page Down</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_LEFT">
-			<Text>Left Arrow</Text>
+			<Text>Pijl links</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_UP">
-			<Text>Up Arrow</Text>
+			<Text>Pijl omhoog</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_RIGHT">
-			<Text>Right Arrow</Text>
+			<Text>Pijl rechts</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_DOWN">
-			<Text>Down Arrow</Text>
+			<Text>Pijl omlaag</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_SEMICOLON">
 			<Text>;</Text>
@@ -1001,13 +1001,13 @@
 			<Text>Pause</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_SPACE">
-			<Text>Space</Text>
+			<Text>Spatiebalk</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_TAB">
 			<Text>Tab</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_RETURN">
-			<Text>Return</Text>
+			<Text>Enter</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_ESCAPE">
 			<Text>Esc</Text>
@@ -1016,43 +1016,43 @@
 			<Text>Backspace</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_CANCEL">
-			<Text>Cancel</Text>
+			<Text>Annuleren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_SHIFT">
 			<Text>Shift</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_CONTROL">
-			<Text>Control</Text>
+			<Text>Ctrl</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_ALT">
 			<Text>Alt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_LSHIFT">
-			<Text>Left Shift</Text>
+			<Text>Linkershift</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_LCONTROL">
-			<Text>Left Control</Text>
+			<Text>Linker-Ctrl</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_LALT">
-			<Text>Left Alt</Text>
+			<Text>Linker-Alt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_RSHIFT">
-			<Text>Right Shift</Text>
+			<Text>Rechtershift</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_RCONTROL">
-			<Text>Right Control</Text>
+			<Text>Rechter-Ctrl</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_RALT">
-			<Text>Right Alt</Text>
+			<Text>Rechter-Alt</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_LBUTTON">
-			<Text>Left Mouse Button</Text>
+			<Text>Linkermuisknop</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_RBUTTON">
-			<Text>Right Mouse Button</Text>
+			<Text>Rechtermuisknop</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_MBUTTON">
-			<Text>Middle Mouse Button</Text>
+			<Text>Middelste muisknop</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_CAPSLOCK">
 			<Text>Caps Lock</Text>
@@ -1064,13 +1064,13 @@
 			<Text>Scroll Lock</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_LWIN">
-			<Text>Left Win</Text>
+			<Text>Linker Windows-toets</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_RWIN">
-			<Text>Right Win</Text>
+			<Text>Rechter Windows-toets</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_APPS">
-			<Text>Apps</Text>
+			<Text>Menutoets</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_DANOMITE">
 			<Text/>
@@ -1103,16 +1103,16 @@
 			<Text>Pad RT</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_DPAD_UP">
-			<Text>Pad Dpad Up</Text>
+			<Text>Pad D-pad omhoog</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_DPAD_DOWN">
-			<Text>Pad Dpad Down</Text>
+			<Text>Pad D-pad omlaag</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_DPAD_LEFT">
-			<Text>Pad Dpad Left</Text>
+			<Text>Pad D-pad links</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_DPAD_RIGHT">
-			<Text>Pad Dpad Right</Text>
+			<Text>Pad D-pad rechts</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_START">
 			<Text>Pad Start</Text>
@@ -1127,28 +1127,28 @@
 			<Text>Pad RStick</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_VOLUME_MUTE">
-			<Text>Mute</Text>
+			<Text>Dempen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_VOLUME_DOWN">
-			<Text>Vol. Down</Text>
+			<Text>Volume omlaag</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_VOLUME_UP">
-			<Text>Vol. Up</Text>
+			<Text>Volume omhoog</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_MEDIA_NEXT_TRACK">
-			<Text>Next Track</Text>
+			<Text>Volgend nummer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_MEDIA_PREV_TRACK">
-			<Text>Prev Track</Text>
+			<Text>Vorig nummer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_MEDIA_STOP">
-			<Text>Stop</Text>
+			<Text>Stoppen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_MEDIA_PLAY_PAUSE">
-			<Text>Play / Pause</Text>
+			<Text>Afspelen / pauzeren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_KEY_NUM_KEYS">
-			<Text>Num Keys</Text>
+			<Text>Cijfertoetsen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SUBTITLES">
 			<Text>Film ondertitels:</Text>
@@ -1218,6 +1218,435 @@
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TUTORIAL_NEW_TO_XP1">
 			<Text>Nieuw in Civilization VI - Rise and Fall</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TUTORIAL_NEW_TO_XP2">
+			<Text>Nieuw met Civilization VI - Gathering Storm</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TOUCH_ENABLED">
+			<Text>Aanraakbediening ingeschakeld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LEADERS_STATIC">
+			<Text>Stilstaand (zonder geluid)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CLOUD_SHADOWS_ENABLED_TEXT">
+			<Text>Wolkenschaduwen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CLOUD_SHADOWS_ENABLED_TOOLTIP">
+			<Text>Voegt donkere plekken toe waar wolken het licht tegenhouden.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verbetert de prestaties[ENDCOLOR].</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_REFLECTIONS">
+			<Text>Weerspiegelingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_REFLECTIONS_ENABLED_TEXT">
+			<Text>Weerspiegelingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_REFLECTIONS_ENABLED_TOOLTIP">
+			<Text>Voegt weerspiegelingen toe aan terrein en water.[NEWLINE][NEWLINE]Uitschakelen [COLOR_Civ6DarkRed]verbetert de prestaties[ENDCOLOR].</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_REFLECTION_PASSES_TEXT">
+			<Text>Kwaliteit van weerspiegelingen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_REFLECTION_PASSES_TOOLTIP">
+			<Text>Bepaalt de kwaliteit van weerspiegelingen.[NEWLINE][NEWLINE]Minder stappen gebruiken of uitschakelen [COLOR_Civ6DarkRed]verbetert de prestaties[ENDCOLOR].</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_APP_WARN_MOD_COMPATIBILITY">
+			<Text>Waarschuwen voor niet-compatibele mods</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_INTERFACE_OPEN_TO_PROD_QUEUE">
+			<Text>Productiewachtrij altijd openen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_INTERFACE_FORCE_CLICK_TO_DRAG">
+			<Text>Klikken in plaats van slepen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_INTERFACE_FORCE_CLICK_TO_DRAG_TT">
+			<Text>Met deze optie hoef je onderdelen van de interface niet vast te houden om ze te slepen: je klikt één keer om ze op te pakken en nog een keer om ze neer te zetten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CHAT_TEXT_SIZE">
+			<Text>Tekstgrootte van de chat:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CHAT_TEXT_SIZE_VALUE">
+			<Text>{1_Value : number #.##}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SCROLL_SPEED">
+			<Text>Snelheid van het muiswiel:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SCROLL_SPEED_VALUE">
+			<Text>{1_Value : number #.##}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SCROLL_TEXT_SPEED">
+			<Text>Schuifsnelheid van tekst:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SCROLL_TEXT_SPEED_VALUE">
+			<Text>{1_Value : number #.##}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_RIBBON_STATS_LABEL">
+			<Text>Opbrengsten tonen in de leidersbalk:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_RIBBON_STATS_ALWAYS_HIDE">
+			<Text>Altijd verbergen (uit)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_RIBBON_STATS_MOUSE_OVER">
+			<Text>Tonen bij aanwijzen met de muis</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_RIBBON_STATS_ALWAYS_SHOW">
+			<Text>Altijd tonen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_INTERFACE_PLAYBYCLOUD_END_TURN_BEHAVIOR">
+			<Text>Na je beurt bij Spelen via de cloud:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PLAYBYCLOUD_END_TURN_BEHAVIOR_ASK_ME">
+			<Text>Vraag het mij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PLAYBYCLOUD_END_TURN_BEHAVIOR_DO_NOTHING">
+			<Text>Niets doen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PLAYBYCLOUD_END_TURN_BEHAVIOR_EXIT_TO_MAINMENU">
+			<Text>Naar het hoofdmenu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_INTERFACE_PLAYBYCLOUD_READY_BEHAVIOR">
+			<Text>Als je klaar bent bij Spelen via de cloud:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PLAYBYCLOUD_READY_BEHAVIOR_ASK_ME">
+			<Text>Vraag het mij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PLAYBYCLOUD_READY_BEHAVIOR_DO_NOTHING">
+			<Text>Niets doen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PLAYBYCLOUD_READY_BEHAVIOR_EXIT_TO_LOBBY">
+			<Text>Naar de lobby</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_INTERFACE_PLAYBYCLOUD_CLIENT_READY_BEHAVIOR">
+			<Text>Als je klaar bent als deelnemer bij Spelen via de cloud:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PLAYBYCLOUD_CLIENT_READY_BEHAVIOR_ASK_ME">
+			<Text>Vraag het mij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PLAYBYCLOUD_CLIENT_READY_BEHAVIOR_DO_NOTHING">
+			<Text>Niets doen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PLAYBYCLOUD_CLIENT_READY_BEHAVIOR_EXIT_TO_LOBBY">
+			<Text>Naar de lobby</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_INTERFACE_COLOR_BLINDNESS_ADAPTATION">
+			<Text>Aanpassing voor kleurenblindheid:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CBADAPT_DO_NOTHING">
+			<Text>Standaardkleuren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CBADAPT_PROTANOPIA">
+			<Text>Roodblind (protanopie)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CBADAPT_DEUTERANOPIA">
+			<Text>Groenblind (deuteranopie)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CBADAPT_TRITANOPIA">
+			<Text>Blauwblind (tritanopie)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_INTERFACE_LIGHTING">
+			<Text>Gebruik compatibele RGB-verlichting</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_INTERFACE_LIGHTING_TOOLTIP">
+			<Text>Hiermee kan Civilization VI de verlichting regelen van computers en randapparatuur die werken met Logitech Gaming Software of Alienware AlienFX.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SWITCH_UI_LAYOUT">
+			<Text>Indeling van de interface wisselen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LAYOUT_PC">
+			<Text>Pc / toetsenbord en muis</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_LAYOUT_CONSOLE">
+			<Text>Console / gamepad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_QUEUE_DISPLAY">
+			<Text>Productiewachtrij:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_QUEUE_HIDE">
+			<Text>Verbergen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_QUEUE_SHOW_FILLED">
+			<Text>Tonen als er iets in staat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_QUEUE_ALWAYS_SHOW">
+			<Text>Wachtrij van de stad altijd tonen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_QUEUE_ALWAYS_SHOW_MANGER">
+			<Text>Wachtrijbeheer altijd tonen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_CATEGORY_UI_XP2">
+			<Text>Gebruikersinterface (Gathering Storm):</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_WORLDCLIMATE">
+			<Text>Scherm Wereldklimaat aan/uit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_WORLDCLIMATE_HELP">
+			<Text>Toont of verbergt het scherm Wereldklimaat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_LENSES_POWER">
+			<Text>Stroom</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_LENSES_POWER_HELP">
+			<Text>Schakelt de stroomlens om.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_CIVBACK">
+			<Text>Vorige pagina in de Civilopedia</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_CIVFWD">
+			<Text>Volgende pagina in de Civilopedia</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_FSMAP">
+			<Text>Kaart op volledig scherm aan/uit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_CIVBACK_HELP">
+			<Text>Gaat terug in de paginageschiedenis als de Civilopedia open is</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_CIVFWD_HELP">
+			<Text>Gaat vooruit in de paginageschiedenis als de Civilopedia open is</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UI_FSMAP_HELP">
+			<Text>Toont of verbergt de kaart op volledig scherm</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UNIT_FORTIFY_HEAL">
+			<Text>Verschansen tot genezen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_ALL_AUTOSAVES">
+			<Text>Alle</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_UNIT_FORTIFY_HEAL_HELP">
+			<Text>Verschanst de gekozen eenheid tot die volledig is genezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_LENSES_EMPIRE">
+			<Text>Rijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_MOVE_CURSOR">
+			<Text>Cursor bewegen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_LEFT_CLICK_CURSOR">
+			<Text>Linkerklik met cursor</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CAMERA_PAN_UP">
+			<Text>Camera omhoog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CAMERA_PAN_DOWN">
+			<Text>Camera omlaag</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CAMERA_PAN_LEFT">
+			<Text>Camera naar links</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CAMERA_PAN_RIGHT">
+			<Text>Camera naar rechts</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_LENSES_EMPIRE_HELP">
+			<Text>Schakelt de rijkslens om.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_MOVE_CURSOR_HELP">
+			<Text>Bootst cursorbeweging na met de analoge sticks.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_HOTKEY_LEFT_CLICK_CURSOR_HELP">
+			<Text>Bootst een klik met de linkermuisknop na.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CAMERA_PAN_UP_HELP">
+			<Text>Beweeg de camera omhoog.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CAMERA_PAN_DOWN_HELP">
+			<Text>Beweeg de camera omlaag.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CAMERA_PAN_LEFT_HELP">
+			<Text>Beweeg de camera naar links.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CAMERA_PAN_RIGHT_HELP">
+			<Text>Beweeg de camera naar rechts.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_FOCUS_NEXT">
+			<Text>Volgende optie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_FOCUS_NEXT_HELP">
+			<Text>Ga naar de volgende optie rechts.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_FOCUS_PREV">
+			<Text>Vorige optie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_FOCUS_PREV_HELP">
+			<Text>Ga naar de vorige optie links.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SELECT">
+			<Text>Selecteren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SELECT_HELP">
+			<Text>Selecteert de huidige optie of het gemarkeerde perceel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_BACK">
+			<Text>Terug</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_BACK_HELP">
+			<Text>Sluit het huidige menu of heft de huidige selectie op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_NEXT_ACTION">
+			<Text>Volgende actie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_NEXT_ACTION_HELP">
+			<Text>Gaat naar de volgende actie die je moet uitvoeren voordat je de beurt kunt beëindigen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_NOTIFICATIONS">
+			<Text>Meldingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_NOTIFICATIONS_HELP">
+			<Text>Open het meldingenmenu.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TOGGLE_TOOLTIPS">
+			<Text>Knopinfo aan/uit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_TOGGLE_TOOLTIPS_HELP">
+			<Text>Schakel knopinfo in het gekozen menu in of uit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_INGAME_MENU">
+			<Text>Spelmenu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_INGAME_MENU_HELP">
+			<Text>Opent het spelmenu.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_NAVIGATE_MAP">
+			<Text>Over de kaart bewegen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_NAVIGATE_MAP_HELP">
+			<Text>Bepaalt welk perceel op de kaart is geselecteerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CAMERA_PAN">
+			<Text>Camera bewegen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CAMERA_PAN_HELP">
+			<Text>Beweeg de camera als de kaart is geselecteerd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SELECT_CENTER_PLOT">
+			<Text>Middelste perceel selecteren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_SELECT_CENTER_PLOT_HELP">
+			<Text>Selecteer het perceel dat nu midden in beeld is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_ZOOM_IN">
+			<Text>Inzoomen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_ZOOM_IN_HELP">
+			<Text>Zoom in op de kaart.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_ZOOM_OUT">
+			<Text>Uitzoomen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_ZOOM_OUT_HELP">
+			<Text>Zoom uit op de kaart.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MENU_UP">
+			<Text>Menu omhoog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MENU_UP_HELP">
+			<Text>Kies het menuonderdeel boven de huidige selectie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MENU_DOWN">
+			<Text>Menu omlaag</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MENU_DOWN_HELP">
+			<Text>Kies het menuonderdeel onder de huidige selectie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MENU_LEFT">
+			<Text>Menu naar links</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MENU_LEFT_HELP">
+			<Text>Kies het menuonderdeel links van de huidige selectie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MENU_RIGHT">
+			<Text>Menu naar rechts</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MENU_RIGHT_HELP">
+			<Text>Kies het menuonderdeel rechts van de huidige selectie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MOUSE_L">
+			<Text>Linkermuisknop</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MOUSE_R">
+			<Text>Rechtermuisknop</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MOUSE_M">
+			<Text>Middelste muisknop</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MOUSE_X">
+			<Text>Muis {1_ButtonIndex}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MOUSE_X1">
+			<Text>Muis X1</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_MOUSE_X2">
+			<Text>Muis X2</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_LTRIGGER_CLICK">
+			<Text>Gamepad LT-klik</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_RTRIGGER_CLICK">
+			<Text>Gamepad RT-klik</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_RIGHT_DPAD_UP">
+			<Text>Gamepad rechter richtingsknop omhoog</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_RIGHT_DPAD_DOWN">
+			<Text>Gamepad rechter richtingsknop omlaag</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_RIGHT_DPAD_LEFT">
+			<Text>Gamepad rechter richtingsknop links</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_RIGHT_DPAD_RIGHT">
+			<Text>Gamepad rechter richtingsknop rechts</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_LTHUMB_AXIS">
+			<Text>Gamepad linkerstick</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_RTHUMB_AXIS">
+			<Text>Gamepad rechterstick</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_LEFT_GRIP">
+			<Text>Gamepad linkergreep</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_RIGHT_GRIP">
+			<Text>Gamepad rechtergreep</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_LEFT_TOUCHPAD_TOUCH">
+			<Text>Linkertouchpad aanraken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_LEFT_TOUCHPAD_SWIPE">
+			<Text>Linkertouchpad vegen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_LEFT_TOUCHPAD_CLICK">
+			<Text>Linkertouchpad klikken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_MIDDLE_TOUCHPAD_TOUCH">
+			<Text>Middelste touchpad aanraken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_MIDDLE_TOUCHPAD_SWIPE">
+			<Text>Middelste touchpad vegen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_MIDDLE_TOUCHPAD_CLICK">
+			<Text>Middelste touchpad klikken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_RIGHT_TOUCHPAD_TOUCH">
+			<Text>Rechtertouchpad aanraken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_RIGHT_TOUCHPAD_SWIPE">
+			<Text>Rechtertouchpad vegen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_RIGHT_TOUCHPAD_CLICK">
+			<Text>Rechtertouchpad klikken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_GYRO_MOVE">
+			<Text>Gamepad gyro bewegen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_GYRO_PITCH">
+			<Text>Gamepad gyro kantelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_GYRO_YAW">
+			<Text>Gamepad gyro draaien</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_GYRO_ROLL">
+			<Text>Gamepad gyro rollen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_PAD_TOOLTIP_REFRESH">
+			<Text>Knopinfo vernieuwen</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

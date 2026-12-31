@@ -1,3 +1,19 @@
+CHANGES IN TEST VERSION 8 (text of 2026-12-31)
+Not tested in the game yet.
+Added (1,446 entries): text that had no Dutch yet, compared with an August 2024 copy of the
+English text: multiplayer and cloud play screens, end-of-game statistics, World Builder,
+options, city-state picker, notifications and more. 90 of them (Expansion_Updates_Text.xml)
+came to Rise and Fall and Gathering Storm after June 2020. No later English copy was
+available for those, so they were translated from the Danish text (Emport1/civ6-danish-translation).
+Changed (825 entries):
+- Rules that the game has changed since: for example the Mapuche, Spain, Canada, Rationalism
+  and other policy cards, the Lavra, the Conquistador and China's Dynastic Cycle.
+- City-states that were renamed: Babylon is now Anshan, Antioch is now Venetië and Lisbon is
+  now Mogadishu, with their Civilopedia text. The civilizations Babylon and Portugal keep theirs.
+- Dutch instead of English: names of promotions and beliefs, options and keys, quotes,
+  Civilopedia chapter titles, four old multiplayer scenarios and 30 Civilopedia paragraphs.
+Still in English: the long lists of credits, names of people and bands, titles of Great Works.
+
 CHANGES IN TEST VERSION 7 (text of 2026-12-30)
 Not tested in the game yet.
 Leader names are now Dutch where a common Dutch name exists (189 entries): Trajanus,

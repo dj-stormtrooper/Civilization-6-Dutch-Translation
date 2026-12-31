@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_CITY_BUILDINGS">
+			<Text>Gebouwen per stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_CITY_CULTURE">
+			<Text>Cultuur per stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_CITY_DISTRICTS">
+			<Text>Wijken per stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_CITY_FAITH">
+			<Text>Geloof per stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_CITY_FOOD">
+			<Text>Voedsel per stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_CITY_GOLD">
+			<Text>Goud per stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_CITY_POPULATION">
+			<Text>Bevolking per stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_CITY_PRODUCTION">
+			<Text>Productie per stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_CITY_SCIENCE">
+			<Text>Wetenschap per stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_CITY_TOURISM">
+			<Text>Toerisme per stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_CITY_WONDERS">
+			<Text>Wonderen per stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_BARBARIAN_CAMPS">
+			<Text>Opgeruimde barbarenkampen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_BARBARIAN_KILLS">
+			<Text>Gedode barbaren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_BUILDINGS">
+			<Text>Gebouwde gebouwen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_CITIES_CAPTURED">
+			<Text>Veroverde steden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_CITIES_FOUNDED">
+			<Text>Gestichte steden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_CITIES_LOST">
+			<Text>Verloren steden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_CIVICS">
+			<Text>Verworven ontplooiingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_COMBATS">
+			<Text>Aantal gevechten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_CULTURE">
+			<Text>Cultuur per speler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_DISTRICTS">
+			<Text>Aangelegde wijken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_FAITH">
+			<Text>Geloof per speler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_GOLD">
+			<Text>Goud per speler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_GOODY_HUTS">
+			<Text>Ontdekte stamdorpen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_GREAT_PEOPLE">
+			<Text>Verdiende Belangrijke Personen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_NATURAL_WONDERS">
+			<Text>Ontdekte natuurlijke wonderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_NUKES">
+			<Text>Gelanceerde kernwapens</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_SCIENCE">
+			<Text>Wetenschap per speler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_SCORE">
+			<Text>Score per speler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_TECHS">
+			<Text>Verworven technologieën</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_UNITS_KILLED">
+			<Text>Gedode eenheden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_UNITS_LOST">
+			<Text>Verloren eenheden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_WARS_DECLARED">
+			<Text>Verklaarde oorlogen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_WARS_RECEIVED">
+			<Text>Ontvangen oorlogsverklaringen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_PLAYER_WONDERS">
+			<Text>Gebouwde wonderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_RELIGION_BELIEFS">
+			<Text>Geloofsovertuigingen per religie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_RELIGION_CITIES">
+			<Text>Steden per religie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_GRAPH_RELIGION_FOLLOWERS">
+			<Text>Aanhangers per religie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_STATUS">
+			<Text>Stadsstatus</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_STATUS_BUILDINGS">
+			<Text>Gebouwen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_STATUS_DISTRICTS">
+			<Text>Wijken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_STATUS_INITIAL_COLUMN">
+			<Text>Stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_STATUS_POPULATION">
+			<Text>Bevolking</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_STATUS_TURN_FOUNDED">
+			<Text>Gesticht in beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_STATUS_WONDERS">
+			<Text>Wonderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_YIELDS">
+			<Text>Stadsopbrengsten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_YIELDS_CULTURE">
+			<Text>Cultuur</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_YIELDS_FAITH">
+			<Text>Geloof</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_YIELDS_FOOD">
+			<Text>Voedsel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_YIELDS_GOLD">
+			<Text>Goud</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_YIELDS_INITIAL_COLUMN">
+			<Text>Stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_YIELDS_PRODUCTION">
+			<Text>Productie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_YIELDS_SCIENCE">
+			<Text>Wetenschap</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_CITY_YIELDS_TOURISM">
+			<Text>Toerisme</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_GOVERNMENTS">
+			<Text>Regeringsvormen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_GOVERNMENTS_INITIAL_COLUMN">
+			<Text>Regeringsvorm</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_GOVERNMENTS_TURNS_ACTIVE">
+			<Text>Beurten actief</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_RELIGIONS">
+			<Text>Religies</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_RELIGIONS_BELIEFS">
+			<Text>Geloofsovertuigingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_RELIGIONS_CITIES">
+			<Text>Steden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_RELIGIONS_FOLLOWERS">
+			<Text>Aanhangers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_RELIGIONS_FOUNDER">
+			<Text>Stichter</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_RELIGIONS_HOLY_CITY">
+			<Text>Heilige Stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_RELIGIONS_INITIAL_COLUMN">
+			<Text>Religie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_RELIGIONS_TURN_FOUNDED">
+			<Text>Gesticht in beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_UNITS">
+			<Text>Eenheden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_UNITS_INITIAL_COLUMN">
+			<Text>Eenheid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_UNITS_KILLS">
+			<Text>Gedood</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_UNITS_LOST">
+			<Text>Verloren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_REPORTS_UNITS_TRAINED">
+			<Text>Opgeleid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_BARBARIANS_KILLED">
+			<Text>Gedode barbaren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_BARBARIAN_CAMPS">
+			<Text>Opgeruimde barbarenkampen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_CITIES_CAPTURED">
+			<Text>Veroverde steden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_CITIES_FOUNDED">
+			<Text>Gestichte steden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_CITIES_LOST">
+			<Text>Verloren steden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_CIVICS">
+			<Text>Verworven ontplooiingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_CIVIC_BOOSTS">
+			<Text>Versnelde ontplooiingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_COMBATS">
+			<Text>Uitgevochten veldslagen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_FAVORITE_GOVERNMENT">
+			<Text>Favoriete regeringsvorm</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_FAVORITE_GOVERNMENT_ANNOTATION">
+			<Text>In totaal {Amount: plural 1?{Amount} beurt;other?{Amount} beurten;} actief.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_FAVORITE_UNIT">
+			<Text>Favoriete eenheid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_FAVORITE_UNIT_ANNOTATION">
+			<Text>{Amount: plural 1?{Amount} eenheid;other?{Amount} eenheden;} opgeleid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_GOODY_HUTS">
+			<Text>Ontdekte stamdorpen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_GOVERNMENT">
+			<Text>Regeringsvorm</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_GREAT_PEOPLE">
+			<Text>Verdiende Belangrijke Personen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_LARGEST_CITY">
+			<Text>Grootste stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_LARGEST_CITY_ANNOTATION">
+			<Text>{Amount: plural 1?{Amount} inwoner;other?{Amount} inwoners;}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_NATURAL_WONDERS">
+			<Text>Ontdekte natuurlijke wonderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_NUKES">
+			<Text>Gelanceerde kernraketten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_POPULAR_RELIGION">
+			<Text>Religie met de meeste aanhangers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_POPULAR_RELIGION_ANNOTATION">
+			<Text>{Amount: plural 1?{Amount} aanhanger;other?{Amount} aanhangers;}.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_RELGIONS_FOUNDED">
+			<Text>Gestichte religies</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_STRONGEST_UNIT">
+			<Text>Sterkste eenheid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_STRONGEST_UNIT_ANNOTATION">
+			<Text>{Amount: plural 1?{Amount} eenheid;other?{Amount} eenheden;} gedood.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_TECHS">
+			<Text>Verworven technologieën</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_TECH_BOOSTS">
+			<Text>Versnelde technologieën</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_UNITS_KILLED">
+			<Text>Gedode eenheden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_UNITS_LOST">
+			<Text>Verloren eenheden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_UNITS_TRAINED">
+			<Text>Opgeleide eenheden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_WARS_DECLARED">
+			<Text>Verklaarde oorlogen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_WARS_RECEIVED">
+			<Text>Ontvangen oorlogsverklaringen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_WEAKEST_UNIT">
+			<Text>Zwakste eenheid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_WEAKEST_UNIT_ANNOTATION">
+			<Text>{Amount: plural 1?{Amount} eenheid;other?{Amount} eenheden;} verloren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HOF_STAT_WONDERS">
+			<Text>Gebouwde wonderen</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

@@ -226,5 +226,497 @@
 		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_REVEAL_ALL">
 			<Text>Onthul alles</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ATTRIBUTE_DISTRICT">
+			<Text>Wijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ATTRIBUTE_DISTRICT_PILLAGED">
+			<Text>Geplunderde wijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ATTRIBUTE_LOWLAND_TYPE">
+			<Text>Type laagland</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_GOODY_HUTS">
+			<Text>Stamdorpen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_BUILDER_PLACEMENT_TT">
+			<Text>Hiermee schilder je de kaart</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_BUILDER_PLOT_TT">
+			<Text>Hiermee stel je elk perceel nauwkeurig in</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ATTRIBUTE_REFERENCE_MAP">
+			<Text>Referentiekaart</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ATTRIBUTE_REFERENCE_ALPHA">
+			<Text>Dekking van referentiekaart</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_REFERENCE_MAP_LOADED">
+			<Text>Referentiekaart geladen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_REFERENCE_MAP_NOT_FOUND">
+			<Text>Bestand met referentiekaart niet gevonden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_RULESET_TT">
+			<Text>Bepaalt voor welke regels deze kaart is gemaakt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_SCRIPT_TT">
+			<Text>Bepaalt welk LUA-bestand deze kaart genereert, als er een is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_REFERENCE_MAP_TT">
+			<Text>Kiest een PNG-bestand dat half doorzichtig over de kaart van World Builder ligt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_REFERENCE_ALPHA_TT">
+			<Text>Bepaalt hoeveel je van de referentiekaart en van de kaart ziet.[NEWLINE]Bij 0.0 zie je alleen de kaart, bij 1.0 alleen de referentiekaart.[NEWLINE]De beginwaarde is 0.5.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_REFERENCE_ALPHA_SET">
+			<Text>Nieuwe dekking van de referentiekaart ingesteld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_REFERENCE_ALPHA_BAD">
+			<Text>De dekking moet tussen 0.0 en 1.0 liggen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_REFERENCE_ALPHA_BAD_2">
+			<Text>De dekking moet een getal zijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_NO_LOWLAND">
+			<Text>Geen laaggelegen kustgebied</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_NO_CITY">
+			<Text>Geen stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_AUTO_FIT">
+			<Text>Automatisch passend</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ROTATE_PLACEMENT_LEFT_TOOLTIP">
+			<Text>Draai de plaatsing naar links</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ROTATE_PLACEMENT_RIGHT_TOOLTIP">
+			<Text>Draai de plaatsing naar rechts</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_NO_DISTRICT">
+			<Text>Geen wijk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_NONE">
+			<Text>Geen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_PLAYER">
+			<Text>Speler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_LEADER">
+			<Text>Leider</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CIVILIZATION">
+			<Text>Beschaving</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_RANDOM_PLAYER">
+			<Text>Willekeurige speler</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_RANDOM_CITY_STATE">
+			<Text>Willekeurige stadstaat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_RANDOM">
+			<Text>Willekeurig</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ANY">
+			<Text>Maakt niet uit</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_DEFAULT">
+			<Text>Standaard</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ADVANCED">
+			<Text>Geavanceerd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_BASIC">
+			<Text>Eenvoudig</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_SWITCH_ADV">
+			<Text>Naar geavanceerde modus</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_SWITCH_BASIC">
+			<Text>Naar eenvoudige modus</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_SWITCH_ADV_POPUP_TITLE">
+			<Text>Overschakelen naar de geavanceerde modus van World Builder?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_SWITCH_ADV_POPUP_TEXT">
+			<Text>De geavanceerde modus is nog in ontwikkeling en wordt niet ondersteund. We bieden hem aan voor ervaren modders die willen experimenteren met geavanceerde scenariofuncties. Mods die je in deze modus maakt en in het spel laadt, kunnen Civilization VI instabiel maken.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_IMPORT_UNSUPPORTED_TEXT">
+			<Text>Waarschuwing! Het importeren van een kaart uit een externe editor wordt niet officieel ondersteund en kan problemen geven in World Builder.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_SWITCH_BASIC_TOOLTIP">
+			<Text>Zet World Builder terug in de eenvoudige modus. Deze kaart wordt nog steeds in de geavanceerde modus opgeslagen en wijzigingen uit de geavanceerde modus blijven behouden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CIVILIZATION_LEVEL">
+			<Text>Niveau</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CIVILIZATION_LEVEL_TRIBE">
+			<Text>Stam</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CIVILIZATION_LEVEL_FULL_CIV">
+			<Text>Beschaving</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CIVILIZATION_LEVEL_CITY_STATE">
+			<Text>Stadstaat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CIVILIZATION_LEVEL_FREE_CITIES">
+			<Text>Vrije Stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_PLACEMENT_OK">
+			<Text>Plaatsing gelukt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_BLANK_PLACEMENT_OK">
+			<Text>Plaatsing gelukt: {1_Name}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_BLANK_PLACEMENT_ERROR">
+			<Text>Plaatsing mislukt: {1_Name}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_VIS_SET_OK">
+			<Text>Deze locatie is nu zichtbaar voor {1_CivName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_VIS_CLEAR_OK">
+			<Text>Deze locatie is nu niet zichtbaar voor {1_CivName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_VIS_ERROR">
+			<Text>De zichtbaarheid van deze locatie voor {1_CivName} kan niet worden ingesteld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_PLACEMENT_NEEDED">
+			<Text>Dit moet in deze wijk staan: {1_Name}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CREATE_DISTRICT">
+			<Text>Maak eerst deze wijk om dit te kunnen plaatsen: {1_Name}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CITY_NEEDED">
+			<Text>Dit moet in een stad worden geplaatst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_IN_PROGRESS">
+			<Text>Dit is al in aanbouw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ALREADY_EXISTS">
+			<Text>Dit bestaat al</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ALREADY_EXISTS_LOCATION">
+			<Text>Dit staat al op deze locatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_OCCUPIED_BY_ENEMY">
+			<Text>De wijk is bezet door een tegenstander</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_IS_PILLAGED">
+			<Text>De wijk is geplunderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_DISTRICT_REQUIRES">
+			<Text>De wijk vereist </Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_POPULATION">
+			<Text> bevolking</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_IS_CONTAMINATED">
+			<Text>De wijk is verontreinigd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_HIGHER_TECH">
+			<Text>De beschaving heeft de technologie {1_Name} nodig om dit te plaatsen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_HIGHER_CIVIC">
+			<Text>De beschaving heeft de ontplooiing {1_Name} nodig om dit te plaatsen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_FAILURE_UNKNOWN">
+			<Text>Dit kon om een onbekende reden niet worden geplaatst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_FAILURE_FEATURE">
+			<Text>Hier kon geen kenmerk worden geplaatst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_FEATURE_ROTATION">
+			<Text>Rotatie van het kenmerk gewijzigd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_FAILURE_FEATURE_ROTATION">
+			<Text>Dit kenmerk kan hier niet in de gekozen rotatie worden geplaatst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_STATUS_STARTUP">
+			<Text>Welkom bij World Builder!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_UNIT_PLACED">
+			<Text>Eenheid geplaatst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_UNIT_ERROR">
+			<Text>Kon op deze locatie niet worden geplaatst: {1_Name}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_UNIT_ERROR_DISTRICT">
+			<Text>Moet in een wijk worden geplaatst: {1_Name}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_RIVER_PLACED">
+			<Text>Rivier geplaatst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_RIVER_REMOVED">
+			<Text>Rivier verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_RIVER_ERROR">
+			<Text>Op deze locatie kon geen rivier worden geplaatst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_RIVER_INVALID_LOCATION">
+			<Text>Ongeldige locatie voor een stuk rivier</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_RIVER_JOINING_RIVERS">
+			<Text>Twee verschillende rivieren kunnen niet worden verbonden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_RIVER_NOT_NEAR_RIVER_OR_WATER">
+			<Text>Er is op deze locatie geen rivier of water om op aan te sluiten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_RIVER_SPLITTING_RIVER">
+			<Text>Een rivier kan niet van haar monding worden gescheiden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_RIVER_REMOVED_ERROR">
+			<Text>Op deze locatie kon geen rivier worden verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CLIFF_PLACED">
+			<Text>Klif geplaatst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CLIFF_REMOVED">
+			<Text>Klif verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CLIFF_ERROR">
+			<Text>Op deze locatie kon geen klif worden geplaatst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CLIFF_REMOVED_ERROR">
+			<Text>Op deze locatie kon geen klif worden verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_FEATURE_REMOVED">
+			<Text>Kenmerk verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_NO_FEATURE_TO_REMOVE">
+			<Text>Geen kenmerk gevonden om te verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_WONDER_REMOVED">
+			<Text>Wonder verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_NO_WONDER_TO_REMOVE">
+			<Text>Geen wonder gevonden om te verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_WONDER_DISTANCE">
+			<Text>Deze locatie ligt te dicht bij een ander wonder</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_RESOURCE_REMOVED">
+			<Text>Hulpbronnen verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_NO_RESOURCE_TO_REMOVE">
+			<Text>Geen hulpbronnen gevonden om te verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CITY_REMOVED">
+			<Text>Stad verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CITY_REMOVED_NONE">
+			<Text>Geen stad gevonden om te verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_DISTRICT_REMOVED">
+			<Text>Wijk verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_NO_DISTRICT_TO_REMOVE">
+			<Text>Geen wijk gevonden om te verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_BUILDING_REMOVED">
+			<Text>Gebouw verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_NO_BUILDING_TO_REMOVE">
+			<Text>Geen gebouw gevonden om te verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_NO_BUILDING_TO_REMOVE_CITY">
+			<Text>Er ligt geen stad op dit gebiedsdeel, dus er kan geen gebouw staan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_NO_BUILDING_TO_REMOVE_DISTRICT">
+			<Text>Er ligt geen wijk op dit gebiedsdeel, dus er kan geen gebouw staan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_IMPROVEMENT_REMOVED">
+			<Text>Verbetering verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_NO_IMPROVEMENT_TO_REMOVE">
+			<Text>Geen verbetering gevonden om te verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_GHIMPROVEMENT_REMOVED">
+			<Text>Stamdorp verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_NO_GHIMPROVEMENT_TO_REMOVE">
+			<Text>Geen stamdorp gevonden om te verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ROUTE_REMOVED">
+			<Text>Route verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_SPAWN_REMOVED">
+			<Text>Startpositie verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_NO_SPAWN_TO_REMOVE">
+			<Text>Geen startpositie gevonden om te verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_UNIT_REMOVED">
+			<Text>Eenheid verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CONTINENT_PLACED">
+			<Text>Dit perceel hoort nu bij {1_Name}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CONTINENT_ERROR">
+			<Text>Dit perceel kon niet bij {1_Name} worden gevoegd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_OWNERSHIP_SET">
+			<Text>Eigenaar van het perceel ingesteld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_OWNERSHIP_REMOVED">
+			<Text>Eigenaar verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_START_POS_SET">
+			<Text>Startpositie ingesteld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CLEAR_RESOURCES">
+			<Text>Hulpbronnen wissen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_CLEAR_RESOURCES_HELP">
+			<Text>Verwijdert alle hulpbronnen van de kaart</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ADVANCED_TOOLS">
+			<Text>Geavanceerd:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_SCATTER_RESOURCES">
+			<Text>Hulpbronnen verspreiden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_SCATTER_RESOURCES_HELP">
+			<Text>Wist alle hulpbronnen op de kaart en genereert nieuwe (dit duurt enkele seconden)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_STATUS_RESOURCES_CLEARED">
+			<Text>Alle hulpbronnen gewist</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_STATUS_RESOURCES_SCATTERED">
+			<Text>Alle hulpbronnen gewist en opnieuw gegenereerd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_STATUS_CANT_REDO">
+			<Text>Er is niets om opnieuw te doen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_STATUS_CANT_UNDO">
+			<Text>Er is niets om ongedaan te maken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_STATUS_REDO">
+			<Text>Opnieuw gedaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_STATUS_UNDO">
+			<Text>Ongedaan gemaakt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_BRUSH_LABEL">
+			<Text>Penseelgrootte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_BRUSH_SMALL">
+			<Text>Klein penseel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_BRUSH_SMALL_HELP">
+			<Text>Kiest het kleine penseel (1 gebiedsdeel)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_BRUSH_MEDIUM">
+			<Text>Middelgroot penseel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_BRUSH_MEDIUM_HELP">
+			<Text>Kiest het middelgrote penseel (7 gebiedsdelen)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_BRUSH_LARGE">
+			<Text>Groot penseel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_BRUSH_LARGE_HELP">
+			<Text>Kiest het grote penseel (19 gebiedsdelen)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_UNDO">
+			<Text>Ongedaan maken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_UNDO_TOOLTIP">
+			<Text>Klik om de laatste actie ongedaan te maken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_REDO">
+			<Text>Opnieuw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_REDO_TOOLTIP">
+			<Text>Klik om de laatste ongedaan gemaakte actie opnieuw uit te voeren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_PLACEMENT_PLACE_PLOT">
+			<Text>Plaats perceel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_SELECTED_PLOT">
+			<Text>Gekozen perceel:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_START_POSITION">
+			<Text>Startpositie:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_PLACE">
+			<Text>Plaatsen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_PLOT">
+			<Text>Perceel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_MAP_EDITOR">
+			<Text>Kaarteditor</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_MAPEDIT_MODTITLE">
+			<Text>Naam van de mod (verplicht)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_MAPEDIT_MODDESC">
+			<Text>Beschrijving van de mod (verplicht)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_MAPEDIT_MAPTITLE">
+			<Text>Naam van de kaart (verplicht)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_MAPEDIT_MAPDESC">
+			<Text>Beschrijving van de kaart (verplicht)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_MAPEDIT_ADDLDATA">
+			<Text>Voor de maker van de mod (optioneel)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_MAPEDIT_DUMMYID">
+			<Text>DUMMY_ID</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_MAPEDIT_DUMMYTEXT">
+			<Text>Voorbeeldtekst</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_CREATE_MAP">
+			<Text>Kaart maken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_WORLDBUILDER_START">
+			<Text>Genereren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_MAP_NAME">
+			<Text>Naam van de kaart</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_WORLDBUILDER_WORLDWRAP">
+			<Text>Doorlopende wereld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_MAP_NAME_DESC">
+			<Text>De naam van de kaart. Je kunt deze later wijzigen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_MAP_MOD_TEMPLATE">
+			<Text>Kaart: {1_MapName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_RETURN_TO_WORLDBUILDER">
+			<Text>Terug naar kaart</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_MENU_NAME">
+			<Text>Menu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_WORLDBUILDER_EMPTY">
+			<Text>Lege kaart</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_WORLDBUILDER_EMPTY_DESCRIPTION">
+			<Text>Een leeg canvas.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_FREE_CITIES_NAME">
+			<Text>Leider van de Vrije Steden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_AI">
+			<Text>AI</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_HUMAN">
+			<Text>Mens</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_UNDEFINED">
+			<Text>ONBEPAALD</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_TITLE">
+			<Text>World Builder</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_ERA">
+			<Text>Tijdperk</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLDBUILDER_TOOL_ITEM_TIP">
+			<Text>Sneltoets: {1_KeyName}</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

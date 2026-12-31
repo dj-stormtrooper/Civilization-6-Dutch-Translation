@@ -361,5 +361,8 @@
 		<Replace Language="nl_NL" Tag="LOC_GOSSIP_CONQUER_CAPITAL_CITY">
 			<Text>{1_CivName} heeft de oorspronkelijke {2_CivAdjective} hoofdstad {3_CityName} veroverd.</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GOSSIP_SPY_CAPTURED">
+			<Text>De spion van {3_SpyPlayer} in {2_CityName} is gevangengenomen door {LOC_GRAMMAR_CIVNAME &lt;&lt; {1_CivName}}.</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

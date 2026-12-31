@@ -2,7 +2,7 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_TITLE">
-			<Text>Concepts</Text>
+			<Text>Concepten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVILIZATIONS_TITLE">
 			<Text>Grote beschavingen</Text>
@@ -14,7 +14,7 @@
 			<Text>Stadstaten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_DISTRICTS_TITLE">
-			<Text>districten</Text>
+			<Text>Wijken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_BUILDINGS_TITLE">
 			<Text>Gebouwen</Text>
@@ -26,16 +26,16 @@
 			<Text>Eenheden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_TITLE">
-			<Text>Unit-promoties</Text>
+			<Text>Promoties van eenheden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_GREATPEOPLE_TITLE">
-			<Text>Geweldige mensen</Text>
+			<Text>Belangrijke Personen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_TECHNOLOGIES_TITLE">
-			<Text>Technologies</Text>
+			<Text>Technologieën</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CIVICS_TITLE">
-			<Text>Staatsinrichting</Text>
+			<Text>Ontplooiingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_TITLE">
 			<Text>Regeringen en beleid</Text>
@@ -44,10 +44,10 @@
 			<Text>Religies</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_FEATURES_TITLE">
-			<Text>Terrains en functies</Text>
+			<Text>Terrein en landschapskenmerken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_RESOURCES_TITLE">
-			<Text>Middelen</Text>
+			<Text>Hulpbronnen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_IMPROVEMENTS_TITLE">
 			<Text>Verbeteringen en routes</Text>
@@ -80,7 +80,7 @@
 			<Text>Industrieel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGEGROUP_MILITARISTIC_NAME">
-			<Text>Militaristische</Text>
+			<Text>Militaristisch</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGEGROUP_RELIGIOUS_NAME">
 			<Text>Religieus</Text>
@@ -92,16 +92,16 @@
 			<Text>Handel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_FEATURES_PAGEGROUP_TERRAINS_NAME">
-			<Text>Terrains</Text>
+			<Text>Terreinen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_FEATURES_PAGEGROUP_FEATURES_NAME">
-			<Text>Kenmerken</Text>
+			<Text>Landschapskenmerken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_FEATURES_PAGEGROUP_NATURAL_WONDERS_NAME">
 			<Text>Natuurwonderen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGEGROUP_GOVERNMENTS_NAME">
-			<Text>Overheden</Text>
+			<Text>Regeringen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGEGROUP_MILITARY_POLICIES_NAME">
 			<Text>Militair beleid</Text>
@@ -113,7 +113,7 @@
 			<Text>Diplomatiek beleid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGEGROUP_GREATPEOPLE_POLICIES_NAME">
-			<Text>Geweldig persoonsbeleid</Text>
+			<Text>Beleid voor Belangrijke Personen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGEGROUP_WILDCARD_POLICIES_NAME">
 			<Text>Wildcard-beleid</Text>
@@ -128,19 +128,19 @@
 			<Text>Historische religies</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_RELIGIONS_PAGEGROUP_PANTHEON_BELIEFS_NAME">
-			<Text>Pantheon overtuigingen</Text>
+			<Text>Pantheonovertuigingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_RELIGIONS_PAGEGROUP_WORSHIP_BELIEFS_NAME">
-			<Text>Worship Beliefs</Text>
+			<Text>Vereringsovertuigingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_RELIGIONS_PAGEGROUP_FOLLOWER_BELIEFS_NAME">
-			<Text>Volgelingen van volgers</Text>
+			<Text>Aanhangerovertuigingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_RELIGIONS_PAGEGROUP_FOUNDER_BELIEFS_NAME">
-			<Text>Oprichter Overtuigingen</Text>
+			<Text>Stichterovertuigingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_RELIGIONS_PAGEGROUP_ENHANCER_BELIEFS_NAME">
-			<Text>Enhancer Beliefs</Text>
+			<Text>Versterkerovertuigingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_RESOURCES_PAGEGROUP_BONUS_NAME">
 			<Text>Bonus</Text>
@@ -152,16 +152,16 @@
 			<Text>Strategisch</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_RESOURCES_PAGEGROUP_ARTIFACT_NAME">
-			<Text>Artifact</Text>
+			<Text>Artefact</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_WONDERS_PAGEGROUP_WONDERS_NAME">
-			<Text>Wonders</Text>
+			<Text>Wonderen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_WONDERS_PAGEGROUP_PROJECTS_NAME">
 			<Text>Projecten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_UNITPROMOTIONS_PAGEGROUP_UNIT_ABILITIES_NAME">
-			<Text>Eenheid mogelijkheden</Text>
+			<Text>Vaardigheden van eenheden</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

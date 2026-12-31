@@ -56,7 +56,7 @@
 			<Text>Je hebt een wonder uit de klassieke wereld voltooid. Wat zullen je architecten nu bouwen?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_REFINING">
-			<Text>bouw 2 kolencentrales.</Text>
+			<Text>bouw 1 kolencentrale.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_REFINING">
 			<Text>Je land heeft nu stroom. Maar je wetenschappers werken al hard aan alternatieve energiebronnen.</Text>
@@ -65,7 +65,7 @@
 			<Text>boost via een spion.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_GUNPOWDER_DESCRIPTION">
-			<Text>Groeves krijgen +1 [ICON_Production] productie.</Text>
+			<Text>Groeves krijgen +1 [ICON_Production] productie. Ontsluit een [ICON_GOVERNOR] gouverneurstitel voor Suleiman (Kanuni).</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

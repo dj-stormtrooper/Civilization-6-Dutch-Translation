@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_PBC_OVERVIEW_DESC">
+			<Text>
+				Spelen via de cloud is een vorm van multiplayer waarbij spelers niet tegelijk online hoeven te zijn. Iedereen speelt zijn beurten in hetzelfde opgeslagen spel, dat op een server staat. Het is de moderne versie van “het opgeslagen spel doorgeven”, het aloude gebruik om een diskette met een gedeeld bestand onder vrienden te laten rondgaan (weet je niet wat een “diskette” is, vraag het dan aan een gerespecteerde volwassene van eerbiedwaardige leeftijd).[NEWLINE][NEWLINE]Zo'n spel kan lang duren (denk aan dagen of weken), want elke speler neemt de beurt wanneer het uitkomt. Je krijgt een melding als jij aan de beurt bent. Dat kan een Steam-melding zijn als Steam actief is, maar je kunt ook webhooks gebruiken. Webhooks zijn een algemeen berichtformaat dat technisch aangelegde spelers kunnen koppelen aan andere berichtendiensten, e-mail of slimme apparaten.[NEWLINE][NEWLINE]Het is beleefd om je beurt zo snel mogelijk te spelen, zodat het spel in beweging blijft. In vroeger tijden waren spelers moreel verplicht de diskette tegen beschadiging te beschermen, al waren er gewetenloze spelers die het opgeslagen spel “kwijtraakten” zodra ze er hopeloos voor stonden. Spelen via de cloud maakt een eind aan zulke schelmenstreken.
+			</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAY_MULTIPLAYER_HAVE_CLOUD_NOTIFY">
+			<Text>[ICON_Exclamation] Multiplayer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAY_MULTIPLAYER_UNSEEN_COMPLETE_GAME">
+			<Text>[ICON_Exclamation] Multiplayer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAY_MULTIPLAYER_NEW_MP_MODE">
+			<Text>[ICON_Exclamation] Multiplayer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CLOUD_GAME_HAVE_CLOUD_NOTIFY">
+			<Text>[ICON_Exclamation] Spelen via de cloud</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CLOUD_UNSEEN_COMPLETE_GAME">
+			<Text>[ICON_Exclamation] Spelen via de cloud</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CLOUD_NEW_MODE">
+			<Text>[ICON_Exclamation] Spelen via de cloud</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CLOUD_GAME_NO_LOGIN_TT">
+			<Text>Niet aangemeld bij de Civilization-servers.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CLOUD_GAME_NO_LOGIN_AGE_TT">
+			<Text>De leeftijd bij dit gekoppelde 2K-account voldoet niet aan de wettelijke eis om bepaalde delen van het spel te gebruiken. Neem contact op met de klantenservice voor hulp.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CLOUD_GAME_HAVE_TURN_TT">
+			<Text>Je bent aan de beurt in een spel via de cloud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CLOUD_GAME_GAME_READY_TT">
+			<Text>Een van je spellen via de cloud kan beginnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CLOUD_UNSEEN_COMPLETE_GAME_TT">
+			<Text>Een van je spellen via de cloud is onlangs afgelopen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CLOUD_GAME_NEW_MODE_TT">
+			<Text>Nieuwe multiplayermodus beschikbaar!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYBYCLOUD_REMOTE_READY_POPUP_TITLE">
+			<Text>Klaar om te spelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYBYCLOUD_REMOTE_READY_POPUP_TEXT">
+			<Text>Je staat klaar in dit spel. Als je aan de beurt bent, zie je dat in het hoofdmenu en in de lobby van Spelen via de cloud. Je kunt dit spel gerust verlaten en intussen andere spellen spelen, alleen of in multiplayer.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYBYCLOUD_REMOTE_READY_POPUP_OK">
+			<Text>NIETS DOEN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PLAYBYCLOUD_REMOTE_READY_POPUP_LOBBY_EXIT">
+			<Text>NAAR DE LOBBY</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CLOUD_LOBBY">
+			<Text>Spelen via de cloud</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOBBY_MY_GAMES">
+			<Text>Mijn spellen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOBBY_MY_GAMES_TT">
+			<Text>Toon de lopende spellen waaraan je meedoet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOBBY_OPEN_GAMES">
+			<Text>Open spellen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOBBY_OPEN_GAMES_TT">
+			<Text>Toon openbare spellen waaraan je kunt meedoen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOBBY_COMPLETED_GAMES">
+			<Text>Voltooide spellen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOBBY_COMPLETED_GAMES_TT">
+			<Text>Toon een overzicht van spellen die je hebt voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOBBY_COMPLETED_GAMES_UNSEEN">
+			<Text>[ICON_Exclamation] Voltooide spellen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOBBY_COMPLETED_GAMES_UNSEEN_TT">
+			<Text>Een van je spellen via de cloud is onlangs afgelopen.[NEWLINE][NEWLINE]Toon een overzicht van spellen die je hebt voltooid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOBBY_GAME_YOUR_TURN_TOOLTIP">
+			<Text>Je bent aan de beurt in dit spel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOBBY_GAME_GAME_READY_TOOLTIP">
+			<Text>Dit spel kan beginnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOBBY_GAME_UNSEEN_COMPLETE_TOOLTIP">
+			<Text>Dit spel is onlangs afgelopen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOBBY_GAME_CLOUD_PLAYER_TURN_TOOLTIP">
+			<Text>{1_playerName} is aan de beurt in dit spel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOBBY_GAME_NAME_YOUR_TURN">
+			<Text>[ICON_Exclamation] {1_gameName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOBBY_GAME_NAME_UNSEEN_COMPLETE">
+			<Text>[ICON_Exclamation] {1_gameName}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_ERROR_PLAYBYCLOUD_REMOTE_READY">
+			<Text>Wachten op start van het spel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_ERROR_PLAYBYCLOUD_REMOTE_READY_TT">
+			<Text>Er wordt gewacht tot de host het spel start.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_READY_BLOCKED_NOT_ENOUGH_HUMANS">
+			<Text>Te weinig menselijke spelers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_READY_BLOCKED_NOT_ENOUGH_HUMANS_TT">
+			<Text>Het spel kan niet starten. Er zijn minstens twee menselijke spelers nodig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAINMENU_MULTIPLAYER_HAVE_CLOUD_TURN_TT">
+			<Text>Je bent aan de beurt in een spel via de cloud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAINMENU_MULTIPLAYER_GAME_READY_TT">
+			<Text>Een van je spellen via de cloud kan beginnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAINMENU_MULTIPLAYER_UNSEEN_COMPLETE_GAME_TT">
+			<Text>Een van je spellen via de cloud is onlangs afgelopen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAINMENU_MULTIPLAYER_NEW_MP_MODE_TT">
+			<Text>Nieuwe multiplayermodus beschikbaar!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAINMENU_MULTIPLAYER_BASE_TT">
+			<Text>Hier kun je spellen via de cloud, internet, het lokale netwerk en op één computer opzetten of eraan meedoen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MP_ROOM_TOO_MANY_MATCHES">
+			<Text>Meedoen aan het spel is niet mogelijk. Je zit al in het maximale aantal lopende spellen via de cloud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MP_ROOM_TOO_MANY_MATCHES_TITLE">
+			<Text>Te veel spellen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_PLAY_GAME">
+			<Text>Verder spelen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_PLAY_GAME_TT">
+			<Text>Speel verder in een multiplayerspel waaraan je al meedoet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_JOIN_CODE_POPUP_TITLE">
+			<Text>Meedoen met een deelnamecode</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_JOIN_CODE_POPUP_TEXT">
+			<Text>Doe mee aan een spel met een deelnamecode. Je vindt de code in de wachtruimte van het spel, op het tabblad met het speloverzicht. Let op hoofdletters en kleine letters.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_JOIN_CODE_POPUP_EDITBOX">
+			<Text>Deelnamecode:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_JOIN_CODE_POPUP_CANCEL">
+			<Text>Annuleren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_START_WAITING_FOR_TURN">
+			<Text>Wachten op beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_START_WAITING_FOR_TURN_TT">
+			<Text>Klik om te zien hoe de spelwereld er nu voor staat.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_QUIT_GAME">
+			<Text>STOPPEN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_QUIT_GAME_TITLE">
+			<Text>Spel verlaten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_QUIT_GAME_WARNING">
+			<Text>Weet je zeker dat je dit multiplayerspel wilt verlaten? Je verliest je voortgang en wordt uit het spel verwijderd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_QUITING_GAME_TITLE">
+			<Text>Spel verlaten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_QUITING_GAME_PROMPT">
+			<Text>Spel verlaten...</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_QUITING_GAME_FAIL_TITLE">
+			<Text>Fout bij verlaten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_QUITING_GAME_FAIL">
+			<Text>Er is iets misgegaan bij het verlaten van het spel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_QUITING_GAME_FAIL_ACCEPT">
+			<Text>OK</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_STAGING_ROOM_JOIN_CODE">
+			<Text>Deelnamecode:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_STAGING_ROOM_COPY_JOIN_CODE">
+			<Text>Klik op de deelnamecode om te kopiëren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_END_GAME_TITLE">
+			<Text>Spel verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_END_GAME_WARNING">
+			<Text>Weet je zeker dat je dit multiplayerspel wilt verwijderen? Het spel eindigt dan voor alle spelers.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_WEBHOOK_URL">
+			<Text>Webhook-URL voor Spelen via de cloud:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_WEBHOOK_FREQ">
+			<Text>Webhookfrequentie voor Spelen via de cloud:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_WEBHOOK_MODE">
+			<Text>Modus voor Spelen via de cloud:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS_WEBHOOK_MODE_TOOLTIP">
+			<Text>Modus A - geschikt voor IFTTT[NEWLINE]Variabelen in de JSON-payload[NEWLINE][ICON_Bullet]"value1" = naam van het spel[NEWLINE][ICON_Bullet]"value2" = naam van de speler[NEWLINE][ICON_Bullet]"value3" = beurt in het spel[NEWLINE]Modus B - geschikt voor Discord[NEWLINE]Variabelen in de JSON-payload[NEWLINE][ICON_Bullet]"content" = tekst van de melding</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WEBHOOK_FREQ_MY_TURN">
+			<Text>Mijn beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WEBHOOK_FREQ_EVERY_TURN">
+			<Text>Elke beurt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WEBHOOK_PAYLOAD_MODE_A">
+			<Text>Modus A</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WEBHOOK_PAYLOAD_MODE_B">
+			<Text>Modus B</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PBC_NOTIFY_REMINDER_TITLE">
+			<Text>Stel je meldingen in!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PBC_NOTIFY_REMINDER_DESC">
+			<Text>
+				We raden je aan meldingen in te schakelen voordat je een spel via de cloud begint.[NEWLINE][NEWLINE]Je krijgt buiten Sid Meier’s Civilization VI alleen meldingen als je die hebt ingesteld.
+			</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DO_NOT_REMIND_ALT">
+			<Text>Niet meer herinneren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DO_NOT_REMIND_ALT_TT">
+			<Text>Toon deze herinnering nooit meer.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DO_NOT_REMIND">
+			<Text>Niet meer tonen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DO_NOT_REMIND_TT">
+			<Text>Toon deze herinnering nooit meer.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

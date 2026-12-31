@@ -53,7 +53,7 @@
 			<Text>Ontsluit de mogelijkheid voor de bouwer om de Grote Muur te bouwen, uniek voor China.[NEWLINE][NEWLINE]Verhoogt de [ICON_Strength] verdediging. Extra [ICON_Gold] goud indien naast andere segmenten. Aangrenzende segmenten leveren extra [ICON_Culture] cultuur en [ICON_Tourism] toerisme op naarmate je vordert in de technologieboom. Moet in een lijn langs de grenzen van je rijk worden gebouwd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_KURGAN_DESCRIPTION">
-			<Text>Ontsluit de mogelijkheid voor de bouwer om een Koergan te bouwen, uniek voor Scythië.[NEWLINE][NEWLINE]+1 [ICON_Faith] geloof. +1 [ICON_Gold] goud. +1 [ICON_Faith] geloof voor iedere aangrenzende weide. Kan niet worden gebouwd op heuvels.</Text>
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een Koergan te bouwen, uniek voor Scythië.[NEWLINE][NEWLINE]+1 [ICON_Faith] geloof en +3 [ICON_Gold] goud. +1 [ICON_Faith] geloof voor iedere aangrenzende weide (+2 na onderzoek van Stijgbeugels). Levert [ICON_TOURISM] toerisme op uit [ICON_FAITH] geloof na onderzoek van Luchtvaart. Kan niet worden gebouwd op heuvels.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MISSION_DESCRIPTION">
 			<Text>Ontsluit de mogelijkheid voor de bouwer om een missiepost te bouwen, uniek voor Spanje.[NEWLINE][NEWLINE]+2 [ICON_Faith] geloof. Nog +2 [ICON_SCIENCE] wetenschap zodra Cultureel erfgoed is ontdekt. +2 [ICON_Faith] geloof, +1 [ICON_PRODUCTION] productie en +1 [ICON_FOod] voedsel indien op een ander continent dan je [ICON_Capital] hoofdstad. +1 [ICON_Science] wetenschap voor iedere aangrenzende Campus en Heilige Plaats.</Text>

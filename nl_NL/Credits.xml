@@ -5,7 +5,7 @@
 			<Text>Back</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CREDITS_NEXT_BUTTON">
-			<Text>Next</Text>
+			<Text>Volgende</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CREDITS">
 			<Text>
@@ -1830,6 +1830,15 @@
 [2]3D Art Assets
 [3]Gameshastra Solutions Private Limited
 			</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CREDITS_BASEGAME">
+			<Text>Basisspel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FRONTIER_CREDITS_NAME">
+			<Text>New Frontier Pass</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADERPASS_CREDITS_NAME">
+			<Text>Leader Pass</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>
