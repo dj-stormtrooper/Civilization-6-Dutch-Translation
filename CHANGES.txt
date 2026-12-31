@@ -1,3 +1,13 @@
+CHANGES IN TEST VERSION 9 (text of 2026-12-31)
+Not tested in the game yet.
+Rewritten in natural Dutch from an August 2024 copy of the English text (706 entries, of
+which 671 changed):
+- The whole tutorial and the advisor's lines (580 entries, AdvisorText.xml). Button and
+  screen names now match the ones used in the rest of the game.
+- 126 Civilopedia history paragraphs whose English text has changed since the 2018 pack,
+  for example about governments, religions, India, Egypt and natural wonders.
+Other old Civilopedia history paragraphs, whose English did not change, are not rewritten.
+
 CHANGES IN TEST VERSION 8 (text of 2026-12-31)
 Not tested in the game yet.
 Added (1,446 entries): text that had no Dutch yet, compared with an August 2024 copy of the
