@@ -26,7 +26,7 @@
       <Text>Taoïsme</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_SCENARIO_CHINA_DESCRIPTION">
-      <Text>Begint met de religie taoïsme gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]River Goddess: +1 [ICON_Amenities] voorziening voor steden met een Heilige Plaats naast een rivier.[NEWLINE][ICON_Bullet]Feed the World: heiligdommen en tempels geven [ICON_Food] voedsel, gelijk aan hun eigen opbrengst aan [ICON_Faith] geloof.[NEWLINE][ICON_Bullet]Pagode: maakt de bouw van pagodes mogelijk (+3 [ICON_Faith] geloof). Priesters krijgen +1 keer Verwijder ketterij en goeroes +1 genezingslading. Ontgrendeld met Boekdrukkunst.[NEWLINE][ICON_Bullet]Monastic Isolation: de druk van je religie neemt nooit af door verlies in theologische strijd.</Text>
+      <Text>Begint met de religie taoïsme gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]Riviergodin: +1 [ICON_Amenities] voorziening voor steden met een Heilige Plaats naast een rivier.[NEWLINE][ICON_Bullet]Voed de wereld: heiligdommen en tempels geven [ICON_Food] voedsel, gelijk aan hun eigen opbrengst aan [ICON_Faith] geloof.[NEWLINE][ICON_Bullet]Pagode: maakt de bouw van pagodes mogelijk (+3 [ICON_Faith] geloof). Priesters krijgen +1 keer Verwijder ketterij en goeroes +1 genezingslading. Ontgrendeld met Boekdrukkunst.[NEWLINE][ICON_Bullet]Kloosterlijke afzondering: de druk van je religie neemt nooit af door verlies in theologische strijd.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_CHINA_NAME">
       <Text>Ontplooiing</Text>
@@ -47,7 +47,7 @@
       <Text>Shaivisme</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_SCENARIO_CHOLA_DESCRIPTION">
-      <Text>Begint met de religie shaivisme gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]Sacred Path: Heilige Plaatsen krijgen +1 [ICON_Faith] geloof van aangrenzend regenwoud.[NEWLINE][ICON_Bullet]Linga: gebouwen in Commerciële centra en havens kunnen met [ICON_Faith] geloof worden gekocht.[NEWLINE][ICON_Bullet]Stewardship: elk Commercieel centrum en elke haven in een stad die deze religie volgt geeft +1 [ICON_FAITH] geloof.[NEWLINE][ICON_Bullet]Yoga: burgereenheden kunnen met [ICON_Faith] geloof worden gekocht.</Text>
+      <Text>Begint met de religie shaivisme gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]Heilig pad: Heilige Plaatsen krijgen +1 [ICON_Faith] geloof van aangrenzend regenwoud.[NEWLINE][ICON_Bullet]Linga: gebouwen in Commerciële centra en havens kunnen met [ICON_Faith] geloof worden gekocht.[NEWLINE][ICON_Bullet]Rentmeesterschap: elk Commercieel centrum en elke haven in een stad die deze religie volgt geeft +1 [ICON_FAITH] geloof.[NEWLINE][ICON_Bullet]Yoga: burgereenheden kunnen met [ICON_Faith] geloof worden gekocht.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_CHOLA_NAME">
       <Text>Ontplooiing</Text>
@@ -68,7 +68,7 @@
       <Text>Islam</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_SCENARIO_GHAZNAVID_DESCRIPTION">
-      <Text>Begint met de religie islam gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]Desert Folklore: Heilige Plaatsen krijgen +1 [ICON_Faith] geloof van aangrenzende woestijn.[NEWLINE][ICON_Bullet]Religious Community: heiligdommen en tempels geven elk +1 [ICON_Housing] huisvesting.[NEWLINE][ICON_Bullet]Moskee: maakt de bouw van moskeeën mogelijk (+3 [ICON_Faith] geloof). Missionarissen en monniken krijgen +1 verspreiding. Ontgrendeld met Boekdrukkunst.[NEWLINE][ICON_Bullet]Pilgrimage: +2 [ICON_Faith] geloof voor elke stad in andere beschavingen en stadstaten die deze religie volgt.</Text>
+      <Text>Begint met de religie islam gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]Woestijnfolklore: Heilige Plaatsen krijgen +1 [ICON_Faith] geloof van aangrenzende woestijn.[NEWLINE][ICON_Bullet]Religieuze gemeenschap: heiligdommen en tempels geven elk +1 [ICON_Housing] huisvesting.[NEWLINE][ICON_Bullet]Moskee: maakt de bouw van moskeeën mogelijk (+3 [ICON_Faith] geloof). Missionarissen en monniken krijgen +1 verspreiding. Ontgrendeld met Boekdrukkunst.[NEWLINE][ICON_Bullet]Bedevaart: +2 [ICON_Faith] geloof voor elke stad in andere beschavingen en stadstaten die deze religie volgt.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_GHAZNAVID_NAME">
       <Text>Ontplooiingen</Text>
@@ -80,7 +80,7 @@
       <Text>Hindoe-dharma</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_SCENARIO_INDONESIA_DESCRIPTION">
-      <Text>Begint met de religie hindoe-dharma gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]God of the Sea: +1 [ICON_Production] productie van vissersboten.[NEWLINE][ICON_Bullet]Great Nusantara: kust- en meergebiedsdelen geven een kleine nabijheidsbonus voor Heilige Plaatsen.[NEWLINE][ICON_Bullet]Kampung: je bouwers kunnen nu kampungs bouwen. Ontgrendeld met Gilden.[NEWLINE][ICON_Bullet]Itinerant Preachers: religie verspreidt zich naar steden die 30% verder weg liggen.</Text>
+      <Text>Begint met de religie hindoe-dharma gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]God van de zee: +1 [ICON_Production] productie van vissersboten.[NEWLINE][ICON_Bullet]Great Nusantara: kust- en meergebiedsdelen geven een kleine nabijheidsbonus voor Heilige Plaatsen.[NEWLINE][ICON_Bullet]Kampung: je bouwers kunnen nu kampungs bouwen. Ontgrendeld met Gilden.[NEWLINE][ICON_Bullet]Rondtrekkende predikers: religie verspreidt zich naar steden die 30% verder weg liggen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_INDONESIA_NAME">
       <Text>Ontplooiing</Text>
@@ -92,7 +92,7 @@
       <Text>Theravadaboeddhisme</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_SCENARIO_KHMER_DESCRIPTION">
-      <Text>Begint met de religie theravadaboeddhisme gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]Stone Circles: +2 [ICON_Faith] geloof en +2 [ICON_Production] productie van steengroeven.[NEWLINE][ICON_Bullet]Dāna: graanschuren geven elk +3 [ICON_FAITH] geloof. +1 [ICON_Amenities] voorziening voor elke stad.[NEWLINE][ICON_Bullet]Wat: maakt de bouw van wats mogelijk (+3 [ICON_Faith] geloof, +1 [ICON_Housing] huisvesting). Ontgrendeld met Boekdrukkunst.[NEWLINE][ICON_Bullet]World Church: +1 [ICON_Culture] cultuur voor elke 5 aanhangers van deze religie in andere beschavingen.</Text>
+      <Text>Begint met de religie theravadaboeddhisme gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]Steencirkels: +2 [ICON_Faith] geloof en +2 [ICON_Production] productie van steengroeven.[NEWLINE][ICON_Bullet]Dāna: graanschuren geven elk +3 [ICON_FAITH] geloof. +1 [ICON_Amenities] voorziening voor elke stad.[NEWLINE][ICON_Bullet]Wat: maakt de bouw van wats mogelijk (+3 [ICON_Faith] geloof, +1 [ICON_Housing] huisvesting). Ontgrendeld met Boekdrukkunst.[NEWLINE][ICON_Bullet]Wereldkerk: +1 [ICON_Culture] cultuur voor elke 5 aanhangers van deze religie in andere beschavingen.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_KHMER_NAME">
       <Text>Ontplooiingen</Text>
@@ -113,7 +113,7 @@
       <Text>Mahayanaboeddhisme</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_SCENARIO_PALA_DESCRIPTION">
-      <Text>Begint met de religie mahayanaboeddhisme gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]Godin van de Aarde: +1 geloof [ICON_Faith] van gebiedsdelen met charmante of hogere aantrekkingskracht.[NEWLINE][ICON_Bullet]Work Ethic: +1% [ICON_Production] productie voor elke aanhanger.[NEWLINE][ICON_Bullet]Mahayana Stupa: maakt de bouw van stoepa's mogelijk (+3 [ICON_Faith] geloof, +1 [ICON_Amenities] voorziening). Ontgrendeld met Boekdrukkunst.[NEWLINE][ICON_Bullet]Holy Order: missionarissen en monniken zijn 30% goedkoper.</Text>
+      <Text>Begint met de religie mahayanaboeddhisme gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]Godin van de Aarde: +1 geloof [ICON_Faith] van gebiedsdelen met charmante of hogere aantrekkingskracht.[NEWLINE][ICON_Bullet]Arbeidsethos: +1% [ICON_Production] productie voor elke aanhanger.[NEWLINE][ICON_Bullet]Mahayana Stupa: maakt de bouw van stoepa's mogelijk (+3 [ICON_Faith] geloof, +1 [ICON_Amenities] voorziening). Ontgrendeld met Boekdrukkunst.[NEWLINE][ICON_Bullet]Heilige orde: missionarissen en monniken zijn 30% goedkoper.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_PALA_NAME">
       <Text>Ontplooiing</Text>
@@ -134,7 +134,7 @@
       <Text>Vajrayanaboeddhisme</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_SCENARIO_TUFAN_DESCRIPTION">
-      <Text>Begint met de religie vajrayanaboeddhisme gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]God of the Open Sky: +2 [ICON_FOOD] voedsel van weilanden.[NEWLINE][ICON_Bullet]Zen Meditation: +1 [ICON_Amenities] voorziening in steden met 2 gespecialiseerde wijken.[NEWLINE][ICON_Bullet]Vajrayana Stupa: maakt de bouw van stoepa's mogelijk (+3 [ICON_Faith] geloof, +1 [ICON_Amenities] voorziening). Ontgrendeld met Boekdrukkunst.[NEWLINE][ICON_Bullet]Missionary Zeal: religieuze eenheden hebben geen extra [ICON_Movement] verplaatsingskosten door terrein en kenmerken.</Text>
+      <Text>Begint met de religie vajrayanaboeddhisme gesticht. Deze religie heeft de volgende geloofsovertuigingen:[NEWLINE][ICON_Bullet]God van de open hemel: +2 [ICON_FOOD] voedsel van weilanden.[NEWLINE][ICON_Bullet]Zenmeditatie: +1 [ICON_Amenities] voorziening in steden met 2 gespecialiseerde wijken.[NEWLINE][ICON_Bullet]Vajrayana Stupa: maakt de bouw van stoepa's mogelijk (+3 [ICON_Faith] geloof, +1 [ICON_Amenities] voorziening). Ontgrendeld met Boekdrukkunst.[NEWLINE][ICON_Bullet]Zendingsijver: religieuze eenheden hebben geen extra [ICON_Movement] verplaatsingskosten door terrein en kenmerken.</Text>
     </Replace>
     <Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_SCENARIO_TUFAN_NAME">
       <Text>Ontplooiing</Text>

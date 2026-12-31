@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_MATCHMAKE_CIVROYALE">
+			<Text>Rode Dood spelen (battle royale)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_MATCHMAKE_CIVROYALE_OFFLINE">
+			<Text>[ICON_CheckFail]Meedoen aan Rode Dood</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_MATCHMAKE_CIVROYALE_NEW_MODE">
+			<Text>[ICON_Exclamation]Meedoen aan Rode Dood</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_MATCHMAKE_CIVROYALE_TT">
+			<Text>Zoek automatisch een spel Rode Dood en doe mee.[NEWLINE][NEWLINE]Rode Dood is de draai die Civilization VI aan een battle royale geeft. Speel als overlevenden die strijden om het enige ticket om van een stervende planeet weg te komen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_MATCHMAKE_CIVROYALE_OFFLINE_TT">
+			<Text>Rode Dood is niet beschikbaar zolang Steam offline is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_HOWTOPLAY_CIVROYALE">
+			<Text>Zo speel je Rode Dood</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_HOWTOPLAY_CIVROYALE_TT">
+			<Text>Bekijk een korte uitleg over Rode Dood.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAINMENU_MULTIPLAYER_CIVROYALE_NEW_MODE_TT">
+			<Text>Nieuwe modus Rode Dood (battle royale) beschikbaar!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVROYALE_INTRO_PLAY">
+			<Text>Rode Dood spelen (battle royale)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CIVROYALE_INTRO_BODY">
+			<Text>Welkom bij het einde van de wereld! Rode Dood is een strijd van iedereen tegen iedereen, in de nadagen van de beschaving op een stervende planeet. Het doel is om als laatste factie over te blijven en aan boord te gaan van het laatste landingsschip dat de verwoeste planeet verlaat.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CIVROYALE_INTRO_DETAILS">
+			<Text>Er zijn geen steden. Er is geen diplomatie. Je verliest als je laatste burgereenheid gevangen wordt genomen of wordt gedood.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CIVROYALE_RED_DEATH_BODY">
+			<Text>De Rode Dood is een groeiende radioactieve storm. Het veilige gebied wordt steeds kleiner terwijl de Rode Dood de wereld opslokt. Op de kaart zie je welke gebieden veilig zijn en waar de Rode Dood heerst. Zorg dat de Rode Dood je niet inhaalt!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CIVROYALE_RED_DEATH_DETAILS">
+			<Text>Eenheden in de Rode Dood lopen elke beurt schade op. Eenheden in het water ook. Er is een reden dat je van deze planeet af wilt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CIVROYALE_UNITS_BODY">
+			<Text>Vind nieuwe eenheden en doe ervaring op door de verwoeste steden te onderzoeken, buitenposten van plunderaars op te ruimen en bevoorradingen te bemachtigen. Alleen zo kom je aan nieuwe eenheden, dus denk goed na voordat je aanvalt!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_CIVROYALE_UNITS_DETAILS">
+			<Text>Vergeet niet dat je eenheden als escorte aan je burgereenheden kunt koppelen. Die zijn dan moeilijker gevangen te nemen of te doden. Eenheden kunnen in dit scenario nieuwe promoties verdienen die je helpen op deze wetteloze planeet te overleven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVROYALE_INTRO_NEXT">
+			<Text>Volgende</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVROYALE_INTRO_PREVIOUS">
+			<Text>Vorige</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

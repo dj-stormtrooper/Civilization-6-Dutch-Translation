@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_CITY_STATE_PICKER_TOO_FEW_WARNING">
+			<Text>Je hebt niet genoeg stadstaten gekozen om alle beschikbare plaatsen te vullen. Als je het spel start, komen alleen de gekozen stadstaten erin voor. Is dat goed?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CARTHAGE_BONUS">
+			<Text>Je kampementen geven elk +1 capaciteit voor [ICON_TradeRoute] handelsroutes.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PRESLAV_BONUS">
+			<Text>Je lichte en zware cavalerie-eenheden hebben +5 [ICON_Strength] gevechtskracht als ze op heuvels vechten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_STOCKHOLM_BONUS">
+			<Text>Je wijken geven +1 punt voor [ICON_GreatPerson] Belangrijke Personen van hun type ([ICON_GreatWriter] Grote Schrijver, [ICON_GreatArtist] Grote Kunstenaar en [ICON_GreatMusician] Grote Muzikant voor theaterpleinen).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_VILNIUS_BONUS">
+			<Text>Als je een nieuw tijdperk betreedt, verdien je 1 willekeurige [ICON_CivicBoosted] inspiratie uit dat tijdperk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ANTIOCH_FRONTEND_NAME">
+			<Text>Venetië</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BABYLON_FRONTEND_NAME">
+			<Text>Anshan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CARTHAGE_BONUS_XP1">
+			<Text>Landgevechtseenheden zijn 20% goedkoper om met [ICON_GOLD] goud te kopen voor elk gebouw in het kampement van die stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PRESLAV_BONUS_XP1">
+			<Text>Je steden krijgen +2 loyaliteit per beurt voor elk gebouw in hun kampement.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_TORONTO_BONUS_XP1">
+			<Text>Regionale effecten van je industriegebieden, waterparken en uitgaanscentra reiken 3 gebiedsdelen verder.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_VILNIUS_BONUS_XP1">
+			<Text>Voor het hoogste actieve bondgenootschapsniveau krijgen al je theaterpleinen +50% nabijheidsbonus.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AKKAD_FRONTEND_NAME">
+			<Text>Akkad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BOLOGNA_FRONTEND_NAME">
+			<Text>Bologna</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CAHOKIA_FRONTEND_NAME">
+			<Text>Cahokia</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CARDIFF_FRONTEND_NAME">
+			<Text>Cardiff</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_FEZ_FRONTEND_NAME">
+			<Text>Fez</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_FEZ_BONUS">
+			<Text>Als je met een religieuze eenheid een stad voor het eerst bekeert, krijg je 20 [ICON_SCIENCE] wetenschap per [ICON_Citizen] inwoner van die stad (op standaardsnelheid).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MEXICO_CITY_BONUS">
+			<Text>Regionale effecten van je industriegebieden, waterparken en uitgaanscentra reiken 3 gebiedsdelen verder.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NAZCA_FRONTEND_NAME">
+			<Text>Nazca</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NGAZARGAMU_FRONTEND_NAME">
+			<Text>Ngazargamu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_RAPA_NUI_FRONTEND_NAME">
+			<Text>Rapa Nui</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AUCKLAND_FRONTEND_NAME">
+			<Text>Auckland</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ANTANANARIVO_FRONTEND_NAME">
+			<Text>Antananarivo</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ARMAGH_FRONTEND_NAME">
+			<Text>Armagh</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GRANADA_FRONTEND_NAME">
+			<Text>Granada</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MUSCAT_FRONTEND_NAME">
+			<Text>Muscat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PALENQUE_FRONTEND_NAME">
+			<Text>Mitla</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AYUTTHAYA_FRONTEND_NAME">
+			<Text>Ayutthaya</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CHINGUETTI_FRONTEND_NAME">
+			<Text>Chinguetti</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_JOHANNESBURG_FRONTEND_NAME">
+			<Text>Johannesburg</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NALANDA_FRONTEND_NAME">
+			<Text>Nalanda</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SAMARKAND_FRONTEND_NAME">
+			<Text>Samarkand</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WOLIN_FRONTEND_NAME">
+			<Text>Wolin</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CAGUANA_FRONTEND_NAME">
+			<Text>Caguana</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_HUNZA_FRONTEND_NAME">
+			<Text>Hunza</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_LAHORE_FRONTEND_NAME">
+			<Text>Lahore</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SINGAPORE_FRONTEND_NAME">
+			<Text>Singapore</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_TARUGA_FRONTEND_NAME">
+			<Text>Taruga</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AMSTERDAM_BONUS">
+			<Text>Je [ICON_TradeRoute] handelsroutes naar buitenlandse steden leveren +1 [ICON_Gold] goud op voor elke luxe hulpbron op de bestemming.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BRUSSELS_BONUS">
+			<Text>Je steden krijgen +15% [ICON_Production] productie voor wonderen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BUENOS_AIRES_BONUS">
+			<Text>Je bonushulpbronnen gedragen zich als luxe hulpbronnen en leveren 1 [ICON_Amenities] voorziening per type op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GENEVA_BONUS">
+			<Text>Je steden verdienen +15% [ICON_Science] wetenschap wanneer je met geen enkele beschaving in oorlog bent.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_HATTUSA_BONUS">
+			<Text>Voorziet je van 1 exemplaar van elke strategische hulpbron die je hebt onthuld maar nog niet bezit.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_HONG_KONG_BONUS">
+			<Text>Je steden krijgen +20% [ICON_Production] productie voor stadsprojecten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_JAKARTA_BONUS">
+			<Text>Je [ICON_TradingPost] handelsposten in buitenlandse steden leveren +1 [ICON_Gold] goud op voor je [ICON_TradeRoute] handelsroutes die door de stad lopen of erheen gaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_JERUSALEM_BONUS">
+			<Text>Bekeert zich automatisch tot de religie die je hebt gesticht en oefent druk uit voor die religie alsof het een Heilige Stad is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_KABUL_BONUS">
+			<Text>Je eenheden ontvangen dubbele ervaring uit gevechten die ze zelf beginnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_KANDY_BONUS">
+			<Text>Ontvang een [ICON_GreatWork_Relic] relikwie telkens wanneer je een nieuw natuurlijk wonder ontdekt en verdien +50% [ICON_Faith] geloof van alle [ICON_GreatWork_Relic] relikwieën.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_KUMASI_BONUS">
+			<Text>Je [ICON_TradeRoute] handelsroutes naar stadstaten leveren +2 [ICON_Culture] cultuur en +1 [ICON_Gold] goud op voor iedere gespecialiseerde wijk in de stad van vertrek.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_LA_VENTA_BONUS">
+			<Text>Je bouwers kunnen nu de landverbetering Groot Hoofd bouwen.[NEWLINE][NEWLINE]Een Groot Hoofd levert +2 [ICON_Faith] geloof op. +1 [ICON_Faith] geloof voor elke 2 aangrenzende gebiedsdelen met regenwoud. +1 [ICON_Faith] geloof voor elke 2 aangrenzende gebiedsdelen met bossen. Kan niet worden gebouwd op sneeuw of sneeuw (heuvels).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_LISBON_BONUS">
+			<Text>Je handelaren zijn op watergebiedsdelen immuun voor plundering.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MOHENJO_DARO_BONUS">
+			<Text>Je steden hebben volledige [ICON_Housing] huisvesting van water, als lagen zij aan een rivier.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NAN_MADOL_BONUS">
+			<Text>Je wijken op of naast kust- of meergebiedsdelen leveren +2 [ICON_Culture] cultuur op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SEOUL_BONUS">
+			<Text>Als je een nieuw tijdperk betreedt, verdien je 1 willekeurige [ICON_TechBoosted] Eureka uit dat tijdperk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_TORONTO_BONUS">
+			<Text>Regionale effecten van je industriegebieden en uitgaanscentra reiken 3 gebiedsdelen verder.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_VALLETTA_BONUS">
+			<Text>Gebouwen in het stadscentrum en in kampementen kunnen worden gekocht met [ICON_Faith] geloof. De aankoopprijs van stadsmuren, middeleeuwse muren en Renaissancemuren is lager, maar ze kunnen alleen met [ICON_Faith] geloof worden gekocht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_YEREVAN_BONUS">
+			<Text>Je apostelen kunnen kiezen uit iedere mogelijke promotie in plaats van een willekeurige te ontvangen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ZANZIBAR_BONUS">
+			<Text>Ontvang de luxe hulpbronnen [ICON_RESOURCE_CINNAMON] kaneel en [ICON_RESOURCE_CLOVES] kruidnagel. Deze zijn op geen enkele andere manier in het spel te krijgen en leveren elk 6 [ICON_Amenities] voorzieningen op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ANTIOCH_BONUS">
+			<Text>Je [ICON_TradeRoute] handelsroutes naar buitenlandse steden leveren +1 [ICON_Gold] goud op voor elke luxe hulpbron op de bestemming.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BABYLON_BONUS">
+			<Text>+2 [ICON_SCIENCE] wetenschap van elk [ICON_GreatWork_WRITING] Groots Werk van literatuur. +1 [ICON_SCIENCE] wetenschap van elke [ICON_GreatWork_RELIC] relikwie en elk [ICON_GreatWork_Artifact] artefact.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_JERUSALEM_BONUS_XP1">
+			<Text>Je steden met een Heilige Plaats oefenen druk uit alsof het Heilige Steden zijn (4x religieuze druk op alle steden binnen 10 gebiedsdelen).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_STOCKHOLM_BONUS_XP1">
+			<Text>Je wijken met een gebouw geven +1 punt voor [ICON_GreatPerson] Belangrijke Personen van hun type ([ICON_GreatWriter] Grote Schrijver, [ICON_GreatArtist] Grote Kunstenaar en [ICON_GreatMusician] Grote Muzikant voor theaterpleinen met een gebouw).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AKKAD_BONUS">
+			<Text>Aanvallen van melee- en anti-cavalerie-eenheden richten volledige schade aan de stadsmuren aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_BOLOGNA_BONUS">
+			<Text>Je wijken met een gebouw geven +1 punt voor [ICON_GreatPerson] Belangrijke Personen van hun type ([ICON_GreatWriter] Grote Schrijver, [ICON_GreatArtist] Grote Kunstenaar en [ICON_GreatMusician] Grote Muzikant voor theaterpleinen met een gebouw).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CAHOKIA_BONUS">
+			<Text>Je bouwers kunnen nu Cahokiaheuvels bouwen.[NEWLINE][NEWLINE]Cahokiaheuvels leveren +3 [ICON_GOLD] goud op. Steden krijgen +1 [ICON_AMENITIES] voorziening van hun eerste Cahokiaheuvels. Na de ontdekking van Natuurhistorie krijgen steden +1 [ICON_AMENITIES] voorziening van hun tweede Cahokiaheuvels. +1 [ICON_FOOD] voedsel voor elke 2 aangrenzende wijken zodra Feodalisme is ontdekt, of voor elke aangrenzende wijk zodra Verwisselbare onderdelen is onderzocht. Levert +1 [ICON_HOUSING] huisvesting op. Krijg extra [ICON_HOUSING] huisvesting zodra Cultureel erfgoed is ontdekt. Kan niet naast andere Cahokiaheuvels worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CARDIFF_BONUS">
+			<Text>Steden krijgen +2 [ICON_Power] stroom voor elk havengebouw.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MEXICO_CITY_FRONTEND_NAME">
+			<Text>Mexico-Stad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NAZCA_BONUS">
+			<Text>Je bouwers kunnen nu Nazcalijnen aanleggen.[NEWLINE][NEWLINE]Nazcalijnen leveren +1 [ICON_Faith] geloof op voor aangrenzende gebiedsdelen. +1 [ICON_Faith] geloof voor aangrenzende gebiedsdelen met een hulpbron. +1 [ICON_FOOD] voedsel voor aangrenzende woestijn en woestijnheuvels na de ontdekking van Ambtenarij. +1 [ICON_PRODUCTION] productie voor aangrenzende vlakke gebiedsdelen na onderzoek naar Massaproductie. +1 aantrekkingskracht. Kan alleen op vlakke woestijn worden aangelegd. Dit gebiedsdeel kan niet worden bewerkt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NGAZARGAMU_BONUS">
+			<Text>Landgevechtseenheden en ondersteunende eenheden zijn 20% goedkoper om met [ICON_GOLD] goud te kopen voor elk gebouw in de kampementswijk van die stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_RAPA_NUI_BONUS">
+			<Text>Je bouwers kunnen nu moai bouwen.[NEWLINE][NEWLINE]Moai leveren +1 [ICON_Culture] cultuur op. +1 [ICON_Culture] cultuur voor elke 2 aangrenzende moai. +2 [ICON_Culture] cultuur op of naast vulkanische grond. +1 [ICON_Culture] cultuur naast een kust- of meergebiedsdeel. Extra [ICON_Culture] cultuur en [ICON_Tourism] toerisme naarmate je vordert in de ontplooiingen- en technologieboom. Kan worden gebouwd op vlakte, vlakteheuvels, grasland, graslandheuvels of vulkanische grond. Kan niet naast bossen of regenwoud worden geplaatst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_HATTUSA_BONUS_XP2">
+			<Text>Levert per beurt 2 op van elke strategische hulpbron die je hebt onthuld maar nog niet hebt ontgonnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ARMAGH_BONUS_XP2">
+			<Text>Je bouwers kunnen nu kloosters bouwen.[NEWLINE][NEWLINE]Kloosters leveren +2 [ICON_Faith] geloof op. +15 HP genezing voor een bevriende religieuze eenheid op dit gebiedsdeel die deze beurt niet heeft aangevallen. +1 [ICON_FAITH] geloof voor elke 2 aangrenzende wijken. Levert +1 [ICON_HOUSING] huisvesting op. Krijg extra [ICON_HOUSING] huisvesting zodra Kolonialisme is ontdekt. Kan niet naast een ander klooster worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_LA_VENTA_BONUS_XP2">
+			<Text>Je bouwers kunnen nu Grote Hoofden bouwen.[NEWLINE][NEWLINE]Grote Hoofden leveren +2 [ICON_Faith] geloof op. +1 [ICON_Faith] geloof voor elke 2 aangrenzende gebiedsdelen met regenwoud, of voor elk aangrenzend gebiedsdeel met regenwoud zodra Humanisme is ontdekt. +1 [ICON_Faith] geloof voor elke 2 aangrenzende gebiedsdelen met bossen, of voor elk aangrenzend gebiedsdeel met bossen zodra Humanisme is ontdekt. [ICON_TOURISM] Toerisme uit [ICON_FAITH] geloof zodra Luchtvaart is ontdekt. Kan niet op sneeuw of sneeuwheuvels worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GRANADA_BONUS_XP2">
+			<Text>Je bouwers kunnen nu alcázars bouwen.[NEWLINE][NEWLINE]Alcázars leveren +2 [ICON_Culture] cultuur op. Levert [ICON_SCIENCE] wetenschap op gelijk aan 50% van de aantrekkingskracht van het gebiedsdeel. Een eenheid op dit gebiedsdeel krijgt +4 [ICON_Strength] verdedigingskracht en automatisch 2 beurten verschansing. Levert [ICON_TOURISM] toerisme op na onderzoek naar Luchtvaart. Kan niet naast een andere alcázar worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AUCKLAND_BONUS">
+			<Text>Gebiedsdelen met ondiep water in je bezit geven +1 [ICON_Production] productie. Nog eens +1 als je het industriële tijdperk bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ANTANANARIVO_BONUS">
+			<Text>Je beschaving krijgt +2% [ICON_Culture] cultuur voor elke Belangrijke Persoon die ze ooit heeft verdiend, tot een totaal van +30%.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_ARMAGH_BONUS">
+			<Text>Je bouwers kunnen nu kloosters bouwen.[NEWLINE][NEWLINE]Kloosters geven +2 [ICON_Faith] geloof. +15 HP genezing voor een bevriende religieuze eenheid op dit gebiedsdeel die deze beurt niet heeft aangevallen. Kan niet naast een ander klooster worden gebouwd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GRANADA_BONUS">
+			<Text>Je bouwers kunnen nu alcázars bouwen.[NEWLINE][NEWLINE]Alcázars geven +2 [ICON_Culture] cultuur. Een eenheid op dit gebiedsdeel krijgt +4 [ICON_Strength] verdedigingskracht en automatisch 2 beurten verschansing. Kan niet naast een andere alcázar worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MUSCAT_BONUS">
+			<Text>+1 [ICON_Amenities] voorziening in steden met een commercieel centrum.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_PALENQUE_BONUS">
+			<Text>Steden met een campus groeien 15% sneller.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_AYUTTHAYA_BONUS">
+			<Text>Krijg bij het voltooien van gebouwen [ICON_CULTURE] cultuur ter waarde van 10% van de bouwkosten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CHINGUETTI_BONUS">
+			<Text>Internationale en binnenlandse [ICON_TradeRoute] handelsroutes krijgen +1 [ICON_FAITH] geloof voor elke aanhanger in deze stad van de religie die je hebt gesticht of van je meerderheidsreligie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_JOHANNESBURG_BONUS">
+			<Text>Steden krijgen +1 [ICON_Production] productie voor elk type verbeterde hulpbron. Na onderzoek naar Industrialisatie wordt dat +2 [ICON_PRODUCTION] productie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_NALANDA_BONUS">
+			<Text>Je bouwers kunnen nu mahavihara's bouwen.[NEWLINE][NEWLINE]+2 [ICON_SCIENCE] wetenschap en +1 [Icon_Housing] huisvesting. +1 [ICON_Faith] geloof voor elke aangrenzende Heilige Plaats en +1 [ICON_Science] wetenschap voor elke aangrenzende campus. Na onderzoek naar Wetenschappelijke theorie nog eens +1 [Icon_Science] wetenschap voor elke aangrenzende campus. Als een speler zijn eerste mahavihara bouwt, levert dat een willekeurige technologie op. Moet op vlak terrein worden gebouwd dat niet aan een andere mahavihara grenst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SAMARKAND_BONUS">
+			<Text>Je bouwers kunnen nu handelskoepels bouwen.[NEWLINE][NEWLINE]+2 [ICON_GOLD] goud. +1 [ICON_Gold] goud voor elke aangrenzende luxe hulpbron. Je uitgaande internationale [ICON_TradeRoute] handelsroutes geven +1 [ICON_GOLD] goud per handelskoepel in de stad van herkomst. Kan niet naast een andere handelskoepel worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_WOLIN_BONUS">
+			<Text>Krijg [ICON_GreatGeneral] Grote Generaal-punten als een landeenheid een eenheid van een grote of kleine beschaving verslaat, en [ICON_GreatAdmiral] Grote Admiraal-punten als een zeevarende eenheid dat doet, ter waarde van 25% van de kracht van de tegenstander (op standaardsnelheid).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CAGUANA_BONUS">
+			<Text>Je bouwers kunnen nu bateys bouwen.[NEWLINE][NEWLINE]+1 [ICON_Culture] cultuur. +1 [ICON_Culture] cultuur voor elke aangrenzende bonushulpbron en elk aangrenzend uitgaanscentrum (+2 [Icon_Culture] cultuur zodra Verkenning is ontdekt). Geeft [Icon_Tourism] toerisme na onderzoek naar Luchtvaart. Kan niet naast een andere batey worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_HUNZA_BONUS">
+			<Text>Je [ICON_TradeRoute] handelsroutes leveren +1 [ICON_Gold] goud op voor elke 5 gebiedsdelen die ze afleggen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_LAHORE_BONUS">
+			<Text>Je steden kunnen nu nihangs opleiden.[NEWLINE][NEWLINE]Een eenheid met een unieke promotieboom die met [ICON_Faith] geloof kan worden gekocht. De [ICON_Strength] gevechtskracht neemt toe als je voor het eerst een kazerne, wapenzaal en militaire academie bouwt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_SINGAPORE_BONUS">
+			<Text>Je steden krijgen +2 [ICON_Production] productie voor elke buitenlandse beschaving waarmee ze een [ICON_TradeRoute] handelsroute hebben.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_TARUGA_BONUS">
+			<Text>+5% [ICON_SCIENCE] wetenschap in alle steden voor elke verschillende verbeterde strategische hulpbron die ze hebben.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_VATICAN_CITY_FRONTEND_NAME">
+			<Text>Vaticaanstad</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_VATICAN_CITY_BONUS">
+			<Text>Als je een [ICON_GreatPerson] Belangrijk Persoon activeert, verspreidt die 400 religieuze druk van de religie die je hebt gesticht (of je meerderheidsreligie) naar steden binnen 10 gebiedsdelen.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

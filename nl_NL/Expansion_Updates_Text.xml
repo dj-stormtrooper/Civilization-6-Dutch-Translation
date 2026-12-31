@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_MILITARYORGANIZATION_MOVEMENT_DESCRIPTION">
+			<Text>+2 [ICON_Movement] verplaatsing voor [ICON_GreatGeneral] Grote Generaals door het beleid Militaire organisatie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_MILITARYORGANIZATION_MOVEMENT_NAME">
+			<Text>Militaire organisatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_TOQUI_XP_FROM_GOVERNOR_NOT_FOUNDED_DESCRIPTION">
+			<Text>+30% ervaring uit gevechten (Toqui)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_GOVERNOR_IDLE">
+			<Text>Gouverneur zonder taak</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ACTION_PANEL_GOVERNOR_IDLE_TOOLTIP">
+			<Text>Een gouverneur kan aan een stad worden toegewezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_CROSS_CULTURAL_DIALOGUE_EXPANSION2_DESCRIPTION">
+			<Text>+1 [ICON_SCIENCE] wetenschap voor elke 4 aanhangers van deze religie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_DAR_E_MEHR_EXPANSION2_DESCRIPTION">
+			<Text>Maakt de bouw van Dar-e Mehrs mogelijk (+3 [ICON_Faith] geloof, +1 extra [ICON_FAITH] geloof voor elk tijdperk sinds de bouw of laatste reparatie. Kan niet door natuurrampen worden beschadigd).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_FEED_THE_WORLD_EXPANSION2_DESCRIPTION">
+			<Text>Heiligdommen en tempels leveren elk +3 [ICON_FOOD] voedsel en +2 [ICON_HOUSING] huisvesting op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_GURDWARA_EXPANSION2_DESCRIPTION">
+			<Text>Maakt de bouw van gurdwara's mogelijk (+3 [ICON_Faith] geloof, +2 [ICON_Food] voedsel, +1 [ICON_Housing] huisvesting).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_HOLY_WATERS_DESCRIPTION">
+			<Text>Je religieuze eenheden genezen +10 extra op Heilige Plaatsen in steden met jouw meerderheidsreligie en op alle aangrenzende gebiedsdelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_HOLY_WATERS_NAME">
+			<Text>Heilige wateren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_LAY_MINISTRY_EXPANSION2_DESCRIPTION">
+			<Text>Elke Heilige Plaats levert +1 [ICON_FAITH] geloof op en elk theaterplein +1 [ICON_CULTURE] cultuur, voor elke stad die deze religie aanhangt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_PAGODA_EXPANSION2_DESCRIPTION">
+			<Text>Maakt de bouw van pagodes mogelijk (+3 [ICON_Faith] geloof, +1 [ICON_Favor] diplomatieke gunst per beurt).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_PILGRIMAGE_EXPANSION2_DESCRIPTION">
+			<Text>+2 [ICON_FAITH] geloof voor elke stad die deze religie aanhangt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_RELIGIOUS_COMMUNITY_EXPANSION2_DESCRIPTION">
+			<Text>Internationale [ICON_TradeRoute] handelsroutes naar steden met een Heilige Plaats leveren +2 [ICON_GOLD] goud op, en nog eens +2 [ICON_GOLD] goud voor elk gebouw in de Heilige Plaats.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_SACRED_PLACES_DESCRIPTION">
+			<Text>+2 [ICON_SCIENCE] wetenschap, [ICON_CULTURE] cultuur, [ICON_GOLD] goud en [ICON_FAITH] geloof voor elke stad met een wereldwonder die deze religie aanhangt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_SACRED_PLACES_NAME">
+			<Text>Gewijde plaatsen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_STEWARDSHIP_EXPANSION2_DESCRIPTION">
+			<Text>Elke campus levert +1 [ICON_SCIENCE] wetenschap op en elk commercieel centrum +1 [ICON_GOLD] goud, voor elke stad die deze religie aanhangt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_TITHE_EXPANSION2_DESCRIPTION">
+			<Text>+3 [ICON_GOLD] goud voor elke stad die deze religie aanhangt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_WARRIOR_MONKS_EXPANSION2_DESCRIPTION">
+			<Text>Hiermee kun je [ICON_FAITH] geloof besteden om oorlogsmonniken (een landgevechtseenheid) op te leiden. Een voltooide Heilige Plaats laat een cultuurbom vallen op aangrenzende gebiedsdelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_WORK_ETHIC_EXPANSION2_DESCRIPTION">
+			<Text>De nabijheidsbonus voor [ICON_Faith] geloof van de Heilige Plaats levert ook evenveel [ICON_Production] productie op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BELIEF_WORLD_CHURCH_EXPANSION2_DESCRIPTION">
+			<Text>+1 [ICON_CULTURE] cultuur voor elke 4 aanhangers van deze religie.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_ADVANCED_FLIGHT_XP2">
+			<Text>bouw twee dubbeldekkers.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_CAPITALISM_XP2">
+			<Text>bouw twee aandelenbeurzen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_ELECTRICITY_XP2">
+			<Text>bezit twee vrijbuiters.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_GLOBALIZATION_XP2">
+			<Text>bouw twee luchthavens.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_INDUSTRIALIZATION_XP2">
+			<Text>bouw twee werkplaatsen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LASERS_XP2">
+			<Text>bouw twee drones.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_LASERS_XP2">
+			<Text>Nu onze drones in de lucht zijn, wordt het steeds belangrijker om licht te verfijnen en te bundelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_NUCLEAR_FUSION_XP2">
+			<Text>We hebben het atoom gesplitst. Laten we ze nu eens op elkaar knallen!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_NUCLEAR_FUSION_XP2">
+			<Text>bouw een kerncentrale.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_PROFESSIONAL_SPORTS_XP2">
+			<Text>leg twee uitgaanscentra aan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_DAR_E_MEHR_EXPANSION2_DESCRIPTION">
+			<Text>+1 extra [ICON_FAITH] geloof voor elk tijdperk sinds de bouw of laatste reparatie. Kan niet door natuurrampen worden beschadigd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_FILM_STUDIO_EXPANSION1_DESCRIPTION">
+			<Text>Een gebouw dat uniek is voor Amerika. +100% [ICON_Tourism] toeristische druk van deze stad op andere beschavingen zodra het spel het moderne tijdperk bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_FILM_STUDIO_EXPANSION2_DESCRIPTION">
+			<Text>Een gebouw dat uniek is voor Amerika. +100% [ICON_Tourism] toeristische druk van deze stad op andere beschavingen zodra het spel het moderne tijdperk bereikt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_GOV_CITYSTATES_EXPANSION2_DESCRIPTION">
+			<Text>+3 [ICON_Favor] diplomatieke gunst. Het oproepen van troepen van stadstaten kost de helft aan [ICON_Gold] goud.[NEWLINE]Eenheden van een stadstaat krijgen +4 [ICON_Strength] gevechtskracht als jij de suzerein van die stadstaat bent (ook opgeroepen eenheden).[NEWLINE]Levert +1 [Icon_Governor] gouverneurstitel op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_PAGODA_EXPANSION2_DESCRIPTION">
+			<Text>+1 [ICON_Favor] diplomatieke gunst per beurt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_FREE_CITIES_ADJECTIVE">
+			<Text>Vrije Steden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLIMATE_RESOURCE_CONSUMED_LAST_TURN_GLOBAL">
+			<Text>Wereldwijd is vorige beurt {1_Number} {2_Resource} verbruikt. Daardoor is {3_CO2Number : plural 1?{3_CO2Number} eenheid; other?{3_CO2Number} eenheden;} CO2 aan de atmosfeer toegevoegd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_DOMINANCE_CITIZEN_LOYALTY_PRESSURE_SUMMARY">
+			<Text>Je [ICON_Citizen] burgers oefenen 25% meer loyaliteitsdruk uit op buitenlandse steden waarover je cultureel dominant bent</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_DOMINANCE_ESPIONAGE_MISSION_LENGTH_SUMMARY">
+			<Text>Spionagemissies in buitenlandse steden waarover je cultureel dominant bent, zijn 50% sneller klaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CULTURAL_DOMINANCE_TRADE_GOLD_SUMMARY">
+			<Text>[ICON_TradeRoute] Handelsroutes naar buitenlandse steden waarover je cultureel dominant bent, leveren +4 [ICON_GOLD] goud op</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ACROPOLIS_EXPANSION1_DESCRIPTION">
+			<Text>Een wijk die uniek is voor Griekenland, voor culturele locaties. Vervangt het theaterplein en is goedkoper om te bouwen. Geeft 1 [ICON_Envoy] gezant wanneer de wijk is voltooid.[NEWLINE][NEWLINE]+1 [ICON_Culture] cultuurbonus voor elke aangrenzende wijk en nog eens +1 [ICON_Culture] cultuurbonus voor een aangrenzend stadscentrum. +2 [ICON_Culture] cultuurbonus voor elk aangrenzend wonder. Kan alleen op een heuvel worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ACROPOLIS_EXPANSION2_DESCRIPTION">
+			<Text>Een wijk die uniek is voor Griekenland, voor culturele locaties. Vervangt het theaterplein en is goedkoper om te bouwen. Geeft 1 [ICON_Envoy] gezant wanneer de wijk is voltooid.[NEWLINE][NEWLINE]+1 [ICON_Culture] cultuurbonus voor elke aangrenzende wijk en nog eens +1 [ICON_Culture] cultuurbonus voor een aangrenzend stadscentrum. +2 [ICON_Culture] cultuurbonus voor elk aangrenzend wonder, uitgaanscentrum en waterpark. Kan alleen op een heuvel worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_COPACABANA_CULTURE">
+			<Text>+{1_num} [ICON_Culture] cultuur van de aangrenzende Copacabana.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_ENTERTAINMENT_CULTURE">
+			<Text>+{1_num} [ICON_Culture] cultuur van het aangrenzende uitgaanscentrum.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_RIVER_FAITH">
+			<Text>+{1_num} [ICON_Faith] geloof van de aangrenzende rivier.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_STREET_CARNIVAL_CULTURE">
+			<Text>+{1_num} [ICON_Culture] cultuur van het aangrenzende straatcarnaval.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DISTRICT_WATER_PARK_CULTURE">
+			<Text>+{1_num} [ICON_Culture] cultuur van het aangrenzende waterpark.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_HEROIC_AGE_EFFECT_PARAM">
+			<Text>{LOC_ERA_TT_HAVE_HEROIC_AGE_EFFECT_PARAM}[NEWLINE][NEWLINE][ICON_BULLET]Je mag 3 toewijdingen kiezen, die elk gedurende deze eeuw een krachtige spelbonus geven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_HAVE_NORMAL_AGE_EFFECT_PARAM">
+			<Text>{LOC_ERA_TT_HAVE_NORMAL_AGE_EFFECT_PARAM}[NEWLINE][NEWLINE][ICON_BULLET]Je mag een toewijding kiezen, die gedurende deze tijd een extra bron van tijdperkscore is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_CURRENT_CIVIC_COMPLETIONS">
+			<Text>Ontplooiingen voltooid uit het huidige tijdperk of later (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_CURRENT_TECH_COMPLETIONS">
+			<Text>Technologieën voltooid uit het huidige tijdperk of later (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_REVIEW_POPUP_ERA_SCORE_UNIT_PROMOTIONS_EARNED">
+			<Text>Verdiende promoties na de eerste (elk +{1_ScoreIncrement})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_TT_HAVE_HEROIC_AGE_EFFECT_PARAM">
+			<Text>Je bent dit speltijdperk in een [ICON_GLORY_SUPER_GOLDEN_AGE] Heroïsche Eeuw![NEWLINE][NEWLINE][ICON_BULLET]Elk van je [ICON_Citizen] burgers oefent {Amount} loyaliteitsdruk uit in de eigen stad. Deze druk werkt ook op andere steden binnen 9 gebiedsdelen, maar is per gebiedsdeel 10% minder effectief. Het wordt makkelijker om de loyaliteit in je steden te behouden en die van nabije buitenlandse steden te ondermijnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ERA_TT_HAVE_NORMAL_AGE_EFFECT_PARAM">
+			<Text>Je bent dit speltijdperk in een [ICON_GLORY_NORMAL_AGE] Normale Tijd.[NEWLINE][NEWLINE][ICON_BULLET]Elk van je [ICON_Citizen] burgers oefent {Amount} loyaliteitsdruk uit in de eigen stad. Deze druk werkt ook op andere steden binnen 9 gebiedsdelen, maar is per gebiedsdeel 10% minder effectief.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_CLIFFS_DOVER_XP2_DESCRIPTION">
+			<Text>Natuurlijk wonder van twee gebiedsdelen. Het verschijnt als kliffen aan het water en geeft +3 [ICON_Culture] cultuur, +2 [ICON_Food] voedsel en +3 [ICON_Gold] goud. Geeft aangrenzende gebiedsdelen +4 aantrekkingskracht, in plaats van de gebruikelijke +2 van natuurlijke wonderen. Er kunnen geen landverbeteringen op worden gebouwd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_EYE_OF_THE_SAHARA_XP2_DESCRIPTION">
+			<Text>Natuurlijk wonder van drie gebiedsdelen. Geeft +2 [ICON_PRODUCTION] productie en +1 [ICON_SCIENCE] wetenschap. Vanaf het atoomtijdperk geeft het nog eens +1 [ICON_PRODUCTION] productie en +3 [ICON_SCIENCE] wetenschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_FEATURE_YOSEMITE_XP2_DESCRIPTION">
+			<Text>Natuurlijk wonder van twee onbegaanbare gebiedsdelen. Geeft aangrenzende gebiedsdelen +1 [ICON_Gold] goud, +1 [ICON_Food] voedsel en +1 [ICON_Science] wetenschap.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_HUD_UNIT_PANEL_PARK_CHARGES">
+			<Text>Ladingen voor nationale parken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_GOLF_COURSE_XP2_DESCRIPTION">
+			<Text>Stelt bouwers in staat een golfbaan te bouwen, uniek voor Schotland.[NEWLINE][NEWLINE]+2 [ICON_AMENITIES] voorzieningen en +2 [ICON_GOLD] goud. +1 [ICON_CULTURE] cultuur als deze grenst aan een stadscentrum en +1 [ICON_CULTURE] cultuur als deze grenst aan een uitgaanscentrum. Extra [ICON_TOURISM] toerisme en [ICON_HOUSING] huisvesting naarmate je vordert in de ontplooiingen- en technologieboom. Kan niet op woestijn of woestijnheuvels worden geplaatst. Eén per stad. Gebiedsdelen met golfbanen kunnen niet worden geruild. +1 aantrekkingskracht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MISSION_EXPANSION1_DESCRIPTION">
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een missiepost te bouwen, uniek voor Spanje.[NEWLINE][NEWLINE]+2 [ICON_Faith] geloof. +2 [ICON_Faith] geloof, +1 [ICON_PRODUCTION] productie en +1 [ICON_FOod] voedsel op een ander continent dan je [ICON_Capital] hoofdstad. +1 [ICON_Science] wetenschap voor elke aangrenzende campus en Heilige Plaats. Extra [ICON_SCIENCE] wetenschap na de ontdekking van Cultureel erfgoed. +2 loyaliteit per beurt voor steden met een missiepost naast het stadscentrum die niet op het continent van je oorspronkelijke [ICON_Capital] hoofdstad liggen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_ALLIANCE_COMBAT_BONUS_PREVIEW_TEXT">
+			<Text>+{1_Amount} van Avonturen van Enkidu</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_ELEANOR_FRANCE_NAME">
+			<Text>Eleonora van Aquitanië (Frankrijk)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_TORONTO_XP1_DESCRIPTION">
+			<Text>Regionale effecten van je industriegebieden, waterparken en uitgaanscentra reiken 3 gebiedsdelen verder.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_IDLE_MESSAGE">
+			<Text>Gouverneur zonder taak</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NOTIFICATION_GOVERNOR_IDLE_SUMMARY">
+			<Text>{1_GovernorName} is klaar voor een nieuwe taak.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_ANTIOCH_CHAPTER_HISTORY_PARA_4">
+			<Text>Het rijk van Venetië was een handelsrijk, maar handel maakt kwetsbaar. De Zwarte Dood en latere pestepidemieën, meegebracht door ratten in de scheepsruimen, teisterden de stad keer op keer. In de 15e eeuw kreeg Venetië bovendien twee zware klappen te verwerken: een uit het oosten en een uit het westen. In het oosten steunde de stad haar oude bondgenoot Byzantium in de strijd tegen de Ottomaanse Turken. De sultan vergaf en vergat dat niet. Terwijl de Ottomanen de macht in het oostelijke Middellandse Zeegebied overnamen, zag Venetië zijn schepen geplunderd en zijn havens afgesneden. In het westen hadden Portugese zeevaarders intussen de lange zeereis naar Oost-Azië onder de knie gekregen, zodat de route over de Middellandse Zee (en Venetiaanse schepen) helemaal niet meer nodig was.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_ANTIOCH_CHAPTER_HISTORY_PARA_5">
+			<Text>Venetië verloor zijn onafhankelijkheid toen Napoleon de stad innam, in de oorlogen rond het begin van de 19e eeuw die de naam van de kleine Franse dictator dragen. Voor Venetië was die verovering niet alleen maar slecht, al maakte ze een einde aan de zelfstandigheid van de stad. Napoleon liet de poorten weghalen van het getto, de wijk waar de Joodse bevolking verplicht woonde, en stond de Joden toe zich te vestigen waar ze wilden. Voor sommige Venetianen was hij daarom een soort held. Na Napoleons nederlaag kreeg Venetië zijn onafhankelijkheid niet terug: het ging naar Oostenrijk en later naar het prille koninkrijk Italië. Italiaans is de stad nog altijd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_ANTIOCH_CHAPTER_HISTORY_PARA_6">
+			<Text>Tegenwoordig is de stad een van de beroemdste toeristische bestemmingen ter wereld. Ze zakt ook langzaam weg in de Adriatische Zee. Klimaatverandering en de stijgende zeespiegel vormen een ernstige bedreiging: de ooit zo gunstige ligging op een moerassig eiland in een zoutwaterlagune is nu haar gevaarlijkste eigenschap. In 2019 stond bijvoorbeeld maar liefst 80 procent van de stad onder water. Het huwelijk met de zee is intiemer geworden dan de doge ooit had gewild. Wow. Veel water.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_BABYLON_CHAPTER_HISTORY_PARA_4">
+			<Text>Na verloop van tijd trokken Perzen naar Anshan. Ze veranderden het karakter van de streek en bliezen de stad nieuw leven in. Een tijdlang was Anshan de hoofdstad van Perzië, en de legendarische Cyrus de Grote werd er geboren. Wij zien Cyrus misschien als een figuur uit een ver verleden (hij regeerde tenslotte in de jaren 550 v.Chr.), maar hij kwam ter wereld in een stad die toen al 2500 jaar oud was. Anshan was in de tijd van Cyrus dus even oud als Cyrus nu zou zijn. Als hij nog leefde. Wat niet zo is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CITYSTATES_PAGE_CIVILIZATION_BABYLON_CHAPTER_HISTORY_PARA_5">
+			<Text>De Perzen richtten hun aandacht echter op andere streken. Toen het rijk een nieuwe hoofdstad bouwde in Persepolis, werd Anshan gewoon een dorp als alle andere. En daarna een ruïne.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_6_CHAPTER_CONTENT_PARA_2">
+			<Text>Culturele dominantie brengt je niet alleen dichter bij een culturele overwinning, maar geeft de dominante beschaving ook een aantal voordelen:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_6_CHAPTER_CONTENT_PARA_3">
+			<Text>[ICON_BULLET] {LOC_CULTURAL_DOMINANCE_TRADE_GOLD_SUMMARY}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_6_CHAPTER_CONTENT_PARA_4">
+			<Text>[ICON_BULLET] {LOC_CULTURAL_DOMINANCE_ESPIONAGE_MISSION_LENGTH_SUMMARY}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_6_CHAPTER_CONTENT_PARA_5">
+			<Text>[ICON_BULLET] {LOC_CULTURAL_DOMINANCE_CITIZEN_LOYALTY_PRESSURE_SUMMARY}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_INDENTURE_CHAPTER_HISTORY_PARA_1">
+			<Text>Bij contractarbeid sta je je arbeid voor een vaste periode af aan iemand anders, in de verwachting er aan het eind iets voor terug te krijgen. Op die manier werden leerlingen aan het begin van hun opleiding aan hun meester gebonden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_FRESCOES_DESCRIPTION_XP2">
+			<Text>+2 [ICON_GreatArtist] Grote Kunstenaar-punten per beurt. +2 [ICON_GreatArtist] Grote Kunstenaar-punten per beurt voor elk kunstmuseum.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_INDENTURE_DESCRIPTION">
+			<Text>Verbeterde gebiedsdelen kunnen worden bewerkt, zelfs als er pest heerst.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_INDENTURE_NAME">
+			<Text>Contractarbeid</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_INVENTION_DESCRIPTION_XP2">
+			<Text>+4 [ICON_GreatEngineer] Grote Ingenieur-punten per beurt. +2 [ICON_GreatEngineer] Grote Ingenieur-punten per beurt voor elke werkplaats.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_LAISSEZ_FAIRE_DESCRIPTION_XP2">
+			<Text>+2 [ICON_GreatMerchant] Grote Koopman-punten per beurt voor elke bank en +4 [ICON_GreatMerchant] Grote Koopman-punten per beurt voor elke aandelenbeurs. +2 [ICON_GreatAdmiral] Grote Admiraal-punten per beurt voor elke scheepswerf en +4 [ICON_GreatAdmiral] Grote Admiraal-punten per beurt voor elke zeehaven.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_MILITARY_ORGANIZATION_DESCRIPTION_XP2">
+			<Text>+2 [ICON_GreatGeneral] Grote Generaal-punten per beurt voor elke wapenzaal en +4 [ICON_GreatGeneral] Grote Generaal-punten per beurt voor elke militaire academie. Grote Generaals krijgen +2 verplaatsing.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_NOBEL_PRIZE_DESCRIPTION_XP2">
+			<Text>+2 [ICON_GreatScientist] Grote Wetenschapper-punten per beurt voor elke universiteit en +4 [ICON_GreatScientist] Grote Wetenschapper-punten per beurt voor elk laboratorium. +2 [ICON_GreatEngineer] Grote Ingenieur-punten per beurt voor elke fabriek en +4 [ICON_GreatEngineer] Grote Ingenieur-punten per beurt voor elke elektriciteitscentrale.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_PUBLIC_TRANSPORT_DESCRIPTION_XP2">
+			<Text>Woonwijken met een charmante aantrekkingskracht krijgen +3 voedsel [ICON_Food] en +1 productie [ICON_Production]. Bij een adembenemende aantrekkingskracht krijgen ze van beide nog eens +1. Alle woonwijken krijgen +1 [ICON_Gold] goud.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_RAJ_DESCRIPTION_XP2">
+			<Text>+2 [ICON_Science] wetenschap, [ICON_Culture] cultuur, [ICON_Faith] geloof en [ICON_Gold] goud van iedere stadstaat waarvan je suzerein bent. [ICON_TradeRoute] Handelsroutes naar stadstaten leveren +2 [ICON_GOLD] goud op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_POLICY_SYMPHONIES_DESCRIPTION_XP2">
+			<Text>+4 [ICON_GreatMusician] Grote Muzikant-punten per beurt. +4 [ICON_GreatMusician] Grote Muzikant-punten per beurt voor elk televisiestation.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_AMERICAN_ROUGH_RIDER_EXPANSION2_DESCRIPTION">
+			<Text>Unieke Amerikaanse eenheid uit het industriële tijdperk als Teddy Roosevelt de leider is. Vervangt de kurassier. Verdient [ICON_Culture] cultuur met overwinningen op het continent van de eigen [ICON_Capital] hoofdstad. +10 [ICON_Strength] gevechtskracht bij gevechten op heuvels. Lagere onderhoudskosten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_SUBMITTING">
+			<Text>Indienen...</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CONGRESS_TT_SUBMITTING">
+			<Text>Je stem wordt uitgebracht...</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

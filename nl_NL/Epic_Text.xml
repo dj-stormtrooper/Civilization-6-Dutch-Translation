@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_EPIC_MULTIPLAYER_MATCHMAKE_CIVROYALE_OFFLINE_TT">
+			<Text>Rode Dood is niet beschikbaar zolang Epic offline is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EPIC_MULTIPLAYER_MATCHMAKE_PIRATES_OFFLINE_TT">
+			<Text>Piraten in multiplayer is niet beschikbaar zolang Epic offline is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EPIC_MULTIPLAYER_INTERNET_GAME_OFFLINE_TT">
+			<Text>Internetspellen zijn niet beschikbaar zolang Epic offline is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EPIC_INVITE_BUTTON_TT">
+			<Text>Nodig vrienden uit je Epic-vriendenlijst uit voor dit spel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EPIC_FRIEND_ACTION_PROFILE">
+			<Text>Epic-profiel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EPIC_PRIVATE_GAME_DESC">
+			<Text>Privéspellen staan niet in de multiplayerlobby. Een privéspel is alleen toegankelijk via een uitnodiging of de Epic-vriendenlijst. Deze instelling geldt niet voor spellen op het lokale netwerk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="EPIC_PLAYERACTION_FRIENDREQUEST_TOOLTIP">
+			<Text>Voeg deze speler toe als vriend op Epic.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_EPIC_MY2K_MODE_UNLINKED_TOOLTIP">
+			<Text>Maak een 2K-account aan om de beloningen Verkenningskat en Julius Caesar te ontgrendelen (herstart van het spel vereist) en om via de cloud op meerdere platforms op te slaan, zodat je een spel op Epic kunt beginnen en op andere platforms kunt voortzetten. Bovendien ontvang je het laatste nieuws over Sid Meier’s Civilization!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EPIC_PBC_OVERVIEW_DESC">
+			<Text>
+				Spelen via de cloud is een vorm van multiplayer waarbij spelers niet tegelijk online hoeven te zijn. Iedereen speelt zijn beurten in hetzelfde opgeslagen spel, dat op een server staat. Het is de moderne versie van “het opgeslagen spel doorgeven”, het aloude gebruik om een diskette met een gedeeld bestand onder vrienden te laten rondgaan (weet je niet wat een “diskette” is, vraag het dan aan een gerespecteerde volwassene van eerbiedwaardige leeftijd).[NEWLINE][NEWLINE]Zo'n spel kan lang duren (denk aan dagen of weken), want elke speler neemt de beurt wanneer het uitkomt. Je krijgt een melding als jij aan de beurt bent. Dat kan een Epic-melding zijn als Epic actief is, maar je kunt ook webhooks gebruiken. Webhooks zijn een algemeen berichtformaat dat technisch aangelegde spelers kunnen koppelen aan andere berichtendiensten, e-mail of slimme apparaten.[NEWLINE][NEWLINE]Het is beleefd om je beurt zo snel mogelijk te spelen, zodat het spel in beweging blijft. In vroeger tijden waren spelers moreel verplicht de diskette tegen beschadiging te beschermen, al waren er gewetenloze spelers die het opgeslagen spel “kwijtraakten” zodra ze er hopeloos voor stonden. Spelen via de cloud maakt een eind aan zulke schelmenstreken.
+			</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

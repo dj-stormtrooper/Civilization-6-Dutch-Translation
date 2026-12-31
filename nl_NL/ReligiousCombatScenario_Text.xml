@@ -2,31 +2,31 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_RELIGIOUS_COMBAT_RULESET_TITLE">
-			<Text>Hallowed Ground</Text>
+			<Text>Gewijde grond</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGIOUS_COMBAT_RULESET_TEASER">
-			<Text>Battle for holy domination in this religion-focused scenario set in the Medieval Era. Lasts until the Industrial Era.[NEWLINE]Victory Conditions[NEWLINE][ICON_Bullet]Holy Victory - Have the most religious followers at the dawn of the Industrial Era (first Industrial technology or civic)[NEWLINE]Gameplay Changes[NEWLINE][ICON_Bullet]First Heilige Plaats grants a free Great Prophet.</Text>
+			<Text>Strijd om de heilige heerschappij in dit religieuze scenario uit de middeleeuwen. Duurt tot het industriële tijdperk.[NEWLINE]Overwinningsvoorwaarden[NEWLINE][ICON_Bullet]Heilige overwinning - Heb bij het aanbreken van het industriële tijdperk (eerste technologie of ontplooiing uit dat tijdperk) de meeste religieuze aanhangers[NEWLINE]Wijzigingen in het spel[NEWLINE][ICON_Bullet]De eerste Heilige Plaats levert een gratis Grote Profeet op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGIOUS_COMBAT_VICTORY_TITLE">
-			<Text>Holy Victory</Text>
+			<Text>Heilige overwinning</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGIOUS_COMBAT_VICTORY_DESC">
-			<Text>Have the most religious followers at the dawn of the Industrial Era (first Industrial technology or civic)</Text>
+			<Text>Heb bij het aanbreken van het industriële tijdperk (eerste technologie of ontplooiing uit dat tijdperk) de meeste religieuze aanhangers</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGIOUS_COMBAT_MOD_TITLE">
-			<Text>Multiplayer Scenario: Hallowed Ground</Text>
+			<Text>Scenario voor meerdere spelers: Gewijde grond</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGIOUS_COMBAT_MOD_TEASER">
-			<Text>Battle for holy domination in this religion-focused scenario set in the Medieval Era.  Lasts until the Industrial Era.</Text>
+			<Text>Strijd om de heilige heerschappij in dit religieuze scenario uit de middeleeuwen. Duurt tot het industriële tijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RELIGIOUS_COMBAT_MOD_DESCRIPTION">
-			<Text>Victory Conditions[NEWLINE]Holy Victory - Have the most religious followers at the dawn of the Industrial Era (first Industrial technology or civic)</Text>
+			<Text>Overwinningsvoorwaarden[NEWLINE]Heilige overwinning - Heb bij het aanbreken van het industriële tijdperk (eerste technologie of ontplooiing uit dat tijdperk) de meeste religieuze aanhangers</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_VICTORY_RELIGIOUS_HAVE_MOST_FOLLOWERS_PROGRESS">
-			<Text>Religious Followers {NumFollowers} {StatusIcon}</Text>
+			<Text>Religieuze aanhangers {NumFollowers} {StatusIcon}</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_RC_GAME_ERA_LIMIT_REACHED_PROGRESS">
-			<Text>Reached Industrial Era {StatusIcon}</Text>
+			<Text>Industrieel tijdperk bereikt {StatusIcon}</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

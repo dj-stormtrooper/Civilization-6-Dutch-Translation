@@ -565,5 +565,29 @@
 		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_ON_UNIT_STANDARD_MILITARY_FORMATION_SEA">
 			<Text>Activeer op een militaire eenheid die geen armada of vloot is.</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_ENEMY_TERRITORY">
+			<Text>Activeer op vijandelijk grondgebied.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_NONHOSTILE_TERRITORY">
+			<Text>Activeer op het grondgebied van een niet-vijandige buitenlandse macht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_CITY_STATE_TERRITORY">
+			<Text>Activeer op het grondgebied van een stadstaat.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_SUZERAIN_TERRITORY">
+			<Text>Activeer op het grondgebied van een stadstaat waarvan je suzerein bent.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_ACTION_USAGE_ON_MILITARY_LAND_UNIT_WITHIN_RANGE">
+			<Text>Activeer op een militaire landeenheid binnen {1_Distance} gebiedsdelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GREAT_GENERAL_MOVEMENT_DESCRIPTION">
+			<Text>+1 [ICON_Movement] verplaatsing van Grote Generaal.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_ABILITY_GREAT_ADMIRAL_MOVEMENT_DESCRIPTION">
+			<Text>+1 [ICON_Movement] verplaatsing van Grote Admiraal.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREATPERSON_RESEARCHLABS_BIG_SCIENCE">
+			<Text>Onderzoekslaboratoria leveren +{Amount} [ICON_Science] wetenschap op.</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_RULERS_OF_ENGLAND_MOD_TITLE">
+			<Text>Leiderspakket Heersers van Engeland</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RULERS_OF_ENGLAND_MOD_TEASER">
+			<Text>Nieuwe alternatieve leiders: Elizabeth I van Engeland, Harald Hardrada (Varjaag) van Noorwegen en Victoria (Tijdperk van de stoom) van Engeland</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RULERS_OF_ENGLAND_MOD_DESCRIPTION">
+			<Text>Bevat 3 nieuwe alternatieve leiders voor bestaande beschavingen: Elizabeth I, Harald Hardrada (Varjaag) en Victoria (Tijdperk van de stoom).</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

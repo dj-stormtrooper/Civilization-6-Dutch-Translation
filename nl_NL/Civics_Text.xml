@@ -602,7 +602,7 @@
 			<Text>+100% nabijheidsbonussen voor campuswijken en industriegebieden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_FREE_MARKET_DESCRIPTION">
-			<Text>Extra [ICON_Gold] goud van gebouwen in commerciële centra: +50% als de stad 10 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +4 heeft.</Text>
+			<Text>Extra [ICON_Gold] goud van gebouwen in commerciële centra: +50% als de stad 15 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +4 heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_FRESCOES_DESCRIPTION">
 			<Text>+2 [ICON_GreatArtist] Grote Kunstenaar-punten per beurt.</Text>
@@ -617,7 +617,7 @@
 			<Text>+50% [ICON_Production] productie voor melee-, anticavalerie- en afstandseenheden uit het industriële tijdperk en eerder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_GRAND_OPERA_DESCRIPTION">
-			<Text>Extra [ICON_Culture] cultuur van gebouwen op theaterpleinen: +50% als de stad 10 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +3 heeft.</Text>
+			<Text>Extra [ICON_Culture] cultuur van gebouwen op theaterpleinen: +50% als de stad 15 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +4 heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_GUNBOAT_DIPLOMACY_DESCRIPTION">
 			<Text>Open grenzen met alle stadstaten en +4 invloedspunten per beurt richting het verdienen van [ICON_Envoy] gezanten.</Text>
@@ -707,7 +707,7 @@
 			<Text>Eenheden hebben qua [ICON_Strength] gevechtskracht 50% minder last van verwondingen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_NATIVE_CONQUEST_DESCRIPTION">
-			<Text>Overwinningen op eenheden uit eerdere tijdperken voorzien in [ICON_Gold] goud gelijk aan 50% van de [ICON_Strength] gevechtskracht van de verslagen eenheid.</Text>
+			<Text>Overwinningen op eenheden uit eerdere tijdperken voorzien in [ICON_Gold] goud gelijk aan 50% van de [ICON_Strength] gevechtskracht van de verslagen eenheid (op standaardsnelheid).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_NATURAL_PHILOSOPHY_DESCRIPTION">
 			<Text>+100% nabijheidsbonussen voor campuswijken.</Text>
@@ -758,7 +758,7 @@
 			<Text>Opbrengsten van plundering worden verdubbeld bij het plunderen van verbeteringen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_RATIONALISM_DESCRIPTION">
-			<Text>Extra [ICON_Science] wetenschap van gebouwen in campussen: +50% als de stad 10 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +3 heeft.</Text>
+			<Text>Extra [ICON_Science] wetenschap van gebouwen in campussen: +50% als de stad 15 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +4 heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_RELIGIOUS_ORDERS_DESCRIPTION">
 			<Text>Alle religieuze eenheden krijgen +5 [ICON_Religion] religieuze kracht in theologische strijd.</Text>
@@ -785,7 +785,7 @@
 			<Text>Nieuw opgeleide bouwers verdienen twee extra bouwacties.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_SIMULTANEUM_DESCRIPTION">
-			<Text>Extra [ICON_Faith] geloof van gebouwen in Heilige Plaatsen: +50% als de stad 10 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +3 heeft.</Text>
+			<Text>Extra [ICON_Faith] geloof van gebouwen in Heilige Plaatsen: +50% als de stad 15 of meer [ICON_CITIZEN] inwoners heeft, +50% als de wijk een nabijheidsbonus van minstens +4 heeft.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_POLICY_SKYSCRAPERS_DESCRIPTION">
 			<Text>+15% [ICON_Production] productie voor alle wonderen.</Text>

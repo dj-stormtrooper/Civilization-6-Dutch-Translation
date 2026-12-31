@@ -35,7 +35,7 @@
 			<Text>+1 [ICON_Production] productie voor de mijn.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_CASTLES_DESCRIPTION">
-			<Text>Bonus [ICON_Culture] cultuur voor aangrenzende delen van de Grote Muur. Ontvang een gratis spion als je speelt als Catharina de' Medici.</Text>
+			<Text>Bonus [ICON_Culture] cultuur voor aangrenzende delen van de Grote Muur. Ontvang een gratis spion als je speelt als Catharina de' Medici (Zwarte koningin).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_CARTOGRAPHY_DESCRIPTION">
 			<Text>+2 [ICON_Gold] goud van vissersboten. Alle zeevarende en ingescheepte eenheden kunnen over oceaangebiedsdelen varen.</Text>
@@ -188,7 +188,7 @@
 			<Text>bezit twee kruisboogschutters.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_SIEGE_TACTICS">
-			<Text>bezit twee bombardes.</Text>
+			<Text>bezit twee blijdes.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_INDUSTRIALIZATION">
 			<Text>bouw drie werkplaatsen.</Text>
@@ -218,7 +218,7 @@
 			<Text>bouw een wonder uit het industriële tijdperk of later.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_REPLACEABLE_PARTS">
-			<Text>bezit drie musketiers.</Text>
+			<Text>bezit drie eenheden linie-infanterie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_STEEL">
 			<Text>bouw een kolenmijn en een pantserschip.</Text>
@@ -450,6 +450,9 @@
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BOOST_TRIGGER_LONGDESC_TEAM_MEMBER_OWNS_TECH">
 			<Text>Een teamlid heeft zijn onderzoeksnotities over een onlangs verworven technologie gedeeld. Zijn innovatie zal onze eigen voortgang enorm versnellen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TECH_STIRRUPS_DESCRIPTION">
+			<Text>Weiden ontvangen +1 [ICON_Food] voedsel.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

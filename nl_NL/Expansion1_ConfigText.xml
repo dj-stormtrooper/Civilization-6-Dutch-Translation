@@ -65,7 +65,7 @@
 			<Text>Khevsur</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GEORGIAN_KHEVSURETI_DESCRIPTION">
-			<Text>Unieke Georgische eenheid uit de middeleeuwen. +7 [ICON_Strength] gevechtskracht bij gevechten in heuvels. Geen [ICON_Movement] verplaatsingsstraf in heuvels.</Text>
+			<Text>Unieke Georgische eenheid uit de middeleeuwen die de wapenknecht vervangt. +7 [ICON_Strength] gevechtskracht bij gevechten in heuvels. Geen [ICON_Movement] verplaatsingsstraf in heuvels.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_MAPUCHE_MALON_RAIDER_NAME">
 			<Text>Malón-plunderaar</Text>
@@ -116,7 +116,7 @@
 			<Text>Toqui</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_MAPUCHE_TOQUI_DESCRIPTION">
-			<Text>Alle eenheden die zijn opgeleid in steden met een gevestigde [ICON_Governor] gouverneur krijgen 25% meer gevechtservaring. +10 [ICON_Strength] gevechtskracht tegen beschavingen in een Gouden Eeuw.</Text>
+			<Text>Steden met een gevestigde [ICON_Governor] gouverneur geven +5% [ICON_CULTURE] cultuur, +5% [ICON_Production] productie en +10% gevechtservaring voor alle eenheden die in de stad worden opgeleid. In steden die niet door de Mapuche zijn gesticht, is dat driemaal zoveel. Alle steden binnen 9 gebiedsdelen van een stad met jouw [ICON_Governor] gouverneur krijgen +4 loyaliteit per beurt voor jouw beschaving.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_TOQUI_COMBAT_BONUS_VS_GOLDEN_AGE_CIV_DESCRIPTION">
 			<Text>+{1_Amount} tegen beschavingen in een Gouden Eeuw</Text>
@@ -134,16 +134,16 @@
 			<Text>Als een eenheid van de Mapuche een vijandelijke eenheid verslaat binnen de grenzen van een vijandelijke stad, verliest die stad 5 loyaliteit.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_LAUTARO_ABILITY_DESCRIPTION_ALT">
-			<Text>Als een eenheid van de Mapuche een vijandelijke eenheid verslaat binnen de grenzen van een vijandelijke stad, verliest die stad 20 loyaliteit. Door een gebiedsdeel in een vijandelijke stad te plunderen verliest die stad 5 loyaliteit.</Text>
+			<Text>+10 [ICON_Strength] gevechtskracht tegen Vrije Steden en tegen beschavingen in een Gouden of Heroïsche Eeuw. Als je een vijandelijke eenheid verslaat binnen de grenzen van een vijandelijke stad, verliest die stad 20 loyaliteit, of 40 als de beschaving in een Gouden of Heroïsche Eeuw is.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_CHEMAMULL_NAME">
 			<Text>Chemamull</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_CHEMAMULL_DESCRIPTION">
-			<Text>Stelt bouwers in staat een Chemamull te bouwen, uniek voor de Mapuche.[NEWLINE][NEWLINE]Levert [ICON_CULTURE] cultuur op gelijk aan 75% van de aantrekkingskracht van het gebiedsdeel. Extra [ICON_TOURISM] toerisme na onderzoek van Luchtvaart. Vereist minimaal een adembenemende aantrekkingskracht.</Text>
+			<Text>Stelt bouwers in staat een Chemamull te bouwen, uniek voor de Mapuche.[NEWLINE][NEWLINE]+1 [Icon_Production] productie. Levert [ICON_CULTURE] cultuur op gelijk aan 75% van de aantrekkingskracht van het gebiedsdeel. Extra [ICON_TOURISM] toerisme na onderzoek van Luchtvaart. Vereist minimaal een adembenemende aantrekkingskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_ADVENTURES_ENKIDU_EXPANSION1_DESCRIPTION">
-			<Text>Kan zonder straffen voor oorlogszucht de oorlog verklaren aan iedereen die in oorlog is met zijn bondgenoten. In een oorlog tegen een gemeenschappelijke vijand deelt hij met zijn bondgenoten plunderbuit en ook gevechtservaring binnen 5 gebiedsdelen. Zijn bondgenootschappen krijgen bondgenootschapspunten voor het voeren van oorlog tegen een gemeenschappelijke vijand.</Text>
+			<Text>Kan zonder straffen voor oorlogszucht de oorlog verklaren aan iedereen die in oorlog is met zijn bondgenoten. In een oorlog tegen een gemeenschappelijke vijand deelt hij met zijn bondgenoten plunderbuit en ook gevechtservaring binnen 5 gebiedsdelen. Zijn bondgenootschappen krijgen bondgenootschapspunten voor het voeren van oorlog tegen een gemeenschappelijke vijand. +5 [ICON_Strength] gevechtskracht tegen eenheden van spelers die in oorlog zijn met jou en je bondgenoot.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_CREE_NAME">
 			<Text>Cree</Text>
@@ -308,10 +308,10 @@
 			<Text>Ikanda</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_DISTRICT_IKANDA_DESCRIPTION">
-			<Text>Een wijk die uniek is voor de Zoeloes en het kampement vervangt. Geeft +1 [ICON_Housing] huisvesting. Zodra aan de vereiste ontplooiing of technologie is voldaan, kunnen korpsen en legers direct worden gebouwd. Snellere vorming van korpsen en legers.</Text>
+			<Text>Een wijk die uniek is voor de Zoeloes en het kampement vervangt. Geeft +1 [ICON_Housing] huisvesting. Zodra aan de vereiste ontplooiing of technologie is voldaan, kunnen korpsen en legers direct worden gebouwd. Gebouwen in de Ikanda krijgen +2 [ICON_GOLD] goud en +1 [ICON_SCIENCE] wetenschap. Snellere vorming van korpsen en legers.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_TREASURE_FLEET_EXPANSION1_DESCRIPTION">
-			<Text>Kan eerder dan normaal vloten en armada's vormen (Mercantilisme). [ICON_TradeRoute] Handelsroutes tussen meerdere continenten krijgen extra [ICON_Gold] goud voor routes naar andere beschavingen, en extra [ICON_Food] voedsel en [ICON_Production] productie voor routes tussen je eigen steden. +2 loyaliteit per beurt voor steden met een missiepost naast het stadscentrum die niet op het continent van je oorspronkelijke [ICON_Capital] hoofdstad liggen.</Text>
+			<Text>Kan al met Mercantilisme vloten en armada's vormen, in plaats van met Nationalisme en Mobilisatie. [ICON_TradeRoute] Handelsroutes krijgen +3 [ICON_Gold] goud, +2 [ICON_Faith] geloof en +1 [ICON_Production] productie. [ICON_TradeRoute] Handelsroutes tussen verschillende continenten krijgen driemaal zoveel. Steden die niet op het continent van je oorspronkelijke hoofdstad liggen, krijgen +25% [ICON_Production] productie voor wijken en een bouwer als ze worden gesticht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_GEORGIA_NAME">
 			<Text>Georgië</Text>
@@ -326,7 +326,7 @@
 			<Text>Eendracht maakt macht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_GOLDEN_AGE_QUESTS_DESCRIPTION">
-			<Text>Bij toewijdingen aan het begin van een Gouden Eeuw of Heroïsche Eeuw krijg je naast de andere bonus ook de bonus van de Normale Tijd om je tijdperkscore te verbeteren.</Text>
+			<Text>Bij toewijdingen aan het begin van een Gouden Eeuw of Heroïsche Eeuw krijg je naast de andere bonus ook de bonus van de Normale Tijd om je tijdperkscore te verbeteren. +50% [ICON_Production] productie voor verdedigingsgebouwen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TAMAR_NAME">
 			<Text>Tamar</Text>
@@ -335,7 +335,7 @@
 			<Text>Glorie van de wereld, koninkrijk en geloof</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_RELIGION_CITY_STATES_DESCRIPTION">
-			<Text>+100% [ICON_FAITH] geloof gedurende 10 beurten na het verklaren van een beschermingsoorlog. Elke [ICON_ENVOY] gezant die je naar een stadstaat met jouw meerderheidsreligie stuurt, telt als twee [ICON_ENVOY] gezanten. (Je moet een meerderheidsreligie hebben.)</Text>
+			<Text>Overwinningen in gevechten leveren [ICON_FAITH] geloof op ter waarde van 50% van de gevechtskracht van de verslagen eenheid (op standaardsnelheid). Elke [ICON_ENVOY] gezant die je naar een stadstaat met jouw meerderheidsreligie stuurt, telt als twee [ICON_ENVOY] gezanten. (Je moet een meerderheidsreligie hebben.)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_TSIKHE_NAME">
 			<Text>Tsikhe</Text>
@@ -365,7 +365,7 @@
 			<Text>Radio Oranje</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_RADIO_ORANJE_DESCRIPTION">
-			<Text>Je [ICON_TradeRoute] handelsroutes naar je eigen steden geven de stad van vertrek +1 loyaliteit per beurt. [ICON_TradeRoute] Handelsroutes naar of vanuit buitenlandse steden leveren je +1 [ICON_Culture] cultuur op.</Text>
+			<Text>Je [ICON_TradeRoute] handelsroutes naar je eigen steden geven de stad van vertrek +2 loyaliteit per beurt. [ICON_TradeRoute] Handelsroutes naar of vanuit buitenlandse steden leveren je +2 [ICON_Culture] cultuur op.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_POLDER_NAME">
 			<Text>Polder</Text>

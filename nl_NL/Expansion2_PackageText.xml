@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_EXPANSION2_MOD_TEASER">
+			<Text>Een uitbreiding met het Wereldcongres, milieueffecten en rampen, stroom, nieuwe beschavingen en leiders en nog veel meer!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BLACKDEATH_MOD_TITLE">
+			<Text>Scenario: De Zwarte Dood</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_TOOLTIP">
+			<Text>Kun jij je natie door de verschrikkelijke pest leiden? 4 spelers, 85 beurten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BLACKDEATH_SCENARIO_DESCRIPTION">
+			<Text>In dit scenario leid je een middeleeuwse beschaving door de beruchte Zwarte Dood. Houd cultuur en wetenschap in leven terwijl de bevolking krimpt en het geloof instort. De pest trekt in golven over het land, doodt inwoners en maakt gebiedsdelen onbewerkbaar. Houd je het lang genoeg vol om de kiem van de Verlichting te planten, of gaat je natie ten onder aan ontrouw en wanhoop?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WARMACHINE_MOD_TITLE">
+			<Text>Multiplayerscenario: Oorlogsmachine</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_TOOLTIP">
+			<Text>Multiplayerscenario voor één tegen één, over de Duitse aanval op Frankrijk aan het begin van de Eerste Wereldoorlog.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EXPANSION2_MOD_TITLE">
+			<Text>Uitbreiding: Gathering Storm</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EXPANSION2_MOD_DESCRIPTION">
+			<Text>Dit is een spel met de uitbreiding Gathering Storm, met het Wereldcongres, milieueffecten en rampen, stroom en meer. Kun jij omgaan met een onvoorspelbare, veranderende wereld en een beschaving bouwen die de tand des tijds doorstaat?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WARMACHINE_SCENARIO_DESCRIPTION">
+			<Text>In dit scenario voer je het bevel over het leger van Frankrijk of Duitsland in de eerste maand van de Eerste Wereldoorlog. Je hebt een enorm leger dat klaarstaat om toe te slaan, een industriële natie die het kan steunen, en maar 40 beurten om Parijs te veroveren of te verdedigen. Kun jij zegevieren in het grootste treffen dat de wereld ooit heeft gezien? Of word je overweldigd door oorlogvoering op deze schaal en met deze snelheid?</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

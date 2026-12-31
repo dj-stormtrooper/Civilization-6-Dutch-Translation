@@ -26,5 +26,8 @@
 		<Replace Language="nl_NL" Tag="LOC_BUILDING_TLACHTLI_DESCRIPTION">
 			<Text>Een gebouw dat uniek is voor de Azteken. Geeft 2 [ICON_Amenities] voorzieningen, +1 [ICON_Culture] cultuur, +2 [ICON_Faith] geloof en 1 [ICON_GreatGeneral] Grote Generaal-punt.</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BUILDING_TLACHTLI_XP1_DESCRIPTION">
+			<Text>Een gebouw dat uniek is voor de Azteken. Geeft 2 [ICON_Amenities] voorzieningen, +2 [ICON_Culture] cultuur, +2 [ICON_Faith] geloof en 1 punt voor een [ICON_GreatGeneral] Grote Generaal. Geeft +1 [ICON_TOURISM] toerisme na het voltooien van de ontplooiing Natuurbehoud.</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

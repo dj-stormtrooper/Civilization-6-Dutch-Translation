@@ -80,7 +80,7 @@
 			<Text>Terug</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_AUTOSAVES">
-			<Text>Autosaves</Text>
+			<Text>Automatisch opgeslagen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_STEAMCLOUD">
 			<Text>Cloud</Text>
@@ -942,7 +942,7 @@
 			<Text>Start spel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_START_WORLD_BUILDER">
-			<Text>Start World Builder</Text>
+			<Text>World Builder starten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_WORLD_BUILDER_START_NEW">
 			<Text>Nieuwe kaart</Text>
@@ -1794,7 +1794,7 @@
 			<Text>Geen opgeslagen kaarten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPEN_DIRECTORY">
-			<Text>Open</Text>
+			<Text>Openen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_OPTIONS_CITY_RANGE_ATTACK">
 			<Text>Wachten op afstandsaanvallen van steden:</Text>
@@ -1816,6 +1816,363 @@
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_STAGING_ROOM_LOADING_SAVE">
 			<Text>Opgeslagen spel laden</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SELECTION_NOTHING">
+			<Text>Niets</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SELECTION_EVERYTHING">
+			<Text>Alles</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SELECTION_CUSTOM">
+			<Text>Aangepast ({1_Count})</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SELECT_ALL">
+			<Text>Alles selecteren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SELECT_NONE">
+			<Text>Niets selecteren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LOAD_TILED">
+			<Text>Kaart uit editor importeren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAIN_MENU_MODS_AND_DLC">
+			<Text>Mods en DLC</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAIN_MENU_MODS_AND_DLC_TT">
+			<Text>Mods en downloadbare inhoud waarmee je Civilization VI uitbreidt en verbetert.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_2K_CLOUD">
+			<Text>Cloud voor meerdere platforms</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_STANDARD_CLOUD_SAVES_HELP">
+			<Text>Standaard opslaan in de cloud - werkt met de pc-, Mac- en Linux-versie van Civilization VI</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_2K_CLOUD_SAVES_HELP">
+			<Text>Opslaan in de cloud voor meerdere platforms - werkt met ondersteunde platforms (hiervoor moet je in het hoofdmenu een 2K-account inschakelen)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SAVE_OBSERVER_MODE_TT">
+			<Text>Opslaan is niet mogelijk als toeschouwer.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_ABANDONED_MATCH_DELETED">
+			<Text>De host heeft het spel verwijderd.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_ABANDONED_MATCH_DELETED_TITLE">
+			<Text>Spel verwijderd</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_CLOUD_END_TURN_FAILED">
+			<Text>Je beurt kon door een fout niet worden verwerkt. Controleer je internetverbinding en probeer het opnieuw.[NEWLINE]Foutcode: {1_ErrorCode}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_CLOUD_END_TURN_FAILED_TITLE">
+			<Text>Beurt beëindigen mislukt</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_INTERNET_GAME_OFFLINE_AGE_TT">
+			<Text>De leeftijd bij dit gekoppelde 2K-account voldoet niet aan de wettelijke eis om bepaalde delen van het spel te gebruiken. Neem contact op met de klantenservice voor hulp.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_ENDING_GAME_TITLE">
+			<Text>Spel verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_ENDING_GAME_FAIL_TITLE">
+			<Text>Fout bij verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_GAME_LAUNCH_FAILED_TITLE">
+			<Text>Fout bij starten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_JOIN_GAME_TT">
+			<Text>Doe mee aan een bestaand multiplayerspel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_JOIN_CODE">
+			<Text>Deelnamecode gebruiken</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_JOIN_CODE_TT">
+			<Text>Doe met een deelnamecode mee aan een bestaand multiplayerspel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_LOBBY_GAMEMODES_OFFICIAL">
+			<Text>Officiële spelmodi:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_MATCHMAKING">
+			<Text>Spel zoeken...</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_INVALID_SLOT_HUMAN_REQUIRED">
+			<Text>[COLOR:StagingStatus_Invalid]Speler nodig[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_INVALID_SLOT_HUMAN_REQUIRED_TT">
+			<Text>Deze plaats moet door een menselijke speler bezet zijn om het spel te starten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SLOTTYPE_OBSERVER">
+			<Text>Toeschouwer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SLOTTYPE_OBSERVER_TT">
+			<Text>Bekijk het spel zonder zelf mee te spelen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SLOTLABEL_OBSERVER">
+			<Text>Toeschouwer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SLOTLABEL_OBSERVER_HOST">
+			<Text>[ICON_Host] Toeschouwer</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_READY_COUNTDOWN_FORMAT">
+			<Text>Maak je klaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WAITING_FOR_PLAYERS_COUNTDOWN_FORMAT">
+			<Text>Wachten op spelers</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MP_PLAYER_NOT_MOD_READY_SUMMARY">
+			<Text>[COLOR:ConnectionStatus_NotModReady]Mods ontbreken[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MP_PLAYER_RESYNCING">
+			<Text>Speler laadt het spel opnieuw om een synchronisatieprobleem op te lossen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MP_PLAYER_RESYNCING_SUMMARY">
+			<Text>[COLOR:ConnectionStatus_Resyncing]Synchroniseren[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRESENCE_IN_GAME_PLAYBYCLOUD">
+			<Text>[COLOR:ConnectionStatus_Connected]Multiplayer (Spelen via de cloud)[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PRESENCE_WORLD_BUILDER">
+			<Text>[COLOR:ConnectionStatus_Connected]World Builder[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_MODE_SELECT">
+			<Text>Spelmodi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_NO_GAME_MODES">
+			<Text>Geen spelmodi beschikbaar.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_GAME_MODES">
+			<Text>Spelmodi</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_MAP_MAP_SELECT">
+			<Text>Kaartkeuze</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_MAP_CREATE_GAME_SELECT_MAP">
+			<Text>Kaart kiezen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_MAP_SELECT_MAP">
+			<Text>Kaart kiezen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_MAP_OFFICIAL_MAPS">
+			<Text>Officiële kaarten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_MAP_FIRAXIS_MAPS">
+			<Text>Kaarten van Firaxis</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_MAP_FIRAXIS_MAPS_TOOLTIP">
+			<Text>Toon alleen officiële kaarten van Firaxis.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_MAP_WORLD_BUILDER_MAPS">
+			<Text>Kaarten uit World Builder</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_MAP_WORLD_BUILDER_MAPS_TOOLTIP">
+			<Text>Toon alleen kaarten uit World Builder.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_MAP_ALL_MAPS">
+			<Text>Alle kaarten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_MAP_ALL_MAPS_TOOLTIP">
+			<Text>Toon alle kaarten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_MAP_MAP_INFO">
+			<Text>Kaartinformatie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_MAP_SELECTED_MAP">
+			<Text>Gekozen kaart</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_BUILDER_IMPORT">
+			<Text>Kaart uit editor importeren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_BUILDER_START_NEW_TOOLTIP">
+			<Text>Maakt een nieuwe lege of gegenereerde kaart om te bewerken in World Builder.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_BUILDER_LOAD_TOOLTIP">
+			<Text>Laadt een eerder opgeslagen kaart uit World Builder.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_BUILDER_IMPORT_TOOLTIP">
+			<Text>Zet een goed opgebouwd .TMX-kaartbestand om in een kaart voor World Builder.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_ERROR_NO_DUPLICATE_CIVILIZATIONS">
+			<Text>Geen dubbele beschavingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_ERROR_HUMANS_REQUIRED_TT">
+			<Text>Het spel kan niet starten. Alle open spelersplaatsen moeten bezet zijn voordat het spel kan beginnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_READY_BLOCKED_READY_COUNTDOWN_TT">
+			<Text>Het spel kan niet starten. Er wordt gewacht tot het aftellen voorbij is, of tot het spel vol is en iedereen klaar is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_READY_COUNTDOWN_TT">
+			<Text>Na het aftellen sta je op klaar. Klik om dat nu al te wijzigen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WAITING_FOR_PLAYERS_COUNTDOWN_TT">
+			<Text>Wachten op meer spelers. Het spel start na het aftellen, of zodra het spel vol is en iedereen klaar is.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_PARAMETER_ERROR">
+			<Text>Een of meer opties zijn ongeldig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_PLAYER_PARAMETER_ERROR_POPUP">
+			<Text>Dit komt meestal doordat een leider of beschaving dubbel is gekozen terwijl de spelopties dat niet toestaan.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_SETUP_PLAYER_COLOR_COLLISION">
+			<Text>De kleuren van deze beschaving lijken mogelijk te veel op die van een andere beschaving. In de keuzelijst kun je een ander kleurenschema kiezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_START_POSITION_MIRRORED_NAME">
+			<Text>Gespiegeld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_SEVEN_SEAS_DESCRIPTION">
+			<Text>Enkele grote wateren, omringd door land. In het water liggen eilanden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_SMALL_CONTINENTS_DESCRIPTION">
+			<Text>De wereld bestaat uit enkele middelgrote landmassa's en wat kleinere eilanden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_LAKES_DESCRIPTION">
+			<Text>Een wereld zonder oceanen, met alleen meren en binnenzeeën.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_MIRROR_DESCRIPTION">
+			<Text>Willekeurig gegenereerde, evenwichtige kaart voor vier spelers, ideaal voor competitieve multiplayer.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_TERRA_DESCRIPTION">
+			<Text>Een kaart met continenten, waarop alle grote beschavingen op het grootste continent beginnen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EXCLUDE_CITY_STATES_NAME">
+			<Text>Stadstaten kiezen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EXCLUDE_CITY_STATES_DESC">
+			<Text>Kies welke stadstaten in het spel mogen voorkomen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_STATE_PICKER_SORT_TYPE">
+			<Text>Type</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_STATE_PICKER_COUNT_WARNING">
+			<Text>[COLOR_RED]Kies minstens {1_Min} stadstaten om door te gaan. Kies er nog {2_Remaining}.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EXCLUDE_NATURAL_WONDER_NAME">
+			<Text>Natuurlijke wonderen kiezen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_EXCLUDE_NATURAL_WONDER_DESC">
+			<Text>Kies welke natuurlijke wonderen op de kaart mogen voorkomen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_START_POSITION_MIRRORED_DESCRIPTION">
+			<Text>Alle spelers beginnen op precies dezelfde plek in hun kwart van de kaart.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_KICK_VOTE">
+			<Text>Stemmen over verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_KICK_VOTE_TT">
+			<Text>Een speler wordt alleen uit het spel verwijderd als de meerderheid daarvoor stemt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NO_DUPLICATE_CIVILIZATIONS_NAME">
+			<Text>Geen dubbele beschavingen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NO_DUPLICATE_CIVILIZATIONS_DESCRIPTION">
+			<Text>Met deze optie kunnen twee of meer spelers niet dezelfde beschaving kiezen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAINMENU_WORLDBUILDER_TT">
+			<Text>De kaarteditor World Builder.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAIN_MENU_HALL_OF_FAME">
+			<Text>Eregalerij</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAIN_MENU_HALL_OF_FAME_TT">
+			<Text>Doorstaan jouw prestaties de tand des tijds?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_START_ERROR_UNKNOWN_VERSION">
+			<Text>De versie van het opgeslagen spel is niet compatibel.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_START_ERROR_MOD_CONTENT">
+			<Text>Van een of meer mods kon de inhoud niet worden geladen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_START_ERROR_MOD_CONFIG">
+			<Text>Een of meer mods konden inhoud of databasegegevens niet instellen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_START_ERROR_MOD_OWNERSHIP">
+			<Text>Een of meer mods zijn niet gekocht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_START_ERROR_SCRIPT_PROCESSING">
+			<Text>Er zit een fout in een of meer opstartscripts. Zie lua.log</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLOUD_SAVES_REQUIRE_LINKED_ACCOUNT">
+			<Text>Voor opslaan in de cloud is een gekoppeld 2K-account nodig.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CLOUD_SAVES_SERVICE_NOT_CONNECTED">
+			<Text>Opslaan in de cloud is nu niet beschikbaar.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PAUSEMENU_INFO_OVERVIEW_TOOLTIP">
+			<Text>Technische informatie over dit spel:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PAUSEMENU_INFO_VERSION_TOOLTIP">
+			<Text>Versie: {1_Version}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PAUSEMENU_INFO_MAP_SEED">
+			<Text>Kaartcode: {1_MapSeed}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PAUSEMENU_INFO_GAME_SEED">
+			<Text>Spelcode: {1_GameSeed}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PAUSEMENU_INFO_MOUSE_COPY_TOOLTIP">
+			<Text>Klik met de rechtermuisknop om de informatie te kopiëren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PAUSEMENU_INFO_TOUCH_COPY_TOOLTIP">
+			<Text>Houd 5 seconden vast om de informatie te kopiëren.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOD_SCOUT_CAT_TITLE">
+			<Text>Verkenningskat</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOD_SCOUT_CAT_TEASER">
+			<Text>Vervangt de hond van de verkenner door een groep katten.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MOD_SCOUT_CAT_DESCRIPTION">
+			<Text>Soms houdt een speler zo veel van de hond van de verkenner dat die het niet kan aanzien hoe hard het beest in het wild moet werken. De oplossing ligt voor de hand: stuur er een groep katten op uit, zodat de hond in het dorp kan uitrusten. En ben je een groot kattenliefhebber, dan zet deze DLC gewoon een fout recht.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_POOL_1_NAME">
+			<Text>Leidersgroep 1</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_POOL_1_DESC">
+			<Text>Deze selectie wordt gebruikt bij het kiezen van een leider met Willekeurige leider (groep 1).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_POOL_2_NAME">
+			<Text>Leidersgroep 2</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_POOL_2_DESC">
+			<Text>Deze selectie wordt gebruikt bij het kiezen van een leider met Willekeurige leider (groep 2).</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_POOL_COUNTER_WARNING">
+			<Text>[COLOR_RED]Kies minstens {1_Min} leiders.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_POOL_PRESETS">
+			<Text>Voorkeuzes:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_PICK_PRESET_NO_WINS">
+			<Text>Leiders zonder overwinning</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_LEADER_POOL_1">
+			<Text>Willekeurige leider (groep 1)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RANDOM_LEADER_POOL_2">
+			<Text>Willekeurige leider (groep 2)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_POOL_TOO_FEW_WARNING">
+			<Text>Een van de leidersgroepen heeft niet genoeg leiders voor alle spelers die voor die groep hebben gekozen. Als je doorgaat, krijgen sommige van die spelers een leider van buiten de groep. Is dat goed?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CHALLENGE_GAME_START_ERROR">
+			<Text>Er is iets misgegaan bij het starten van het spel. De Uitdaging van de Maand van dit opgeslagen spel is niet meer beschikbaar.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CHALLENGE_MP_SAVEGAME_START_ERROR">
+			<Text>Dit opgeslagen spel hoort bij een Uitdaging van de Maand en kan niet in multiplayer worden geladen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_NEW_PACKAGE_ON_SERVER">
+			<Text>Er is een update beschikbaar! Start het spel opnieuw op.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_OPTIONS">
+			<Text>Opties</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_STATE_PICKER_SORT_BY">
+			<Text>Sorteer op:</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_CITY_STATE_PICKER_SORT_NAME">
+			<Text>Naam</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_PICK_PRESET_ALL">
+			<Text>Alle</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_LEADER_PICK_PRESET_NONE">
+			<Text>Geen</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

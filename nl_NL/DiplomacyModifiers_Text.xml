@@ -355,5 +355,11 @@
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_CLOSE_TO_VICTORY">
 			<Text>We zijn aan het winnen. Ze zijn bang voor ons.</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_GAVE_OPEN_BORDERS">
+			<Text>Je hebt open grenzen gegeven</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_MODIFIER_RECEIVED_OPEN_BORDERS">
+			<Text>Je hebt open grenzen gekregen</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

@@ -215,16 +215,16 @@
 			<Text>Snelle lichte cavalerie-eenheid uit het atoomtijdperk.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_CATAPULT_DESCRIPTION">
-			<Text>Bombardeereenheid uit de klassieke oudheid, ideaal om steden aan te vallen. Kan zich niet verplaatsen en aanvallen in dezelfde beurt, tenzij ze de promotie 'expert crew' hebben verdiend.</Text>
+			<Text>Bombardeereenheid uit de klassieke oudheid, ideaal om steden aan te vallen. Kan zich niet verplaatsen en aanvallen in dezelfde beurt, tenzij de eenheid de promotie Ervaren bemanning heeft verdiend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BOMBARD_DESCRIPTION">
-			<Text>Bombardeereenheid uit de Renaissance, ideaal om steden aan te vallen. Kan zich niet verplaatsen en aanvallen in dezelfde beurt, tenzij ze de promotie 'expert crew' hebben verdiend.</Text>
+			<Text>Bombardeereenheid uit de Renaissance, ideaal om steden aan te vallen. Kan zich niet verplaatsen en aanvallen in dezelfde beurt, tenzij de eenheid de promotie Ervaren bemanning heeft verdiend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_ARTILLERY_DESCRIPTION">
-			<Text>Bombardeereenheid uit het moderne tijdperk, ideaal om steden aan te vallen. Kan zich niet verplaatsen en aanvallen in dezelfde beurt, tenzij ze de promotie 'expert crew' hebben verdiend.</Text>
+			<Text>Bombardeereenheid uit het moderne tijdperk, ideaal om steden aan te vallen. Kan zich niet verplaatsen en aanvallen in dezelfde beurt, tenzij de eenheid de promotie Ervaren bemanning heeft verdiend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_ROCKET_ARTILLERY_DESCRIPTION">
-			<Text>Bombardeereenheid uit het informatietijdperk, ideaal om steden aan te vallen. Kan zich niet verplaatsen en aanvallen in dezelfde beurt, tenzij ze de promotie 'expert crew' hebben verdiend.</Text>
+			<Text>Bombardeereenheid uit het informatietijdperk, ideaal om steden aan te vallen. Kan zich niet verplaatsen en aanvallen in dezelfde beurt, tenzij de eenheid de promotie Ervaren bemanning heeft verdiend.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_BATTERING_RAM_DESCRIPTION">
 			<Text>Ondersteuningseenheid uit de Oudheid. Naast een stad brengen aanvallende melee-eenheden volledige schade toe aan de stadsmuren.</Text>
@@ -323,7 +323,7 @@
 			<Text>Unieke Egyptische afstandseenheid uit de Oudheid die de strijdwagen vervangt. 4 [ICON_Movement] verplaatsing als de beurt op open terrein begint.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GREEK_HOPLITE_DESCRIPTION">
-			<Text>Unieke Griekse eenheid uit de Oudheid die de speerdrager vervangt. +10 [ICON_Strength] gevechtskracht als er minstens 1 hopliet naast staat.</Text>
+			<Text>Unieke Griekse anti-cavalerie-eenheid uit de Oudheid die de speerdrager vervangt. +10 [ICON_Strength] gevechtskracht als er minstens 1 hopliet naast staat.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SCYTHIAN_HORSE_ARCHER_DESCRIPTION">
 			<Text>Unieke Scythische eenheid uit de klassieke oudheid. Afstandseenheid met 4 [ICON_Movement] verplaatsing met een [ICON_Range] reikwijdte van 1.</Text>
@@ -332,7 +332,7 @@
 			<Text>Unieke Sumerische eenheid uit de Oudheid. Sterker dan alle andere starteenheden. Geen nadeel tegen anticavalerie-eenheden. 4 [ICON_Movement] verplaatsing als deze eenheid op open terrein begint.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_ENGLISH_REDCOAT_DESCRIPTION">
-			<Text>Unieke Engelse eenheid uit het industriële tijdperk als Victoria de leider is. +10 [ICON_Strength] gevechtskracht op een ander continent dan dat van je hoofdstad. Ontschepen kost geen verplaatsing.</Text>
+			<Text>Unieke Engelse eenheid uit het industriële tijdperk als Victoria de leider is. Vervangt de linie-infanterie. +10 [ICON_Strength] gevechtskracht op een ander continent dan dat van je hoofdstad. Ontschepen kost geen verplaatsing.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_AMERICAN_ROUGH_RIDER_DESCRIPTION">
 			<Text>Unieke Amerikaanse eenheid uit het industriële tijdperk als Teddy Roosevelt de leider is. Verdient [ICON_Culture] cultuur met overwinningen op het continent van de eigen [ICON_Capital] hoofdstad. +10 [ICON_Strength] gevechtskracht bij gevechten op heuvels. Lagere onderhoudskosten.</Text>
@@ -341,10 +341,10 @@
 			<Text>Unieke Romeinse melee-eenheid uit de klassieke oudheid, die de zwaardvechter vervangt. Kan een Romeins fort bouwen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_JAPANESE_SAMURAI_DESCRIPTION">
-			<Text>Unieke Japanse middeleeuwse melee-eenheid. Heeft geen verminderde gevechtskracht bij schade.</Text>
+			<Text>Unieke Japanse middeleeuwse melee-eenheid die de wapenknecht vervangt. Heeft geen verminderde gevechtskracht bij schade.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_NORWEGIAN_BERSERKER_DESCRIPTION">
-			<Text>Unieke Noorse middeleeuwse melee-eenheid. 4 [ICON_Movement] verplaatsing als deze eenheid op vijandelijk gebied begint. +10 [ICON_Strength] gevechtskracht bij aanvallen en -5 [ICON_Strength] gevechtskracht bij verdedigen tegen melee-aanvallen.</Text>
+			<Text>Unieke Noorse middeleeuwse melee-eenheid die de wapenknecht vervangt. 4 [ICON_Movement] verplaatsing als deze eenheid op vijandelijk gebied begint. +10 [ICON_Strength] gevechtskracht bij aanvallen en -5 [ICON_Strength] gevechtskracht bij verdedigen tegen melee-aanvallen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_NORWEGIAN_LONGSHIP_DESCRIPTION">
 			<Text>Unieke Noorse zeevarende eenheid uit de Oudheid die de galei vervangt. Kan met kustovervallen aangrenzende vijandelijke kusten plunderen en burgereenheden gevangennemen. 4 [ICON_Movement] verplaatsing in kustwateren.</Text>
@@ -353,7 +353,7 @@
 			<Text>Unieke Chinese middeleeuwse afstandseenheid met een [ICON_Range] reikwijdte van 1 en grote gevechtskracht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_SPANISH_CONQUISTADOR_DESCRIPTION">
-			<Text>Unieke Spaanse eenheid uit de Renaissance die de musketier vervangt. +10 [ICON_Strength] gevechtskracht als er een religieuze eenheid op hetzelfde gebiedsdeel staat. Als deze eenheid een stad inneemt of naast een stad staat wanneer die wordt ingenomen, neemt de stad automatisch de religie van de conquistadorspeler over als dominante religie.</Text>
+			<Text>Unieke Spaanse eenheid uit de Renaissance die de musketier vervangt. +10 [ICON_Strength] gevechtskracht als er een religieuze eenheid binnen 1 gebiedsdeel staat. Als deze eenheid een stad inneemt of naast een stad staat wanneer die wordt ingenomen, neemt de stad automatisch de religie van de conquistadorspeler over als dominante religie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_RUSSIAN_COSSACK_DESCRIPTION">
 			<Text>Unieke Russische eenheid uit het industriële tijdperk die de cavalerie vervangt. Sterker dan cavalerie en krijgt +5 [ICON_Strength] gevechtskracht bij gevechten in of naast het eigen gebied. Kan zich na een aanval verplaatsen als er nog [ICON_Movement] verplaatsingspunten over zijn.</Text>
@@ -371,7 +371,7 @@
 			<Text>Unieke Engelse zeevarende eenheid uit de Renaissance die de vrijbuiter vervangt. Heeft een kans om verslagen vijandelijke schepen buit te maken. Is alleen zichtbaar voor andere kaperschepen, tenzij je ernaast staat. Onthult kaperschepen binnen zichtbereik.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_FRENCH_GARDE_IMPERIALE_DESCRIPTION">
-			<Text>Unieke Franse melee-eenheid uit het industriële tijdperk. +10 [ICON_Strength] gevechtskracht bij gevechten op het continent van je hoofdstad. [ICON_GreatGeneral] punten voor Grote Generaals voor het doden van eenheden.</Text>
+			<Text>Unieke Franse melee-eenheid uit het industriële tijdperk die de linie-infanterie vervangt. +10 [ICON_Strength] gevechtskracht bij gevechten op het continent van je hoofdstad. [ICON_GreatGeneral] punten voor Grote Generaals voor het doden van eenheden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_UNIT_GERMAN_UBOAT_DESCRIPTION">
 			<Text>Unieke moderne Duitse marine-eenheid die de onderzeeboot vervangt. Goedkoper te produceren, +1 zicht, en +10 [ICON_Strength] gevechtskracht op oceaangebiedsdelen. Kan andere stealth-eenheden onthullen.</Text>
@@ -384,6 +384,36 @@
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROMOTION_CLASS_MONK_NAME">
 			<Text>Oorlogsmonnik</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_FAITH_DECREASE_FLOATER">
+			<Text>{1_Num} [ICON_Faith] [COLOR_RED]VERLOREN[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_GOLD_DECREASE_FLOATER">
+			<Text>[COLOR_FLOAT_GOLD]{1_Num} [ICON_Gold][ENDCOLOR] [COLOR_RED]VERLOREN[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_SCIENCE_INCREASE_FLOATER">
+			<Text>[COLOR_FLOAT_SCIENCE]+{1_Num} [ICON_Science][ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_SCIENCE_DECREASE_FLOATER">
+			<Text>[COLOR_FLOAT_SCIENCE]{1_Num} [ICON_Science][ENDCOLOR] [COLOR_RED]VERLOREN[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CULTURE_INCREASE_FLOATER">
+			<Text>[COLOR_FLOAT_CULTURE]+{1_Num} [ICON_Culture][ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_WORLD_CULTURE_DECREASE_FLOATER">
+			<Text>[COLOR_FLOAT_CULTURE]{1_Num} [ICON_Culture][ENDCOLOR] [COLOR_RED]VERLOREN[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_MAN_AT_ARMS_DESCRIPTION">
+			<Text>Middeleeuwse melee-eenheid.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_LINE_INFANTRY_DESCRIPTION">
+			<Text>Melee-eenheid uit het industriële tijdperk.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_TREBUCHET_DESCRIPTION">
+			<Text>Middeleeuwse bombardeereenheid, ideaal om steden aan te vallen. Kan zich niet verplaatsen en aanvallen in dezelfde beurt, tenzij ze de promotie Ervaren bemanning heeft verdiend.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_UNIT_TYPE_NAME_SUFFIX">
+			<Text> ({1_UnitTypeName})</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

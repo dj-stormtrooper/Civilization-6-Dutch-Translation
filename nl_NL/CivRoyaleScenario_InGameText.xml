@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_QUICK_JOIN">
+			<Text>Volgend spel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_QUICK_JOIN_TOOLTIP">
+			<Text>Doe snel mee aan een nieuw spel Rode Dood (battle royale)!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GAME_MENU_HOW_TO_PLAY">
+			<Text>Speluitleg</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

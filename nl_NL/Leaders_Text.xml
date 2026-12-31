@@ -491,7 +491,7 @@
 			<Text>Je bouwers kunnen nu de landverbetering Groot Hoofd bouwen.[NEWLINE][NEWLINE]Een Groot Hoofd levert +2 [ICON_Faith] geloof op. +1 [ICON_Faith] geloof voor elke 2 aangrenzende gebiedsdelen met regenwoud. +1 [ICON_Faith] geloof voor elke 2 aangrenzende gebiedsdelen met bossen. Kan niet worden gebouwd op sneeuw of sneeuw (heuvels).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_LISBON_NAME">
-			<Text>Suzereinbonus van Lissabon</Text>
+			<Text>Suzereinbonus van Mogadishu</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_LEADER_TRAIT_LISBON_DESCRIPTION">
 			<Text>Je handelaren zijn op watergebiedsdelen immuun voor plundering.</Text>
@@ -623,7 +623,7 @@
 			<Text>Theodore Roosevelts unieke eenheid: Rough Rider</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_THERMOPYLAE_DESCRIPTION">
-			<Text>Overwinningen voorzien in [ICON_Culture] cultuur gelijk aan 50% van de [ICON_Strength] gevechtskracht van de verslagen eenheid.</Text>
+			<Text>Overwinningen leveren [ICON_Culture] cultuur op gelijk aan 50% van de [ICON_Strength] gevechtskracht van de verslagen eenheid (op standaardsnelheid). +1 [ICON_Strength] gevechtskracht voor elke ingestelde militaire beleidskaart.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_LEADER_ADVENTURES_ENKIDU_DESCRIPTION">
 			<Text>Kan zonder straf voor oorlogszucht de oorlog verklaren aan iedereen die in oorlog is met een van zijn bondgenoten. Als ze een gezamenlijke vijand hebben, delen hij en zijn bondgenoten plunderbeloningen en gevechtservaring binnen een afstand van 5 gebiedsdelen.</Text>

@@ -40,5 +40,11 @@
 		<Replace Language="nl_NL" Tag="LOC_GRAMMAR_CIVADJ_UPPER">
 			<Text>{1: gender *:an?Een {1}; *:the?De {1}; *:no_article?{1}; other?Een {1};}</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GRAMMAR_LEADER">
+			<Text>{1: gender *:an?een {1}; *:the?de {1}; *:no_article?{1}; other?{1};}</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GRAMMAR_LEADER_UPPER">
+			<Text>{1: gender *:an?Een {1}; *:the?De {1}; *:no_article?{1}; other?{1};}</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

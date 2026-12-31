@@ -584,7 +584,7 @@
 			<Text>La Venta</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_LISBON_NAME">
-			<Text>Lissabon</Text>
+			<Text>Mogadishu</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MOHENJO_DARO_NAME">
 			<Text>Mohenjo-Daro</Text>
@@ -2082,10 +2082,10 @@
 			<Text>Hydrocultuur Mars-kolonie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_MANHATTAN_PROJECT_NAME">
-			<Text>Manhattan Project</Text>
+			<Text>Manhattanproject</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_MANHATTAN_PROJECT_SHORT_NAME">
-			<Text>Manhattan Project</Text>
+			<Text>Manhattanproject</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PROJECT_OPERATION_IVY_NAME">
 			<Text>Operatie Ivy</Text>
@@ -2946,6 +2946,54 @@
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_SPY_NAME">
 			<Text>Spion</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_LAKES">
+			<Text>Meren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_MIRROR">
+			<Text>Spiegel</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_SEVEN_SEAS">
+			<Text>Zeven Zeeën</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_SMALL_CONTINENTS">
+			<Text>Kleine continenten</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MAP_TERRA">
+			<Text>Terra</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_GREAT_PERSON_INDIVIDUAL_JOSE_DE_SAN_MARTIN_NAME">
+			<Text>José de San Martín</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TERRAIN_CLASS_GRASS_NAME">
+			<Text>Terreinklasse grasland</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TERRAIN_CLASS_MOUNTAIN_NAME">
+			<Text>Terreinklasse berg</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TERRAIN_CLASS_PLAINS_NAME">
+			<Text>Terreinklasse vlakte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TERRAIN_CLASS_DESERT_NAME">
+			<Text>Terreinklasse woestijn</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TERRAIN_CLASS_TUNDRA_NAME">
+			<Text>Terreinklasse toendra</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TERRAIN_CLASS_SNOW_NAME">
+			<Text>Terreinklasse sneeuw</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_TERRAIN_CLASS_WATER_NAME">
+			<Text>Terreinklasse water</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_MAN_AT_ARMS_NAME">
+			<Text>Wapenknecht</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_LINE_INFANTRY_NAME">
+			<Text>Linie-infanterie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_UNIT_TREBUCHET_NAME">
+			<Text>Blijde</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

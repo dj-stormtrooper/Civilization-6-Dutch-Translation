@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CROSSPLAY_GAME">
+			<Text>Internet (Unified PC Play)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CROSSPLAY_NEW_GAME">
+			<Text>[ICON_Exclamation] Internet (Unified PC Play)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CROSSPLAY_GAME_OFFLINE">
+			<Text>[ICON_CheckFail] Internet (Unified PC Play)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CROSSPLAY_NEW_GAME_OFFLINE">
+			<Text>[ICON_Exclamation][ICON_CheckFail] Internet (Unified PC Play)</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CROSSPLAY_GAME_TT">
+			<Text>Speel een multiplayerspel via internet tegen spelers op andere platforms.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CROSSPLAY_NEW_GAME_TT">
+			<Text>Nieuwe multiplayermodus: speel een multiplayerspel via internet tegen spelers op andere platforms.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CROSSPLAY_GAME_OFFLINE_TT">
+			<Text>Spellen via Unified PC Play zijn niet beschikbaar zolang de Unified Play-servers offline zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CROSSPLAY_NEW_GAME_OFFLINE_TT">
+			<Text>Nieuwe multiplayermodus: spellen via Unified PC Play zijn niet beschikbaar zolang de Unified Play-servers offline zijn.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CROSSPLAY_GAME_NEW_MODE_TT">
+			<Text>Nieuwe multiplayermodus beschikbaar!</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_MULTIPLAYER_CROSSPLAY_LOBBY">
+			<Text>SPELLEN VIA UNIFIED PC PLAY</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_CROSSPLAY_LOGIN_ERROR_TITLE">
+			<Text>Aanmeldfout</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_CROSSPLAY_LOGIN_ERROR_MESSAGE">
+			<Text>Er is iets misgegaan bij het aanmelden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_CROSSPLAY_AUTHORIZATION_ERROR_MESSAGE">
+			<Text>Er is iets misgegaan bij het controleren van je Steam-account.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_CROSSPLAY_CREATE_USER_ERROR_MESSAGE">
+			<Text>Er is iets misgegaan bij het maken van een Unified Play-ID voor je account.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_EOS_INVITE_TITLE">
+			<Text>Uitnodiging ontvangen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_EOS_PLAYER_INVITE_TEXT">
+			<Text>{1_PlayerName} heeft je uitgenodigd voor een multiplayerspel. Wil je meedoen aan dat spel?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_EOS_PLAYER_INVITE_TEXT_IN_GAME">
+			<Text>{1_PlayerName} heeft je uitgenodigd voor een multiplayerspel. Wil je meedoen aan dat spel? Je huidige voortgang wordt niet opgeslagen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_EOS_INVITE_TEXT">
+			<Text>Een vriend heeft je uitgenodigd voor een multiplayerspel. Wil je meedoen aan dat spel?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_EOS_INVITE_TEXT_IN_GAME">
+			<Text>Een vriend heeft je uitgenodigd voor een multiplayerspel. Wil je meedoen aan dat spel? Je huidige voortgang wordt niet opgeslagen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="TXT_KEY_CROSSPLAY_OK">
+			<Text>OK</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

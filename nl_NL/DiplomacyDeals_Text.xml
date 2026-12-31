@@ -373,5 +373,41 @@
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_WHAT_WOULD_YOU_GIVE_ME_TOOLTIP">
 			<Text>Vraag wat deze leider je wil bieden voor je aanbod[NEWLINE]Dit voegt alleen zaken aan hun kant van de overeenkomst toe.</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_FOR_30_TURNS">
+			<Text>VOOR 30 BEURTEN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_ONE_TIME">
+			<Text>EENMALIGE OVEREENKOMSTEN</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_ACCEPT_GIFT">
+			<Text>Geschenk accepteren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLOMACY_DEAL_REFUSE_GIFT">
+			<Text>Geschenk weigeren</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_MARK_UNACCEPTABLE">
+			<Text>Markeer dit onderdeel als onaanvaardbaar</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_STOP_ASKING_POPUP_TEXT">
+			<Text>Als je dit onderdeel als onaanvaardbaar markeert en de overeenkomst weigert, zal deze AI er nooit meer om vragen. Wil je doorgaan?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_STOP_ASKING_POPUP_TITLE">
+			<Text>Niet meer vragen?</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_REMOVE_ITEM">
+			<Text>Onderdeel uit overeenkomst verwijderen</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_EXPAND_CATEGORY">
+			<Text>Categorie uitklappen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_COLLAPSE_CATEGORY">
+			<Text>Categorie inklappen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_EXPAND_CITY_INFO">
+			<Text>Stadsinformatie uitklappen.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DEAL_COLLAPSE_CITY_INFO">
+			<Text>Stadsinformatie inklappen.</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

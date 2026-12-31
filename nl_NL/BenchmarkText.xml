@@ -25,5 +25,23 @@
 		<Replace Language="nl_NL" Tag="LOC_BENCHMARK_AVG_TURN_TIME">
 			<Text>Gemiddelde beurt:</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BENCHMARK_EXP2_GRAPHICS">
+			<Text>Gathering Storm: beeld</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BENCHMARK_EXP2_AI">
+			<Text>Gathering Storm: AI</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BENCHMARK_EXP2_GRAPHICS_TT">
+			<Text>Een zware benchmark die de grafische prestaties van je computer meet.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BENCHMARK_EXP2_AI_TT">
+			<Text>Een zware benchmark die meet hoe snel je computer de AI en de beurten verwerkt.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BENCHMARK_EXP2_AI_TT_ERROR">
+			<Text>[COLOR_RED]De uitbreiding Gathering Storm moet ingeschakeld zijn om deze benchmark uit te voeren.[ENDCOLOR]</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_BENCHMARK_EXP2_GRAPHICS_TT_ERROR">
+			<Text>[COLOR_RED]De uitbreiding Gathering Storm moet ingeschakeld zijn om deze benchmark uit te voeren.[ENDCOLOR]</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

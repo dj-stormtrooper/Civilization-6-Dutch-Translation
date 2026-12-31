@@ -98,7 +98,7 @@
 			<Text>stadstaat La Venta</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_LISBON_DESCRIPTION">
-			<Text>stadstaat Lissabon</Text>
+			<Text>stadstaat Mogadishu</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MOHENJO_DARO_DESCRIPTION">
 			<Text>stadstaat Mohenjo-Daro</Text>
@@ -236,7 +236,7 @@
 			<Text>La Venta</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_LISBON_ADJECTIVE">
-			<Text>Lissabonse</Text>
+			<Text>Mogadishaanse</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_CIVILIZATION_MOHENJO_DARO_ADJECTIVE">
 			<Text>Mohenjo-Daro</Text>
@@ -283,7 +283,7 @@
 			<Text>Dynastieke cyclus</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_DYNASTIC_CYCLE_DESCRIPTION">
-			<Text>[ICON_TechBoosted] Eureka's en [ICON_CivicBoosted] Inspiraties leveren 60% van technologieën en ontplooiingen op in plaats van 50%.</Text>
+			<Text>[ICON_TechBoosted] Eureka's en [ICON_CivicBoosted] Inspiraties leveren 60% van technologieën en ontplooiingen op in plaats van 50%. Bij het voltooien van een wonder ontvang je een willekeurige [ICON_TechBoosted] Eureka en een willekeurige [ICON_CivicBoosted] Inspiratie uit het tijdperk van het wonder, indien beschikbaar.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_INEXPENSIVE_BUILDERS_NAME">
 			<Text>Goedkope bouwers</Text>
@@ -355,7 +355,7 @@
 			<Text>Schatvloot</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_TREASURE_FLEET_DESCRIPTION">
-			<Text>Je kunt eerder vloten en armada's vormen dan gebruikelijk (Mercantilisme). [ICON_TradeRoute] Handelsroutes tussen meerdere continenten krijgen extra [ICON_Gold] goud voor routes naar andere beschavingen en extra [ICON_Food] voedsel en [ICON_Production] productie voor routes tussen je eigen steden.</Text>
+			<Text>Kan al met Mercantilisme vloten en armada's vormen, in plaats van met Nationalisme en Mobilisatie. [ICON_TradeRoute] Handelsroutes krijgen +3 [ICON_Gold] goud, +2 [ICON_Faith] geloof en +1 [ICON_Production] productie. [ICON_TradeRoute] Handelsroutes tussen verschillende continenten krijgen driemaal zoveel. Steden die niet op het continent van je oorspronkelijke hoofdstad liggen, krijgen +25% [ICON_Production] productie voor wijken en een bouwer als ze worden gesticht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TRAIT_CIVILIZATION_FOUNDING_FATHERS_NAME">
 			<Text>Grondleggers</Text>

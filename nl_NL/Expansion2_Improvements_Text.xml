@@ -53,7 +53,7 @@
 			<Text>Skioord</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_SKI_RESORT_DESCRIPTION">
-			<Text>Ontsluit de mogelijkheid voor de bouwer om een skioord te bouwen.[NEWLINE][NEWLINE]Levert [ICON_Tourism] toerisme op gelijk aan de aantrekkingskracht van het gebiedsdeel. Geeft een [ICON_AMENITIES] voorziening. Kan alleen op een berg worden gebouwd. Kan niet naast een ander skioord worden gebouwd. Kan niet worden geplunderd, bewerkt of verwijderd.</Text>
+			<Text>Ontsluit de mogelijkheid voor de bouwer om een skioord te bouwen.[NEWLINE][NEWLINE]Levert +4 [ICON_Tourism] toerisme op. Geeft een [ICON_AMENITIES] voorziening. Kan alleen op een berg worden gebouwd. Kan niet naast een ander skioord worden gebouwd. Kan niet worden geplunderd, bewerkt of verwijderd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_IMPROVEMENT_MOUNTAIN_TUNNEL_NAME">
 			<Text>Bergtunnel</Text>

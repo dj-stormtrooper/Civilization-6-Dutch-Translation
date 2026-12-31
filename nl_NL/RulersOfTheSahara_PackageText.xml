@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_RULERS_OF_THE_SAHARA_MOD_TITLE">
+			<Text>Leiderspakket Heersers van de Sahara</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RULERS_OF_THE_SAHARA_MOD_TEASER">
+			<Text>Nieuwe alternatieve leiders: Ramses II van Egypte, Sundiata Keita van Mali en Cleopatra (Ptolemaeïsch) van Egypte</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RULERS_OF_THE_SAHARA_MOD_DESCRIPTION">
+			<Text>Bevat 3 nieuwe alternatieve leiders voor bestaande beschavingen: Ramses II, Sundiata Keita en Cleopatra (Ptolemaeïsch).</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

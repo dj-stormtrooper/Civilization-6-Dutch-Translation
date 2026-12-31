@@ -17,13 +17,13 @@
 			<Text>Steden zijn essentieel voor het succes van je beschaving. Ze laten je eenheden, gebouwen en wonderen bouwen. Hiermee kun je nieuwe technologieën onderzoeken en rijkdom verzamelen. Je kunt niet winnen zonder krachtige, goedgelegen steden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_2_CHAPTER_CONTENT_TITLE">
-			<Text>Hoe steden te bouwen</Text>
+			<Text>Steden bouwen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_2_CHAPTER_CONTENT_PARA_1">
 			<Text>Steden zijn gebouwd door Kolonist-eenheden. Als de Kolonist zich op een locatie bevindt waar een stad kan worden gebouwd, verschijnt de actieknop "Sticht stad". Klik op de knop en de Kolonist zal verdwijnen om te worden vervangen door de nieuwe stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_3_CHAPTER_CONTENT_TITLE">
-			<Text>Waar steden te bouwen</Text>
+			<Text>Waar bouw je steden?</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_3_CHAPTER_CONTENT_PARA_1">
 			<Text>Steden moeten worden gebouwd op locaties met veel [ICON_Food] Voedsel en [ICON_Production] -productie en met toegang tot strategische, luxe en bonusbronnen. Het is vaak een goed idee om een stad te bouwen aan een rivier of kuststrook, omdat waterbronnen erg belangrijk zijn voor een groeiende [ICON_Citizen] bevolking. Steden gebouwd op heuvels krijgen een verdedigingsbonus, waardoor het moeilijker wordt voor vijanden om ze te vangen.</Text>
@@ -44,7 +44,7 @@
 			<Text>Een stad zal stagneren en niet groeien als er geen overschot is [ICON_Food] Voedsel. Als het minder [ICON_Food] voedsel maakt dan zijn [ICON_Citizen] burgers consumeren, zal de stad verhongeren en langzaam [ICON_Citizen] bevolking verliezen totdat het zichzelf weer kan ondersteunen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_13_CHAPTER_CONTENT_TITLE">
-			<Text>Eten</Text>
+			<Text>Voedsel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_13_CHAPTER_CONTENT_PARA_1">
 			<Text>Een stad vereist 2 [ICON_Food] Voedsel per [ICON_Citizen] Citizen (een andere term voor "[ICON_Citizen] Population") per beurt om uithongering te voorkomen. Een stad verwerft [ICON_Food] Voedsel (evenals andere opbrengsten) door haar [ICON_Citizen] burgers toe te wijzen om het land rond de stad te 'bewerken'. De stad kan elk gebiedsdeel bewerken binnen 3 ruimtes van de stad die zich ook binnen de grenzen van de beschaving bevindt, mits het ook niet wordt gebruikt door een andere stad. Steden kunnen geen gebiedsdelen bewerken die bezet zijn door wonderen.</Text>
@@ -53,7 +53,7 @@
 			<Text>Op zichzelf aangewezen, zal de stad evenveel [ICON_Citizen] burgers toewijzen als nodig is om zijn [ICON_Food] Voedsel te verwerven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_14_CHAPTER_CONTENT_TITLE">
-			<Text>behuizing</Text>
+			<Text>Huisvesting</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_14_CHAPTER_CONTENT_PARA_1">
 			<Text>[ICON_Housing] Huisvesting is een weergave van het maximum aantal [ICON_Citizen] staatsburgers of [ICON_Citizen] Bevolking dat je in elke stad kunt hebben. De basisbron van [ICON_Housing] Behuizing is een waterbron.</Text>
@@ -140,7 +140,7 @@
 			<Text>-1: elk aangrenzend geplunderd gebiedsdeel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_17">
-			<Text>-1: Mijnen, steengroeven, olieputten, offshore booreilanden en landingsbanen</Text>
+			<Text>-1: elk aangrenzend geplunderd gebiedsdeel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_5_CHAPTER_CONTENT_TITLE">
 			<Text>Gebouwen</Text>
@@ -149,7 +149,7 @@
 			<Text>Nadat je wijk is gebouwd, kun je het nu vullen met gebouwen. Gebouwen kunnen via het productiemenu worden gebouwd, net zoals je je wijk bouwt. Sommige gebouwen hebben voorwaarden, zoals andere gebouwen of technologische vereisten; deze gebouwen zijn niet zichtbaar in je productiemenu. Je zult merken dat je enkele gebouwen beschikbaar hebt om te bouwen voordat je wijken plaatst, zoals het Monument. Deze gebouwen bevinden zich in het stadscentrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_6_CHAPTER_CONTENT_TITLE">
-			<Text>Wonders</Text>
+			<Text>Wonderen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_6_CHAPTER_CONTENT_PARA_1">
 			<Text>Wonderen zijn een speciaal type gebouw dat een hele zeshoek vult en een grote invloed heeft op de gameplay. Als je er een selecteert om te bouwen in het productiemenu, ga je naar de plaatsingslens, net zoals je zou doen voor het bouwen van een wijk. De meeste wonderen hebben specifieke plaatsingseisen en de lens zal aangeven welke gebiedsdelen beschikbaar zijn. Alle wonderen moeten binnen 3 gebiedsdelen van een stadscentrum worden gebouwd.</Text>
@@ -167,19 +167,19 @@
 			<Text>The Palace is een speciaal gebouw. Deels bouwen, deels verwonderen, het paleis verschijnt automatisch in de eerste stad die je bouwt, wat van die stad de [ICON_Capital] hoofdstad van je rijk maakt. The Palace biedt een kleine hoeveelheid [ICON_Production] productie, [ICON_Science] wetenschap, [ICON_Gold] goud en [ICON_Culture] cultuur voor je beschaving. Als je [ICON_Capital] Capital wordt gevangen door een andere beschaving en je nog andere steden onder je controle hebt, zal het Palace automatisch worden overgezet naar een andere stad, die je nieuwe [ICON_Capital] Capital wordt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_8_CHAPTER_CONTENT_TITLE">
-			<Text>burgers</Text>
+			<Text>Burgers</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_8_CHAPTER_CONTENT_PARA_1">
 			<Text>Steden gedijen op basis van het land om hen heen. Hun [ICON_Citizen] Burgers "werken" het land, oogsten [ICON_Food] Voedsel, [ICON_Gold] Gold, [ICON_Production] Production, [ICON_Science] Science en vele andere opbrengsten van de gebiedsdelen. [ICON_Citizen] Burgers kunnen gebiedsdelen bewerken die zich op drie afstand van de gebiedsdelen van de stad bevinden en binnen de grenzen van je beschaving liggen. Naarmate jouw stad groeit, wijst ze automatisch haar [ICON_Citizen] burgers toe om de gebieden er omheen te bewerken. Het streeft naar een gebalanceerde hoeveelheid [ICON_Food] Voedsel, [ICON_Production] Production en [ICON_Gold] Gold. Je kunt de burgers van [ICON_Citizen] in de stad besturen om andere gebiedsdelen te bewerken. Als je bijvoorbeeld wilt dat een bepaalde stad zich concentreert op het genereren van [ICON_Gold] Gold of [ICON_Production] Production, selecteer dan het pictogram Burgers beheren in het deelvenster Stad selecteren om te kiezen specifieke gebiedsdelen voor je [ICON_Citizen] Burgers om te werken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_16_CHAPTER_CONTENT_TITLE">
-			<Text>Geluk</Text>
+			<Text>Tevredenheid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_16_CHAPTER_CONTENT_PARA_1">
 			<Text>Geluk meet de tevredenheid van je mensen in een enkele stad en wordt gemeten door te kijken of de [ICON_Citizen] bevolking van die stad evenveel [ICON_Amenities] voorzieningen heeft als verwacht. 1 [ICON_Amenities] Voor elke 2 [ICON_Citizen] bevolking is een voorziening vereist, te beginnen bij een [ICON_Citizen] bevolking van 3. Op een inhoudsstad is geen wijziging aangebracht, maar een gelukkige stad heeft een groei van 10% en een 5% opbrengstverhoging. Bovendien zal een extatische stad een groei van 20% hebben en een stijging van 10%. Evenzo zal het hebben van te weinig [ICON_Amenities] Voorzieningen ongenoegen creëren bij je [ICON_Citizen] Burgers, en de groei en opbrengsten zullen negatieve modifiers ontvangen. Op het niveau van onrust stopt je groei en vind je mogelijk rebelse partizanen in jouw stad.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_17_CHAPTER_CONTENT_TITLE">
-			<Text>Amenity Bronnen</Text>
+			<Text>Bronnen van voorzieningen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_17_CHAPTER_CONTENT_PARA_1">
 			<Text>[ICON_Amenities] Voorzieningen kunnen afkomstig zijn van een grote verscheidenheid aan bronnen. Elke Luxe hulpbron kan maximaal 4 [ICON_Amenities] voorzieningen aan je imperium (1 per stad) bijdragen aan de 4 steden die ze het hardst nodig hebben. Distributie gebeurt automatisch, zolang de Luxe hulpbron is verbeterd (bijvoorbeeld een plantatieverbetering die is gebaseerd op Spices). De Arena, gebouwd in het uitgaanscentrum, biedt voorzieningen [ICON_Amenities] voor de lokale stad. De dierentuin en het stadion bieden ook [ICON_Amenities] voorzieningen, maar regionaal. Sommige wonderen bieden ook voorzieningen [ICON_Amenities]. Verder zijn er enkele religieuze overtuigingen en beleidslijnen die [ICON_Amenities] voorzieningen bieden. Sommige [ICON_GreatPerson] Belangrijke Personen bieden ook voorzieningen [ICON_Amenities].</Text>
@@ -188,7 +188,7 @@
 			<Text>Oorlogsvermoeidheid en faillissement zullen de [ICON_Amenities] Voorzieningen in een stad verlagen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_9_CHAPTER_CONTENT_TITLE">
-			<Text>specialisten</Text>
+			<Text>Specialisten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_9_CHAPTER_CONTENT_PARA_1">
 			<Text>Specialisten zijn alternatieve opdrachten voor [ICON_Citizen] Burgers, waarbij een wijkgebiedsdeel wordt gebruikt in plaats van een normaal gebiedsdeel. Over het algemeen zijn specialisten een goede manier om opbrengsten te krijgen die anders moeilijk te vinden zijn op normale gebiedsdelen, maar de stad heeft een stevige basis nodig van [ICON_Food] Voedsel om hen op de lange termijn te ondersteunen. Specialisten zijn ook bijzonder handig wanneer een stad later in het spel groot wordt en meer [ICON_Citizen] bevolking heeft dan er normale gebiedsdelen zijn om te werken. Er zijn verschillende soorten specialisten, elk met verschillende effecten. Alle specialistische typen behalve de generieke [ICON_Citizen] burger hebben een limiet op het aantal opdrachten dat er in een stad kunnen zijn. Deze limiet wordt bepaald door het aantal gebouwen in de wijk dat bij dat specialistische type hoort.</Text>
@@ -218,7 +218,7 @@
 			<Text>De wereld</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_1_CHAPTER_CONTENT_TITLE">
-			<Text>Terrein en functies</Text>
+			<Text>Terrein en landschapskenmerken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_1_CHAPTER_CONTENT_PARA_1">
 			<Text>In Civilization VI bestaat de wereld uit hexagonale "tiles" (ook wel bekend als hexes en spaces). Deze gebiedsdelen zijn er in verschillende "terrassoorten" - Woestijn, Vlaktes, Grasland, Heuvels, enzovoort - en vele bevatten ook "functies" zoals bos en regenwoud. Deze elementen helpen bij het bepalen van de bruikbaarheid van het gebiedsdeel voor een nabijgelegen stad en hoe gemakkelijk of moeilijk het is om door het gebiedsdeel te bewegen. Het terrein en de functies van een gebiedsdeel kunnen belangrijke effecten hebben op een gevecht dat zich daar voordoet.</Text>
@@ -227,7 +227,7 @@
 			<Text>Elk gebiedsdeel in het spel behoort tot een continent. Continenten zijn geografische grenzen en zijn niet noodzakelijk gebonden aan een landmassa - de Pangaea-kaart bestaat bijvoorbeeld uit verschillende continenten. Je kunt het continent van een gebiedsdeel bepalen op de knopinfo van dat gebiedsdeel of door de continentlens te bekijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_2_CHAPTER_CONTENT_TITLE">
-			<Text>Middelen</Text>
+			<Text>Hulpbronnen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_2_CHAPTER_CONTENT_PARA_1">
 			<Text>Bronnen zijn bronnen van verschillende opbrengsten ([ICON_Food] Voedsel, [ICON_Production] Production, etc.) en sommige bieden andere speciale bonussen aan een beschaving. Ze verschijnen in bepaalde gebiedsdelen. Sommige zijn zichtbaar aan het begin van het spel, terwijl andere de verwerving van specifieke technologieën vereisen voordat je ze kunt zien. Om een bron te gebruiken, moet deze binnen de grenzen van je beschaving zijn en je moet de juiste "verbetering" in die zeshoek construeren. Er zijn drie soorten hulpmiddelen: bonus, luxe en strategisch.</Text>
@@ -248,7 +248,7 @@
 			<Text>Natuurlijke wonderen zijn de grote en glorieuze creaties van de natuur die ons allemaal ontzagen en inspireren. Deze omvatten het Crater Lake en het Great Barrier Reef - alle plaatsen die echt de grootse schoonheid van de natuurlijke wereld laten zien. Alle natuurlijke wonderen bieden unieke voordelen voor je beschaving, en sommige hebben zelfs extra speciale effecten (bijvoorbeeld, genezing grenzend aan de Dode Zee maakt de gezondheidstest van een eenheid volledig.)</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_4_CHAPTER_CONTENT_TITLE">
-			<Text>Rivers</Text>
+			<Text>Rivieren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_4_CHAPTER_CONTENT_PARA_1">
 			<Text>Traditioneel zijn steden langs rivieren gebouwd, en met goede reden. Rivieren bieden vers water voor mensen om te drinken en irrigatie, waardoor de landbouwgrond rond de stad wordt verbeterd. Ze beschermen ook een stad, omdat het best lastig is om een aanval te doen tegen een stad aan de overkant van een rivier.</Text>
@@ -260,7 +260,7 @@
 			<Text>Stamdorpen zijn minder geciviliseerd dan andere beschavingen, maar wel vriendelijk. Een bezoek aan een stamdorp geeft een willekeurig voordeel aan de beschaving waarvan een eenheid het gebiedsdeel als eerste betreedt. Het dorp verdwijnt nadat het geschenk is opgeëist. Geschenken kunnen overlevenden zijn, zoals bouwers of handelaren, maar ook technologieën of boosts daarvoor, militaire eenheden, [ICON_Faith] geloof, [ICON_Gold] goud, [ICON_GreatWork_Relic] relikwieën, boosts voor ontplooiingen, [ICON_Envoy] gezanten, gouverneurstitels, [ICON_Favor] diplomatieke gunst of strategische hulpbronnen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_6_CHAPTER_CONTENT_TITLE">
-			<Text>Barbarians</Text>
+			<Text>Barbaren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_6_CHAPTER_CONTENT_PARA_1">
 			<Text>Barbaren komen van "buitenposten", die willekeurig kunnen verschijnen in elk gebiedsdeel dat geen enkele eenheid kan zien. Elke barbaarse eenheid behoort tot zijn eigen buitenpost. Er zijn drie soorten barbaarse buitenposten: marine, cavalerie en melee. Een beschaving zal een [ICON_Gold] Gold-beloning verdienen voor het verspreiden van een barbaarse buitenpost - naast het voordeel van het stoppen van het voortbrengen van meer barbaarse eenheden.</Text>
@@ -278,7 +278,7 @@
 			<Text>Elke buitenpost zal eerst een verkenner genereren, op zoek naar doelen. Als je gezien wordt door een Barbaarse verkenner, keert het terug naar zijn buitenpost en begint eenheden te bouwen voor een invasie of overval. Pas op, want je wordt het volgende doelwit. Als je niet snel beweegt, zie je binnenkort een groep Barbaren aan je grenzen, klaar om je verbeteringen te vernietigen of je stad te veroveren. Daarom is het belangrijk om periodiek het platteland rond je beschaving te vegen en buitenposten te vernietigen voordat ze een bedreiging worden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_7_CHAPTER_CONTENT_TITLE">
-			<Text>lenzen</Text>
+			<Text>Lenzen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_7_CHAPTER_CONTENT_PARA_1">
 			<Text>Lenzen zijn een hulpmiddel dat je kunt gebruiken om je kijk op de wereld te veranderen. Elke lens legt belangrijke informatie over die je zal helpen strategische beslissingen te nemen in het spel. Sommige lenzen worden automatisch geactiveerd, bijvoorbeeld wanneer je ervoor kiest om een wijk te plaatsen in het Productiemenu van een stad. Anderen kunnen handmatig worden geactiveerd via de knop Lenzen op de minikaart. Dit zijn de lenzen die je in het spel kunt gebruiken en wat ze doen:</Text>
@@ -287,22 +287,22 @@
 			<Text>Aantrekkingskracht. Toont de aantrekkingskracht van elk gebiedsdeel.[NEWLINE][NEWLINE]Continent. Toont de geografische omvang van elk continent.[NEWLINE][NEWLINE]Wijkplaatsing. Toont geldige locaties voor wonderen en wijken, en de nabijheidsbonussen die wijken daar kunnen krijgen. Dit verschijnt alleen als je een wijk of wonder probeert te bouwen.[NEWLINE][NEWLINE]Regering. Toont de verdeling van regeringen op de kaart.[NEWLINE][NEWLINE]Politiek. Toont de eigenaar van elk gebiedsdeel.[NEWLINE][NEWLINE]Religie. Toont de meerderheidsreligie en de verdeling van aanhangers op de kaart. Dit verschijnt als er een religieuze eenheid is geselecteerd.[NEWLINE][NEWLINE]Kolonist. Toont aanbevolen stadslocaties en de beschikbaarheid van water, en ook eventuele loyaliteitsstraffen op elk gebiedsdeel.[NEWLINE][NEWLINE]Toerisme. Toont het aantal [ICON_Tourism] toeristen dat een gebiedsdeel aantrekt.[NEWLINE][NEWLINE]Rijk. Toont je stadsgrenzen en de locaties van wijken met nabijheidsbonussen.[NEWLINE][NEWLINE]Stroom. Toont de stroombronnen in je steden en het regionale bereik van de stroom.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGEGROUP_COMBAT_NAME">
-			<Text>gevecht</Text>
+			<Text>Gevechten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_1_CHAPTER_CONTENT_TITLE">
-			<Text>Invoering</Text>
+			<Text>Introductie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_1_CHAPTER_CONTENT_PARA_1">
 			<Text>Gevechten vinden plaats tussen twee politieke entiteiten die met elkaar in oorlog zijn. Een beschaving kan in oorlog zijn met een andere beschaving of met een stadstaat. Barbaren zijn altijd in oorlog met alle beschavingen en stadstaten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_2_CHAPTER_CONTENT_TITLE">
-			<Text>Verklarende oorlog</Text>
+			<Text>De oorlog verklaren</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_2_CHAPTER_CONTENT_PARA_1">
 			<Text>Er zijn een paar manieren om de oorlog te verklaren. Je kunt een militaire eenheid van jou naar een eenheid van een andere beschaving verplaatsen. Er verschijnt dan een venster met de vraag of je een oorlog wilt beginnen. Je kunt de oorlog ook in het diplomatievenster verklaren. Daar heb je altijd de mogelijkheid om een verrassingsoorlog te verklaren, behalve tegen je bondgenoten. Een verrassingsoorlog bezorgt je beschaving veel [ICON_STAT_GRIEVANCE] grieven. Om dat deels (maar niet helemaal) te vermijden, kun je de andere beschaving eerst veroordelen. Kort daarna verschijnt in het diplomatievenster de optie om een formele oorlog te verklaren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_3_CHAPTER_CONTENT_TITLE">
-			<Text>War Weariness</Text>
+			<Text>Oorlogsmoeheid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_3_CHAPTER_CONTENT_PARA_1">
 			<Text>Het hebben van een natie die constant in oorlog is, zal de productiviteit en het geluk van je mensen verminderen. Warminderheid groeit voor elk gevecht dat je vecht. Deze accumulatie is slechter wanneer die gevechten plaatsvinden in een vreemd gebied of wanneer je eenheden worden gedood. Het is nog erger als die eenheden worden gedood door een nucleair wapen, maar het lanceren van een nucleair wapen is de grootste bron van oorlogsverslapping. Alle oorlogsverslapping die je opdoet is afhankelijk van het tijdperk en als je de oorlog hebt verklaard zonder een Casus Belli te gebruiken.</Text>
@@ -314,7 +314,7 @@
 			<Text>Terwijl de oorlogsverslapping langzaam afneemt terwijl je nog in oorlog bent, neemt het met een sterk verhoogde snelheid af wanneer je niet in oorlog bent met een speler.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_11_CHAPTER_CONTENT_TITLE">
-			<Text>warmongering</Text>
+			<Text>Oorlogszucht</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_11_CHAPTER_CONTENT_PARA_1">
 			<Text>Als je een andere beschaving de oorlog verklaart, krijg je een straf in je omgang met de andere beschavingen in het spel: de straf voor oorlogszucht. Die weerspiegelt het wantrouwen of de angst van andere leiders. De meest gebruikelijke manier om de oorlog te verklaren, en de basis waarop alle straffen voor oorlogszucht worden berekend, is de formele oorlog. Daarbij veroordeelt een beschaving eerst een andere beschaving en verklaart ze daarna een formele oorlog.</Text>
@@ -335,7 +335,7 @@
 			<Text>Barbaren zullen nooit onderhandelen. Oorlog met Barbaren zal doorgaan totdat de Barbaren zijn vernietigd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_5_CHAPTER_CONTENT_TITLE">
-			<Text>Unit Combat Statistics</Text>
+			<Text>Gevechtswaarden van eenheden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_5_CHAPTER_CONTENT_PARA_1">
 			<Text>In Civilization VI hebben militaire eenheden vijf gevechtsgeoriënteerde stats: Hit Points, [ICON_Strength] Combat Strength, [ICON_Ranged] Ranged Strength, [ICON_Bombard] Bombard Strength en [ICON_Range] Range.</Text>
@@ -362,7 +362,7 @@
 			<Text>Over het algemeen mogen er geen obstakels zijn, zoals een berg, tussen een afstandseenheid en het doelwit. Eenheden op heuvels of vliegen kunnen vaak over belemmerd terrein kijken.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_7_CHAPTER_CONTENT_TITLE">
-			<Text>Combat Bonussen</Text>
+			<Text>Gevechtsbonussen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_7_CHAPTER_CONTENT_PARA_1">
 			<Text>Warfare wordt niet beoefend door alleen de ervaren en goed uitgeruste. Militaire geschiedenis heeft keer op keer aangetoond dat de strijder, met behulp van superieure tactieken, leiderschap en het terrein in hun voordeel, een numeriek superieure en beter uitgeruste kracht kan verslaan. In Civilization VI is dat niet anders.</Text>
@@ -383,7 +383,7 @@
 			<Text>Een eenheid die het gevecht overleeft, krijgt "ervaringspunten" (XP). Zodra een eenheid een bepaald aantal XP bereikt, wordt het 'genivelleerd', waarna het een promotie kan ontvangen. Promoties verbeteren de eenheid op de een of andere manier. Bij het selecteren van een promotie, is de eenheid een aantal Hit Points genezen. De eenheid zal geen verdere XP blijven winnen totdat de promotie is geselecteerd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_9_CHAPTER_CONTENT_TITLE">
-			<Text>City Combat</Text>
+			<Text>Gevechten om steden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_9_CHAPTER_CONTENT_PARA_1">
 			<Text>Steden kunnen worden aangevallen en gevangen door militaire eenheden. Elke stad heeft een "City Combat Strength" -statistiek die de kracht bepaalt wanneer deze wordt aangevallen door andere eenheden. Hoe hoger de City Combat Strength, hoe moeilijker het is om de stad te veroveren. Tenzij de stad extreem zwak is of de aanvallende eenheid extreem sterk is, zal het meerdere beurten in beslag nemen om een stad te veroveren.</Text>
@@ -401,10 +401,10 @@
 			<Text>Wanneer je eenheid een vijandige stad binnengaat, heb je twee keuzes: je kunt de stad vernietigen (als het geen [ICON_Capital] hoofdstad was) of je kunt het annexeren en het onderdeel maken van je rijk. Als die stad ooit toebehoorde aan een andere beschaving, zou je er ook voor kunnen kiezen om het te bevrijden aan zijn oorspronkelijke eigenaar.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_12_CHAPTER_CONTENT_TITLE">
-			<Text>formaties</Text>
+			<Text>Formaties</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_12_CHAPTER_CONTENT_PARA_1">
-			<Text>Formaties stellen je in staat om eenheden eenvoudig samen te verplaatsen. This can be useful for escorting civilian units in hostile lands, or even creating stronger units in Corps and Armies. A military unit can create a formation with a support or civilian unit at any time. Naval military units may also create a formation with embarked land units. Support units, such as siege units, are most effective in battle when linked with another military unit.</Text>
+			<Text>Met formaties kun je eenheden makkelijk samen verplaatsen. Dat is handig om burgereenheden in vijandelijk gebied te escorteren, of om sterkere eenheden te vormen in korpsen en legers. Een militaire eenheid kan op elk moment een formatie vormen met een ondersteunings- of burgereenheid. Militaire marine-eenheden kunnen ook een formatie vormen met ingescheepte landeenheden. Ondersteuningseenheden, zoals belegeringswapens, zijn in de strijd het effectiefst als ze aan een andere militaire eenheid zijn gekoppeld.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_12_CHAPTER_CONTENT_PARA_2">
 			<Text>Beginnend in het industriële tijdperk na het voltooien van de Nationalism civic, zullen spelers in staat zijn om de mogelijkheid te ontgrendelen om meerdere militaire eenheden van hetzelfde type te combineren in een enkele sterkere eenheid. Twee militaire eenheden van hetzelfde type kunnen combineren om een korps te maken, waardoor ze +10 krijgen aan hun basis [ICON_Strength] gevechtskracht. Na het onderzoeken van Mobilization, kunnen drie eenheden van hetzelfde type worden gecombineerd in een leger, waarbij +7 wordt gegeven aan hun basis [ICON_Strength] gevechtskracht. Houd er rekening mee dat hun HP NIET wordt verhoogd wanneer eenheden op deze manier worden gecombineerd.</Text>
@@ -425,7 +425,7 @@
 			<Text>Een verbetering plunderen kost 3 Verplaatsingspunten, of al je bewegingen (als je [ICON_Movement] Verplaatsingspunten hebt van minder dan 3). Het zal de verbetering in het gebiedsdeel markeren als "geplunderd". Eenmaal geplunderd kan een verbetering niet opnieuw worden geplunderd totdat deze door de eigenaar weer online wordt gebracht (een Bouwer-bewerking die altijd één beurt vergt maar geen bouwer-lading vereist).[NEWLINE]Een genezing van een boerderij beloont.[NEWLINE]Mijn awards [ICON_Science] Science[NEWLINE]Een steengroeve prijzen plunderen [ICON_Culture] Cultuur[NEWLINE]Visserijboten plunderen geeft genezing.[NEWLINE]Een weide-onderscheiding plunderen [ICON_Gold] Gold.[NEWLINE]Prijzen voor plantage worden geplunderd [ICON_Faith] Geloof.[NEWLINE]Een kampawedstrijd [ICON_Gold] goud plunderen.[NEWLINE]Een Lumber Mill-award wordt uitbetaald [ICON_Science] Science.[NEWLINE]</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGEGROUP_MOVEMENT_NAME">
-			<Text>Eenheidsbeweging</Text>
+			<Text>Verplaatsing van eenheden</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MOVEMENT_1_CHAPTER_CONTENT_TITLE">
 			<Text>Verplaatsingspunten</Text>
@@ -434,7 +434,7 @@
 			<Text>Alle mobiele eenheden hebben een bepaald aantal [ICON_Movement] -verplaatsingspunten die ze elke beurt kunnen besteden aan [ICON_Movement] verplaatsing. Zodra ze die [ICON_Movement] -verplaatsingspunten hebben besteed, kunnen ze niet meer bewegen tot de volgende afslag. Eenheden besteden [ICON_Movement] Verplaatsingspunten om gebiedsdelen in te voeren, andere eenheden aan te vallen of verbeteringen of wijken te plunderen. Het terrein van het gebiedsdeel dat door een eenheid wordt ingevoerd, bepaalt de kosten van het verplaatsen van het [ICON_Movement] -verplaatsingspunt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MOVEMENT_2_CHAPTER_CONTENT_TITLE">
-			<Text>wegen</Text>
+			<Text>Wegen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MOVEMENT_2_CHAPTER_CONTENT_PARA_1">
 			<Text>Wegen zijn een belangrijk onderdeel van het verplaatsen over de hele wereld. Geplaatst door Trader-eenheden vanaf het oude tijdperk, beginnen wegen met het verminderen van de [ICON_Movement] verplaatsingskosten van een gebiedsdeel naar 1 bij het verplaatsen van de ene weggebiedsdeel naar de andere. Naarmate de technologie vordert, ontgrendel je de mogelijkheid om betere en betere wegen te bouwen, en zelfs bruggen. Moderne wegen verminderen bijvoorbeeld [ICON_Movement] verplaatsing tot een half [ICON_Movement] Verplaatsingspunt per gebiedsdeel, wanneer van de ene weggebiedsdeel naar de andere wordt verplaatst. Op alle wegen kunnen eenheden landgebonden bewegingsboetes negeren.</Text>
@@ -443,13 +443,13 @@
 			<Text>Wegen worden door handelaren geplaatst, maar kunnen ook handmatig door militaire ingenieurs worden geplaatst.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MOVEMENT_3_CHAPTER_CONTENT_TITLE">
-			<Text>Zone of Control</Text>
+			<Text>Controlezone</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MOVEMENT_3_CHAPTER_CONTENT_PARA_1">
 			<Text>Veel gevechtseenheden oefenen een "Zone of Control" (ZOC) invloed uit op de gebiedsdelen om hen heen. Gevechtseenheden die de ZOC van een vijand binnenkomen, moeten stoppen, ongeacht de resterende [ICON_Movement] verplaatsing. Eenheden die zijn gestopt door de ZOC van een vijand hebben de optie om aan te vallen als ze de vereiste [ICON_Movement] verplaatsing hebben om dat te doen.[NEWLINE][NEWLINE]Ranged en Bombard-klasseneenheden oefenen geen ZOC uit. Cavalerie-eenheden, evenals Naval Raider-klasse-eenheden hebben het vermogen om de ZOC van een vijand te negeren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MOVEMENT_4_CHAPTER_CONTENT_TITLE">
-			<Text>Marine beweging</Text>
+			<Text>Verplaatsing op zee</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MOVEMENT_4_CHAPTER_CONTENT_PARA_1">
 			<Text>Over het algemeen volgen marine-eenheden dezelfde regels als landeenheden, behalve dat ze in het water bewegen in plaats van op het land. Vroege marine-eenheden zijn vaak beperkt tot kustwateren (die grenzend aan landgebiedsdelen) en kuststeden. Uiteindelijk zul je marine-eenheden produceren die diepe oceaangebiedsdelen kunnen betreden en zo de wereld kunnen verkennen.</Text>
@@ -464,7 +464,7 @@
 			<Text>Wetenschap en technologie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SCIENCE_1_CHAPTER_CONTENT_TITLE">
-			<Text>Invoering</Text>
+			<Text>Introductie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SCIENCE_1_CHAPTER_CONTENT_PARA_1">
 			<Text>Elke technologie die je aanschaft geeft je beschaving toegang tot een of andere geavanceerde eenheid, gebouw, hulpbron of wonder, of geeft je een ander tastbaar voordeel, zoals de mogelijkheid om hout te hakken en vee te oogsten. Elke nieuwe technologie maakt jouw beschaving veel krachtiger. Elke beurt ontvangt jouw beschaving [ICON_Science] Science aan haar zwembad toegevoegd en als je voldoende [ICON_Science] Science hebt verzameld, verkrijg je een nieuwe technologie.</Text>
@@ -476,7 +476,7 @@
 			<Text>[ICON_Science] Wetenschap komt uit allerlei bronnen: je [ICON_Citizen] burgers (0,5 per [ICON_Citizen]), je paleis, sommige beleidskaarten, sommige geloofsovertuigingen, sommige hulpbronnen, wonderen, handel en natuurlijk de campus en zijn gebouwen. Blader door de Civilopedia om bronnen van [ICON_Science] wetenschap te vinden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SCIENCE_3_CHAPTER_CONTENT_TITLE">
-			<Text>Eureka Moments</Text>
+			<Text>Eureka's</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_SCIENCE_3_CHAPTER_CONTENT_PARA_1">
 			<Text>Eureka-momenten, ook bekend als 'technologische boosts', bieden een onmiddellijke en belangrijke impuls aan je onderzoek naar een technologie. Deze boosts worden verdiend als je het spel op een natuurlijke manier speelt, en je acties bepalen welk Eureka-moment je tegenkomt. Als je bijvoorbeeld een stad aan de kust vestigt, wordt je voortgang naar zeilen en het maken van een weide een extra stimulans voor je vooruitgang op het gebied van paardrijden. De technologiestructuur vermeldt de boosts die aan elke technologie zijn gekoppeld, maar je kunt ze ook opdoen uit andere bronnen (zoals fantastische mensen, onderzoeksovereenkomsten of onderzoek in teamverband).</Text>
@@ -488,10 +488,10 @@
 			<Text>Bekijk de verbazingwekkende technologieboom om te zien hoe dit allemaal werkt in het spel. Het toont alle technologieën en laat zien hoe ze met elkaar verweven zijn. Je kunt op een technologie klikken om je beschaving te laten onderzoeken - als je beschaving niet weet wat de vereiste technologieën zijn, zal deze ook worden onderzocht. De technologiestructuur geeft de snelste route naar de gevraagde tech, en je onderzoekt de benodigde voorlopers in de volgorde waarin deze wordt weergegeven.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGEGROUP_CULTURE_NAME">
-			<Text>Cultuur en burgerschap</Text>
+			<Text>Cultuur en ontplooiingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CULTURE_1_CHAPTER_CONTENT_TITLE">
-			<Text>Invoering</Text>
+			<Text>Introductie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CULTURE_1_CHAPTER_CONTENT_PARA_1">
 			<Text>[ICON_Culture] Cultuur is de manier waarop je door de Ontplooiingenboom gaat en nieuwe beleidslijnen en regeringen ontsluit. Het is ook hoe je de grootte van de territoria van je steden vergroot. Het belangrijkste is dat [ICON_Culture] Cultuur een andere weg naar de overwinning kan zijn. Elke civic die je aanschaft geeft je beschaving toegang tot beleid of regeringen, evenals sommige gebouwen, wijken en diplomatieke vooruitgang. Je verwerft burgerschap door [ICON_Culture] -cultuur te verzamelen. Elke beurt krijgt je beschaving een hoeveelheid [ICON_Culture] Culture aan zijn pool toegevoegd. Elke burger kost een bepaald aantal [ICON_Culture] cultuur om te leren; wanneer je voldoende [ICON_Culture] cultuur hebt verzameld, verwerf je de burgerzin. Wanneer je de nieuwe burgerzin krijgt, is je zwembad leeg en begin je je opnieuw te verzamelen, sparen voor de volgende burger.</Text>
@@ -503,13 +503,13 @@
 			<Text>[ICON_Culture] Cultuur kan worden verdiend met wonderen, beleid, leiderscapaciteiten, natuurlijke wonderen, stadstaten, geloofsovertuigingen, [ICON_TradeRoute] handelsroutes en natuurlijk het Theatre Square-district. Kijk door de Civilopedia om bronnen van [ICON_Culture] Cultuur te vinden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CULTURE_3_CHAPTER_CONTENT_TITLE">
-			<Text>Inspiratiemomenten</Text>
+			<Text>Inspiraties</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CULTURE_3_CHAPTER_CONTENT_PARA_1">
 			<Text>Inspiratiemomenten, ook wel 'burgerstimulansen' genoemd, bieden een onmiddellijke en belangrijke impuls aan je studie van een burger. Deze boosts worden verdiend als je het spel op een natuurlijke manier speelt en je acties bepalen welk soort inspiratiemomenten je tegenkomt. Bijvoorbeeld, het opbouwen van een wonder versterkt je voortgang naar Drama en Poëzie, en het bouwen van een wijk zal je vooruitgang naar het Amerikaanse personeel stimuleren. De Ontplooiingenboom vermeldt de boosts die zijn gekoppeld aan elke civic, maar je kunt ze ook opdoen uit andere bronnen (zoals Belangrijke Personen of gezamenlijk onderzoek door teams).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CULTURE_4_CHAPTER_CONTENT_TITLE">
-			<Text>The Ontplooiingenboom</Text>
+			<Text>De ontplooiingenboom</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CULTURE_4_CHAPTER_CONTENT_PARA_1">
 			<Text>Om te zien hoe dit allemaal werkt in het spel, bekijk de verbazingwekkende Ontplooiingenboom. Het toont alle van de ontplooiingen en laat zien hoe ze met elkaar verweven zijn. Je kunt op een civic klikken om je beschaving te laten studeren - als je beschaving niet de vereiste civic kent, dan zal hij die ook onderzoeken. De Ontplooiingenboom zet de snelste route uit naar de gevraagde civic, en je bestudeert de benodigde precursors in de volgorde waarin deze wordt weergegeven.</Text>
@@ -527,7 +527,7 @@
 			<Text>Goud en de economie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOLD_1_CHAPTER_CONTENT_TITLE">
-			<Text>Invoering</Text>
+			<Text>Introductie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOLD_1_CHAPTER_CONTENT_PARA_1">
 			<Text>[ICON_Gold] Goud is het levensbloed van een beschaving. Het is misschien waar dat 'geld je geen liefde kan geven', maar het kan een onderzeeër kopen die gewapend is met nucleaire raketten, en dat is niet slecht.</Text>
@@ -554,7 +554,7 @@
 			<Text>Geloof en religie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_1_CHAPTER_CONTENT_TITLE">
-			<Text>Invoering</Text>
+			<Text>Introductie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_1_CHAPTER_CONTENT_PARA_1">
 			<Text>Je religie-keuzes zijn ongelooflijk belangrijk en kunnen van spel veranderen. Met de Religieuze Overwinning en Theologische Gevecht, heb je nieuwe en opwindende tools tot je beschikking om je overtuigingen naar andere steden en beschavingen te verspreiden.</Text>
@@ -566,13 +566,13 @@
 			<Text>[ICON_Faith] Geloof is de valuta van religie en kan worden verdiend met wonderen, beleid, leiderscapaciteiten, natuurlijke wonderen, stadstaten, geloofsovertuigingen, [ICON_TradeRoute] handelsroutes en natuurlijk de wijk Heilige Plaats en zijn gebouwen. Kijk door de Civilopedia om bronnen van [ICON_Faith] Geloof te vinden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_3_CHAPTER_CONTENT_TITLE">
-			<Text>pantheons</Text>
+			<Text>Pantheons</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_3_CHAPTER_CONTENT_PARA_1">
 			<Text>Als je genoeg [ICON_Faith] Geloof hebt verzameld, wordt je gevraagd om een Pantheon te vinden, een voorloper van de volwaardige religies die later moeten worden opgericht. Kiezen welk pantheon je moet vinden, hangt af van je korte- en langetermijndoelen voor je beschaving. Na het verdienen van een Pantheon ben je goed op weg om je religie te vestigen. In tegenstelling tot een volledige religie, zal een Pantheon dat je kiest uniek zijn voor jouw beschaving, en het kan zich niet buiten je grenzen verspreiden of verplaatst worden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_4_CHAPTER_CONTENT_TITLE">
-			<Text>Grote profeten</Text>
+			<Text>Grote Profeten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_4_CHAPTER_CONTENT_PARA_1">
 			<Text>Je kunt je religie hebben gevonden nadat je een [ICON_GreatProphet] Great Prophet hebt verdiend (of gekocht). Religieuze gebouwen zullen de [ICON_GreatProphet] Great Prophet-punten verzamelen die nodig zijn om deze speciale eenheid naar je beschaving te brengen. Nadat de Grote Profeet van [ICON_GreatProphet] is verdiend, stuur je de eenheid naar je Heilige Plaats en vind je vervolgens je Religie. [ICON_GreatProphet] Grote profeten kunnen ook van Stonehenge worden verdiend.</Text>
@@ -617,13 +617,13 @@
 			<Text>Een beschadigde religieuze eenheid heeft een straf opgelegd wegens de actie Spread Religion, wat betekent dat minder volgers worden omgezet. Als een religieuze eenheid wordt gereduceerd tot 0 Hit Points uit theologische gevechten, zal deze sterven. Wanneer een religieuze eenheid op deze manier wordt verslagen, hebben alle steden binnen 10 gebiedsdelen een religieuze drukval van de religie van de verslagen eenheid gelijk aan de kracht van een apostel op volledige gezondheid en vervolgens een boost in de religie van de overwinnaar van hetzelfde bedrag. Als een religieuze eenheid wordt gedood door een vijandige militaire eenheid, zal de religieuze druk in steden binnen 6 gebiedsdelen dalen en de daling van de religieuze druk wordt gehalveerd.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_7_CHAPTER_CONTENT_PARA_4">
-			<Text>Religieuze eenheden kunnen elke schade herstellen die ze hebben door aangrenzend aan of in een heilige plaats op het grondgebied van de speler te blijven, ongeacht de religie van die heilige plaats.</Text>
+			<Text>Religieuze eenheden kunnen al hun schade herstellen door in of naast een Heilige Plaats op het grondgebied van de speler te blijven, ongeacht de religie van die Heilige Plaats. Ze herstellen dan schade gelijk aan 3 keer de geloofsopbrengst van die Heilige Plaats. Bij sommige verbeteringen kunnen religieuze eenheden ook herstellen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGEGROUP_DIPLO_NAME">
 			<Text>Diplomatie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_1_CHAPTER_CONTENT_TITLE">
-			<Text>Invoering</Text>
+			<Text>Introductie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_1_CHAPTER_CONTENT_PARA_1">
 			<Text>Je kunt veel bereiken via diplomatie. Je kunt bondgenoten winnen en je vijanden isoleren. Je kunt verdedigende en beledigende pacten maken. Je kunt je technologie verbeteren door middel van coöperatieve onderzoeksprojecten. Je kunt oorlogen beëindigen die slecht voor je zijn. Je kunt op de goedgelovigen bluffen en de timide pesten.</Text>
@@ -650,7 +650,7 @@
 			<Text>Bondgenoten. Bondgenootschappen hebben hun eigen gedeelte in de Civilopedia, waar ze uitgebreid worden beschreven. Ze kunnen alleen worden gesloten tussen verklaarde vrienden en geven de partners, naast de voordelen van het bondgenootschap zelf, open grenzen en een defensief pact. Beschavingen in een bondgenootschap kunnen elkaar niet de oorlog verklaren. Je hebt de ontplooiing Ambtenarij nodig om een bondgenootschap te sluiten. [NEWLINE][NEWLINE]Verklaarde vriend. Als je een leider je vriendschap verklaart, mogen jullie elkaar niet formeel de oorlog verklaren en zijn deals die jullie met elkaar sluiten gunstiger. Deze relatie is vereist om een bondgenootschap te sluiten.[NEWLINE][NEWLINE]Vriendelijk. De leider denkt positief over je en je hebt een betere kans op gunstige deals.[NEWLINE][NEWLINE]Neutraal. Je hebt niets gedaan om de leider te ergeren of indruk te maken, en jullie contacten verlopen normaal.[NEWLINE][NEWLINE]Onvriendelijk. Om een of andere reden heb je deze leider geërgerd. Deals zijn waarschijnlijk ongunstig voor je, maar je kunt er ook voor kiezen om eisen te stellen. [NEWLINE][NEWLINE]Veroordeeld. Deze leider heeft de andere leiders in de wereld laten weten dat je iets aanstootgevends hebt gedaan. Als er al deals mogelijk zijn, zijn ze ongunstig, maar je kunt wel een formele oorlog verklaren en eisen stellen.[NEWLINE][NEWLINE]In oorlog. Er zijn openlijke vijandelijkheden uitgebroken. Je kunt deze leider aanvallen of het land binnenvallen, maar je loopt straffen op voor oorlogszucht en oorlogsmoeheid.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_7_CHAPTER_CONTENT_TITLE">
-			<Text>Handel, vraag en bespreek</Text>
+			<Text>Handelen, eisen en bespreken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_7_CHAPTER_CONTENT_PARA_1">
 			<Text>Je kunt handelsovereenkomsten met andere spelers sluiten door Deal te selecteren in het diplomatiepanel met een geselecteerde leider. Je voert een onderhandelingstabel met die leider in.[NEWLINE][NEWLINE]Aan de linkerkant van de tabel staan items die je kunt ruilen, en aan de rechterkant van de tafel staan items die de andere speler beschikbaar heeft om te ruilen. Je kunt alles van [ICON_Gold] Gold inruilen voor grondstoffen tot steden! Selecteer items aan de andere kant van de leider van de tafel om aan te vragen ze met je te verhandelen en selecteer items aan je zijde van de tafel om deze in ruil aan te bieden.[NEWLINE][NEWLINE]Wanneer de andere leider vindt dat de deal acceptabel is, accepteert een Deal "knop verschijnt, die de transactie op tafel zal bevestigen. Je verliest alle items die je hebt voorgesteld en krijgt items van de andere leider.[NEWLINE][NEWLINE]Als de leider de deal niet leuk vindt, kun je de knop "Maak deze deal billijker" selecteren om ervoor te zorgen dat de leider een voorstel doet deal waarvan zij menen dat het eerlijk is. Je kunt dan hun aanbod aanpassen aan je behoeften en kijken of zij het accepteren. Je kunt de leider ook vragen om iets en selecteer 'Wat zou het duren?' om te zien wat ze van je willen in ruil.[NEWLINE][NEWLINE]Als je een item aanbiedt maar er niets voor terug vraagt, kun je "Give Gift" selecteren om het item gratis aan de leider te geven. Wie houdt er niet van geschenken? Of je kunt selecteren "Wat zou je mij geven?" om de leider te vragen wat hij zou willen betalen.</Text>
@@ -710,7 +710,7 @@
 			<Text>Na onderzoek van de civiele buitenlandse handel, kan een gezamenlijke oorlog tussen spelers worden voorgesteld. Als je een gezamenlijke oorlog accepteert of voorstelt, zullen jij en een andere speler onmiddellijk in oorlog zijn met de doelspeler zoals vastgelegd in de dealparameters.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_15_CHAPTER_CONTENT_TITLE">
-			<Text>Gebied</Text>
+			<Text>Grondgebied</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_15_CHAPTER_CONTENT_PARA_1">
 			<Text>Diplomatic Territory is onderverdeeld in 3 types:</Text>
@@ -731,7 +731,7 @@
 			<Text>Casus belli is Latijn voor "een reden voor oorlog". In het recht zijn dit wettelijk erkende redenen voor landen om met elkaar in oorlog te gaan. In Civilization VI zijn het de redenen die je opgeeft om een andere beschaving de oorlog te verklaren. Ze beïnvloeden de houding van andere beschavingen tegenover jou, wat je terugziet in de grieven in de diplomatie (zie ook het gedeelte over grieven).</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_13_CHAPTER_CONTENT_TITLE">
-			<Text>agenda</Text>
+			<Text>Agenda's</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_13_CHAPTER_CONTENT_PARA_1">
 			<Text>Diplomatieke agenda's zijn een belangrijke drijvende kracht in je relatie met andere leiders. Ze drijven de verlangens en het gedrag van die leiders. Je kunt Agendas gebruiken om te weten hoe je aan de goede kant van een leider kunt komen of wat je moet doen om te voorkomen dat ze boos worden.</Text>
@@ -743,7 +743,7 @@
 			<Text>Diplomatieke zichtbaarheid en geruchten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_4_CHAPTER_CONTENT_PARA_1">
-			<Text>Diplomatic Visibility stelt je in staat om Gossip te ontvangen, informatie over de acties van een andere speler. Je krijgt meer gedetailleerde geruchten op basis van je zichtbaarheidsniveau, waarvan er 5 zijn: Geen, Beperkt, Open, Geheim en Topgeheim. For example, when you have just met a civilization, you will receive information about their declarations of war, denouncements, friendships, alliances, and when they do something like found a Pantheon or complete a wonder. If you gain Limited Diplomatic Visibility, you will find out some information about their opinion of you and what government they have. At the Open level, you will have access to that civilization's diplomatic agendas, their relationships with other civilizations, and know when they have launched an inquisition.</Text>
+			<Text>Door diplomatieke zichtbaarheid ontvang je geruchten: informatie over wat een andere speler doet. Hoe hoger je zichtbaarheidsniveau, hoe gedetailleerder de geruchten. Er zijn 5 niveaus: Geen, Beperkt, Open, Geheim en Topgeheim. Als je een beschaving net hebt ontmoet, krijg je bijvoorbeeld informatie over haar oorlogsverklaringen, veroordelingen, vriendschappen en bondgenootschappen, en hoor je het wanneer ze bijvoorbeeld een pantheon sticht of een wonder voltooit. Met beperkte diplomatieke zichtbaarheid kom je te weten wat de beschaving ongeveer van je vindt en welke regeringsvorm ze heeft. Op het niveau Open zie je de diplomatieke agenda's van die beschaving en haar relaties met andere beschavingen, en weet je het als ze een inquisitie is begonnen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_4_CHAPTER_CONTENT_PARA_2">
 			<Text>Je moet het niveau van diplomatieke zichtbaarheid voor elke beschaving apart opbouwen. Je krijgt een gevechtsbonus als jouw zichtbaarheid op je tegenstander hoger is dan die van je tegenstander op jou. Je kunt niveaus verdienen met verschillende bronnen van geruchten, waaronder:</Text>
@@ -758,16 +758,16 @@
 			<Text>Vanaf het industriële tijdperk zullen Spies beschikbaar worden. Je kunt Spionnen verdienen met bepaalde technologieën en in de maatschappij. Ze kunnen in elke stad worden gebouwd, maar ze kunnen niet worden gekocht met [ICON_Gold] Gold of [ICON_Faith] Geloof. Spionnen beginnen op het Recruit-niveau en kunnen levels halen uit succesvolle offensieve operaties of het vangen van een vijandelijke Spy. Bij het bereiken van niveau 2, kan Spies ook promoties verdienen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_5_CHAPTER_CONTENT_PARA_2">
-			<Text>Spionnen worden niet verplaatst zoals andere eenheden. Ze springen van stad naar stad met lucht-, zee-, weg- of voetreizen, elk met hun eigen reistijd. Eenmaal in een stad gevestigd, kan een spion naar een bepaald wijk worden gestuurd en aan zijn missie beginnen. Missies omvatten het stelen van technologiestimulansen, het creëren van rebelleneenheden of simpelweg het vergroten van de diplomatieke zichtbaarheid. Elke missie neemt een bepaalde hoeveelheid tijd in beslag en zal een andere uitkomst hebben. Je spion kan worden gedood of gevangen genomen, of misschien faalde hij zijn missie maar werd deze niet gedetecteerd, of misschien werd deze niet gedetecteerd en was de missie een succes.</Text>
+			<Text>Spionnen verplaats je niet zoals andere eenheden. Ze gaan van stad naar stad door de lucht, over zee, over de weg of te voet, elk met een eigen reistijd, maar ze kunnen niet naar een stad van een bondgenoot. Als een spion zich in een stad heeft gevestigd, kan hij naar een bepaalde wijk worden gestuurd om aan zijn missie te beginnen. Missies zijn bijvoorbeeld technologiestimulansen stelen, rebelleneenheden creëren of simpelweg de diplomatieke zichtbaarheid vergroten. Elke missie duurt een bepaalde tijd en kan verschillend aflopen. Je spion kan worden gedood of gevangengenomen, zijn missie kan mislukken zonder dat hij wordt ontdekt, of hij blijft onopgemerkt en de missie slaagt.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_5_CHAPTER_CONTENT_PARA_3">
 			<Text>Elke beschaving kan 5 spionnen produceren. Speel als Catharina om het vermogen om 6 te verdienen te verdienen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGEGROUP_CITYSTATES_NAME">
-			<Text>City-staten</Text>
+			<Text>Stadstaten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITYSTATES_1_CHAPTER_CONTENT_TITLE">
-			<Text>Invoering</Text>
+			<Text>Introductie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITYSTATES_1_CHAPTER_CONTENT_PARA_1">
 			<Text>Stadstaten zijn de kleinere politieke entiteiten. Ze kunnen geen spel winnen - ze concurreren niet met jou - maar ze kunnen je vooruitgang naar de overwinning enorm helpen of belemmeren. Je kunt vriendschap sluiten met stadstaten en een aantal belangrijke voordelen krijgen, je kunt ze negeren en je concentreren op grotere en belangrijkere vijanden, of je kunt ze overwinnen en hun spullen pakken. Het is aan jou.</Text>
@@ -803,7 +803,7 @@
 			<Text>Om met een stadstaat te communiceren, moet je hem eerst vinden. Wanneer een van je eenheden een stadstaat tegenkomt, zal de stadstaat je vertellen welk type het is, en als je de eerste bent om het te ontdekken, verdien je automatisch een [ICON_Envoy] gezant met die stadstaat. Als je eenmaal hebt ontmoet, kun je "speurtochten" vanuit die stadstaat ondernemen. Als je contact wilt opnemen met de stadstaat, kun je op de stad zelf klikken, of je kunt door het stadstaatpaneel gaan.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITYSTATES_4_CHAPTER_CONTENT_TITLE">
-			<Text>gezanten</Text>
+			<Text>Gezanten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITYSTATES_4_CHAPTER_CONTENT_PARA_1">
 			<Text>De bonussen die je verdient in een stadstaat, zijn afhankelijk van het aantal [ICON_Envoy] gezanten dat je naar de stadstaat hebt verzonden. [ICON_Envoy] Gezanten worden in de loop van de tijd verdiend met invloedspunten (die afkomstig zijn van regeringen en beleid), of direct door het voltooien van bepaalde Civics. Als je het hebt verdiend, ontvang je een bericht waarin je kunt kiezen in welke stadstaten ze moeten worden verzonden. Als je meerdere [ICON_Envoy] gezanten hebt, kun je deze naar wens tussen stadstaten verdelen.</Text>
@@ -830,7 +830,7 @@
 			<Text>Handel</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_1_CHAPTER_CONTENT_TITLE">
-			<Text>Invoering</Text>
+			<Text>Introductie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_1_CHAPTER_CONTENT_PARA_1">
 			<Text>De Handelaar is ontgrendeld door onderzoek naar Buitenlandse Handel en gebouwd in steden. Trader-eenheden bevinden zich op een afzonderlijke kaartlaag en hebben geen interactie met de meeste normale dingen op een kaart. Ze kunnen vrij met andere eenheden stapelen en culturele grenzen negeren.</Text>
@@ -842,7 +842,7 @@
 			<Text>Eenmaal gemaakt, duurt de [ICON_TradeRoute] handelsroute minimaal 20 beurten op standaardgamesnelheid. De Handelaar beweegt zich automatisch langs zijn pad gedurende de duur van de route, maar zal de route pas afmaken als deze is teruggekeerd naar het gebiedsdeel van de oorspronkelijke stad. Wanneer je op een actieve route bent, zal de Trader-unit de beperkingen op het terrein negeren en 1 gebiedsdeel elke draai verplaatsen, waarbij een weg wordt geplaatst tijdens het verplaatsen. Vergeet niet om je handelaar te beschermen tegen Barbaren of vijandige beschavingen, omdat deze kwetsbaar is voor plundering.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_2_CHAPTER_CONTENT_TITLE">
-			<Text>Toenemende handelsroutes</Text>
+			<Text>Meer handelsroutes</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_2_CHAPTER_CONTENT_PARA_1">
 			<Text>Een speler kan maar een beperkt aantal actieve [ICON_TradeRoute] handelsroutes onderhouden. Deze capaciteit wordt vooral bepaald door het aantal markten en vuurtorens, maar kan ook op andere manieren worden verhoogd. Let op: [ICON_TradeRoute] handelsroutes van een markt en een vuurtoren in dezelfde stad worden niet bij elkaar opgeteld. Alleen het eerste van deze gebouwen geeft het voordeel.</Text>
@@ -866,7 +866,7 @@
 			<Text>Je [ICON_TradeRoute] handelsroutes kunnen hun [ICON_Movement] -bewegingsbereik "tanken" in elke stad die een van je [ICON_TradingPost] handelsposten heeft, waardoor ze verdere bestemmingen kunnen bereiken. Als de stad aan een andere speler toebehoort, maakt de [ICON_TradingPost] handelspost ook de [ICON_TradeRoute] handelsroute waardevoller, door +1 [ICON_Gold] goud te leveren voor zijn inkomsten.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_5_CHAPTER_CONTENT_TITLE">
-			<Text>Opbrengsten voor Trade Route-eigenaar</Text>
+			<Text>Opbrengsten voor de eigenaar van de handelsroute</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_5_CHAPTER_CONTENT_PARA_1">
 			<Text>Een [ICON_TradeRoute] handelsroute biedt elke beurt opbrengst naar de oorspronkelijke stad, voornamelijk op basis van welke wijken zich op de plaats van bestemming bevinden. Handelen met een stad met een Heilige Plaats zal bijvoorbeeld [ICON_Faith] Geloof bieden en handel drijven met een stad met een theaterplein geeft [ICON_Culture] cultuur.</Text>
@@ -875,7 +875,7 @@
 			<Text>De handelsroute krijgt ook opbrengsten op basis van de weg die ze aflegt. Als ze over water of spoorwegen of door kanalen of bergtunnels gaat, wordt het [ICON_Gold] goud dat wijken op de bestemming aan de route geven vermenigvuldigd. Als ze door een [ICON_TradingPost] handelspost van jou in een buitenlandse stad gaat, levert dat 1 [ICON_Gold] goud extra op. Lange routes door meerdere [ICON_TradingPost] handelsposten zijn erg waardevol.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_6_CHAPTER_CONTENT_TITLE">
-			<Text>Opbrengsten voor steden op route</Text>
+			<Text>Opbrengsten voor steden langs de route</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_6_CHAPTER_CONTENT_PARA_1">
 			<Text>Een stad verdient 1 [ICON_Gold] goud per beurt voor elke [ICON_TradeRoute] handelsroute die toebehoren aan een andere speler die door zijn stadscentrum loopt.</Text>
@@ -884,7 +884,7 @@
 			<Text>Regeringen en beleid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_1_CHAPTER_CONTENT_TITLE">
-			<Text>overheden</Text>
+			<Text>Regeringen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_1_CHAPTER_CONTENT_PARA_1">
 			<Text>Regeringen stellen je in staat om je beschaving aan te passen aan je speelstijl door verschillende combinaties van slots aan te bieden om verschillende soorten beleid te kiezen, evenals verschillende bonussen aan te bieden.</Text>
@@ -896,7 +896,7 @@
 			<Text>Ten slotte hebben alle regeringen Legacy-bonussen op basis van hoe lang die regering actief was in je rijk. Hoewel je misschien voorbij de regering van Theocracy bent gekomen, ontvang je een Legacy-bonus van [ICON_Faith] Geloof-kortingen op basis van hoe lang die regering actief was in de geschiedenis van je imperium. Je kunt op elk moment van je regering overschakelen. Als je overschakelt naar een eerder aangenomen regering, ga je naar een staat van anarchie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_2_CHAPTER_CONTENT_TITLE">
-			<Text>beleid</Text>
+			<Text>Beleid</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_2_CHAPTER_CONTENT_PARA_1">
 			<Text>Beleid heeft concrete effecten op het spel. Sommige vergroten de productie van je [ICON_Production] in steden, terwijl andere meer welvaart genereren en weer anderen helpen een effectiever leger te creëren. Er zijn geen goede of foute beleidskeuzes in het spel, en het ene beleid kan beter zijn voor een bepaalde omstandigheid dan het andere, of beter aansluiten op je persoonlijke speelstijl. Probeer ze uit en zie.</Text>
@@ -944,7 +944,7 @@
 			<Text>Belangrijke Personen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GREATPEOPLE_1_CHAPTER_CONTENT_TITLE">
-			<Text>Invoering</Text>
+			<Text>Introductie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GREATPEOPLE_1_CHAPTER_CONTENT_PARA_1">
 			<Text>[ICON_GreatPerson] Belangrijke Personen zijn de kunstenaars, handelaren, ingenieurs, wetenschappers, generaals en admiraals die, afzonderlijk, de loop van een beschaving kunnen veranderen. Er zijn negen soorten [ICON_GreatPerson] Belangrijke Personen: [ICON_GreatArtist] Great Artists, [ICON_GreatWriter] Great Writers, [ICON_GreatMusician] Great Musicians, [ICON_GreatEngineer] Great Engineers, [ICON_GreatMerchant] Great Merchants, [ICON_GreatScientist] Great Scientists, [ICON_GreatProphet] Grote profeten, [ICON_GreatAdmiral] grote admiraals en [ICON_GreatGeneral] grote generaals.</Text>
@@ -962,7 +962,7 @@
 			<Text>Spelers kunnen ook [ICON_Gold] Gold of [ICON_Faith] Geloof uitgeven om een Belangrijk Persoon te betuttelen en die persoon meteen te verdienen. De patronagekosten zijn gebaseerd op het aantal [ICON_GreatPerson] Belangrijk Persoon-punten dat de speler normaal zou moeten rekruteren.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GREATPEOPLE_3_CHAPTER_CONTENT_TITLE">
-			<Text>Gebruik Belangrijke Personen</Text>
+			<Text>Belangrijke Personen gebruiken</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_GREATPEOPLE_3_CHAPTER_CONTENT_PARA_1">
 			<Text>Elke [ICON_GreatPerson] persoon met een Belangrijk Persoon heeft een ander effect, geïnspireerd door de geschiedenis. De meeste effecten zijn sterk gekoppeld aan een bepaald tijdperk van spelen en zijn niet optimaal voor gebruik buiten die tijd. De effecten vallen uiteen in twee brede categorieën, passieve effecten en actie-effecten.</Text>
@@ -980,22 +980,22 @@
 			<Text>[ICON_GreatPerson] Belangrijke Personen kunnen net als alle andere eenheden over het bord bewegen. Het zijn niet-gevechtseenheden, wat betekent dat ze niet in een gebiedsdeel met andere niet-gevechtseenheden (arbeiders, kolonisten) kunnen worden gestapeld, maar ze kunnen met één militaire eenheid worden gestapeld. Als een vijandeenheid een gebiedsdeel van een [ICON_GreatPerson] Belangrijk Persoon betreedt, trekt die [ICON_GreatPerson] Belangrijk Persoon zich automatisch terug naar een nabijgelegen stad (de vijand neemt deze niet op.) Deze eenheden kunnen ook naar een andere stad worden overgebracht wanneer ze in een stad zijn centrum.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGEGROUP_AIRCOMBAT_NAME">
-			<Text>Air Combat</Text>
+			<Text>Luchtgevechten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_AIRCOMBAT_1_CHAPTER_CONTENT_TITLE">
-			<Text>Invoering</Text>
+			<Text>Introductie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_AIRCOMBAT_1_CHAPTER_CONTENT_PARA_1">
 			<Text>Er zijn vier hoofdtypen luchteenheden: ondersteuning voor verkenning, ondersteuning van defensie, jagers en strategische bommenwerpers. Deze kunnen worden geproduceerd in elke stad die een luchthaven heeft gebouwd en hebben de vereiste technologieën onderzocht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_AIRCOMBAT_2_CHAPTER_CONTENT_TITLE">
-			<Text>Luchtvoeten</Text>
+			<Text>Luchtbases</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_AIRCOMBAT_2_CHAPTER_CONTENT_PARA_1">
 			<Text>Luchteenheden bewegen niet over de kaart zoals grond- en marine-eenheden. Ze moeten ergens 'gebaseerd' zijn. Het stadscentrum kan altijd één luchteenheid bevatten, maar het bouwen van een luchthaven, landingsbaan of vliegdekschip kan je beschikbare slots vergroten. De luchthaven kan maximaal 8 slots hebben, de landingsbaan 3, en de vliegtuigdrager begint met 2 maar kan meer krijgen door promoties.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_AIRCOMBAT_3_CHAPTER_CONTENT_TITLE">
-			<Text>patrouilles</Text>
+			<Text>Patrouilles</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_AIRCOMBAT_3_CHAPTER_CONTENT_PARA_1">
 			<Text>Vechtervliegtuigen kunnen worden ingezet op een geldige hex binnen hun verplaatsingsbereik [ICON_Movement] vanaf een vriendelijke vliegbasis. Nadat het is ingezet, zal het vliegtuig een rondlopend patroon vliegen rond zijn effectieve snijbereik (momenteel 1 hex radius). Dit zou het zowel voor de aanvaller als voor de verdediger duidelijker moeten maken dat de status van de Fighters in the Patrol-toestand is.</Text>
@@ -1013,16 +1013,16 @@
 			<Text>Heavy Bomber-vliegtuigen kunnen niet op patrouilles worden ingezet, maar worden in plaats daarvan beschouwd als 'gestationeerd' op een vriendelijke vliegbasis en kunnen vanaf die basis aanvallen uitvoeren. In tegenstelling tot gevechtsvliegtuigen houden bommenwerpers zich niet bezig met hondengevechten, maar ze gaan regelrecht op hun doelwit en aanval af.[NEWLINE][NEWLINE]Strategisch bombarderen: bommenwerpers kunnen wijkgebouwen en stadsverbeteringen direct aanvallen, als geen landeenheid momenteel het doelwit inneemt plaats. Het resultaat van dit type aanval is hetzelfde als een grondeenheid. Plunjeractie met één uitzondering: de aanvallende luchteenheid krijgt niet het resulterende voordeel van de plunjervoortwerking. Om een bomaanslag succesvol te laten zijn, moet de aanvallende luchteenheid een gezondheidstoename van 50% of hoger hebben.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_AIRCOMBAT_5_CHAPTER_CONTENT_TITLE">
-			<Text>onderscheppingen</Text>
+			<Text>Onderscheppingen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_AIRCOMBAT_5_CHAPTER_CONTENT_PARA_1">
 			<Text>Vechters kunnen worden ingesteld om vijandelijke luchtaanvallen te 'onderscheppen'. (AA Gun en Mobile SAM onderscheppen automatisch, ze hoeven geen speciale missie te krijgen.) Als een luchteenheid een luchtaanval probeert uit te voeren tegen een doelwit binnen het bereik van een onderscheppende eenheid, zal de interceptor op de aanvaller afvuren en doen schade.[NEWLINE][NEWLINE]Als een aanvallend vliegtuig de verdedigingsradius van meer dan één ingezet vliegtuig binnengaat, wordt het vliegtuig met de hoogste sterkte gekozen om te onderscheppen. Het overige vliegtuig fungeert ter ondersteuning van de verdediging door +5 toe te voegen aan de sterkte van de hoofdinterceptor.[NEWLINE][NEWLINE]Zodra het gevecht is opgelost met alle Anti-Air grondeenheden en onderscheppende luchteenheden, als het aanvallende vliegtuig overleeft, vecht wordt vervolgens opgelost met het oorspronkelijke doelwit.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGEGROUP_NUKES_NAME">
-			<Text>nukes</Text>
+			<Text>Kernwapens</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_NUKES_1_CHAPTER_CONTENT_TITLE">
-			<Text>Nucleaire eenheidtypes</Text>
+			<Text>Soorten kernwapens</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_NUKES_1_CHAPTER_CONTENT_PARA_1">
 			<Text>Er zijn 2 categorieën van atoomwapens: de atoombom en de waterstofbom. Ze kunnen worden gebouwd als een stadsproject in elke stad en beide vereisen dat de bron van uranium wordt geproduceerd. Er is geen limiet op het aantal dat een speler kan bouwen.[NEWLINE][NEWLINE]Zodra een atoombom of waterstofbom is gemaakt, wordt het toegevoegd aan de inventaris van de speler en kan het vervolgens worden gebruikt door elke eenheid of verbetering waarmee het op de kaart kan worden ingezet. Dit omvat bommenwerpers, nucleaire onderzeeërs en de raket silo.</Text>
@@ -1052,19 +1052,19 @@
 			<Text>Toerisme</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_1_CHAPTER_CONTENT_TITLE">
-			<Text>Invoering</Text>
+			<Text>Introductie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_1_CHAPTER_CONTENT_PARA_1">
 			<Text>[ICON_Tourism] Toerisme is nodig om een culturele overwinning te winnen. Je kunt [ICON_Tourism] toerisme genereren via Great Works, wonderen, heilige plaatsen, [ICON_GreatWork_Relic] relikwieën, [ICON_GreatWork_Artifact] artefacten, badplaatsen en nationale parken. Je kunt je [ICON_Tourism] -toerisme een boost geven via [ICON_TradeRoute] handelsroutes, open grenzen, fantastische mensen, beleid en gedeelde (of conflicterende) laatspelbesturen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_2_CHAPTER_CONTENT_TITLE">
-			<Text>Fantastische werken, relikwieën en artefacten</Text>
+			<Text>Grootse Werken, relikwieën en artefacten</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_2_CHAPTER_CONTENT_PARA_1">
 			<Text>Great Works komt in vijf verschillende soorten. [ICON_GreatWork_Writing] Schrijven, [ICON_GreatWork_Landscape] Art en [ICON_GreatWork_Music] Muziek die kan worden gegenereerd via [ICON_GreatPerson] Belangrijke Personen, [ICON_GreatWork_Artifact] Artefacts, die worden opgehaald van Antiquity Sites door Archeologen en [ICON_GreatWork_Relic] Relics, die zijn gemaakt door Apostelen met het vermogen van de martelaar om te sterven in theologische strijd. (Relics kunnen worden verkregen uit andere bronnen, zoals stamdorps, de stadstaat Kandy, of Jeanne D'Arc wanneer ze met pensioen gaat.) Eenmaal verworven kan een Great Work worden ondergebracht in een Great Work-gokkast in het betreffende gebouw of Wonder.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_3_CHAPTER_CONTENT_TITLE">
-			<Text>Resorts aan zee</Text>
+			<Text>Badplaatsen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_3_CHAPTER_CONTENT_PARA_1">
 			<Text>Badplaatsen zijn een speciale verbetering die kan worden gebouwd na onderzoek van de radiotechnologie. Deze genereren [ICON_Tourism] Toerisme op basis van de aantrekkingskracht van het gebiedsdeel.</Text>
@@ -1088,7 +1088,7 @@
 			<Text>Het [ICON_Tourism] -uitstap van een nationaal park is gelijk aan de totale aantrekkingskracht van alle gebiedsdelen in het park. Bovendien ontvangt de stad die het park bezit 2 voorzieningen [ICON_Amenities] en de vier dichtstbijzijnde steden in je beschaving ontvangen 1 [ICON_Amenities] Voorzieningen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_5_CHAPTER_CONTENT_TITLE">
-			<Text>Thema's en thema's</Text>
+			<Text>Thema's en themabonussen</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_5_CHAPTER_CONTENT_PARA_1">
 			<Text>In sommige gebouwen (zoals het Kunstmuseum of Archeologisch Museum) kun je Great Works als thema gebruiken voor een belangrijke impuls aan [ICON_Culture] Culture en [ICON_Tourism] Tourism. Om een them bonus te ontvangen, toon [ICON_GreatWork_Landscape] Kunst van hetzelfde type door verschillende artiesten of [ICON_GreatWork_Artifact] Artefacten uit hetzelfde tijdperk uit verschillende beschavingen.</Text>
@@ -1097,13 +1097,13 @@
 			<Text>Overwinning en nederlaag</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_1_CHAPTER_CONTENT_TITLE">
-			<Text>Invoering</Text>
+			<Text>Introductie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_1_CHAPTER_CONTENT_PARA_1">
 			<Text>Er zijn meerdere manieren om een spel te winnen en te verliezen in Civilization VI. Het is belangrijk om de voortgang van je tegenstanders naar de overwinning in de gaten te houden terwijl je je eigen beschaving vooruit helpt. Er is niets zo vervelend dat je op het punt staat de laatste stad van je laatste overlevende te veroveren, alleen maar om hulpeloos te kijken terwijl hij of zij haar Marskolonie voltooit en een overstuur wint over de wetenschap.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_2_CHAPTER_CONTENT_TITLE">
-			<Text>Domination Victory</Text>
+			<Text>Dominantie-overwinning</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_2_CHAPTER_CONTENT_PARA_1">
 			<Text>Om een Overwinningsoverwinning te winnen, moet je alle oorspronkelijke beschavingen [ICON_Capital] Capitals veroveren.</Text>
@@ -1118,7 +1118,7 @@
 			<Text>Om een overwinning te behalen, moeten alle teamleden hun eigen originele [ICON_Capital] hoofdsteden besturen, terwijl alle andere spelers dit niet doen.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_TITLE">
-			<Text>Science Victory</Text>
+			<Text>Wetenschappelijke overwinning</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_PARA_1">
 			<Text>De wetenschappelijke overwinning gaat naar de eerste speler die een kolonie sticht op een planeet buiten ons zonnestelsel. De speler moet een reeks steeds moeilijkere projecten voltooien, met als hoogtepunt het project Exoplaneetexpeditie.</Text>
@@ -1181,7 +1181,7 @@
 			<Text>Om een Team Religieuze Overwinning te winnen, moeten Religies gesticht door het team de overheersende Religie zijn in elke andere beschaving. De overheersende religies kunnen van elke combinatie zijn zolang de religies allemaal door teamleden zijn opgericht.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_6_CHAPTER_CONTENT_TITLE">
-			<Text>Scoor Victory</Text>
+			<Text>Scoreoverwinning</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_6_CHAPTER_CONTENT_PARA_1">
 			<Text>In veel spellen wint een van de spelers het spel door een van de mogelijke overwinningen te behalen. Echter, als niemand een van deze overwinningen behaalt tegen het jaar 2050 (of een beurt van speler-set), wordt de winnaar bepaald door de 'score' van de overlevende beschaving. Punten voor je score worden behaald op basis van het aantal civics, het aantal inwoners, het aantal steden, het aantal technologieën, het aantal "toekomstige technologieën", het aantal wonderen, militaire prestaties, het aantal [ICON_GreatPerson] Belangrijke Personen en het aantal overtuigingen.</Text>
@@ -1196,7 +1196,7 @@
 			<Text>Teams</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TEAMS_1_CHAPTER_CONTENT_TITLE">
-			<Text>Invoering</Text>
+			<Text>Introductie</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TEAMS_1_CHAPTER_CONTENT_PARA_1">
 			<Text>Voorafgaand aan het starten van een spel kunnen individuele beschavingen op teams worden geplaatst voor een meer coöperatieve ervaring. Wanneer je als een team speelt, delen teamleden verschillende gameplay-voordelen en kunnen ze het spel collectief winnen.</Text>
@@ -1205,19 +1205,19 @@
 			<Text>Teamplay is momenteel beschikbaar in standaard multiplayer-spellen en de meeste multiplayer-scenario's.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TEAMS_2_CHAPTER_CONTENT_TITLE">
-			<Text>Team diplomatieke relaties</Text>
+			<Text>Diplomatieke relaties van teams</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TEAMS_2_CHAPTER_CONTENT_PARA_1">
 			<Text>Teamleden delen een permanente diplomatieke alliantie. Alle standaard alliantie regels en voordelen zijn van toepassing.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TEAMS_3_CHAPTER_CONTENT_TITLE">
-			<Text>Team Gedeelde oorlog</Text>
+			<Text>Samen oorlog voeren als team</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TEAMS_3_CHAPTER_CONTENT_PARA_1">
 			<Text>Teamleden delen de oorlogsstatus. Als een teamlid de oorlog verklaart, zijn de gedeclareerde Casus Belli-voorwaarden van toepassing op alle teamleden.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TEAMS_4_CHAPTER_CONTENT_TITLE">
-			<Text>Team gedeeld onderzoek</Text>
+			<Text>Samen onderzoek doen als team</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TEAMS_4_CHAPTER_CONTENT_PARA_1">
 			<Text>Teamleden delen de voortgang van het onderzoek gedeeltelijk. Teamleden ontvangen een technologieboost voor elke technologie die in het bezit is van een teamlid.</Text>
@@ -1229,13 +1229,28 @@
 			<Text>Goeroes dienen als religieuze ondersteuningseenheden en bieden genezing aan de religieuze eenheden in de buurt. Wanneer het een genezende lading gebruikt, geneest de Guru zichzelf en alle aangrenzende eenheden van dezelfde religie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_6_CHAPTER_CONTENT_PARA_6">
-			<Text>Religie kan zich ook verspreiden via [ICON_TradeRoute] handelsroutes. Whenever a [ICON_TradeRoute] Trade Route is created between two cities, there is an exchange of Religion between those two cities. The origin city has greater outgoing religious pressure, but there is still pressure that comes back from the endpoint city. This information will appear in the menu with the [ICON_TradeRoute] Trade Route yield when choosing where to send a Trader.</Text>
+			<Text>Religie kan zich ook verspreiden via [ICON_TradeRoute] handelsroutes. Als er een [ICON_TradeRoute] handelsroute tussen twee steden ontstaat, wisselen die twee steden religie uit. De stad van vertrek oefent meer religieuze druk uit, maar ook vanuit de stad van bestemming komt er druk terug. Je ziet deze informatie in het menu naast de opbrengst van de [ICON_TradeRoute] handelsroute wanneer je kiest waar je een handelaar naartoe stuurt. </Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_7_CHAPTER_CONTENT_PARA_5">
-			<Text>Religious units are also vulnerable to attack from combat units. Condemn Heretic is an action that combat units may take against them when on the same tile, and works similarly to plundering a Trade Route.</Text>
+			<Text>Religieuze eenheden zijn ook kwetsbaar voor aanvallen van gevechtseenheden. Met de actie Veroordeel ketter kunnen gevechtseenheden tegen ze optreden als ze op hetzelfde gebiedsdeel staan. Dat werkt ongeveer zoals het plunderen van een handelsroute.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_1_CHAPTER_CONTENT_PARA_4">
 			<Text>Aan het einde van de duur van de [ICON_TradeRoute] handelsroute, heb je de mogelijkheid om de vorige [ICON_TradeRoute] handelsroute te vernieuwen, een nieuwe [ICON_TradeRoute] handelsroute toe te wijzen vanuit de huidige stad of de handelaar opnieuw toe te wijzen aan een nieuwe stad.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_18">
+			<Text>-1: elke aangrenzende mijn, groeve, oliebron, elk booreiland en elke landingsbaan</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_4_CHAPTER_CONTENT_PARA_2">
+			<Text>Rivieren blokkeren de controlezone van alle eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_MOVEMENT_3_CHAPTER_CONTENT_PARA_2">
+			<Text>Rivieren blokkeren de controlezone van alle eenheden.</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_6_CHAPTER_CONTENT_TITLE">
+			<Text>Culturele dominantie</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_6_CHAPTER_CONTENT_PARA_1">
+			<Text>Als je beschaving meer bezoekende toeristen uit een andere beschaving trekt dan die beschaving binnenlandse toeristen heeft, ben je cultureel dominant over die beschaving. De eerste speler die cultureel dominant is over alle andere beschavingen, behaalt een culturele overwinning.</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

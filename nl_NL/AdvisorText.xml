@@ -2,13 +2,13 @@
 <GameData>
 	<LocalizedText>
 		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_MAP_NAME">
-			<Text>Tutorial Map</Text>
+			<Text>Tutorialkaart</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TUTORIAL_MAP_DESCRIPTION">
 			<Text>Map die uitsluitend wordt gebruikt voor de zelfstudie.</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_DAWN_OF_CIVILIZATION_NAME">
-			<Text>Dawn of Civilization</Text>
+			<Text>Dageraad van de beschaving</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_TECH_DAWN_OF_CIVILIZATION_DESCRIPTION">
 			<Text>Voorkennis voor het aanbreken van de beschaving</Text>

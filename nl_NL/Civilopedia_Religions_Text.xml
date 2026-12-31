@@ -121,5 +121,8 @@
 		<Replace Language="nl_NL" Tag="LOC_PEDIA_RELIGIONS_PAGE_RELIGION_ZOROASTRIANISM_CHAPTER_HISTORY_PARA_3">
 			<Text>Zoals met de meeste religies, schetst het zoroastrisme de manieren waarop mensen zogenaamd in harmonie kunnen leven, in dit geval door middel van 'goede gedachten en goede daden'. Zoroastrianen worden vaak ten onrechte als vuuraanbidders beschouwd, deels vanwege de prevalentie van vuur als symbool in Zoroastrische rituelen. In het zoroastrianisme vertegenwoordigt vuur het licht van Ahura Mazda en gelovigen zullen bidden in de richting van het licht in plaats van het vuur zelf.</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_PEDIA_RELIGIONS_PAGE_RELIGION_BUDDHISM_CHAPTER_HISTORY_PARA_5">
+			<Text>Het boeddhisme kent drie grote stromingen: theravada, mahayana en vajrayana, die je vooral vindt in respectievelijk Zuidoost-Azië, Oost-Azië en Tibet. Ze verschillen op enkele kernpunten van de leer. Theravadaboeddhisten zien Siddhartha als de enige Boeddha, en die Boeddha staat volledig los van de wereld: de beoefenaar volgt zijn pad, maar kan geen contact met hem krijgen. Mahayanaboeddhisten kennen een grote groep verlichte zielen die achterblijven om anderen op hun eigen zoektocht te helpen. Vajrayanaboeddhisten richten zich op het versterken van de goddelijke eigenschappen in de mens door middel van tantrische oefeningen. Tegenwoordig is ongeveer 6% van de wereld boeddhist, een cijfer waarin de grotendeels seculiere bevolking van Oost-Azië niet goed tot uiting komt.</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

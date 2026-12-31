@@ -80,7 +80,7 @@
 			<Text>Boris Godunov</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_POE_1_NAME">
-			<Text>The Tell Tale Heart</Text>
+			<Text>The Tell-Tale Heart</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_POE_2_NAME">
 			<Text>The Raven</Text>
@@ -257,7 +257,7 @@
 			<Text>Lake Suwa in Shinano Province</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_HOKUSAI_3_NAME">
-			<Text>Fuji Mountains in Clear Weather</Text>
+			<Text>Fine Wind, Clear Morning</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_EOP_1_NAME">
 			<Text>Samin munnyeondo</Text>
@@ -320,7 +320,7 @@
 			<Text>Avenue in the Park of Schloss Kammer</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_KLIMT_3_NAME">
-			<Text>The Sunflower</Text>
+			<Text>Farm Garden with Sunflowers</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_GIL_1_NAME">
 			<Text>Three Girls</Text>
@@ -347,7 +347,7 @@
 			<Text>La Notte Concerto</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_BACH_1_NAME">
-			<Text>Bach "Little" Fugue in G minor</Text>
+			<Text>"Little" Fugue in G minor</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_BACH_2_NAME">
 			<Text>Cello Suite No. 1 in G Major</Text>
@@ -380,7 +380,7 @@
 			<Text>Alvorada</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_LISZT_1_NAME">
-			<Text>Hungarian Rhapsody No. 1</Text>
+			<Text>Transcendental Étude No. 9</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_LISZT_2_NAME">
 			<Text>Mephisto Waltz No. 1 "The Dance in the Village Inn"</Text>
@@ -392,7 +392,7 @@
 			<Text>Valse Brillante Op. 18</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_TCHAIKOVSKY_1_NAME">
-			<Text>1812 Overture</Text>
+			<Text>Romeo and Juliet Fantasy Overture</Text>
 		</Replace>
 		<Replace Language="nl_NL" Tag="LOC_GREATWORK_TCHAIKOVSKY_2_NAME">
 			<Text>Dans van de kleine zwanen</Text>

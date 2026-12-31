@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Language="nl_NL" Tag="LOC_RULERS_OF_CHINA_MOD_TITLE">
+			<Text>Leiderspakket Heersers van China</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RULERS_OF_CHINA_MOD_TEASER">
+			<Text>Nieuwe alternatieve leiders: Yongle van China, Wu Zetian van China en Qin (Vereniger) van China</Text>
+		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_RULERS_OF_CHINA_MOD_DESCRIPTION">
+			<Text>Bevat 3 nieuwe alternatieve leiders voor bestaande beschavingen: Yongle, Wu Zetian en Qin (Vereniger).</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

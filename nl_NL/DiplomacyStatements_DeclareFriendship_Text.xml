@@ -307,5 +307,8 @@
 		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_CHOICE_POSITIVE">
 			<Text>We laten de wereld graag weten dat we als vrienden één front vormen.</Text>
 		</Replace>
+		<Replace Language="nl_NL" Tag="LOC_DIPLO_DECLARE_FRIEND_CHOICE_STOP_ASKING">
+			<Text>Nee, en vraag er niet meer om.</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>
